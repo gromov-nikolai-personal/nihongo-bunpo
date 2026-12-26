@@ -126,11 +126,12 @@ function pickNext(){
   let c=mode==='review'?missed():pool();
   if(!c.length)return null;
   const fresh=c.filter(d=>!recent.includes(d[0]));if(fresh.length)c=fresh;
-  if(mode==='all'){ // сначала новые; примерно каждая пятая карточка из прошлых ошибок
+  // тема выбирается случайно для каждого вопроса, даже если в ней всё уже пройдено
+  const k=shuf([...S.topics]).find(k=>c.some(d=>topicOf[d[0]]===k));c=c.filter(d=>topicOf[d[0]]===k);
+  if(mode==='all'){ // внутри темы сначала новые; примерно каждая пятая карточка из прошлых ошибок
     const bad=c.filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]),neu=c.filter(d=>!S.stat[d[0]]);
-    if(bad.length&&(Math.random()<.2||!neu.length))c=bad;else if(neu.length){ // темы поровну, внутри темы формы поровну
-      const k=shuf([...S.topics]).find(k=>neu.some(d=>topicOf[d[0]]===k)),n=neu.filter(d=>topicOf[d[0]]===k);
-      const f=shuf([0,1,2,3]).find(f=>n.some(d=>d[3]===f));c=n.filter(d=>d[3]===f)}
+    if(bad.length&&(Math.random()<.2||!neu.length))c=bad;else if(neu.length){ // формы поровну
+      const f=shuf([0,1,2,3]).find(f=>neu.some(d=>d[3]===f));c=neu.filter(d=>d[3]===f)}
   }
   return c[Math.random()*c.length|0]}
 function score(){$('sOk').innerHTML=CHECK+ok;$('sNo').innerHTML=CROSS+no;$('sOk').setAttribute('aria-label',T().right+': '+ok);$('sNo').setAttribute('aria-label',T().wrong+': '+no)}
