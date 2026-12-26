@@ -33,7 +33,7 @@ h1{font:800 clamp(30px,8vw,44px)/1.1 var(--jp);margin:0 0 8px}
 .seg button{min-height:44px;min-width:48px;padding:0 13px;border-radius:8px;background:var(--panel)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 .go{display:block;width:100%;min-height:58px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;margin:0 0 10px}
-.go.two+.go.two{margin-top:-8px}.go.two{background:var(--panel);color:var(--ink);font-size:17px;min-height:50px;margin-bottom:18px}
+.go.two{background:var(--panel);color:var(--ink);font-size:17px;min-height:50px}#review{margin-bottom:18px}
 h2{font-size:17px;margin:20px 0 6px}
 #topics{display:grid;gap:8px}
 #topics button{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;align-items:center;text-align:left;min-height:62px;padding:9px 14px;border-radius:10px;background:var(--panel);border:2px solid transparent}
@@ -49,6 +49,7 @@ h2{font-size:17px;margin:20px 0 6px}
 .bar i{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}
 .bar span:last-child{text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
 .quiet{min-height:44px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;padding:0;margin-top:8px}
+#stale,#last{color:var(--soft);font-size:15px;margin:0 0 10px}#stale .quiet{margin:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .go{margin:0 0 8px;min-height:50px;font-size:16px;padding:6px 10px}#io:not(:empty){margin:4px 0 12px}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
 /* вопрос */
 #quiz{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
@@ -90,10 +91,14 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <h2 id="lTopics"></h2><div id="topics" role="group" aria-labelledby="lTopics"></div>
   <p id="msg" role="status"></p>
   <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
+  <p id="stale" hidden><span></span> <button class="quiet"></button></p>
   <div class="row"><span id="lLang"></span><div class="seg" id="lang"></div></div>
   <div class="row"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
   <h2 id="lForms"></h2><div id="bars"></div>
+  <h2 id="lKeep"></h2><p id="last"></p>
+  <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
+  <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
   <button class="quiet" id="reset"></button>
  </div>
 </main>
@@ -102,7 +107,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
-<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script>
+<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script><script src="backup.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
@@ -113,7 +118,7 @@ const TOPICS={
  jita:{data:JITA,form:JFORM,forms:[0,1,2,3],ja:'自動詞・他動詞',sub:['ドアがあく или ドアを開ける, ている и てある','ドアがあく or ドアを開ける, ている and てある','「ドアがあく」「ドアを開ける」、「ている」「てある」']},
  yari:{data:YARI,form:YFORM,forms:[0,1,2,3,4,5],ja:'あげる・くれる・もらう',sub:['кто кому дал или помог, а также 差し上げる, くださる, いただく','who gave or helped whom, plus 差し上げる, くださる, いただく','「差し上げる」「くださる」「いただく」も練習します']}};
 const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
-const S={lang:'ru',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{}};
+const S={lang:'ru',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},saved:0};
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
@@ -132,7 +137,7 @@ const isDue=d=>{const n=dueDay(d);return n!==null&&n<=today()};
 function schedule(d,good){ // ступень после ответа: 0..2, 3 выучено, null вопрос не в повторении или ещё рано
   const st=S.stat[d[0]]||[0,0,0],due=isDue(d);let k=null;
   if(!good)k=0;else if(due)k=(st[3]||0)+1;
-  st[good?0:1]++;st[2]=good?1:0;S.stat[d[0]]=st;
+  st[good?0:1]++;st[2]=good?1:0;S.stat[d[0]]=st;S.at[d[0]]=Date.now();
   if(k===3)st.length=3;else if(k!==null){st[3]=k;st[4]=today()+STEPS[k]}
   return k}
 let mode='all',cur=null,order=[],ok=0,no=0,answered=false,recent=[];
@@ -191,7 +196,7 @@ let arm=false;
 function home(msg){
   const t=T();document.documentElement.lang=S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
   document.body.className=S.furi?'':'nofuri';
-  $('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';
+  $('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';keep();
   const wait=pool().map(dueDay).filter(n=>n!==null),td=wait.filter(n=>n<=today()).length,tm=wait.filter(n=>n===today()+1).length;
   $('due').hidden=!td;$('due').textContent=`${t.due} (${td})`;
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
@@ -203,14 +208,50 @@ function home(msg){
   $('bars').innerHTML=S.topics.slice().sort((a,b)=>IDS.indexOf(a)-IDS.indexOf(b)).map(k=>`<h3 lang="ja">${TOPICS[k].ja}</h3>`+TOPICS[k].forms.map(f=>{let r=0,w=0;for(const d of TOPICS[k].data)if(d[3]===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
     const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${TOPICS[k].form.ja[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
     `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`+(wait.length?`<div class="row" id="plan"><span>${t.plan}</span><span>${wait.length}${tm?` (${t.planTmr}: ${tm})`:''}</span></div>`:'')}
-const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}mode=m;ok=no=0;recent=[];$('home').hidden=true;$('quiz').hidden=false;ask()};
+// сохранение в файл
+const ago=ms=>{const d=Math.max(0,Math.floor((Date.now()-ms)/864e5)),f=new Intl.RelativeTimeFormat(S.lang,{numeric:'auto'});return d<14?f.format(-d,'day'):d<60?f.format(-Math.floor(d/7),'week'):f.format(-Math.floor(d/30),'month')};
+const lastSave=()=>S.saved?T().last+' '+ago(S.saved):T().never;
+// напоминание: 30 вопросов без сохранения или две недели с новыми ответами
+const stale=()=>{const n=Object.keys(S.stat).length;return S.saved?Date.now()-S.saved>=14*864e5&&Object.values(S.at).some(t=>t>S.saved):n>=30};
+function keep(){const t=T();$('lKeep').textContent=t.keep;$('last').textContent=lastSave();$('exp1').textContent=t.exp;$('imp').textContent=t.imp;$('merge').textContent=t.merge;$('cancel').textContent=t.cancel;$('io').textContent='';$('ask2').hidden=true;incoming=null;
+  $('stale').hidden=!stale();$('stale').firstElementChild.textContent=lastSave();$('stale').lastElementChild.textContent=t.exp}
+let incoming=null;
+const say=s=>{$('io').textContent=s};
+async function exportFile(){
+  const now=Date.now(),d=new Date(now),name='bunpo-'+[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),text=BACKUP.make(S,now);
+  let done=false;
+  if(matchMedia('(pointer:coarse)').matches&&navigator.canShare){ // .json в «Поделиться» разрешён не везде, .txt разрешён
+    const f=new File([text],name+'.txt',{type:'text/plain'});
+    if(navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});done=true}catch(e){if(e.name==='AbortError')return}}
+  if(!done){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download=name+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
+  S.saved=now;save();home();say(T().exported)}
+async function pickFile(){
+  const f=$('file').files[0];$('file').value='';if(!f)return;keep();
+  let d={error:'bad'};if(f.size<5e6)try{d=BACKUP.read(await f.text())}catch(e){}
+  if(d.error){say(d.error==='newer'?T().newFile:T().badFile);return}
+  const m=BACKUP.merge(S,d),v={D:new Date(d.saved).toLocaleDateString(S.lang,{day:'numeric',month:'long',year:'numeric'}).replace(/\s*г\.$/,''),N:Object.keys(d.stat).length,A:m.added,U:m.updated},any=m.added+m.updated;
+  say((any?T().found:T().nothing).replace(/\{(\w)\}/g,(_,k)=>v[k]));
+  if(any){incoming=d;$('ask2').hidden=false;$('ask2').scrollIntoView({block:'nearest'})}}
+function mergeFile(){
+  const d=incoming;if(!d)return;const old={...S},m=BACKUP.merge(S,d);
+  if(!Object.keys(S.stat).length){ // на пустом устройстве берём из файла и настройки
+    if(L3.includes(d.lang))S.lang=d.lang;
+    if(typeof d.furi==='boolean')S.furi=d.furi;
+    if(Array.isArray(d.levels)){const l=[5,4,3,2,1].filter(x=>d.levels.includes(x));if(l.length)S.levels=l}
+    if(Array.isArray(d.topics)&&Array.isArray(d.known)){const k=IDS.filter(x=>d.topics.includes(x)||!d.known.includes(x));if(k.length)S.topics=k}
+    S.saved=Math.min(d.saved,Date.now())}
+  S.stat=m.stat;S.at=m.at;
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){Object.assign(S,old);home();say(T().noStore);return}
+  home();say(T().imported)}
+$('exp1').onclick=$('stale').lastElementChild.onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
+const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('due').onclick=()=>begin('due');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(b){S.lang=b.dataset.v;save();home()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
 $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];if(!n.length){$('msg').textContent=T().oneTopic;return}S.topics=n;save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
 $('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;save();home()};
-$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};save();home()};
+$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();home()};
 addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
   else if(answered&&(e.key==='Enter'||e.key===' ')&&document.activeElement!==$('back')){e.preventDefault();ask()}

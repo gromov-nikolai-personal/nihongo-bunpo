@@ -38,7 +38,9 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ### 学習記録
 
-記録は端末のブラウザにだけ保存され、ほかの端末とは共有されません。アプリやサイトのデータを削除すると、記録も消えます。
+記録は端末のブラウザにだけ保存されます。アプリやサイトのデータを削除すると、記録も消えます。
+
+「記録を保存する」でファイルに書き出し、「記録を読み込む」で同じ端末や別の端末に取り込めます。すでに記録がある場合はまとめられ、問題ごとに新しい答えの記録が残ります。
 
 ### 自分のサイトとして公開する
 1. このリポジトリをforkします。
@@ -101,7 +103,9 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ### Прогресс
 
-Ответы хранятся только в браузере устройства и между устройствами не переносятся. Если удалить приложение или очистить данные сайта, прогресс пропадёт.
+Ответы хранятся только в браузере устройства. Если удалить приложение или очистить данные сайта, прогресс пропадёт.
+
+Кнопка «Сохранить прогресс» создаёт файл, а «Загрузить прогресс» восстанавливает его на этом или другом устройстве. Если прогресс уже есть, он объединяется с файлом: по каждому вопросу остаётся более поздний ответ.
 
 ### Своя копия сайта
 1. Сделайте fork репозитория.
@@ -164,7 +168,9 @@ A question you got wrong comes back the next day. After a correct answer it retu
 
 ### Progress
 
-Answers are stored only in the browser on your device and are not synced between devices. Deleting the app or clearing the site data erases your progress.
+Answers are stored only in the browser on your device. Deleting the app or clearing the site data erases your progress.
+
+"Save progress" creates a file and "Load progress" restores it on the same or another device. If there is already progress, the two are merged, keeping the later answer for each question.
 
 ### Hosting your own copy
 1. Fork the repository.
