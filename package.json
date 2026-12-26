@@ -1,0 +1,7 @@
+{
+  "name": "nihongo-bunpo",
+  "private": true,
+  "description": "Тренажёр 受身形・使役形・使役受身形",
+  "scripts": { "build": "node tools/build.js" },
+  "devDependencies": { "kuromoji": "0.1.2" }
+}

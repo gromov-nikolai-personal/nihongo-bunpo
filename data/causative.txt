@@ -1,0 +1,126 @@
+# level|pattern|verb|tail|sentence|X (causer)|Y (doer)|RU|EN
+4|c1|掃除する|た|母は[弟に]自分の部屋[を]＿。|母|弟|Мама заставила брата убрать свою комнату.|My mother made my brother clean his room.
+4|c1|食べる|た|母は[嫌がる子供に]野菜[を]＿。|母|子供|Мать заставила упирающегося ребёнка есть овощи.|The mother made her reluctant child eat vegetables.
+4|c1|飲む|た|看護師は[嫌がる子供に]苦い薬[を]＿。|看護師|子供|Медсестра дала упиравшемуся ребёнку выпить горькое лекарство.|The nurse got the reluctant child to take bitter medicine.
+4|c1|覚える|ます|先生は毎週、[学生に]漢字を50個[も]＿。厳しい先生です。|先生|学生|Учитель каждую неделю заставляет студентов учить по 50 иероглифов. Он строгий.|The teacher makes the students memorize 50 kanji every week. A strict teacher.
+4|c1|手伝う|た|父は[嫌がる兄に]店の仕事[を]＿。|父|兄|Отец заставил упиравшегося старшего брата помогать в лавке.|My father made my unwilling brother help with the shop.
+4|c1|洗う|た|食事の後、父は[子供たちに]自分の皿[を]＿。|父|子供たち|После еды отец велел детям вымыть за собой тарелки.|After the meal, the father had the children wash their own plates.
+3|c1|調べる|た|課長は[新入社員に]市場のデータ[を]＿。|課長|新入社員|Начальник отдела поручил новому сотруднику изучить рыночные данные.|The section chief had the new employee look into the market data.
+4|c1|書く|て|先生は[学生に]毎週作文[を]＿、[それを直してくれる]。|先生|学生|Учитель каждую неделю даёт студентам писать сочинение, а потом его исправляет.|The teacher has the students write an essay every week and then corrects it.
+3|c1|運ぶ|た|引っ越しのとき、兄は重い荷物[を]全部[僕に]＿。自分は見ていただけだ。|兄|僕|При переезде брат заставил меня таскать все тяжёлые вещи. Сам только смотрел.|When we moved, my brother made me carry all the heavy things. He just watched.
+3|c1|謝る|た|母は[弟に]、近所の人[に]＿。弟が窓を割ったからだ。|母|弟|Мама заставила брата извиниться перед соседями, потому что он разбил окно.|My mother made my brother apologize to the neighbors, because he had broken a window.
+4|c1|勉強する|て|親は[子供に]無理に＿[も、成績は上がらない]。|親|子供|Даже если родители силой заставляют ребёнка учиться, оценки лучше не станут.|Even if parents force a child to study, the grades won't improve.
+4|c1|読む|て|国語の先生は、[学生を一人ずつ立たせて]教科書[を]＿、[発音をチェックした]。|先生|学生|Учитель родного языка поднимал учеников по одному, давал читать учебник вслух и проверял произношение.|The teacher had students stand up one by one and read from the textbook, checking their pronunciation.
+3|c1|着る|た|寒かったので、母は[子供に]厚いコート[を]＿。|母|子供|Было холодно, поэтому мать надела на ребёнка тёплое пальто.|It was cold, so the mother had her child wear a thick coat.
+3|c1|片付ける|る|散らかしたおもちゃは、[子供に]自分で＿[ようにしています]。|私|子供|Разбросанные игрушки я стараюсь давать ребёнку убирать самому.|I try to have my child put away scattered toys by themselves.
+4|c1|練習する|た|コーチは[選手たちに]同じ動き[を]何百回[も]＿。|コーチ|選手たち|Тренер заставил спортсменов повторить одно и то же движение сотни раз.|The coach made the players practice the same move hundreds of times.
+3|c1|答える|た|先生はわざと、[黙っていた生徒に]質問[に]＿。|先生|生徒|Учитель нарочно заставил отвечать на вопрос молчавшего ученика.|The teacher deliberately had the student who had been silent answer the question.
+3|c1|考える|る|すぐに答えを教えないで、まず[生徒に]自分で＿[ことが大切だ]。|先生|生徒|Важно не сразу говорить ответ, а сначала дать ученику подумать самому.|Rather than giving the answer right away, it's important to first have the student think for themselves.
+3|c1|やめる|た|医者は[父に]たばこ[を]＿。[父は不満そうだ]。|医者|父|Врач заставил отца бросить курить. Отец, похоже, недоволен.|The doctor made my father quit smoking. He seems unhappy about it.
+3|c1|練習する|て|娘[に]毎日ピアノ[を]＿いるが、[本人は嫌そうだ]。|私|娘|Я заставляю дочь каждый день играть на пианино, но ей самой, похоже, не нравится.|I make my daughter practice the piano every day, but she doesn't seem to like it.
+2|c1|担当する|る|部長は[経験の浅い社員に]大きな仕事[を]＿[ことにした]。|部長|社員|Начальник решил поручить большой проект малоопытному сотруднику.|The manager decided to put an inexperienced employee in charge of a big job.
+2|c1|提出する|て|先生は[学生に]レポート[を]＿、[全部に目を通した]。|先生|学生|Преподаватель велел студентам сдать доклады и просмотрел их все.|The teacher had the students submit reports and looked through all of them.
+2|c1|繰り返す|て|先生は[学生に]新しい単語[を]声に出して＿、[覚えさせた]。|先生|学生|Учитель заставлял студентов повторять новые слова вслух, чтобы они запомнили.|The teacher had the students repeat the new words aloud so they would memorize them.
+2|c1|修理する|た|壊した本人[に]責任を持って自転車[を]＿。|私|壊した本人|Я заставил того, кто сломал велосипед, отвечать за это и починить его.|I made the person who broke the bicycle take responsibility and repair it.
+2|c1|確認する|た|社長は[秘書に]会議の時間[を]もう一度＿。|社長|秘書|Директор велел секретарю ещё раз уточнить время совещания.|The president had the secretary confirm the meeting time once more.
+2|c1|訳す|た|試験で、先生は[学生たちに]長い文章[を]辞書なしで＿。|先生|学生たち|На экзамене преподаватель заставил студентов переводить длинный текст без словаря.|On the exam, the teacher made the students translate a long passage without a dictionary.
+2|c1|約束する|た|何度も嘘をついた[息子に]、もう二度としないと＿。|私|息子|Я заставил сына, который много раз врал, пообещать, что он больше так не будет.|I made my son, who had lied many times, promise never to do it again.
+2|c1|払う|る|割れたガラスの代金は、[割った人に]＿[つもりだ]。|私|割った人|Я намерен заставить того, кто разбил стекло, заплатить за него.|I intend to make the person who broke the glass pay for it.
+2|c1|諦める|た|家族は[彼に]危険な登山[を]何とか＿。[彼は残念そうだった]。|家族|彼|Семье удалось заставить его отказаться от опасного восхождения. Он был разочарован.|His family managed to make him give up the dangerous climb. He looked disappointed.
+3|c1|持つ|て|祖母は[帰る私に]たくさんのお土産[を]＿、[駅まで見送ってくれた]。|祖母|私|Когда я уезжал, бабушка вручила мне с собой кучу гостинцев и проводила до станции.|When I was leaving, my grandmother loaded me with gifts to take and saw me off at the station.
+3|c1|歌う|た|先輩たちは[恥ずかしがる新入生に]みんなの前で[歌を]＿。|先輩たち|新入生|Старшие заставили стеснявшегося первокурсника петь перед всеми.|The seniors made the shy new student sing in front of everyone.
+2|c1|想像する|る|この作家の文章は、[読者に]色や匂いまで＿[力がある]。|文章|読者|Тексты этого писателя заставляют читателя вообразить даже цвета и запахи.|This author's writing has the power to make readers imagine even colors and smells.
+2|c1|参加する|た|会社は[全社員を]研修に＿。|会社|全社員|Компания обязала всех сотрудников пройти обучение.|The company had all employees take part in the training.
+3|c1|する|て|親が[子供に]習い事[を]たくさん＿も、[本人にやる気がなければ意味がない]。|親|子供|Даже если родители запишут ребёнка на множество кружков, без его желания в этом нет смысла.|Even if parents make a child take many lessons, it's pointless if the child isn't motivated.
+2|c1|認める|た|弁護士は証拠を見せて、[相手に]間違い[を]＿。|弁護士|相手|Адвокат предъявил доказательства и заставил противника признать ошибку.|The lawyer showed the evidence and made the other side admit the error.
+4|c2|行く|た|母は[弟を]スーパーに買い物に＿。|母|弟|Мама отправила брата в супермаркет за покупками.|My mother sent my brother shopping at the supermarket.
+4|c2|待つ|て|遅れてすみません。[長い間お客様を]＿しまいました。|私|お客様|Извините за опоздание. Я заставил клиента долго ждать.|I'm sorry I'm late. I kept the customer waiting a long time.
+4|c2|座る|た|看護師は[気分が悪くなった人を]いすに＿。|看護師|気分が悪くなった人|Медсестра усадила на стул человека, которому стало плохо.|The nurse had the person who felt ill sit on a chair.
+3|c2|立つ|た|先生は[騒いだ生徒を]廊下に＿。|先生|生徒|Учитель выставил расшумевшегося ученика в коридор.|The teacher made the noisy student stand in the hallway.
+3|c2|通う|て|親は[娘を]英語の塾に＿いる。|親|娘|Родители отдали дочь на курсы английского.|The parents are sending their daughter to an English cram school.
+4|c2|帰る|た|熱があったので、先生は[その生徒を]早く家に＿。|先生|生徒|У ученика была температура, и учитель отпустил его домой пораньше.|The student had a fever, so the teacher sent them home early.
+4|c2|走る|た|監督は罰として、[選手たちを]グラウンドで十周＿。|監督|選手たち|В наказание тренер заставил игроков пробежать по полю десять кругов.|As punishment, the coach made the players run ten laps of the field.
+4|c2|歩く|る|こんな暑い日に、[お年寄りを]長い時間＿[のはよくない]。|-|お年寄り|Нехорошо заставлять пожилых людей долго идти в такую жару.|It isn't good to make elderly people walk for a long time on such a hot day.
+3|c2|働く|て|あの社長は、[社員を]毎日夜遅くまで＿いる。|社長|社員|Тот директор каждый день заставляет сотрудников работать до поздней ночи.|That president makes the employees work until late every night.
+3|c2|入院する|た|医者はすぐに[祖父を]＿。|医者|祖父|Врач сразу же положил дедушку в больницу.|The doctor immediately had my grandfather hospitalized.
+2|c2|出張する|る|社長は来月、[部下を]アメリカに＿[つもりだ]。|社長|部下|В следующем месяце директор намерен отправить подчинённого в командировку в Америку.|The president plans to send a subordinate on a business trip to America next month.
+3|c2|並ぶ|て|先生は[子供たちを]二列に＿、[人数を数えた]。|先生|子供たち|Учитель построил детей в два ряда и пересчитал.|The teacher lined the children up in two rows and counted them.
+4|c2|来る|て|社長は[新入社員を]自分の部屋に＿、[話を聞いた]。|社長|新入社員|Директор вызвал нового сотрудника к себе в кабинет и выслушал.|The president had the new employee come to their office and heard them out.
+3|c1|休む|る|顔色が悪いので、今日は[子供に]学校[を]＿[ことにした]。|私|子供|Ребёнок плохо выглядит, поэтому сегодня я решил оставить его дома.|My child looks pale, so I decided to keep them home from school today.
+2|c2|避難する|た|係員は[客を]安全な場所へ＿。|係員|客|Сотрудники эвакуировали посетителей в безопасное место.|The staff evacuated the customers to a safe place.
+2|c2|卒業する|る|両親は苦労して[三人の子供を]大学まで＿[ことができた]。|両親|三人の子供|С большим трудом родители сумели дать троим детям высшее образование.|With much hardship, the parents managed to put three children through university.
+3|c2|泳ぐ|た|コーチは、[選手たちを]プールで一時間も＿。|コーチ|選手たち|Тренер заставил спортсменов плавать в бассейне целый час.|The coach made the athletes swim in the pool for a full hour.
+2|c2|退院する|る|熱が下がらないうちは、[患者を]＿[わけにはいかない]。|医者|患者|Пока температура не спадёт, пациента выписывать нельзя.|We can't discharge the patient until the fever goes down.
+4|c3|遊ぶ|て|天気がいい日は、[子供たちを]外で＿[あげよう]。|私|子供たち|В хорошую погоду давайте разрешать детям играть на улице.|On nice days, let's let the children play outside.
+4|c3|食べる|て|誕生日なんだから、[子供に]好きなだけケーキ[を]＿[あげたら]？|あなた|子供|У ребёнка же день рождения, может, дашь ему есть торт сколько хочет?|It's their birthday, so why not let the kid eat as much cake as they like?
+3|c3|する|て|若いうちに、[子供に]いろいろな経験[を]＿[やりたい]。|私|子供|Хочу дать ребёнку получить разный опыт, пока он молод.|I want to let my child have many experiences while young.
+4|c3|眠る|て|疲れているようだから、[彼を]もう少し＿[おきましょう]。|私たち|彼|Он, похоже, устал, так что дадим ему ещё немного поспать.|He seems tired, so let's let him sleep a little longer.
+3|c3|泣く|て|悲しいときは、[相手を]思い切り＿[あげることも必要だ]。|-|相手|Когда человеку грустно, иногда нужно дать ему выплакаться.|When someone is sad, sometimes you need to let them cry their heart out.
+3|c3|選ぶ|て|進む大学は、親が決めないで[子供に]＿[あげてください]。|親|子供|Не решайте за ребёнка, в какой вуз идти, дайте ему выбрать самому.|Don't decide the university as the parent; please let your child choose.
+4|c3|使う|て|友達が困っていたので、[私の]パソコン[を]＿[あげた]。|私|友達|Другу было нужно, и я дал ему попользоваться моим компьютером.|My friend was stuck, so I let them use my computer.
+3|c3|話す|て|途中で口を出さないで、[彼に]最後まで＿[あげて]。|あなた|彼|Не перебивай, дай ему договорить до конца.|Don't cut in. Let him talk to the end.
+2|c3|留学する|て|お金はかかるが、[娘を]＿[やりたい]と思っている。|私|娘|Это дорого, но я хочу дать дочери возможность поучиться за границей.|It costs money, but I want to let my daughter study abroad.
+3|c3|飼う|て|世話をすると約束したので、[子供に自分で]犬を＿[やることにした]。|私|子供|Ребёнок пообещал ухаживать за собакой, и я решил разрешить ему её завести.|My child promised to take care of it, so I decided to let them keep a dog.
+3|c3|休む|て|田中さんは疲れているから、[今日は彼を]ゆっくり＿[あげよう]。|私たち|田中さん|Танака устал, давайте сегодня дадим ему спокойно отдохнуть.|Tanaka is tired, so let's let him rest today.
+2|c3|挑戦する|て|失敗してもいいから、[若い人に]どんどん＿[やってほしい]。|あなた|若い人|Пусть даже ошибаются: я хочу, чтобы вы давали молодым пробовать себя.|It's fine if they fail. I want you to let young people take on challenges.
+3|c3|座る|て|すみません、[このお年寄りを]先に＿[あげてください]。|あなた|このお年寄り|Извините, дайте, пожалуйста, сначала сесть этому пожилому человеку.|Excuse me, please let this elderly person sit down first.
+2|c3|味わう|て|両親に一度は本場の料理を＿[あげたい]。|私|両親|Хочу, чтобы родители хоть раз попробовали настоящую местную кухню.|I want to let my parents taste authentic local cuisine at least once.
+2|c3|続ける|て|本人がやりたがっているなら、[本人に]研究を＿[やるべきだ]。|周りの人|本人|Если человек сам этого хочет, надо дать ему продолжать исследования.|If the person wants to do it, we should let them continue the research.
+3|c4|びっくりする|た|急に大きな声を出して、[みんなを]＿。|私|みんな|Я вдруг громко крикнул и всех напугал.|I suddenly shouted and startled everyone.
+3|c4|心配する|て|連絡しないで遅く帰って、[両親を]＿しまった。|私|両親|Я поздно вернулся, не предупредив, и заставил родителей волноваться.|I came home late without calling and made my parents worry.
+3|c4|喜ぶ|る|サプライズパーティーを開いて、[母を]＿[つもりだ]。|私|母|Я собираюсь устроить сюрприз и порадовать маму.|I'm going to throw a surprise party to make my mother happy.
+4|c4|笑う|て|彼は面白い話をして、いつも[みんなを]＿いる。|彼|みんな|Он рассказывает забавные истории и всегда всех смешит.|He tells funny stories and always makes everyone laugh.
+4|c4|泣く|て|冗談のつもりだったのに、[妹を]＿しまった。|私|妹|Я хотел пошутить, но довёл сестру до слёз.|I meant it as a joke, but I made my little sister cry.
+4|c4|困る|る|変な質問をして、[先生を]＿[な]。|あなた|先生|Не ставь учителя в неловкое положение странными вопросами.|Don't trouble the teacher with strange questions.
+3|c4|怒る|て|約束の時間に遅れて、[彼女を]＿しまった。|私|彼女|Я опоздал на встречу и рассердил её.|I was late for our date and made her angry.
+3|c4|がっかりする|たく|期待してくれている[ファンを]＿[ないので、頑張ります]。|私|ファン|Не хочу разочаровывать поклонников, которые в меня верят, поэтому буду стараться.|I don't want to disappoint the fans who believe in me, so I'll do my best.
+2|c4|悲しむ|る|どんな理由があっても、[親を]＿[ようなことをしてはいけない]。|あなた|親|Какой бы ни была причина, нельзя делать то, что огорчит родителей.|Whatever the reason, you mustn't do things that sadden your parents.
+2|c4|感動する|た|彼のスピーチは[会場の人々を]＿。|スピーチ|会場の人々|Его речь растрогала всех в зале.|His speech moved the people in the hall.
+2|c4|安心する|たい|早く仕事を見つけて、[田舎の両親を]＿。|私|両親|Хочу скорее найти работу и успокоить родителей в деревне.|I want to find a job soon and put my parents back home at ease.
+2|c4|失望する|た|その選手の引退は、[多くのファンを]＿。|引退|ファン|Уход этого спортсмена разочаровал многих болельщиков.|The athlete's retirement disappointed many fans.
+2|c4|退屈する|ない|彼の話は、何時間聞いても[人を]＿。|彼の話|人|Его рассказы не дают заскучать, сколько часов ни слушай.|His stories never bore people, however many hours they listen.
+4|c5|する|て|[その仕事は、ぜひ私に]＿[ください]。|相手|私|Пожалуйста, поручите эту работу мне.|Please let me do that job.
+4|c5|帰る|て|頭が痛いので、[私は]今日は早く＿[いただけませんか]。|相手|私|У меня болит голова, нельзя ли мне сегодня уйти пораньше?|I have a headache. Could I go home early today?
+4|c5|休む|て|すみません、[明日、私は仕事を]＿[いただきたいのですが]。|相手|私|Извините, я хотел бы завтра взять выходной.|Excuse me, I would like to take tomorrow off.
+3|c5|考える|て|すぐには決められないので、[私に]少し＿[ください]。|相手|私|Я не могу решить сразу, дайте мне немного подумать.|I can't decide right away, so please let me think a little.
+3|c5|払う|て|いつもごちそうになっているので、今日は[私に]＿[ください]。|相手|私|Вы всегда меня угощаете, поэтому сегодня позвольте заплатить мне.|You always treat me, so please let me pay today.
+4|c5|手伝う|て|大変そうですね。[私にも何か]＿[ください]。|相手|私|Вам, кажется, тяжело. Позвольте и мне чем-нибудь помочь.|That looks tough. Please let me help with something too.
+3|c5|使う|て|すみません、[私にも]そのコピー機[を]＿[ください]。|相手|私|Извините, дайте и мне воспользоваться этим копиром.|Excuse me, please let me use that copier too.
+2|c5|参加する|て|ぜひ[私も]そのプロジェクトに＿[いただきたい]と思い、応募しました。|相手|私|Я очень хочу участвовать в этом проекте, поэтому подал заявку.|I applied because I would very much like to be allowed to join the project.
+2|c5|説明する|て|では、[私から]計画の内容を＿[いただきます]。|相手|私|Итак, позвольте мне рассказать о содержании плана.|Now, allow me to explain the details of the plan.
+2|c5|紹介する|て|それでは、[私から]新しいメンバーを＿[いただきます]。|相手|私|А теперь позвольте мне представить нового участника команды.|Now, allow me to introduce our new member.
+4|c5|撮る|て|とてもきれいな庭ですね。[私に]写真を一枚＿[もらえませんか]。|相手|私|Какой красивый сад! Можно мне сделать одно фото?|What a beautiful garden. Would you let me take one photo?
+2|c5|検討する|て|ご提案については、[弊社で]＿[いただきます]。|相手|弊社|Позвольте нам рассмотреть ваше предложение внутри компании.|We will consider your proposal internally, if we may.
+4|c5|聞く|て|[私にも]その話を＿[ください]。面白そうですね。|相手|私|Дайте и мне послушать эту историю. Звучит интересно.|Let me hear that story too. It sounds interesting.
+2|c5|辞退する|て|申し訳ありませんが、[私は]今回の参加を＿[いただきます]。|相手|私|Прошу прощения, но в этот раз я вынужден отказаться от участия.|I'm sorry, but allow me to decline to participate this time.
+4|c6|する|て|父は[私に]好きなこと[を]＿[くれた]。感謝している。|父|私|Отец позволял мне заниматься тем, что мне нравится. Я благодарен.|My father let me do what I liked. I'm grateful.
+3|c6|留学する|て|両親は[私を]アメリカに＿[くれた]。|両親|私|Родители дали мне возможность поучиться в Америке.|My parents let me study abroad in America.
+4|c6|帰る|て|熱があると言ったら、店長は[私を]早く＿[くれた]。|店長|私|Когда я сказал, что у меня температура, управляющий отпустил меня пораньше.|When I said I had a fever, the manager let me go home early.
+4|c6|乗る|て|友達が[私を]新しい車に＿[くれた]。|友達|私|Друг прокатил меня на своей новой машине.|My friend let me ride in their new car.
+4|c6|使う|て|隣の席の人が[私に]消しゴムを＿[くれた]。|隣の席の人|私|Сосед по парте дал мне попользоваться ластиком.|The person next to me let me use their eraser.
+4|c6|休む|て|子供が熱を出したので、[会社に頼んで]一日＿[もらった]。|会社|私|У ребёнка поднялась температура, и я отпросился с работы на день.|My child had a fever, so I asked the company and got permission to take a day off.
+3|c6|泊まる|て|終電がなくなって、[友達に頼んで、私は]友達の家に＿[もらった]。|友達|私|Последний поезд ушёл, и я напросился переночевать к другу.|I'd missed the last train, so I asked a friend and was allowed to stay at their place.
+3|c6|する|て|お願いしたら、隣の人は[私に]犬の散歩を＿[くれた]。|隣の人|私|Я попросил, и сосед разрешил мне погулять с его собакой.|When I asked, my neighbor let me walk their dog.
+3|c6|着る|て|成人式の日、祖母は[私に]大切な着物を＿[くれた]。|祖母|私|В день совершеннолетия бабушка дала мне надеть своё дорогое кимоно.|On Coming-of-Age Day, my grandmother let me wear her treasured kimono.
+2|c6|体験する|て|農家の人は、[私たちに]田植えを＿[くれた]。|農家の人|私たち|Фермеры дали нам попробовать себя в посадке риса.|The farmers let us experience rice planting.
+2|c6|見学する|て|先方にお願いして、[私たちは]工場を＿[もらった]。|先方|私たち|Мы попросили, и нам разрешили осмотреть завод.|We asked the company and were allowed to tour the factory.
+3|c6|触る|て|動物園の人は、[私たちに]蛇を＿[くれた]。|動物園の人|私たち|Сотрудник зоопарка дал нам потрогать змею.|The zookeeper let us touch a snake.
+2|c6|担当する|て|入社一年目なのに、部長は[私に]大事な仕事を＿[くれた]。|部長|私|Я работал всего первый год, а начальник доверил мне важную работу.|Though it was my first year, the manager let me take charge of an important job.
+4|c6|食べる|て|料理教室の先生は、[私たちに]できた料理を＿[くれた]。|先生|私たち|Преподаватель кулинарных курсов дал нам поесть приготовленное.|The cooking teacher let us eat the finished dishes.
+2|c7|発展する|た|新しい技術は[この国の経済を]大きく＿。|新しい技術|経済|Новые технологии сильно развили экономику этой страны.|New technology greatly advanced this country's economy.
+2|c7|成功する|る|実験[を]＿[ために]、彼らは何年も努力した。|彼ら|実験|Они трудились годами, чтобы эксперимент удался.|They worked for years to make the experiment succeed.
+2|c7|弾む|た|共通の趣味[は、二人の会話を]＿。|共通の趣味|会話|Общее увлечение оживило их разговор.|A shared hobby made their conversation lively.
+2|c7|向上する|る|この運動は、[記憶力を]＿[効果がある]。|運動|記憶力|Это упражнение улучшает память.|This exercise has the effect of improving memory.
+3|c7|降る|た|この黒い雲[は]、山のほうに[大雨を]＿。|黒い雲|大雨|Эта чёрная туча пролила на горы сильный дождь.|This black cloud brought heavy rain down on the mountains.
+2|c7|悪化する|る|無理な運動は、[けがを]＿[おそれがある]。|無理な運動|けが|Чрезмерная нагрузка может усугубить травму.|Overdoing exercise may make the injury worse.
+2|c7|腐る|て|旅行の間に、冷蔵庫の[野菜を]＿しまった。|私|野菜|Пока я был в поездке, овощи в холодильнике испортились по моей вине.|I let the vegetables in the fridge go bad while I was traveling.
+2|c7|凍る|て|果物[を]冷凍庫で＿、[夏のおやつにする]。|私|果物|Я замораживаю фрукты в морозилке и ем их летом как лакомство.|I freeze fruit in the freezer and have it as a summer snack.
+2|c7|咲く|た|祖父が大切に育てて、見事な[花を]＿。|祖父|花|Дедушка заботливо ухаживал, и растение дало великолепные цветы.|My grandfather tended it with care and brought it into splendid bloom.
+2|c7|光る|て|少年は目[を]きらきらと＿、[話を聞いていた]。|少年|目|Мальчик слушал рассказ, и глаза у него блестели.|The boy listened to the story with his eyes sparkling.
+2|c7|減少する|る|政府は[交通事故を]＿[ための対策を発表した]。|政府|交通事故|Правительство объявило меры по сокращению числа ДТП.|The government announced measures to reduce traffic accidents.
+2|c7|変化する|た|インターネットは[私たちの生活を]大きく＿。|インターネット|生活|Интернет сильно изменил нашу жизнь.|The internet has greatly changed our lives.
+2|c7|成長する|る|失敗[は、人を]大きく＿ものだ。|失敗|人|Ошибки заставляют человека сильно вырасти.|Failure makes people grow a great deal.
+2|c7|済む|て|早く用事[を]＿、[遊びに行こう]。|私たち|用事|Давай быстро закончим дела и пойдём гулять.|Let's get our errands done quickly and go have fun.
+2|c7|普及する|た|安い価格が、[スマートフォンを]世界中に＿。|安い価格|スマートフォン|Низкая цена распространила смартфоны по всему миру.|Low prices spread smartphones around the world.
+3|c7|走る|て|この会社[は]、山の中にも[電車を]＿いる。|この会社|電車|Эта компания пустила поезда даже в горах.|This company runs trains even in the mountains.
+2|c7|乾燥する|て|花を十分に＿[から、箱に入れてください]。|あなた|花|Хорошо высушите цветы и только потом кладите в коробку.|Dry the flowers thoroughly before putting them in the box.

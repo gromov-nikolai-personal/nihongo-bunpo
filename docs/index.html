@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>使役・受身ドリル</title>
+<meta name="claude:search" content="Japanese grammar quiz for the passive, causative and causative-passive (受身形, 使役形, 使役受身形). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N4–N2 verb drill, flashcard trainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="使役・受身">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16171a);--ink:light-dark(#17181b,#f3f2ee);--soft:light-dark(#5d6068,#a9abb3);--line:light-dark(#d9dade,#3a3c43);--panel:light-dark(#f3f3f1,#212328);
+--g:#0b7f43;--y:#ffc91f;--r:#cf2233;--b:#1557c4;--okc:light-dark(#0b7f43,#4fd08a);--noc:light-dark(#c31c2d,#ff7d86);--mark:light-dark(#ffe58a,#5c4a00);
+--jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP","Noto Sans CJK JP",Meiryo,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Roboto,var(--jp);-webkit-text-size-adjust:100%;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
+[lang=ja],.ja{font-family:var(--jp)}
+rt{font-size:.46em;font-weight:400}.nofuri rt{display:none}
+.c0{background:var(--g);color:#fff}.c1{background:var(--y);color:#1b1600}.c2{background:var(--r);color:#fff}.c3{background:var(--b);color:#fff}
+/* старт */
+#home{min-height:100%;display:grid;grid-template-rows:auto 1fr}
+.sign{display:grid;grid-template-columns:repeat(4,1fr);padding-top:env(safe-area-inset-top)}
+.sign{background:linear-gradient(90deg,var(--g) 25%,var(--y) 0 50%,var(--r) 0 75%,var(--b) 0)}
+.sign b{display:grid;place-items:center;height:clamp(110px,23vh,230px);font:800 clamp(52px,15vw,130px)/1 var(--jp)}
+.in{width:100%;max-width:760px;margin:0 auto;padding:22px max(18px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+h1{font:800 clamp(30px,8vw,44px)/1.1 var(--jp);margin:0 0 8px}
+.in>p{margin:0 0 18px;color:var(--soft);max-width:60ch}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:9px 0;border-top:1px solid var(--line)}
+.seg{display:flex;gap:6px}
+.seg button{min-height:44px;min-width:48px;padding:0 13px;border-radius:8px;background:var(--panel)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.go{display:block;width:100%;min-height:58px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;margin:0 0 10px}
+.go.two{background:var(--panel);color:var(--ink);font-size:17px;min-height:50px;margin-bottom:18px}
+h2{font-size:17px;margin:20px 0 6px}
+.bar{display:grid;grid-template-columns:6.5em 1fr 6.5em;gap:10px;align-items:center;padding:4px 0;font-size:15px}
+.bar i{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}
+.bar span:last-child{text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
+.quiet{min-height:44px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;padding:0;margin-top:8px}
+#msg{color:var(--noc);min-height:1.5em;margin:0}
+/* вопрос */
+#quiz{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:calc(6px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 6px max(6px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
+header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
+.score{display:flex;gap:18px;font-size:21px;font-weight:700;font-variant-numeric:tabular-nums}
+.score span{display:flex;align-items:center;gap:6px}.score svg,.mk svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.ok{color:var(--okc)}.no{color:var(--noc)}
+#mid{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#mid>div{max-width:760px;min-height:100%;margin:0 auto;padding:18px max(18px,env(safe-area-inset-right)) 22px max(18px,env(safe-area-inset-left));display:flex;flex-direction:column}
+#sent{font:600 clamp(23px,6.2vw,34px)/2 var(--jp);margin:auto 0;line-break:strict}
+.nofuri #sent{line-height:1.7}
+.done #sent{margin:0;font-size:clamp(20px,5.3vw,28px)}
+.gap{display:inline-block;width:4.2em;height:1.25em;vertical-align:-.25em;border-bottom:4px solid var(--ink);background:var(--panel);border-radius:4px 4px 0 0}
+.fill{border-bottom:3px solid var(--okc);color:var(--okc);font-weight:800}
+.done mark{background:var(--mark)}mark{background:none;color:inherit;border-radius:3px}
+.tr{margin:6px 0 0;color:var(--soft)}
+.verdict{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;margin:0 0 6px}.verdict svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+#exp h3{font-size:16px;margin:18px 0 3px}#exp p{margin:0;max-width:68ch}
+#exp ul{list-style:none;margin:6px 0 0;padding:0}
+#exp li{padding:9px 0;border-top:1px solid var(--line)}#exp li b{font-family:var(--jp)}
+#exp li.me{background:var(--panel);margin:0 -10px;padding:9px 10px;border-radius:6px}
+#exp small{font-size:14px;color:var(--soft)}
+#ans{display:grid;grid-template-columns:1fr 1fr}
+#ans button{position:relative;min-height:clamp(84px,15vh,130px);padding:10px 8px;font:700 clamp(18px,5vw,25px)/1.5 var(--jp);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#ans button:nth-child(n+3){padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+#ans small{font-size:13px;font-weight:500;line-height:1.3}
+.done #ans button{min-height:58px;font-size:clamp(15px,4.2vw,19px);line-height:1.35;padding:5px 30px;cursor:default}
+.done #ans rt{display:none}.done #ans .dim{opacity:.38}
+.mk{position:absolute;left:5px;top:50%;translate:0 -50%;line-height:0}
+#next{grid-column:1/-1;min-height:calc(58px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;width:100%}
+@media(min-width:800px){#ans{grid-template-columns:repeat(4,1fr)}}
+@media(hover:hover){#quiz:not(.done) #ans button:hover{filter:brightness(1.1)}}
+</style></head><body>
+<main id="home">
+ <div class="sign" aria-hidden="true"><b style="color:#fff">使</b><b style="color:#1b1600">役</b><b style="color:#fff">受</b><b style="color:#fff">身</b></div>
+ <div class="in">
+  <h1 lang="ja">使役・受身ドリル</h1><p id="sub"></p>
+  <button class="go" id="start"></button><button class="go two" id="review" hidden></button>
+  <div class="row"><span id="lLang"></span><div class="seg" id="lang"></div></div>
+  <div class="row"><span id="lLevel"></span><div class="seg" id="level"></div></div>
+  <div class="row"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
+  <p id="msg" role="status"></p>
+  <h2 id="lForms"></h2><div id="bars"></div>
+  <button class="quiet" id="reset"></button>
+ </div>
+</main>
+<main id="quiz" hidden>
+ <header><button id="back"></button><div class="score"><span class="ok" id="sOk"></span><span class="no" id="sNo"></span></div></header>
+ <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
+ <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
+</main>
+<script src="data.js"></script><script src="texts.js"></script>
+<script>{
+const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
+const S={lang:'ru',levels:[4,3,2],furi:true,stat:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5.5 5.5L20 6"/></svg>',CROSS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
+const ruby=s=>s.replace(/\{([^|]*)\|([^}]*)\}/g,'<ruby>$1<rt>$2</rt></ruby>'),bare=s=>s.replace(/\{([^|]*)\|[^}]*\}/g,'$1');
+const li=()=>L3.indexOf(S.lang),T=()=>UI[S.lang];
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pool=()=>DATA.filter(d=>S.levels.includes(d[1])),missed=()=>pool().filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]);
+let mode='all',cur=null,order=[],ok=0,no=0,answered=false,recent=[];
+
+function pickNext(){
+  let c=mode==='review'?missed():pool();
+  if(!c.length)return null;
+  const fresh=c.filter(d=>!recent.includes(d[0]));if(fresh.length)c=fresh;
+  if(mode==='all'){ // сначала новые; примерно каждая пятая карточка из прошлых ошибок
+    const bad=c.filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]),neu=c.filter(d=>!S.stat[d[0]]);
+    if(bad.length&&(Math.random()<.2||!neu.length))c=bad;else if(neu.length){ // формы поровну
+      const f=shuf([0,1,2,3]).find(f=>neu.some(d=>d[3]===f));c=neu.filter(d=>d[3]===f)}
+  }
+  return c[Math.random()*c.length|0]}
+function score(){$('sOk').innerHTML=CHECK+ok;$('sNo').innerHTML=CROSS+no;$('sOk').setAttribute('aria-label',T().right+': '+ok);$('sNo').setAttribute('aria-label',T().wrong+': '+no)}
+const sentence=fill=>ruby(cur[6].replace('＿','\u0001')).replace(/\[/g,'<mark>').replace(/\]/g,'</mark>').replace('\u0001',fill);
+function ask(d){
+  cur=d||pickNext();if(!cur){home(T().done);return}
+  recent.push(cur[0]);if(recent.length>15)recent.shift();
+  answered=false;order=shuf([0,1,2,3]);$('quiz').className='';score();
+  $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');$('exp0').innerHTML='';$('exp').innerHTML='';
+  $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}"><span>${ruby(cur[7][f])}</span></button>`).join('');
+  $('next').hidden=true;$('mid').scrollTop=0}
+function answer(f){
+  if(answered)return;answered=true;
+  const a=cur[3],good=f===a,t=T(),n=li(),st=S.stat[cur[0]]||[0,0,0];
+  good?ok++:no++;st[good?0:1]++;st[2]=good?1:0;S.stat[cur[0]]=st;save();score();
+  const lang=S.lang,x=s=>s==='-'?null:s;
+  const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
+  const none={X:['говорящий','the speaker','話し手'],Y:['другой человек','someone else','ほかの人']};
+  const sub=s=>s.replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):none[k][n]});
+  $('quiz').className='done';
+  for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
+    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${FORM.ja[g]}</small>`;
+    if(g!==a&&g!==f)b.classList.add('dim')}
+  $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
+  $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`;
+  const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].map(m=>bare(m[1]).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
+  const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
+  const not=cur[2]==='n4'?NOT4:NOT[a],g=cur[5],rule=g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const name=i=>lang==='ja'?FORM.ja[i]:`${FORM.ja[i]}, ${FORM[lang][i]}`;
+  const wrong=[0,1,2,3].filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
+  $('exp').lang=lang;
+  $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
+   `<h3>${name(a)}</h3><p>${sub(WHY[cur[2]][n])}</p>`+
+   (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
+   `<h3>${t.form}</h3><p><b class="ja">${cur[4]} → ${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
+   `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;
+  $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0}
+
+let arm=false;
+function home(msg){
+  const t=T();document.documentElement.lang=S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
+  document.body.className=S.furi?'':'nofuri';
+  $('sub').textContent=t.sub;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';
+  const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
+  const seg=(id,a)=>$(id).innerHTML=a.map(([v,l,on])=>`<button data-v="${v}" aria-pressed="${on}">${l}</button>`).join('');
+  seg('lang',[['ru','Русский'],['en','English'],['ja','日本語']].map(([v,l])=>[v,l,S.lang===v]));
+  seg('level',[4,3,2].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
+  const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
+  $('bars').innerHTML=[0,1,2,3].map(f=>{let r=0,w=0;for(const d of DATA)if(d[3]===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
+    const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${FORM.ja[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')+
+    `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`}
+const begin=m=>{mode=m;ok=no=0;recent=[];$('home').hidden=true;$('quiz').hidden=false;ask()};
+$('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('back').onclick=()=>home();$('next').onclick=()=>ask();
+$('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
+$('lang').onclick=e=>{const b=e.target.closest('button');if(b){S.lang=b.dataset.v;save();home()}};
+$('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
+$('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;save();home()};
+$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};save();home()};
+addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+  if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
+  else if(answered&&(e.key==='Enter'||e.key===' ')&&document.activeElement!==$('back')){e.preventDefault();ask()}
+  else if(e.key==='Escape')home()});
+home();
+if('serviceWorker'in navigator&&location.protocol==='https:'&&self===top)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}</script></body></html>
