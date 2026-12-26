@@ -1,0 +1,26 @@
+# уровень|схема|хвост|предложение|X (кто даёт или делает)|Y (кто получает)|RU|EN    схема: 1 вещь, 2 действие 〜て, 3 ловушка
+4|a1|ました|[私は]、花を買って、[先生に]＿。|私|先生|Я купил цветы и преподнёс их учителю.|I bought flowers and gave them to the teacher.
+4|a1|ます|[お客様]、[こちらから]カタログを＿。どうぞお持ちください。|私ども|お客様|Мы дарим вам каталог. Возьмите, пожалуйста.|We will give you a catalogue. Please take one.
+4|a1|たい|[私たちは]、卒業の日に[先生に][お礼の品]を＿と思っています。|私たち|先生|В день выпуска мы хотим сделать учителю подарок в знак благодарности.|We would like to give our teacher a thank-you gift on graduation day.
+4|a1|ました|[私は]、国のお菓子を[先生に]＿。[先生は喜んでくださいました]。|私|先生|Я угостил учителя сладостями из своей страны. Он был рад.|I gave the teacher some sweets from my country. The teacher was pleased.
+4|a1|ます|[お客様、]アンケートに答えてくださった[方に]、ペンを＿。|私ども|お客様|Тем, кто ответит на анкету, мы дарим ручку.|We give a pen to those who answer the questionnaire.
+4|a1|ました|[私は]、手紙を書いて、[社長の奥様に]＿。|私|社長の奥様|Я написал письмо супруге директора и вручил ей.|I wrote a letter and gave it to the president's wife.
+4|a1|ましょうか|[先生、お疲れでしょう。][私が]お茶を＿。|私|先生|Сэнсэй, вы, наверное, устали. Налить вам чаю?|You must be tired, Sensei. Shall I get you some tea?
+3|a1|ました|[私は]、お世話になった[部長に]ネクタイを選んで、＿。|私|部長|Я выбрал и подарил галстук начальнику, который мне много помогал.|I picked out a tie and gave it to the department head, who had been good to me.
+3|a1|ます|ご来店の[お客様に]、[もれなく]記念品を＿。|店|お客様|Каждому посетителю магазина мы вручаем сувенир.|We give a souvenir to every customer who visits our shop.
+3|a1|る|[先生に]＿花束は、[私たちが]もう注文しました。|私たち|先生|Букет, который мы вручим учителю, уже заказан.|We have already ordered the bouquet we will give the teacher.
+3|a2|ました|[私は]、道に迷っていらっしゃる[お客様を]受付までご案内して＿。|私|お客様|Я проводил до стойки заблудившегося посетителя.|I showed a visitor who was lost to the reception desk.
+3|a2|ました|[私は]、目の不自由な[お年寄りを]改札までお連れして＿。|私|お年寄り|Я проводил до турникета пожилого человека со слабым зрением.|I took an elderly person with poor eyesight to the ticket gate.
+3|a1|ます|後ほど、[こちらから][お客様に]お電話を＿。|私ども|お客様|Позже мы вам позвоним.|We will give you a call later.
+3|a1|ません|[申し訳ございませんが、お客様に]、この商品のサンプルは＿。|私ども|お客様|К сожалению, образцы этого товара мы не выдаём.|I'm sorry, but we do not give out samples of this product.
+3|a1|ました|[私は]、[社長の]お嬢様の誕生日に、[お嬢様に]絵本を＿。[とても喜ばれました]。|私|お嬢様|На день рождения дочери директора я подарил ей книжку с картинками. Она очень обрадовалась.|I gave the president's daughter a picture book for her birthday. She was delighted.
+3|a1|たら|[先生に]国の写真を＿、[先生は]部屋に飾って[くださいました]。|私|先生|Я подарил учителю фотографию своей страны, и он повесил её в комнате.|When I gave the teacher a photo of my country, it was put up in the teacher's room.
+2|a1|ます|本日ご契約の[お客様に]、[弊社より]特別な粗品を＿。|弊社|お客様|Клиентам, заключившим договор сегодня, компания дарит особый сувенир.|Our company gives a special gift to customers who sign a contract today.
+2|a1|ました|[私どもは]、長年の功績をたたえて、[会長に]記念の盾を＿。|私ども|会長|В знак признания многолетних заслуг мы вручили председателю памятный щит.|In recognition of long service, we presented the chairman with a commemorative plaque.
+2|a1|ます|[お客様、]ご不便をおかけしたおわびに、[当店から]割引券を＿。|当店|お客様|В качестве извинения за неудобства мы дарим вам купон на скидку.|To apologise for the inconvenience, we will give you a discount voucher.
+2|a1|る|退職される[教授に]＿記念品を、[私たちは]相談して決めた。|私たち|教授|Мы вместе выбрали памятный подарок профессору, который уходит на пенсию.|We discussed and chose the memento to give the retiring professor.
+2|a2|ました|[私は]、[先生の]重いお荷物を教室まで運んで＿。|私|先生|Я отнёс в класс тяжёлые вещи учителя.|I carried the teacher's heavy bags to the classroom.
+1|a1|ました|[私は]、心ばかりの品を[恩師に]＿。[恐縮なさっていました]。|私|恩師|Я преподнёс своему учителю скромный подарок. Он был смущён.|I gave my former teacher a small token of thanks. The teacher was humbled.
+1|a1|ます|ご愛顧に感謝し、[お得意様に]、[弊社より]優待券を＿。|弊社|お得意様|В благодарность за верность мы дарим постоянным клиентам льготные купоны.|In thanks for your patronage, our company gives valued customers complimentary vouchers.
+1|a1|ました|[私どもは]、帰国される[大使に]、伝統工芸の漆器を＿。[大使は感激なさっていました]。|私ども|大使|Уезжающему на родину послу мы подарили традиционную лаковую посуду. Он был растроган.|We gave the departing ambassador traditional lacquerware. The ambassador was moved.
+1|a1|たい|[私は]、[先生に]拙著を一冊＿と存じます。|私|先生|Я хотел бы преподнести вам, сэнсэй, экземпляр своей скромной книги.|I would like to present you with a copy of my humble book, Sensei.

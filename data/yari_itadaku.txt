@@ -1,0 +1,28 @@
+# уровень|схема|хвост|предложение|X (кто даёт или делает)|Y (кто получает)|RU|EN    схема: 1 вещь, 2 действие 〜て, 3 ловушка
+4|m1|ました|[私は先生から]本を＿。|先生|私|Я получил от учителя книгу.|I received a book from the teacher.
+4|m1|ました|昨日、[社長から]お電話を＿。|社長|私|Вчера мне звонил директор.|I received a phone call from the president yesterday.
+4|m2|ました|[漢字が分からなかったので、私は]先生[に]教えて＿。|先生|私|Я не понимал иероглифы, и учитель мне объяснил.|I didn't understand the kanji, so I had the teacher explain them.
+4|m2|たい|この作文を[先生に]見て＿のですが。|先生|私|Сэнсэй, я хотел бы, чтобы вы посмотрели моё сочинение.|Sensei, I would like you to look at this composition.
+4|m1|ました|この時計は、[先生から]＿。|先生|私|Эти часы мне подарил учитель.|I received this watch from my teacher.
+4|m2|ました|[私は日本語が下手なので、]先生[に]手紙を直して＿。|先生|私|У меня слабый японский, и учитель исправил моё письмо.|My Japanese is poor, so I had the teacher correct my letter.
+4|m2|ました|[道が分からなかったので、]先生[に]地図を書いて＿。|先生|私|Я не знал дороги, и учитель нарисовал мне карту.|I didn't know the way, so I had the teacher draw me a map.
+4|m1|ました|[部長から]旅行のお土産を＿。[おいしかったです]。|部長|私|Начальник угостил меня гостинцем из поездки. Было вкусно.|I received a souvenir from the department head's trip. It was delicious.
+3|m2|ました|[大学に出すため、私は]先生[に]推薦状を書いて＿。|先生|私|Для подачи в университет учитель написал мне рекомендацию.|I had my teacher write me a reference to submit to the university.
+3|m1|た|[先生から]＿アドバイスを、[私は]いつも思い出します。|先生|私|Я всегда вспоминаю совет, который получил от учителя.|I always remember the advice I received from my teacher.
+3|m2|ました|[体調が悪かったので、]部長[に]早退を認めて＿。|部長|私|Мне нездоровилось, и начальник разрешил мне уйти пораньше.|I wasn't feeling well, so I had the department head allow me to leave early.
+3|m2|たい|[私の結婚式で、]部長[に]スピーチをして＿と思っています。|部長|私|Я хотел бы, чтобы начальник произнёс речь на моей свадьбе.|I would like the department head to give a speech at my wedding.
+3|m1|ました|[お客様から]温かいお手紙を＿。[ありがとうございます]。|お客様|私ども|Мы получили от вас тёплое письмо. Спасибо.|We received a warm letter from you. Thank you.
+3|m2|ました|[自信がなかったので、]先生[に]発音を聞いて＿。|先生|私|Я не был уверен, и учитель послушал моё произношение.|I wasn't confident, so I had the teacher listen to my pronunciation.
+3|m1|ます|[毎年、社長から]お年玉を＿。[うれしいです]。|社長|私|Каждый год директор дарит мне деньги на Новый год. Приятно.|Every year I receive New Year's money from the president. It makes me happy.
+3|m2|ました|[機械が壊れたので、]専門家の先生[に]来て＿。|専門家の先生|私ども|Аппарат сломался, и мы пригласили специалиста.|The machine broke, so we had an expert come.
+3|m2|て|[先生に]手伝って＿、[おかげさまで]論文が完成しました。|先生|私|С вашей помощью, сэнсэй, я закончил работу.|With your help, Sensei, I was able to finish my thesis.
+3|m1|ました|[私どもは、お客様から]貴重なご意見を＿。|お客様|私ども|Мы получили от клиентов ценные отзывы.|We received valuable opinions from our customers.
+2|m2|ました|[経験が浅いので、私は]部長[に]交渉に同席して＿。|部長|私|У меня мало опыта, и начальник присутствовал со мной на переговорах.|I lack experience, so I had the department head sit in on the negotiations.
+2|m1|ました|[このたび、審査員の先生方から]賞を＿。|審査員の先生方|私|Я получил награду от жюри.|I have received an award from the judges.
+2|m2|ました|[私の都合が悪くなったので、]お客様[に]日程を変更して＿。|お客様|私|У меня изменились планы, и клиент согласился перенести встречу.|My schedule changed, so I had the client change the date.
+2|m1|た|[社長から]＿ご指示に従い、[私が]準備を進めております。|社長|私|Я веду подготовку согласно указаниям, полученным от директора.|I am proceeding with preparations following instructions received from the president.
+2|m2|ました|[資料が見つからず、]教授[に]蔵書を見せて＿。|教授|私|Я не мог найти материалы, и профессор показал мне свою библиотеку.|I couldn't find the materials, so I had the professor show me his collection.
+1|m1|ました|[恩師から]身に余る賛辞を＿。[光栄に存じます]。|恩師|私|Мой учитель удостоил меня незаслуженной похвалы. Это большая честь.|I received undeserved praise from my former teacher. I am honoured.
+1|m2|ました|[窮状を訴え、]市長[に]便宜を図って＿。|市長|私ども|Мы рассказали о своём бедственном положении, и мэр пошёл нам навстречу.|We explained our plight and had the mayor accommodate us.
+1|m1|ました|[関係各位から]多大なるご支援を＿。[厚く御礼申し上げます]。|関係各位|私ども|Мы получили огромную поддержку от всех причастных. Сердечно благодарим.|We received tremendous support from all concerned. We are deeply grateful.
+1|m2|ました|[私の力が及ばず、]先生[に]直々に指導して＿。|先生|私|Мне не хватало умения, и профессор лично занимался со мной.|I wasn't up to the task, so I had the professor instruct me personally.

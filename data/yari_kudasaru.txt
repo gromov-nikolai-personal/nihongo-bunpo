@@ -1,0 +1,28 @@
+# уровень|схема|хвост|предложение|X (кто даёт или делает)|Y (кто получает)|RU|EN    схема: 1 вещь, 2 действие 〜て, 3 ловушка
+4|k1|ました|[先生が私に]辞書を＿。|先生|私|Учитель подарил мне словарь.|The teacher gave me a dictionary.
+4|k2|ました|[先生が私の]作文を直して＿。|先生|私|Учитель исправил моё сочинение.|The teacher corrected my composition.
+4|k2|て|[先生が][私の]試合を見に来て＿、うれしかったです。|先生|私|Учитель пришёл посмотреть мой матч, и я был рад.|My teacher came to watch my match, and I was happy.
+4|k1|ました|[社長の奥様が、私に]お菓子を＿。|社長の奥様|私|Супруга директора угостила меня сладостями.|The president's wife gave me some sweets.
+4|k2|ました|[先生が]私の国の歌を歌って＿。|先生|私|Учитель спел для меня песню моей страны.|The teacher sang a song from my country for me.
+4|k2|ました|[先生が]、駅まで[私を]送って＿。|先生|私|Учитель проводил меня до станции.|The teacher took me to the station.
+4|k1|た|これは、卒業のとき[先生が私に]＿ペン[です]。|先生|私|Это ручка, которую мне подарил учитель на выпускной.|This is a pen my teacher gave me when I graduated.
+4|k2|ました|[部長が私を]食事に誘って＿。|部長|私|Начальник пригласил меня поужинать.|The department head invited me to dinner.
+4|k2|ます|[山田先生は]いつも[私たちに]優しく教えて＿。|山田先生|私たち|Ямада-сэнсэй всегда ласково нам объясняет.|Yamada Sensei always teaches us kindly.
+3|k2|ました|[お客様が、私に]忘れ物を届けて＿。|お客様|私|Клиент принёс мне забытую вещь.|A customer brought me something I had left behind.
+3|k2|ました|[先生が、娘に]推薦状を書いて＿。|先生|娘|Учитель написал моей дочери рекомендательное письмо.|The teacher wrote my daughter a letter of recommendation.
+3|k2|て|[部長が][私の]相談に乗って＿、気持ちが楽になりました。|部長|私|Начальник выслушал меня и дал совет, и мне стало легче.|The department head gave me advice, and I felt better.
+3|k2|ました|[社長が]、わざわざ[私の]家族に電話をかけて＿。|社長|私の家族|Директор лично позвонил моей семье.|The president took the trouble to phone my family.
+3|k3|ました|[先生が、うちの息子を]褒めて＿。|先生|うちの息子|Учитель похвалил нашего сына.|The teacher praised our son.
+3|k2|ます|[お客様は]、毎年[うちの店を]利用して＿。|お客様|うちの店|Гости каждый год пользуются нашим заведением.|Our customers use our shop every year.
+3|k2|た|[先生が]教えて＿ことを、[私は]一生忘れません。|先生|私|Я никогда не забуду того, чему меня научил учитель.|I will never forget what my teacher taught me.
+3|k2|ません|[部長は]、なかなか[私の]意見を聞いて＿。|部長|私|Начальник никак не хочет выслушать моё мнение.|The department head just won't listen to my opinion.
+3|k2|ました|[お医者様が]、[私に]手術の説明を丁寧にして＿。|お医者様|私|Врач подробно объяснил мне операцию.|The doctor carefully explained the operation to me.
+2|k2|ました|[部長が]、[私の]企画を高く評価して＿。|部長|私|Начальник высоко оценил мой проект.|The department head rated my project highly.
+2|k2|ました|[社長が]、[私の]失敗を大目に見て＿。|社長|私|Директор закрыл глаза на мою ошибку.|The president overlooked my mistake.
+2|k2|ました|[先生が]、貴重な資料を[私に]貸して＿。|先生|私|Профессор одолжил мне ценные материалы.|The professor lent me some valuable materials.
+2|k3|ました|[会長が]、[弊社の若手に]貴重なお話をして＿。|会長|弊社の若手|Председатель рассказал нашей молодёжи много ценного.|The chairman gave our younger staff a valuable talk.
+2|k2|て|お忙しい中、[皆様が][私どもの]ために遠くから来て＿、感激しております。|皆様|私ども|Мы очень тронуты, что вы, несмотря на занятость, приехали к нам издалека.|We are deeply moved that you all came so far for us despite your busy schedules.
+1|k2|ました|[恩師が]、くじけかけた[私を]叱咤激励して＿。|恩師|私|Я был готов сдаться, но учитель меня встряхнул и ободрил.|My former teacher gave me a stern pep talk when I was about to give up.
+1|k2|ました|[会長が]、[弊社の]再建に尽力して＿。|会長|弊社|Председатель приложил все силы к спасению нашей компании.|The chairman did his utmost to rebuild our company.
+1|k2|ました|[先生が]、[私の]拙い論文を推敲して＿。|先生|私|Профессор отредактировал мою неумелую статью.|The professor polished my clumsy paper.
+1|k2|ました|[社長が]、[私の]不手際を寛大に許して＿。|社長|私|Директор великодушно простил мою оплошность.|The president generously forgave my blunder.

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>日本語の文法の練習</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="文法の練習">
@@ -102,7 +102,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
-<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script>
+<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
@@ -110,7 +110,8 @@ const TOPICS={
  voice:{data:DATA,form:FORM,forms:[0,1,2,3],ja:'受身・使役・使役受身',sub:['пассив, каузатив, каузатив-пассив','passive, causative, causative-passive','「先生に褒められた」「母に掃除させられた」など']},
  keigo:{data:KEIGO,form:KFORM,forms:[0,1,2],ja:'敬語',sub:['простая речь, 尊敬語, 謙譲語','plain speech, 尊敬語, 謙譲語','普通の形・尊敬語・謙譲語の使い分け']},
  cond:{data:COND,form:CFORM,forms:[0,1,2,3],ja:'と・ば・たら・なら',sub:['условные формы: «если» и «когда»','conditionals: "if" and "when"','条件の表現の使い分け']},
- jita:{data:JITA,form:JFORM,forms:[0,1,2,3],ja:'自動詞・他動詞',sub:['ドアがあく или ドアを開ける, ている и てある','ドアがあく or ドアを開ける, ている and てある','「ドアがあく」「ドアを開ける」、「ている」「てある」']}};
+ jita:{data:JITA,form:JFORM,forms:[0,1,2,3],ja:'自動詞・他動詞',sub:['ドアがあく или ドアを開ける, ている и てある','ドアがあく or ドアを開ける, ている and てある','「ドアがあく」「ドアを開ける」、「ている」「てある」']},
+ yari:{data:YARI,form:YFORM,forms:[0,1,2,3,4,5],ja:'あげる・くれる・もらう',sub:['кто кому дал или помог, а также 差し上げる, くださる, いただく','who gave or helped whom, plus 差し上げる, くださる, いただく','「差し上げる」「くださる」「いただく」も練習します']}};
 const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'ru',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{}};
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
@@ -145,21 +146,22 @@ function pickNext(){
   if(mode==='all'){ // внутри темы сначала новые; примерно каждая третья карточка из тех, что пора повторить
     const bad=c.filter(isDue),neu=c.filter(d=>!S.stat[d[0]]);
     if(bad.length&&(Math.random()<.35||!neu.length))c=bad;else if(neu.length){ // формы поровну
-      const f=shuf([0,1,2,3]).find(f=>neu.some(d=>d[3]===f));c=neu.filter(d=>d[3]===f)}
+      const f=shuf([...TOPICS[k].forms]).find(f=>neu.some(d=>d[3]===f));c=neu.filter(d=>d[3]===f)}
   }
   return c[Math.random()*c.length|0]}
 function score(){$('sOk').innerHTML=CHECK+ok;$('sNo').innerHTML=CROSS+no;$('sOk').setAttribute('aria-label',T().right+': '+ok);$('sNo').setAttribute('aria-label',T().wrong+': '+no)}
 const sentence=fill=>ruby(cur[6].replace('＿','\u0001')).replace(/\[/g,'<mark>').replace(/\]/g,'</mark>').replace('\u0001',fill);
+const uses=d=>d[7].flatMap((x,i)=>x?[i]:[]); // какие варианты есть у вопроса
 function ask(d){
   cur=d||pickNext();if(!cur){home(mode==='due'?T().dueDone:T().done);return}
   recent.push(cur[0]);if(recent.length>15)recent.shift();
-  answered=false;order=shuf([0,1,2,3]);$('quiz').className='';score();
+  answered=false;order=shuf(uses(cur));$('quiz').className='';score();
   $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');const k=topicOf[cur[0]];$('exp0').innerHTML=`<p class="task"><b lang="ja">${TOPICS[k].ja}</b> · ${T().task[k]}</p>`;$('exp').innerHTML='';
   $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}"><span>${ruby(cur[7][f])}</span></button>`).join('');
   $('next').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),step=schedule(cur,good);
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),step=schedule(cur,good);
   good?ok++:no++;save();score();
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
@@ -174,12 +176,12 @@ function answer(f){
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`+(step===null?'':`<p class="task back">${t.back[step]}</p>`);
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].map(m=>bare(m[1]).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
   const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
-  const g=cur[5],not=jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const g=cur[5],not=yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
   const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang][lab(i)]}`;
-  const wrong=[0,1,2,3].filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
+  const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
   $('exp').lang=lang;
   $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
-   `<h3>${name(a)}</h3><p>${sub((jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]][n])}</p>`+
+   `<h3>${name(a)}</h3><p>${sub((yr?yWhy(cur):(jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]])[n])}</p>`+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
    `<h3>${t.form}</h3><p><b class="ja">${cur[4]} → ${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;
