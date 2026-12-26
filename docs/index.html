@@ -30,7 +30,8 @@ rt{font-size:.46em;font-weight:400}.nofuri rt{display:none}
 h1{font:800 clamp(30px,8vw,44px)/1.1 var(--jp);margin:0 0 8px}
 .in>p{margin:0 0 18px;color:var(--soft);max-width:60ch}
 .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:9px 0;border-top:1px solid var(--line)}
-.seg{display:flex;gap:6px}
+.row.opt{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
 .seg button{min-height:44px;min-width:48px;padding:0 13px;border-radius:8px;background:var(--panel)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 .go{display:block;width:100%;min-height:58px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;margin:0 0 10px}
@@ -99,13 +100,13 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <div class="sign" aria-hidden="true"><b style="color:#fff">文</b><b style="color:#1b1600">法</b><b style="color:#fff">練</b><b style="color:#fff">習</b></div>
  <div class="in">
   <h1 lang="ja">日本語の文法の練習</h1><button class="go" id="add" hidden></button><p id="sub"></p>
-  <div class="row top"><span id="lLang"></span><div class="seg" id="lang"></div></div>
+  <div class="row opt top"><span id="lLang"></span><div class="seg" id="lang"></div></div>
   <div class="head"><h2 id="lTopics"></h2><button class="quiet" id="all"></button></div><p id="order"></p><div id="topics" role="group" aria-labelledby="lTopics"></div>
   <p id="msg" role="status"></p>
   <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
   <p id="stale" hidden><span></span> <button class="quiet"></button></p>
-  <div class="row"><span id="lLevel"></span><div class="seg" id="level"></div></div>
-  <div class="row"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
+  <div class="row opt"><span id="lLevel"></span><div class="seg" id="level"></div></div>
+  <div class="row opt"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
   <h2 id="lForms"></h2><div id="bars"></div>
   <h2 id="lKeep"></h2><p id="last"></p>
   <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
@@ -120,7 +121,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=13"></script><script src="keigo.js?v=13"></script><script src="texts.js?v=13"></script><script src="keigo-texts.js?v=13"></script><script src="cond.js?v=13"></script><script src="cond-texts.js?v=13"></script><script src="jita.js?v=13"></script><script src="jita-texts.js?v=13"></script><script src="yari.js?v=13"></script><script src="yari-texts.js?v=13"></script><script src="sou.js?v=13"></script><script src="sou-texts.js?v=13"></script><script src="hazu.js?v=13"></script><script src="hazu-texts.js?v=13"></script><script src="joshi.js?v=13"></script><script src="joshi-texts.js?v=13"></script><script src="backup.js?v=13"></script>
+<script src="data.js?v=14"></script><script src="keigo.js?v=14"></script><script src="texts.js?v=14"></script><script src="keigo-texts.js?v=14"></script><script src="cond.js?v=14"></script><script src="cond-texts.js?v=14"></script><script src="jita.js?v=14"></script><script src="jita-texts.js?v=14"></script><script src="yari.js?v=14"></script><script src="yari-texts.js?v=14"></script><script src="sou.js?v=14"></script><script src="sou-texts.js?v=14"></script><script src="hazu.js?v=14"></script><script src="hazu-texts.js?v=14"></script><script src="joshi.js?v=14"></script><script src="joshi-texts.js?v=14"></script><script src="backup.js?v=14"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -129,7 +130,7 @@ self.LANG={};
 const tr=s=>LANG[S.lang]?.[s]??s;
 const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map(([k,r])=>tr(k).replace('{R}',()=>r&&tr(r))).join(S.lang==='zh'?'':' '):tr(a[1])};
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
-const loadLang=v=>L3.includes(v)||LANG[v]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src=`lang/${v}.js?v=13`;s.onload=()=>LANG[v]?ok():no();s.onerror=()=>{s.remove();no()};document.head.append(s)});
+const loadLang=v=>L3.includes(v)||LANG[v]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src=`lang/${v}.js?v=14`;s.onload=()=>LANG[v]?ok():no();s.onerror=()=>{s.remove();no()};document.head.append(s)});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
