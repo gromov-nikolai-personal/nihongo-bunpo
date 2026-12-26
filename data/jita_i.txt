@@ -1,0 +1,66 @@
+# уровень|схема|自動詞|хвост|предложение|RU|EN    Пары глаголов: data/jita_verbs.txt
+# i1: с предметом что-то происходит само (が). i2: движение, где を отмечает место, а не объект
+5|i1|あく|ました|朝九時に、店が＿。[人がたくさん]入りました。|В девять утра магазин открылся. Вошло много людей.|The shop opened at nine in the morning. Many people went in.
+5|i1|閉まる|ます|[あと五分で]図書館[が]＿。早く出ましょう。|Через пять минут библиотека закроется. Пойдёмте скорее.|The library closes in five minutes. Let's leave quickly.
+5|i1|つく|ました|六時に、町の電気[が]＿。|В шесть часов в городе зажёгся свет.|The town lights came on at six.
+5|i1|消える|ました|[昨日の夜十時に、]電気[が]＿。|Вчера в десять вечера погас свет.|The lights went out at ten last night.
+5|i1|始まる|ます|授業[が][八時半に]＿。|Урок начинается в полдевятого.|The lesson starts at half past eight.
+5|i1|始まる|ました|[さっき]映画[が]＿。|Только что начался фильм.|The film started just now.
+5|i1|止まる|ました|バス[が]駅の前で＿。[人が降りました。]|Автобус остановился перед станцией. Вышли люди.|The bus stopped in front of the station. People got off.
+5|i1|出る|ました|[昨日、]新しい本[が]＿。|Вчера вышла новая книга.|A new book came out yesterday.
+5|i1|入る|ました|[さっき]猫[が]家に＿。|Только что в дом зашла кошка.|A cat came into the house just now.
+5|i1|並ぶ|ました|[九時になると、すぐに]店の前に人[が]＿。|Ровно в девять перед магазином сразу выстроились люди.|As soon as it turned nine, people lined up in front of the shop.
+5|i2|出る|ます|私は[毎朝七時に]家[を]＿。|Я каждое утро выхожу из дома в семь.|I leave home at seven every morning.
+5|i2|渡る|ました|[昨日、]一人で大きい橋[を]＿。|Вчера я один перешёл большой мост.|I crossed a big bridge alone yesterday.
+4|i1|壊れる|た|[昨日、急に]パソコン[が]＿。|Вчера вдруг сломался компьютер.|My computer suddenly broke yesterday.
+4|i1|割れる|た|[コップが]床に落ちて、[すぐに]＿。|Стакан упал на пол и сразу разбился.|The glass fell on the floor and broke at once.
+4|i1|落ちる|た|[さっき]風で、木の葉[が]＿。|Только что от ветра упал лист с дерева.|A leaf fell from the tree in the wind just now.
+4|i1|起きる|た|[昨日の夜、]大きな地震[が]＿。|Вчера ночью произошло сильное землетрясение.|There was a big earthquake last night.
+4|i1|決まる|た|[昨日、やっと]旅行の日[が]＿。|Вчера наконец определилась дата поездки.|The date of the trip was finally settled yesterday.
+4|i1|見つかる|た|[さっき]なくした鍵[が]＿。[よかった]。|Только что нашёлся потерянный ключ. Слава богу.|The lost key turned up just now. What a relief.
+4|i1|治る|た|薬を飲んだら、[次の日に]かぜ[が]＿。|Я выпил лекарство, и на следующий день простуда прошла.|I took some medicine and my cold was gone the next day.
+4|i1|集まる|た|[昨日、]公園に子供たち[が]大勢＿。|Вчера в парке собралось много детей.|A lot of children gathered in the park yesterday.
+4|i1|変わる|た|[去年、]店の名前[が]＿。|В прошлом году название магазина изменилось.|The name of the shop changed last year.
+4|i1|沸く|た|[五分後に]お湯[が]＿。[ピーと音がした]。|Через пять минут вода закипела. Раздался свист.|The water boiled five minutes later. The kettle whistled.
+4|i1|上がる|た|[先月、急に]バス代[が]＿。|В прошлом месяце резко подорожал проезд на автобусе.|Bus fares suddenly went up last month.
+4|i1|届く|た|[さっき]母から荷物[が]＿。|Только что пришла посылка от мамы.|A parcel from my mother arrived just now.
+4|i1|焼ける|た|[二十分後に]パン[が]＿。いいにおいがする。|Через двадцать минут хлеб испёкся. Вкусно пахнет.|Twenty minutes later the bread was done. It smells good.
+4|i1|切れる|た|[引っ張ったとき、]糸[が]＿。|Когда я потянул, нитка порвалась.|The thread snapped when I pulled it.
+4|i2|降りる|た|[さっき]祖母は病院の前でバス[を]＿。|Бабушка только что вышла из автобуса у больницы.|My grandmother got off the bus in front of the hospital just now.
+4|i2|通る|た|[昨日の夜、]一人で暗い道[を]＿。|Вчера вечером я один прошёл по тёмной дороге.|I went along a dark road alone last night.
+4|i1|直る|た|[一時間後に]エアコン[が]＿。[涼しくなった]。|Через час кондиционер заработал. Стало прохладно.|An hour later the air conditioner was working again. It got cool.
+3|i1|倒れる|た|[強い風が吹いた瞬間、]庭の木[が]＿。|В тот миг, когда налетел ветер, в саду упало дерево.|The moment a strong wind blew, a tree in the garden fell over.
+3|i1|増える|た|[去年、テレビで紹介されて急に]客[が]＿。|В прошлом году кафе показали по телевизору, и посетителей резко прибавилось.|The number of customers suddenly rose last year after it was shown on TV.
+3|i1|減る|た|[かぜで三日寝ていたら、]体重[が]二キロ＿。|Я три дня пролежал с простудой и похудел на два кило.|After three days in bed with a cold, my weight dropped by two kilos.
+3|i1|破れる|た|[転んだときに、]ズボン[が]＿。|Когда я упал, порвались брюки.|My trousers tore when I fell.
+3|i1|鳴る|た|[夜中に突然、]電話[が]＿。|Среди ночи вдруг зазвонил телефон.|The phone suddenly rang in the middle of the night.
+3|i1|外れる|た|[さっき]シャツのボタン[が]＿。|Только что расстегнулась пуговица на рубашке.|A button on my shirt came undone just now.
+3|i1|溶ける|た|[日が出ると、すぐに]雪だるま[が]＿。|Как только вышло солнце, снеговик растаял.|The snowman melted as soon as the sun came out.
+3|i1|逃げる|た|[かごを開けたとき、]小鳥[が]＿。|Когда я открыл клетку, птичка улетела.|The little bird escaped when I opened the cage.
+3|i1|抜ける|た|[昨日、]弟の歯[が]一本＿。|Вчера у брата выпал зуб.|One of my little brother's teeth came out yesterday.
+3|i1|助かる|た|[昨夜の手術で、]犬の命[が]＿。|Вчерашняя операция спасла собаке жизнь.|The dog's life was saved by last night's operation.
+3|i1|伝わる|た|[その瞬間、]彼の気持ち[が]みんなに＿。|В это мгновение все поняли его чувства.|At that moment his feelings got through to everyone.
+3|i1|動く|た|[ボタンを押したら、急に]機械[が]＿。|Я нажал кнопку, и машина вдруг заработала.|When I pressed the button, the machine suddenly moved.
+3|i2|離れる|た|彼は[十八歳の時に]故郷[を]＿。|Он покинул родные места в восемнадцать лет.|He left his hometown when he was eighteen.
+3|i1|冷める|た|[話している間に]スープ[が]＿。|Пока мы разговаривали, суп остыл.|The soup went cold while we were talking.
+2|i1|崩れる|た|[大雨の直後に、]山の斜面[が]＿。|Сразу после ливня обрушился склон горы.|The mountainside collapsed right after the heavy rain.
+2|i1|広がる|た|[その日のうちに]うわさ[が]学校に＿。|В тот же день слух разошёлся по школе.|The rumour spread through the school that same day.
+2|i1|縮む|た|[洗濯したら、]セーター[が]＿。|После стирки свитер сел.|The sweater shrank when I washed it.
+2|i1|高まる|た|[事件のあと急に、]安全への関心[が]＿。|После этого случая резко вырос интерес к безопасности.|Interest in safety suddenly grew after the incident.
+2|i1|潰れる|た|[先月、]長く続いた老舗[が]＿。|В прошлом месяце разорился старый магазин с историей.|A long-established shop went out of business last month.
+2|i1|刺さる|た|[釣りをしていて、]指に針[が]＿。|На рыбалке мне в палец вонзился крючок.|A hook stuck in my finger while I was fishing.
+2|i1|加わる|た|[先週、]チームに新しい選手[が]＿。|На прошлой неделе в команду пришёл новый игрок.|A new player joined the team last week.
+2|i1|沈む|た|[衝突の直後、]船[が]海に＿。|Сразу после столкновения корабль затонул.|The ship sank right after the collision.
+2|i1|深まる|た|[昨日の話し合いで、一気に]お互いの理解[が]＿。|После вчерашнего разговора мы сразу стали лучше понимать друг друга.|Yesterday's discussion deepened our mutual understanding at a stroke.
+2|i1|剥がれる|た|[風が吹いた瞬間、]ポスター[が]＿。|Подул ветер, и плакат тут же сорвало.|The moment the wind blew, the poster came off.
+2|i1|収まる|た|[三十分後、ようやく]騒ぎ[が]＿。|Через полчаса шум наконец утих.|The commotion finally died down half an hour later.
+1|i1|覆る|た|[昨日の控訴審で、]一審の判決[が]＿。|Вчера апелляционный суд отменил приговор первой инстанции.|The original verdict was overturned at yesterday's appeal.
+1|i1|滅びる|た|[度重なる内乱の末に、]王朝[が]＿。|После череды междоусобиц династия пала.|The dynasty fell after repeated civil wars.
+1|i1|和らぐ|た|[彼の冗談で、一瞬にして]緊迫した空気[が]＿。|От его шутки напряжение вмиг спало.|His joke instantly eased the tense atmosphere.
+1|i1|揺らぐ|た|[不祥事が発覚した瞬間、]企業への信頼[が]＿。|В тот миг, когда вскрылся скандал, доверие к компании пошатнулось.|The moment the scandal came to light, trust in the company was shaken.
+1|i1|尽きる|た|[長い籠城の末、ついに]食糧[が]＿。|После долгой осады провиант наконец кончился.|After a long siege the provisions finally ran out.
+1|i1|漏れる|た|[先日、]顧客の個人情報[が]外部に＿。|На днях произошла утечка персональных данных клиентов.|Customers' personal information leaked out the other day.
+1|i1|緩む|た|[合格の知らせを聞いた途端、]張り詰めていた気[が]＿。|Едва узнав, что сдал, я сразу расслабился.|The moment I heard I had passed, my tension eased.
+1|i1|静まる|た|[議長の一喝で、]場内[が]＿。|От окрика председателя зал притих.|The hall fell silent at the chairman's rebuke.
+1|i1|定まる|た|[長い議論の末、ようやく]基本方針[が]＿。|После долгих споров основной курс наконец определился.|After long debate, the basic policy was finally settled.
+1|i1|弱まる|た|[上陸した途端、]台風の勢力[が]＿。|Едва выйдя на сушу, тайфун ослабел.|The typhoon weakened the moment it made landfall.

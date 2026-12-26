@@ -1,0 +1,41 @@
+# уровень|схема|自動詞|хвост|предложение|RU|EN    Пары глаголов: data/jita_verbs.txt
+# s1: состояние, которое держится сейчас: 自動詞 + ている
+5|s1|あく|ます|あの店は[朝から夜まで、ずっと]＿。|Тот магазин открыт с утра до ночи.|That shop is open all day from morning till night.
+5|s1|閉まる|ます|今日は日曜日です。銀行は[朝からずっと]＿。|Сегодня воскресенье. Банк весь день закрыт.|Today is Sunday. The bank has been closed since morning.
+5|s1|つく|ます|あの部屋は[だれもいませんが、][昨日から]電気[が]＿。|В той комнате никого нет, но свет горит со вчерашнего дня.|There's nobody in that room, but the light has been on since yesterday.
+5|s1|消える|ます|隣の家は[昨日からずっと]電気[が]＿。[だれもいません]。|В соседнем доме со вчерашнего дня нет света. Там никого.|The lights next door have been off since yesterday. Nobody is home.
+5|s1|止まる|ます|[さっきからずっと]家の前に知らない車[が]＿。|Уже давно перед домом стоит незнакомая машина.|An unfamiliar car has been parked in front of the house for a while.
+5|s1|入る|ます|[あ、コーヒーに虫が]＿[よ！]飲まないでください。|Ой, в кофе муха! Не пейте.|Oh, there's a bug in your coffee! Don't drink it.
+5|s1|並ぶ|ます|[一時間前からずっと]店の前に人[が]＿。|Перед магазином уже час стоит очередь.|People have been queuing outside the shop for an hour.
+4|s1|壊れる|る|この時計は[去年からずっと]＿。[だから、使えない]。|Эти часы не работают ещё с прошлого года.|This clock has been broken since last year, so I can't use it.
+4|s1|落ちる|る|[ほら、あそこに]財布[が]＿[よ。だれのだろう]。|Смотри, вон там лежит кошелёк. Чей он?|Look, there's a wallet lying over there. I wonder whose it is.
+4|s1|汚れる|る|この川は[昔からずっと]＿。|Эта река загрязнена уже давно.|This river has been polluted for a long time.
+4|s1|割れる|る|[気をつけて。そこの]ガラス[が]＿[から、触らないで]。|Осторожно, там разбито стекло, не трогай.|Careful, the glass there is broken, so don't touch it.
+4|s1|起きる|る|[もう十二時なのに、]子供はまだ＿。|Уже двенадцать, а ребёнок всё ещё не спит.|It's already twelve, but the child is still awake.
+4|s1|続く|た|[もう一週間も]雨[が]＿。[いつやむのだろう]。|Дождь идёт уже целую неделю. Когда же он кончится?|The rain has been going on for a whole week. I wonder when it will stop.
+4|s1|折れる|る|[レントゲンを見ると、]骨[が]＿。[だから痛いのだ]。|На рентгене видно: кость сломана. Потому и больно.|The X-ray shows the bone is broken. That's why it hurts.
+4|s1|乗る|る|[あっ、]車の上に猫[が]＿[よ。気持ちよさそうに寝ているね]。|Ой, на машине кошка. Так сладко спит.|Oh, there's a cat on top of the car, sleeping so comfortably.
+4|s1|建つ|た|丘の上に[百年前から]教会[が]＿。|На холме уже сто лет стоит церковь.|A church has stood on the hill for a hundred years.
+3|s1|倒れる|る|[大変だ。]道に人[が]＿[！救急車を呼んで]。|Беда! На дороге лежит человек! Вызовите скорую.|Oh no, someone is lying in the road! Call an ambulance.
+3|s1|破れる|る|[あれ、]君の靴下、[ずっと前から]＿[よ]。|Слушай, у тебя давно носок дырявый.|Hey, your sock has had a hole in it for ages.
+3|s1|残る|た|[三月なのに、]山にはまだ雪[が]＿。|Уже март, а в горах всё ещё лежит снег.|It's March, but there is still snow on the mountains.
+3|s1|外れる|る|[あの、さっきから]ボタン[が]＿[よ。恥ずかしいよ]。|Слушай, у тебя уже давно пуговица расстёгнута.|Um, your button has been undone for a while now.
+3|s1|曲がる|る|このスプーンは[買った時から]＿。|Эта ложка с самой покупки погнутая.|This spoon has been bent since I bought it.
+3|s1|燃える|る|[見て！]山[が][昨日からずっと]＿。|Смотри! Гора горит со вчерашнего дня.|Look! The mountain has been on fire since yesterday.
+3|s1|濡れる|る|[座らないで。雨のせいで]いす[が]＿[から]。|Не садись, стул мокрый от дождя.|Don't sit down. The chair is wet from the rain.
+3|s1|枯れる|る|庭の木は[去年の夏から]＿。|Дерево в саду засохло ещё прошлым летом.|The tree in the garden has been dead since last summer.
+3|s1|隠れる|る|月は[さっきからずっと]雲に＿。|Луна уже давно скрыта за облаками.|The moon has been hidden behind the clouds for a while.
+2|s1|傾く|る|[地震のあとずっと、]あの塔は＿。|После землетрясения та башня стоит наклонившись.|That tower has been leaning ever since the earthquake.
+2|s1|散らばる|る|[泥棒が入ったらしく、]床に服や本[が]＿。|Похоже, побывал вор: по полу разбросаны одежда и книги.|It looks like a burglar got in: clothes and books are scattered on the floor.
+2|s1|詰まる|る|[先週から]排水管[が]＿。[水が流れない]。|Уже неделю засорена труба. Вода не уходит.|The drain has been blocked since last week. The water won't go down.
+2|s1|挟まる|る|[見て、]ドアにスカート[が]＿[よ]！|Смотри, юбку зажало дверью!|Look, your skirt is caught in the door!
+2|s1|浮く|る|[池にはいつも、]落ち葉[が]たくさん＿。|В пруду всегда плавает много опавших листьев.|There are always lots of fallen leaves floating in the pond.
+2|s1|備わる|る|[彼には生まれつき、]人を引きつける力[が]＿。|У него от рождения есть дар притягивать людей.|He was born with the power to attract people.
+2|s1|剥がれる|る|この壁は[何年も前から]ペンキ[が]＿。|С этой стены уже много лет облезает краска.|The paint on this wall has been peeling for years.
+2|s1|重なる|た|机の上に、[何日も前から]書類[が]＿。|На столе уже много дней громоздятся стопкой документы.|Papers have been piled on the desk for days.
+1|s1|絡まる|る|[引き出しの中で、いつの間にか]コード[が]＿。|В ящике провода как-то сами запутались.|The cords have somehow got tangled up in the drawer.
+1|s1|歪む|る|[老朽化のため、]この家の柱は[数年前から]＿。|От ветхости столбы этого дома уже несколько лет перекошены.|The pillars of this old house have been warped for several years.
+1|s1|漏れる|る|[天井から、昨夜からずっと]水[が]＿。|С потолка со вчерашней ночи течёт вода.|Water has been leaking from the ceiling since last night.
+1|s1|緩む|る|[このねじは、以前から]＿。[危険だ]。|Этот винт давно разболтан. Это опасно.|This screw has been loose for some time. It's dangerous.
+1|s1|染まる|た|[見渡すと、]夕日で山々[が]真っ赤に＿。|Куда ни глянь, горы алеют в лучах заката.|As far as you can see, the mountains are dyed red by the setting sun.
+1|s1|埋まる|る|[この地下には、何千年も前から]遺跡[が]＿。|Под землёй здесь тысячи лет лежат древние руины.|Ruins have lain buried beneath here for thousands of years.

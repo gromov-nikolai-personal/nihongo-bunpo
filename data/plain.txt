@@ -1,14 +1,14 @@
 # level|pattern|verb|tail|sentence|X (doer)|Y (target / helper)|RU|EN
-4|n3|飲む|たい|暑いですね。[私は]冷たいビール[が]＿です。|私|-|Жарко. Мне хочется холодного пива.|It's hot. I want to drink a cold beer.
+5|n3|飲む|たい|暑いですね。[私は]冷たいビール[が]＿です。|私|-|Жарко. Мне хочется холодного пива.|It's hot. I want to drink a cold beer.
 4|n3|食べる|たい|[私は]今夜、久しぶりにすし[が]＿。|私|-|Сегодня вечером мне хочется суши, давно не ел.|I want to eat sushi tonight for the first time in ages.
-4|n3|行く|る|[私は]来年、一人で日本へ＿[つもりです]。|私|-|В следующем году я собираюсь поехать в Японию один.|I plan to go to Japan by myself next year.
+5|n3|行く|る|[私は]来年、一人で日本へ＿[つもりです]。|私|-|В следующем году я собираюсь поехать в Японию один.|I plan to go to Japan by myself next year.
 4|n3|買う|る|ボーナスが出たら、[自分のために]新しいカメラを＿[つもりだ]。|私|-|Когда дадут премию, собираюсь купить себе новый фотоаппарат.|When I get my bonus, I plan to buy myself a new camera.
 4|n3|帰る|ます|もう遅いですね。[では、私はそろそろ]＿。|私|-|Уже поздно. Что ж, я, пожалуй, пойду домой.|It's late. Well then, I'll be heading home.
 3|n3|やめる|る|体に悪いので、[私は自分の意志で]たばこを＿[ことにした]。|私|-|Курить вредно, и я сам решил бросить.|It's bad for me, so I decided of my own will to quit smoking.
 3|n3|引っ越す|る|[私は]もっと静かな町に＿[つもりで]、部屋を探している。|私|-|Я собираюсь переехать в город потише и ищу квартиру.|I'm planning to move to a quieter town and am looking for a place.
 4|n3|勉強する|る|将来医者になるために、[彼は自分から進んで]毎日＿。|彼|-|Он по собственному желанию каждый день занимается, чтобы стать врачом.|He studies every day of his own accord to become a doctor.
 3|n3|続ける|たい|どんなに大変でも、[私は]この仕事[が好きだから]＿。|私|-|Как бы ни было трудно, я хочу продолжать эту работу, потому что люблю её.|However hard it gets, I want to continue this job because I love it.
-4|n3|会う|たい|[私は]国の家族[に]早く＿。|私|家族|Хочу скорее увидеться с семьёй на родине.|I want to see my family back home soon.
+5|n3|会う|たい|[私は]国の家族[に]早く＿。|私|家族|Хочу скорее увидеться с семьёй на родине.|I want to see my family back home soon.
 4|n3|休む|る|疲れたので、[私は]明日は一日中家で＿[つもりだ]。|私|-|Я устал, поэтому завтра собираюсь весь день отдыхать дома.|I'm tired, so I plan to rest at home all day tomorrow.
 2|n3|挑戦する|たい|[私は]失敗を恐れずに、新しいこと[に]＿。|私|-|Хочу браться за новое, не боясь неудач.|I want to take on new things without fear of failure.
 2|n3|辞退する|る|よく考えた結果、[私は自分から]内定を＿[ことにしました]。|私|-|Всё обдумав, я сам решил отказаться от предложения о работе.|After careful thought, I decided myself to decline the job offer.
@@ -23,15 +23,15 @@
 3|n3|出かける|る|雨がやんだら、[私は]散歩に＿[つもりだ]。|私|-|Когда дождь кончится, я собираюсь пойти прогуляться.|Once the rain stops, I plan to go out for a walk.
 3|n3|謝る|る|悪いのは自分だから、[私は自分から]彼女[に]＿[つもりだ]。|私|彼女|Виноват я сам, поэтому собираюсь первым извиниться перед ней.|It's my fault, so I intend to apologize to her myself.
 2|n3|独立する|て|兄はいつか会社を辞めて、[自分の力で]＿[みたいと言っている]。|兄|-|Брат говорит, что когда-нибудь хочет уйти из фирмы и попробовать работать на себя.|My brother says he'd like to leave his company someday and try going independent.
-4|n3|泳ぐ|たい|海がきれいですね。[私も早く]＿です。|私|-|Какое красивое море. Мне тоже хочется скорее поплавать.|The sea is beautiful. I want to swim soon too.
+5|n3|泳ぐ|たい|海がきれいですね。[私も早く]＿です。|私|-|Какое красивое море. Мне тоже хочется скорее поплавать.|The sea is beautiful. I want to swim soon too.
 4|n4|教える|て|漢字の読み方がわからなくて、先生[に]＿[もらった]。|私|先生|Я не знал, как читается иероглиф, и учитель мне подсказал.|I didn't know how to read the kanji, so I had my teacher tell me.
 4|n4|手伝う|て|[一人では無理だったので]、友達[に]引っ越しを＿[もらった]。|私|友達|Одному было не справиться, и друг помог мне с переездом.|I couldn't do it alone, so I got a friend to help me move.
-4|n4|貸す|て|傘を忘れたので、友達[に]一本＿[もらった]。|私|友達|Я забыл зонт, и друг одолжил мне свой.|I forgot my umbrella, so I had a friend lend me one.
+5|n4|貸す|て|傘を忘れたので、友達[に]一本＿[もらった]。|私|友達|Я забыл зонт, и друг одолжил мне свой.|I forgot my umbrella, so I had a friend lend me one.
 4|n4|作る|て|誕生日に、母[に]大好きなケーキを＿[もらった]。|私|母|На день рождения мама испекла мне любимый торт.|For my birthday, I had my mother make my favorite cake.
 4|n4|撮る|て|すみません、[あなたに]写真を＿[もらいたい]のですが。シャッターを押すだけです。|私|あなた|Извините, не могли бы вы меня сфотографировать? Нужно только нажать кнопку.|Excuse me, I'd like you to take a photo for me. Just press the shutter.
 4|n4|直す|て|壊れた自転車を、父[に]＿[もらった]。|私|父|Папа починил мой сломанный велосипед.|I had my father fix my broken bicycle.
-4|n4|見せる|て|旅行の写真を、友達[に]＿[もらった]。きれいだった。|私|友達|Друг показал мне фотографии из поездки. Красивые.|I had my friend show me their travel photos. They were beautiful.
-4|n4|送る|て|友達が、車で[私を]駅まで＿[くれた]。|私|友達|Друг подвёз меня на машине до станции.|My friend drove me to the station.
+5|n4|見せる|て|旅行の写真を、友達[に]＿[もらった]。きれいだった。|私|友達|Друг показал мне фотографии из поездки. Красивые.|I had my friend show me their travel photos. They were beautiful.
+5|n4|送る|て|友達が、車で[私を]駅まで＿[くれた]。|私|友達|Друг подвёз меня на машине до станции.|My friend drove me to the station.
 3|n4|迎えに来る|て|雨だったので、妻[に]駅まで＿[もらった]。|私|妻|Шёл дождь, и жена встретила меня на станции.|It was raining, so I had my wife come to pick me up at the station.
 3|n4|案内する|て|京都では、地元の友人[に]有名な寺を＿[もらった]。|私|友人|В Киото местный друг провёл меня по знаменитым храмам.|In Kyoto, I had a local friend show me around the famous temples.
 3|n4|説明する|て|規則が複雑だったので、係の人[に]＿[もらった]。|私|係の人|Правила были сложные, и сотрудник мне их объяснил.|The rules were complicated, so I had the attendant explain them.
@@ -48,7 +48,7 @@
 4|n4|待つ|て|少し遅れると電話して、友達[に]喫茶店で＿[もらった]。|私|友達|Я позвонил, что опоздаю, и попросил друга подождать в кафе.|I called to say I'd be late and had my friend wait at a café.
 2|n4|保証する|て|部屋を借りるとき、叔父[に]身元を＿[もらった]。|私|叔父|Когда я снимал квартиру, дядя за меня поручился.|When I rented the apartment, I had my uncle vouch for me.
 4|n5|かける|た|道に迷ったので、[私は]友達[に]電話を＿。|私|友達|Я заблудился и позвонил другу.|I got lost, so I called my friend.
-4|n5|渡す|た|昨日、[私は]好きな人[に]自分の手でプレゼントを＿。|私|好きな人|Вчера я собственными руками вручил подарок тому, кто мне нравится.|Yesterday I gave a present to the person I like with my own hands.
+5|n5|渡す|た|昨日、[私は]好きな人[に]自分の手でプレゼントを＿。|私|好きな人|Вчера я собственными руками вручил подарок тому, кто мне нравится.|Yesterday I gave a present to the person I like with my own hands.
 4|n5|会う|た|昨日、[私は]駅で偶然、昔の先生[に]＿。|私|昔の先生|Вчера я случайно встретил на станции своего старого учителя.|Yesterday I happened to meet my old teacher at the station.
 3|n5|相談する|た|進路に悩んで、[私は]思い切って先生[に]＿。|私|先生|Я не мог определиться с будущим и решился посоветоваться с учителем.|Unsure about my future path, I took the plunge and consulted my teacher.
 4|n5|質問する|た|わからないところがあったので、[私は]授業のあと先生[に]＿。|私|先生|Мне было кое-что непонятно, и после урока я спросил учителя.|There was something I didn't understand, so I asked the teacher after class.
@@ -57,7 +57,7 @@
 4|n5|電話する|ます|駅に着いたら、[私が]すぐあなた[に]＿。待っていてください。|私|あなた|Как приеду на станцию, сразу тебе позвоню. Подожди.|When I get to the station I'll call you right away. Please wait.
 3|n5|知らせる|ます|結果がわかったら、[私が]皆さん[に]メールで＿。|私|皆さん|Когда результаты станут известны, я сообщу всем по почте.|When the results are in, I'll let everyone know by email.
 2|n5|報告する|て|トラブルが起きたとき、[私は]すぐ部長[に]＿、[指示を受けた]。|私|部長|Когда возникла проблема, я сразу доложил начальнику и получил указания.|When trouble came up, I reported to the manager at once and got instructions.
-4|n5|返す|て|借りた本は、来週までに図書館[に]＿[ください]。|あなた|図書館|Верните, пожалуйста, взятые книги в библиотеку до следующей недели.|Please return borrowed books to the library by next week.
+5|n5|返す|て|借りた本は、来週までに図書館[に]＿[ください]。|あなた|図書館|Верните, пожалуйста, взятые книги в библиотеку до следующей недели.|Please return borrowed books to the library by next week.
 2|n5|従う|て|避難するときは、[皆さん、]係員の指示[に]＿[ください]。|皆さん|係員の指示|При эвакуации следуйте указаниям персонала.|When evacuating, please follow the staff's instructions.
 3|n5|勝つ|た|[僕は]十回目の試合で、[ついに]兄[に]＿。[うれしい]！|僕|兄|В десятой партии я наконец обыграл брата. Ура!|In our tenth match I finally beat my brother. I'm so happy!
 2|n5|憧れる|て|妹は、テレビで見た歌手[に]＿、[自分から歌を習い始めた]。|妹|歌手|Сестра восхищалась певицей из телевизора и сама начала учиться петь.|My sister admired a singer she saw on TV and took up singing lessons of her own accord.
@@ -66,9 +66,9 @@
 3|n5|挨拶する|て|朝、近所の人に会ったら、[自分から元気に]＿[ください]ね。|あなた|近所の人|Встретив утром соседей, здоровайся первым и бодро.|When you meet neighbors in the morning, greet them cheerfully first.
 2|n5|逆らう|て|弟は父の命令[に]＿、[自分の好きな道を選んだ]。|弟|父の命令|Брат пошёл против воли отца и выбрал путь по душе.|My brother defied our father's orders and chose the path he liked.
 4|n5|乗る|て|時間がなかったので、[私は]駅前でタクシー[に]＿、[空港へ急いだ]。|私|タクシー|Времени не было, я сел у станции в такси и помчался в аэропорт.|I was short on time, so I got in a taxi by the station and rushed to the airport.
-4|n6|降る|て|傘を持っていったほうがいい。[外は雨が]＿いる。|雨|-|Лучше возьми зонт. На улице идёт дождь.|You'd better take an umbrella. It's raining outside.
+5|n6|降る|て|傘を持っていったほうがいい。[外は雨が]＿いる。|雨|-|Лучше возьми зонт. На улице идёт дождь.|You'd better take an umbrella. It's raining outside.
 4|n6|咲く|ます|春になると、この公園では[桜が]＿。|桜|-|Весной в этом парке цветёт сакура.|In spring, cherry blossoms bloom in this park.
-4|n6|吹く|て|今日は[強い風が]＿いて、とても寒い。|風|-|Сегодня дует сильный ветер, очень холодно.|A strong wind is blowing today and it's very cold.
+5|n6|吹く|て|今日は[強い風が]＿いて、とても寒い。|風|-|Сегодня дует сильный ветер, очень холодно.|A strong wind is blowing today and it's very cold.
 3|n6|乾く|た|天気がいいので、[洗濯物が]もう＿。|洗濯物|-|Погода хорошая, и бельё уже высохло.|The weather is good, so the laundry has already dried.
 4|n6|始まる|ます|急ぎましょう。もうすぐ[映画が]＿。|映画|-|Поторопимся. Скоро начнётся фильм.|Let's hurry. The movie starts soon.
 4|n6|終わる|ます|[授業は]いつも3時に＿。|授業|-|Уроки всегда заканчиваются в три.|Class always ends at three.
@@ -90,7 +90,7 @@
 4|n1|読む|る|[私の趣味は]、休みの日に喫茶店で小説を＿[ことです]。|私|-|Моё хобби: читать романы в кафе по выходным.|My hobby is reading novels in cafés on my days off.
 4|n1|歩く|て|健康のために、[私は自分から]毎日駅まで＿いる。|私|-|Для здоровья я по своей воле каждый день хожу до станции пешком.|For my health, I choose to walk to the station every day.
 4|n1|聞く|ながら|[私は]好きな音楽を＿、[のんびり散歩する]のが好きだ。|私|-|Я люблю неспешно гулять, слушая любимую музыку.|I like strolling leisurely while listening to my favorite music.
-4|n1|作る|る|[姉は]料理が[好きで]、休みの日はいつも[楽しそうに]ケーキを＿。|姉|-|Сестра любит готовить и по выходным всегда с удовольствием печёт торты.|My sister loves cooking and always happily bakes cakes on her days off.
+5|n1|作る|る|[姉は]料理が[好きで]、休みの日はいつも[楽しそうに]ケーキを＿。|姉|-|Сестра любит готовить и по выходным всегда с удовольствием печёт торты.|My sister loves cooking and always happily bakes cakes on her days off.
 4|n1|弾く|て|[彼女はピアノが大好きで]、暇さえあれば[自分から]＿いる。|彼女|-|Она обожает пианино и сама играет при каждой свободной минуте.|She loves the piano and plays of her own accord whenever she has time.
 3|n1|集める|て|[弟は趣味で]古い切手を＿いる。|弟|-|Брат увлекается собиранием старых марок.|My brother collects old stamps as a hobby.
 4|n1|笑う|て|[その赤ちゃんは]母親の顔を見て、[うれしそうに]＿いる。|赤ちゃん|-|Малыш смотрит на маму и радостно улыбается.|The baby is looking at its mother and smiling happily.
@@ -102,8 +102,8 @@
 3|n1|選ぶ|た|誰にも相談しないで、[私は自分で]この大学を＿。|私|-|Я ни с кем не советовался и сам выбрал этот университет.|I chose this university myself without consulting anyone.
 3|n1|飼う|て|[私は動物が好きで]、うちで犬を二匹＿いる。|私|-|Я люблю животных и держу дома двух собак.|I love animals and keep two dogs at home.
 3|n1|頑張る|て|[妹は]歌手になるために、[自分の意志で]毎日＿いる。|妹|-|Сестра по своей воле каждый день старается, чтобы стать певицей.|My sister is working hard every day by her own will to become a singer.
-4|n1|遊ぶ|て|[子供たちが]公園で[楽しそうに]＿いる。|子供たち|-|Дети весело играют в парке.|Children are playing happily in the park.
-4|n1|開ける|て|暑かったので、[私は自分で]窓を＿、[涼しい風を入れた]。|私|-|Было жарко, я сам открыл окно и впустил прохладный ветерок.|It was hot, so I opened the window myself and let in the cool breeze.
+5|n1|遊ぶ|て|[子供たちが]公園で[楽しそうに]＿いる。|子供たち|-|Дети весело играют в парке.|Children are playing happily in the park.
+5|n1|開ける|て|暑かったので、[私は自分で]窓を＿、[涼しい風を入れた]。|私|-|Было жарко, я сам открыл окно и впустил прохладный ветерок.|It was hot, so I opened the window myself and let in the cool breeze.
 4|n1|忘れる|て|急いでいて、[私はうっかり]電車に傘を＿しまった。|私|-|Я спешил и по рассеянности забыл зонт в поезде.|I was in a hurry and carelessly left my umbrella on the train.
 3|n1|壊す|て|[私は不注意で]、友達に借りたカメラを＿しまった。[謝らなければならない]。|私|-|По неосторожности я сломал фотоаппарат, который одолжил у друга. Надо извиниться.|Through carelessness I broke the camera I'd borrowed from a friend. I have to apologize.
 4|n1|間違える|て|[私はうっかり]電話番号を＿、[知らない人にかけてしまった]。|私|-|Я по рассеянности перепутал номер и позвонил незнакомому человеку.|I carelessly got the number wrong and called a stranger.
@@ -126,3 +126,13 @@
 3|n1|気づく|て|家を出てから、[私は]財布がないこと[に]＿、[慌てて戻った]。|私|-|Выйдя из дома, я заметил, что нет кошелька, и поспешно вернулся.|After leaving home I noticed my wallet was missing and hurried back.
 3|n1|渡る|て|信号が青になったので、[私たちは]道を＿、[向こうの店に入った]。|私たち|-|Загорелся зелёный, мы перешли дорогу и зашли в магазин напротив.|The light turned green, so we crossed the street and went into the shop on the other side.
 3|n1|慣れる|た|日本に来て一年、[私は]納豆の匂いにも[すっかり]＿。|私|納豆の匂い|За год в Японии я совсем привык даже к запаху натто.|After a year in Japan, I've gotten completely used to even the smell of natto.
+1|n1|貫く|た|[彼は]周囲に反対されても、[自らの]信念を＿。|彼|-|Он остался верен своим убеждениям, хотя все были против.|He stuck to his convictions even though everyone opposed him.
+1|n1|打ち込む|て|[兄は寝食を忘れて]、[自ら選んだ]研究に＿いる。|兄|-|Брат, забыв про еду и сон, увлечён исследованием, которое сам выбрал.|My brother is absorbed in the research he chose, forgetting to eat or sleep.
+1|n3|挽回する|たい|[私は]次の試合で、[何としても]名誉を＿。|私|-|В следующем матче я во что бы то ни стало хочу вернуть себе доброе имя.|I want to restore my reputation in the next match, whatever it takes.
+1|n3|見極める|る|[私は]相手の出方を＿[つもりだ]。|私|-|Я намерен сначала понять, как поведёт себя другая сторона.|I intend to see how the other side acts first.
+1|n5|匹敵する|る|[この新人の実力は]、プロ[に]＿。|新人の実力|プロ|По мастерству этот новичок не уступает профессионалам.|This newcomer's ability is on a par with the professionals.
+1|n5|携わる|て|[彼女は][二十年にわたり]、難民の支援[に]＿いる。|彼女|支援|Она уже двадцать лет занимается помощью беженцам.|She has been involved in supporting refugees for twenty years.
+1|n5|立ち向かう|た|[彼は]たった一人で、巨大な権力[に]＿。|彼|権力|Он в одиночку выступил против огромной власти.|He stood up to a mighty power all alone.
+1|n6|衰退する|た|[石炭産業は]、時代の流れとともに[自然に]＿。|石炭産業|-|Угольная промышленность со временем сама собой пришла в упадок.|The coal industry naturally declined with the times.
+1|n6|沈殿する|る|[しばらく置いておくと、][不純物が]底に＿。|不純物|-|Если дать постоять, примеси осядут на дно.|If you leave it for a while, the impurities settle at the bottom.
+1|n4|仲裁する|て|隣人との争いを、[弁護士に]＿[もらった]。|私|弁護士|Я попросил юриста выступить посредником в споре с соседом.|I had a lawyer mediate the dispute with my neighbour.

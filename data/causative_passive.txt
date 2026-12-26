@@ -2,7 +2,7 @@
 4|k1|飲む|た|お酒は[飲めないのに]、先輩[に無理やり]＿。|私|先輩|Мне нельзя алкоголь, но старший коллега заставил меня выпить.|I can't drink, but I was forced to drink by a senior.
 4|k1|食べる|た|子供のころ、[嫌いな]にんじんを母[に]毎日＿。|私|母|В детстве мама каждый день заставляла меня есть ненавистную морковь.|As a child I was made to eat carrots, which I hated, every day by my mother.
 4|k1|掃除する|た|[遊びに行きたかったのに]、母[に]自分の部屋を＿。|私|母|Я хотел пойти гулять, но мама заставила меня убирать свою комнату.|I wanted to go out and play, but my mother made me clean my own room.
-4|k1|手伝う|た|日曜日なのに、父[に]店の仕事を[朝から晩まで]＿。|私|父|Хотя было воскресенье, отец заставил меня с утра до вечера помогать в лавке.|Even though it was Sunday, my father made me help at the shop from morning to night.
+5|k1|手伝う|た|日曜日なのに、父[に]店の仕事を[朝から晩まで]＿。|私|父|Хотя было воскресенье, отец заставил меня с утра до вечера помогать в лавке.|Even though it was Sunday, my father made me help at the shop from morning to night.
 4|k1|覚える|た|学生時代、厳しい先生[に]毎日漢字を50個[も]＿。|私|先生|В студенческие годы строгий учитель заставлял меня учить по 50 иероглифов в день.|In my school days a strict teacher made me memorize 50 kanji a day.
 4|k1|待つ|た|友達が遅刻して、駅前で友達[に]1時間[も]＿。|私|友達|Друг опоздал, и мне пришлось целый час ждать его у станции.|My friend was late, and I was made to wait an hour for them by the station.
 4|k1|歌う|た|[下手だから嫌だと言ったのに]、みんな[に]カラオケで＿。|私|みんな|Я говорил, что плохо пою и не хочу, но меня всё равно заставили петь в караоке.|I said I didn't want to because I'm bad at it, but everyone made me sing at karaoke.
@@ -11,7 +11,7 @@
 4|k1|買う|た|[いらないと言ったのに]、店員[に]高い化粧品を＿。|私|店員|Я говорила, что мне не нужно, но продавец вынудил меня купить дорогую косметику.|I said I didn't need them, but the clerk pressured me into buying expensive cosmetics.
 4|k1|行く|た|子供のころ、[嫌だったのに]親[に]塾へ＿。|私|親|В детстве родители заставляли меня ходить на курсы, хотя я не хотел.|As a child, my parents made me go to cram school even though I hated it.
 4|k1|勉強する|た|昨日は母[に]、夜中の2時まで[無理やり]＿。眠い。|私|母|Вчера мама заставила меня заниматься до двух ночи. Хочу спать.|Yesterday my mother forced me to study until two in the morning. I'm sleepy.
-4|k1|洗う|た|兄[に]兄の車を＿。[自分で洗えばいいのに]。|私|兄|Брат заставил меня мыть его машину. Мог бы и сам помыть.|My brother made me wash his car. He could wash it himself.
+5|k1|洗う|た|兄[に]兄の車を＿。[自分で洗えばいいのに]。|私|兄|Брат заставил меня мыть его машину. Мог бы и сам помыть.|My brother made me wash his car. He could wash it himself.
 4|k1|持つ|て|駅まで友達[に]重い荷物を＿、[腕が痛くなった]。|私|友達|Друг заставил меня нести до станции свою тяжёлую сумку, и у меня заболели руки.|My friend made me carry their heavy bag to the station, and my arms ached.
 4|k1|着る|た|七五三のとき、[嫌だったのに]親[に]着物を＿。[苦しかった]。|私|親|На праздник Сити-го-сан родители заставили меня надеть кимоно. Было тесно.|At Shichi-Go-San my parents made me wear a kimono against my will. It was tight.
 4|k1|起きる|た|休みの日なのに、父[に]朝5時に＿。[もっと寝たかった]。|私|父|Был выходной, а отец заставил меня встать в пять утра. Хотелось ещё поспать.|It was a day off, but my father made me get up at five. I wanted to sleep more.
@@ -85,7 +85,7 @@
 4|k1|入る|た|[興味がないのに]、先輩[に]テニス部に＿。|私|先輩|Мне было неинтересно, но старшие заставили меня вступить в теннисный клуб.|I wasn't interested, but a senior made me join the tennis club.
 4|k1|置く|た|図書館の入り口で、係の人[に]かばんをロッカーに＿。|私|係の人|У входа в библиотеку сотрудник заставил меня оставить сумку в шкафчике.|At the library entrance the attendant made me put my bag in a locker.
 4|k1|弾く|た|[もう何年も練習していないのに]、親戚の前で母[に]ピアノを＿。|私|母|Я уже много лет не занимался, но мама заставила меня играть на пианино перед роднёй.|I hadn't practiced in years, but my mother made me play the piano for our relatives.
-4|k1|出す|た|[私の誕生日なのに]、友達[に]お金を＿。|私|友達|Это мой день рождения, а друзья заставили платить меня.|It was my birthday, but my friends made me put up the money.
+5|k1|出す|た|[私の誕生日なのに]、友達[に]お金を＿。|私|友達|Это мой день рождения, а друзья заставили платить меня.|It was my birthday, but my friends made me put up the money.
 4|k1|飲む|た|子供のとき、風邪をひくと祖母[に、まずい]お茶を＿ものだ。|私|祖母|В детстве, когда я простужался, бабушка заставляла меня пить невкусный чай.|As a child, whenever I caught a cold my grandmother would make me drink nasty tea.
 4|k1|食べる|て|「残すな」と先生[に]給食を全部＿、[気持ち悪くなった]。|私|先生|«Не оставляй», сказал учитель и заставил меня съесть весь школьный обед. Меня затошнило.|"Don't leave any," said the teacher, making me eat the whole school lunch, and I felt sick.
 4|k1|買う|た|デパートで、[泣く]娘[に負けて]おもちゃを＿。|私|娘|В универмаге я не устоял перед плачущей дочкой и был вынужден купить игрушку.|At the department store I gave in to my crying daughter and ended up having to buy a toy.
@@ -125,3 +125,13 @@
 2|k1|やり直す|た|[やっと終わったと思ったのに]、課長[に]計算を最初から＿。|私|課長|Я думал, что наконец закончил, но начальник заставил меня пересчитать всё с начала.|I thought I was finally done, but the section chief made me redo the calculations from the start.
 3|k1|磨く|た|[自分の靴でもないのに]、先輩[に]汚い靴を＿。|私|先輩|Ботинки были даже не мои, но старший заставил меня чистить эту грязную обувь.|They weren't even my shoes, but a senior made me polish the dirty things.
 3|k1|投げる|た|[肩が痛いのに]、監督[に]百球も＿。|投手|監督|У питчера болело плечо, но тренер заставил его сделать сто бросков.|The pitcher's shoulder hurt, but the manager made them throw a hundred pitches.
+1|k1|自白する|た|被告は、[やってもいない罪を]、刑事[に無理やり]＿。|被告|刑事|Следователь силой заставил обвиняемого признаться в том, чего он не совершал.|The defendant was forced by the detective to confess to a crime they had not committed.
+1|k1|撤回する|た|議員は、[本意ではなかったが]、党の幹部[に]発言を＿。|議員|党の幹部|Руководство партии против воли депутата заставило его отказаться от своих слов.|The lawmaker was reluctantly made to retract the remark by party leaders.
+1|k1|譲歩する|た|交渉では、強硬な相手側[に]、[不本意ながら]大幅に＿。|私たち|相手側|На переговорах под жёстким нажимом другой стороны нас вынудили пойти на большие уступки.|In the negotiations, the other side's hard line forced us to make major concessions.
+1|k1|負担する|た|住民は、[納得できないまま]、市[に]工事の費用を＿。|住民|市|Город заставил жителей оплатить работы, хотя они были не согласны.|The residents were made by the city to bear the cost of the work without being convinced.
+1|k1|辞任する|た|会長は、[続投を望んでいたのに]、株主たち[に]＿。|会長|株主たち|Председатель хотел остаться, но акционеры вынудили его уйти.|The chairman wanted to stay on, but was forced to resign by the shareholders.
+1|k1|立ち退く|た|祖父母は、[長年住み慣れた家だったのに]、開発業者[に]＿。|祖父母|開発業者|Застройщик заставил бабушку с дедушкой съехать из дома, где они прожили много лет.|My grandparents were forced by the developer to move out of the home they had lived in for years.
+1|k1|服従する|た|その国の民は、[抵抗もむなしく]、征服者[に]＿。|その国の民|征服者|Несмотря на сопротивление, завоеватели заставили народ покориться.|Despite their resistance, the people were forced into submission by the conquerors.
+1|k1|暗唱する|た|小学生のころ、[意味も分からないのに]、厳格な祖父[に]漢詩を＿。|私|祖父|В начальной школе строгий дед заставлял меня читать наизусть китайские стихи, смысла которых я не понимал.|In primary school my strict grandfather made me recite Chinese poems I didn't even understand.
+1|k3|考える|た|遺族の手記[には]、命の尊さについて[改めて深く]＿。|私|遺族の手記|Записки родных погибших заставили меня заново глубоко задуматься о ценности жизни.|Reading the memoir of the bereaved made me think deeply again about the preciousness of life.
+1|k1|妥協する|た|[最後まで反対していたのに]、周囲の圧力[に]＿。|私|周囲の圧力|Я был против до конца, но под давлением окружающих меня вынудили пойти на компромисс.|I was opposed to the end, but pressure from those around me forced me to compromise.

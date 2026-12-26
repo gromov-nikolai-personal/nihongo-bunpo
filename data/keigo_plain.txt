@@ -3,32 +3,32 @@
 4|m1|見る|た|[ねえ]、昨日のドラマ、もう＿[？]|-|-|Слушай, вчерашнюю серию уже посмотрел?|Hey, have you watched yesterday's episode yet?
 4|m2|見る|て|[弟は]部屋でアニメを＿[いる]。|弟|-|Младший брат смотрит в комнате аниме.|My little brother is watching anime in his room.
 3|m3|見る|た|社長がテレビに出たので、[うちの子も]その番組を＿[よ]。|うちの子|社長|Директора показывали по телевизору, и мой ребёнок тоже смотрел эту передачу.|The president was on TV, and my kid watched the programme too.
-4|m2|食べる|た|[猫が]テーブルの魚を＿。|猫|-|Кошка съела рыбу со стола.|The cat ate the fish on the table.
+5|m2|食べる|た|[猫が]テーブルの魚を＿。|猫|-|Кошка съела рыбу со стола.|The cat ate the fish on the table.
 4|m1|食べる|た|[お母さん、お兄ちゃんが]僕のアイスを＿[よ]！|お兄ちゃん|-|Мама, брат съел моё мороженое!|Mum, my brother ate my ice cream!
 3|m3|食べる|て|先生がいらっしゃる前に、[弟は]お菓子を全部＿[しまった]。|弟|先生|До прихода учителя брат съел все сладости.|My brother ate all the sweets before the teacher came.
-4|m2|飲む|る|[うちの犬は]水をたくさん＿。|うちの犬|-|Наша собака пьёт много воды.|Our dog drinks a lot of water.
+5|m2|飲む|る|[うちの犬は]水をたくさん＿。|うちの犬|-|Наша собака пьёт много воды.|Our dog drinks a lot of water.
 4|m1|飲む|る|[おい、お前も]ビール＿[だろ？]|お前|-|Эй, ты ведь тоже будешь пиво?|Hey, you'll have a beer too, right?
 4|m2|飲む|て|[赤ちゃんは]ミルクを＿、[すぐに寝てしまった]。|赤ちゃん|-|Малыш выпил молока и сразу уснул.|The baby drank some milk and fell asleep right away.
-4|m1|行く|る|[ねえ]、日曜日、一緒に海へ＿[？]|-|-|Слушай, поедешь в воскресенье с нами на море?|Hey, do you want to go to the sea together on Sunday?
-4|m2|行く|た|[妹は]友達と映画に＿。|妹|-|Сестра пошла с подругой в кино.|My little sister went to the cinema with a friend.
+5|m1|行く|る|[ねえ]、日曜日、一緒に海へ＿[？]|-|-|Слушай, поедешь в воскресенье с нами на море?|Hey, do you want to go to the sea together on Sunday?
+5|m2|行く|た|[妹は]友達と映画に＿。|妹|-|Сестра пошла с подругой в кино.|My little sister went to the cinema with a friend.
 3|m3|行く#2|た|先生がお休みだったので、[僕たちは]公園に＿[んだ]。|僕たち|先生|Учитель болел, так что мы пошли в парк.|The teacher was away, so we went to the park.
 4|m1|来る|る|[もしもし、健太？]今日、うちに＿[？]|健太|-|Алло, Кэнта? Придёшь сегодня ко мне?|Hello, Kenta? Are you coming to my place today?
 4|m2|来る|た|夕べ、[弟の友達が]うちに遊びに＿。|弟の友達|-|Вчера вечером к нам в гости приходил друг брата.|My brother's friend came over to our place last night.
 3|m2|来る#2|て|庭に毎朝、[小さな鳥が]＿[いる]。|小さな鳥|-|Каждое утро в сад прилетает маленькая птичка.|A small bird comes to the garden every morning.
-4|m2|いる|る|公園に[犬が]三匹＿[よ]。|犬|-|В парке три собаки.|There are three dogs in the park.
+5|m2|いる|る|公園に[犬が]三匹＿[よ]。|犬|-|В парке три собаки.|There are three dogs in the park.
 4|m1|いる|る|[お兄ちゃん、]今どこに＿[の？]|お兄ちゃん|-|Братик, ты где сейчас?|Big brother, where are you now?
 3|m3|いる|る|先生は職員室だけど、[健太は]まだ教室に＿[よ]。|健太|先生|Учитель в учительской, а Кэнта ещё в классе.|The teacher is in the staff room, but Kenta is still in the classroom.
-4|m2|いる|る|[妹は]今、部屋で寝て＿[よ]。|妹|-|Сестра сейчас спит у себя в комнате.|My little sister is sleeping in her room now.
-4|m1|する|て|[ねえ]、今、何＿[るの？]|-|-|Слушай, что сейчас делаешь?|Hey, what are you doing now?
+5|m2|いる|る|[妹は]今、部屋で寝て＿[よ]。|妹|-|Сестра сейчас спит у себя в комнате.|My little sister is sleeping in her room now.
+5|m1|する|て|[ねえ]、今、何＿[るの？]|-|-|Слушай, что сейчас делаешь?|Hey, what are you doing now?
 4|m2|する|た|[弟は]夜遅くまでゲームを＿。|弟|-|Брат до поздней ночи играл в игры.|My little brother played games until late at night.
 3|m3|する|て|先生が話していらっしゃるのに、[健太は]隣の子とおしゃべりを＿[いた]。|健太|先生|Учитель говорил, а Кэнта болтал с соседом.|Even though the teacher was talking, Kenta was chatting with the kid next to him.
-4|m2|言う|た|[弟は]「学校に行きたくない」と＿。|弟|-|Брат сказал: «Не хочу идти в школу».|My little brother said, "I don't want to go to school."
+5|m2|言う|た|[弟は]「学校に行きたくない」と＿。|弟|-|Брат сказал: «Не хочу идти в школу».|My little brother said, "I don't want to go to school."
 4|m1|言う|た|[えっ、]今、何て＿[の？]|-|-|А? Что ты сейчас сказал?|Huh? What did you just say?
 3|m2|言う#2|て|[あいつは]いつも冗談ばかり＿[いる]。|あいつ|-|Он вечно шутит.|That guy is always joking.
-4|m1|聞く|て|[ねえねえ、]ちょっと＿[よ]。面白い話があるんだ。|-|-|Слушай, слушай! Есть забавная история.|Hey, hey, listen. I've got a funny story.
-4|m2|聞く|ながら|[兄は]音楽を＿走る[のが好きだ]。|兄|-|Старший брат любит бегать под музыку.|My older brother likes running while listening to music.
+5|m1|聞く|て|[ねえねえ、]ちょっと＿[よ]。面白い話があるんだ。|-|-|Слушай, слушай! Есть забавная история.|Hey, hey, listen. I've got a funny story.
+5|m2|聞く|ながら|[兄は]音楽を＿走る[のが好きだ]。|兄|-|Старший брат любит бегать под музыку.|My older brother likes running while listening to music.
 4|m2|会う|た|昨日、駅で[高校の友達に]＿[んだ]。懐かしかったよ。|俺|高校の友達|Вчера на станции встретил школьного друга. Вспомнили старые времена.|I ran into a high school friend at the station yesterday. It took me back.
-4|m1|会う#2|る|[じゃあ、]明日、いつもの所で＿[？]|-|-|Ну что, встретимся завтра на обычном месте?|So, shall we meet at the usual place tomorrow?
+5|m1|会う#2|る|[じゃあ、]明日、いつもの所で＿[？]|-|-|Ну что, встретимся завтра на обычном месте?|So, shall we meet at the usual place tomorrow?
 4|m1|知る|={知|し}ってる/ご{存|ぞん}じ/{存|ぞん}じてる/ご{存|ぞん}じしてる@f|[なあ]、あの新しいゲーム＿[？]|-|-|Слушай, знаешь ту новую игру?|Hey, do you know that new game?
 3|m2|知る|={知|し}らない/ご{存|ぞん}じない/{存|ぞん}じない/ご{存|ぞん}じしない@f|[弟は]まだ何も＿[んだ]。黙っておこう。|弟|-|Брат ещё ничего не знает. Давай промолчим.|My little brother doesn't know anything yet. Let's keep quiet.
 4|m1|思う|る|[ねえ]、この服、どう＿[？]|-|-|Слушай, как тебе эта одежда?|Hey, what do you think of these clothes?
@@ -38,10 +38,10 @@
 3|m3|読む|て|先生のお話が長いので、[健太は]漫画を＿[いた]。|健太|先生|Учитель говорил долго, и Кэнта читал мангу.|The teacher's talk was long, so Kenta was reading manga.
 4|m2|借りる|た|[妹が]俺の自転車を勝手に＿[んだ]。|妹|-|Сестра без спроса взяла мой велосипед.|My little sister borrowed my bike without asking.
 3|m1|借りる#2|る|[悪い、]この消しゴム、ちょっと＿[ぞ]。|俺|-|Извини, возьму на минутку ластик.|Sorry, I'm borrowing this eraser for a sec.
-4|m2|もらう|た|[妹は友達に]かわいいノートを＿。|妹|友達|Подруга подарила сестре милую тетрадь.|My little sister got a cute notebook from a friend.
+5|m2|もらう|た|[妹は友達に]かわいいノートを＿。|妹|友達|Подруга подарила сестре милую тетрадь.|My little sister got a cute notebook from a friend.
 4|m2|もらう|た|[弟は]兄に古いゲームを＿[んだって]。|弟|兄|Говорят, брат получил от старшего старую игру.|I hear my little brother got an old game from our older brother.
-4|m2|あげる|た|[私は弟に]チョコレートを＿[の]。|私|弟|Я дала младшему брату шоколадку.|I gave my little brother some chocolate.
-4|m2|あげる|て|[妹は]鳥にパンを＿[いる]。|妹|鳥|Сестрёнка кормит птиц хлебом.|My little sister is feeding bread to the birds.
+5|m2|あげる|た|[私は弟に]チョコレートを＿[の]。|私|弟|Я дала младшему брату шоколадку.|I gave my little brother some chocolate.
+5|m2|あげる|て|[妹は]鳥にパンを＿[いる]。|妹|鳥|Сестрёнка кормит птиц хлебом.|My little sister is feeding bread to the birds.
 4|m1|見せる|て|[ねえ]、そのスマホ、ちょっと＿[よ]。|-|-|Слушай, дай глянуть твой телефон.|Hey, let me see your phone for a second.
 3|m2|見せる|た|[弟は友達に]新しい靴を＿。|弟|友達|Брат показал другу новые кроссовки.|My little brother showed his friend his new shoes.
 3|m2|訪ねる|た|夏休みに、[弟は]田舎の友達を＿。|弟|友達|На летних каникулах брат навестил друга в деревне.|My little brother visited a friend in the countryside during the summer holidays.
@@ -52,30 +52,30 @@
 4|m1|着る|て|[寒いから、]コートを＿[いきなよ]。|-|-|Холодно, надень пальто.|It's cold, so put a coat on before you go.
 4|m2|帰る|た|[妹は]疲れて、先にうちへ＿。|妹|-|Сестра устала и ушла домой раньше.|My little sister got tired and went home first.
 4|m1|帰る|る|[なあ、]そろそろ＿[か？]|-|-|Ну что, пойдём домой?|Hey, shall we head home?
-4|m2|休む|た|[弟は]かぜで学校を＿。|弟|-|Брат простудился и не пошёл в школу.|My little brother had a cold and missed school.
+5|m2|休む|た|[弟は]かぜで学校を＿。|弟|-|Брат простудился и не пошёл в школу.|My little brother had a cold and missed school.
 3|m1|休む|なかった|[お前、]昨日＿[よな？]練習、大変だったぞ。|お前|-|Ты ведь вчера не пропускал? Тренировка была тяжёлая.|You didn't skip yesterday, did you? Practice was tough.
 4|m2|使う|て|[弟が]パソコンを＿[いる]から、[私は]待っている。|弟|-|Брат занял компьютер, и я жду.|My little brother is using the computer, so I'm waiting.
-4|m1|使う|て|[はい、]俺のペン、＿[いいよ]。|-|-|Держи, можешь писать моей ручкой.|Here, you can use my pen.
-4|m2|座る|て|[猫が]父のいすに＿[いる]。|猫|-|Кошка сидит на папином стуле.|The cat is sitting on my father's chair.
+5|m1|使う|て|[はい、]俺のペン、＿[いいよ]。|-|-|Держи, можешь писать моей ручкой.|Here, you can use my pen.
+5|m2|座る|て|[猫が]父のいすに＿[いる]。|猫|-|Кошка сидит на папином стуле.|The cat is sitting on my father's chair.
 3|m2|辞める|た|[兄は]一か月でバイトを＿。|兄|-|Старший брат бросил подработку через месяц.|My older brother quit his part-time job after a month.
 3|m2|始める|た|[妹は]四月からピアノを＿。|妹|-|С апреля сестра начала учиться играть на пианино.|My little sister started the piano in April.
 4|m1|始める|る|[みんな、]そろそろゲーム＿[ぞ]！|みんな|-|Народ, начинаем игру!|Guys, let's get the game started!
 3|m1|決める|た|[ねえ]、何を食べるか、もう＿[？]|-|-|Слушай, уже решил, что будешь есть?|Hey, have you decided what to eat yet?
-4|m1|待つ|て|[おい、]ちょっと＿[よ]！|-|-|Эй, подожди!|Hey, wait up!
+5|m1|待つ|て|[おい、]ちょっと＿[よ]！|-|-|Эй, подожди!|Hey, wait up!
 4|m2|待つ|て|[犬は]毎日、玄関で兄を＿[いる]。|犬|兄|Собака каждый день ждёт брата у двери.|The dog waits for my brother at the door every day.
 4|m2|持つ|て|[弟は]ゲームを十個も＿[いる]。|弟|-|У брата целых десять игр.|My little brother has as many as ten games.
-4|m1|持つ|て|[悪い、]ちょっとこれ＿[くれ]。|-|-|Слушай, подержи-ка это.|Sorry, hold this for a second.
-4|m2|送る|た|[妹は友達に]写真を＿。|妹|友達|Сестра отправила подруге фотографию.|My little sister sent her friend a photo.
+5|m1|持つ|て|[悪い、]ちょっとこれ＿[くれ]。|-|-|Слушай, подержи-ка это.|Sorry, hold this for a second.
+5|m2|送る|た|[妹は友達に]写真を＿。|妹|友達|Сестра отправила подруге фотографию.|My little sister sent her friend a photo.
 4|m1|送る|て|[ねえ]、さっきの写真、あとで＿[よ]。|-|-|Слушай, скинь потом ту фотографию.|Hey, send me that photo later.
-4|m2|呼ぶ|た|[弟は]大きな声で犬を＿。|弟|犬|Брат громко позвал собаку.|My little brother called the dog in a loud voice.
-4|m2|話す|て|[妹は]一時間も友達と電話で＿[いる]。|妹|友達|Сестра уже час болтает с подругой по телефону.|My little sister has been talking to a friend on the phone for an hour.
+5|m2|呼ぶ|た|[弟は]大きな声で犬を＿。|弟|犬|Брат громко позвал собаку.|My little brother called the dog in a loud voice.
+5|m2|話す|て|[妹は]一時間も友達と電話で＿[いる]。|妹|友達|Сестра уже час болтает с подругой по телефону.|My little sister has been talking to a friend on the phone for an hour.
 3|m3|話す|て|先生のうわさを、[健太と美咲が]廊下で＿[いた]。|健太と美咲|先生|Кэнта и Мисаки обсуждали в коридоре слухи об учителе.|Kenta and Misaki were talking in the corridor about a rumour concerning the teacher.
 4|m1|手伝う|て|[お兄ちゃん、]宿題＿[よ]！|お兄ちゃん|-|Братик, помоги с уроками!|Big brother, help me with my homework!
 3|m2|手伝う|た|[弟は]珍しく妹の宿題を＿。|弟|妹|Брат, что редкость, помог сестре с уроками.|For once, my little brother helped our sister with her homework.
-4|m1|渡す|て|[なあ]、これ、健太に＿[くれ]。|-|健太|Слушай, передай это Кэнте.|Hey, give this to Kenta, will you?
-4|m1|返す|て|[おい、]この前貸した千円、早く＿[くれよ]。|-|-|Эй, верни уже ту тысячу иен, что я одолжил.|Hey, give me back the thousand yen I lent you.
+5|m1|渡す|て|[なあ]、これ、健太に＿[くれ]。|-|健太|Слушай, передай это Кэнте.|Hey, give this to Kenta, will you?
+5|m1|返す|て|[おい、]この前貸した千円、早く＿[くれよ]。|-|-|Эй, верни уже ту тысячу иен, что я одолжил.|Hey, give me back the thousand yen I lent you.
 3|m2|返す|ない|[弟は]借りた物をなかなか＿。|弟|-|От брата не дождёшься, чтобы он вернул взятое.|My little brother is slow to return things he borrows.
-4|m2|貸す|た|[私は妹に]セーターを＿[の]。|私|妹|Я одолжила сестре свитер.|I lent my little sister a sweater.
+5|m2|貸す|た|[私は妹に]セーターを＿[の]。|私|妹|Я одолжила сестре свитер.|I lent my little sister a sweater.
 4|m1|貸す|て|[ねえ]、消しゴム＿[！]|-|-|Слушай, дай ластик!|Hey, lend me your eraser!
 3|m2|届ける|た|[兄が]弟の忘れたお弁当を学校へ＿。|兄|弟|Старший брат отнёс в школу обед, который забыл младший.|My older brother took the lunch our little brother had forgotten to school.
 3|m1|知らせる|て|[じゃあ、]試合の結果が出たら、すぐ＿[ね]。|-|-|Ну, как будет результат матча, сразу скажи.|OK, let me know right away when the match result is out.
@@ -88,10 +88,10 @@
 3|m2|預ける|て|[妹は]友達に犬を＿、[遊びに行ってしまった]。|妹|友達|Сестра оставила собаку подруге и ушла гулять.|My little sister left the dog with a friend and went off to have fun.
 4|m2|書く|た|[弟が]壁に絵を＿。|弟|-|Брат нарисовал на стене картинку.|My little brother drew a picture on the wall.
 4|m1|書く|た|[なあ]、レポート、もう＿[？]|-|-|Слушай, ты уже написал реферат?|Hey, have you written your report yet?
-4|m2|作る|た|[妹は]一人でカレーを＿[んだよ]。|妹|-|Сестра сама приготовила карри.|My little sister made curry all by herself.
+5|m2|作る|た|[妹は]一人でカレーを＿[んだよ]。|妹|-|Сестра сама приготовила карри.|My little sister made curry all by herself.
 4|m2|選ぶ|た|[弟は]一番大きいケーキを＿。|弟|-|Брат выбрал самый большой кусок торта.|My little brother chose the biggest piece of cake.
 4|m1|取る|て|[ねえ]、そのリモコン＿[！]|-|-|Слушай, подай пульт!|Hey, pass me that remote!
-4|m2|取る|た|[猫が]弟の魚を＿。|猫|弟|Кошка утащила у брата рыбу.|The cat took my little brother's fish.
+5|m2|取る|た|[猫が]弟の魚を＿。|猫|弟|Кошка утащила у брата рыбу.|The cat took my little brother's fish.
 4|m1|調べる|て|[ねえ]、この言葉、スマホで＿[みてよ]。|-|-|Слушай, посмотри это слово в телефоне.|Hey, look this word up on your phone.
 4|m2|入れる|た|[弟は]ポケットに石をたくさん＿。|弟|-|Брат набил карманы камнями.|My little brother put lots of stones in his pocket.
 4|m1|答える|て|[おい、]聞いてるんだから、ちゃんと＿[よ]。|-|-|Эй, я же спрашиваю, отвечай нормально.|Hey, I'm asking you, so answer me properly.
@@ -120,3 +120,13 @@
 2|m3|検討する|て|部長がお休みなので、[同期のみんなで]別の案を＿[いる]。|同期のみんな|部長|Начальника сегодня нет, и мы с коллегами обдумываем другой вариант.|The department head is away, so those of us who joined together are considering another plan.
 2|m2|確認する|て|[弟は]鍵を閉めたか、何度も＿[いる]。|弟|-|Брат по нескольку раз проверяет, запер ли дверь.|My little brother keeps checking whether he locked the door.
 2|m2|卒業する|た|[妹は]今年、やっと高校を＿。|妹|-|В этом году сестра наконец окончила школу.|My little sister finally graduated from high school this year.
+1|m2|言う|た|[弟は]開き直って、「おれのせいじゃない」と＿。|弟|-|Брат нагло заявил: «Я не виноват».|My brother turned defiant and said, "It's not my fault."
+1|m2|する|て|[うちの猫は]縁側でうたた寝を＿[いる]。|うちの猫|-|Наша кошка дремлет на веранде.|Our cat is dozing on the veranda.
+1|m1|見る|て|[なあ]、この滑稽な写真、ちょっと＿[くれよ]。|-|-|Слушай, глянь на эту потешную фотографию.|Hey, take a look at this comical photo.
+1|m2|引き受ける|た|[兄は]見栄を張って、面倒な幹事を＿。|兄|-|Брат из бахвальства взялся за хлопотную роль организатора.|My brother took on the tiresome job of organiser to show off.
+1|m2|食べる|て|[弟は]つまみ食いを叱られても、平然と＿[いる]。|弟|-|Брата отругали за таскание еды, а он преспокойно ест дальше.|My brother was scolded for picking at the food, but he calmly keeps eating.
+1|m3|待つ|て|先生が席を外された隙に、[健太は]廊下で友達を＿[いた]。|健太|先生|Пока учитель отлучился, Кэнта ждал друга в коридоре.|While the teacher was away, Kenta was waiting for a friend in the corridor.
+1|m1|聞く|て|[おい、]俺の愚痴も＿[くれよ]。|-|俺|Эй, послушай и моё нытьё.|Hey, listen to my grumbling too.
+1|m2|直す|た|[弟は]壊れた模型を、器用に＿。|弟|-|Брат ловко починил сломанную модель.|My brother deftly fixed the broken model.
+1|m2|辞める|た|[兄は]上司と衝突して、あっさり会社を＿。|兄|-|Брат поругался с начальником и запросто уволился.|My brother clashed with his boss and quit just like that.
+1|m2|帰る|た|[妹は]かんしゃくを起こして、さっさとうちへ＿。|妹|-|Сестра вспылила и тут же ушла домой.|My sister threw a tantrum and went straight home.

@@ -1,5 +1,5 @@
 # level|pattern|verb|tail|sentence|X (causer)|Y (doer)|RU|EN
-4|c1|掃除する|た|母は[弟に]自分の部屋[を]＿。|母|弟|Мама заставила брата убрать свою комнату.|My mother made my brother clean his room.
+5|c1|掃除する|た|母は[弟に]自分の部屋[を]＿。|母|弟|Мама заставила брата убрать свою комнату.|My mother made my brother clean his room.
 4|c1|食べる|た|母は[嫌がる子供に]野菜[を]＿。|母|子供|Мать заставила упирающегося ребёнка есть овощи.|The mother made her reluctant child eat vegetables.
 4|c1|飲む|た|看護師は[嫌がる子供に]苦い薬[を]＿。|看護師|子供|Медсестра дала упиравшемуся ребёнку выпить горькое лекарство.|The nurse got the reluctant child to take bitter medicine.
 4|c1|覚える|ます|先生は毎週、[学生に]漢字を50個[も]＿。厳しい先生です。|先生|学生|Учитель каждую неделю заставляет студентов учить по 50 иероглифов. Он строгий.|The teacher makes the students memorize 50 kanji every week. A strict teacher.
@@ -51,8 +51,8 @@
 2|c2|卒業する|る|両親は苦労して[三人の子供を]大学まで＿[ことができた]。|両親|三人の子供|С большим трудом родители сумели дать троим детям высшее образование.|With much hardship, the parents managed to put three children through university.
 3|c2|泳ぐ|た|コーチは、[選手たちを]プールで一時間も＿。|コーチ|選手たち|Тренер заставил спортсменов плавать в бассейне целый час.|The coach made the athletes swim in the pool for a full hour.
 2|c2|退院する|る|熱が下がらないうちは、[患者を]＿[わけにはいかない]。|医者|患者|Пока температура не спадёт, пациента выписывать нельзя.|We can't discharge the patient until the fever goes down.
-4|c3|遊ぶ|て|天気がいい日は、[子供たちを]外で＿[あげよう]。|私|子供たち|В хорошую погоду давайте разрешать детям играть на улице.|On nice days, let's let the children play outside.
-4|c3|食べる|て|誕生日なんだから、[子供に]好きなだけケーキ[を]＿[あげたら]？|あなた|子供|У ребёнка же день рождения, может, дашь ему есть торт сколько хочет?|It's their birthday, so why not let the kid eat as much cake as they like?
+5|c3|遊ぶ|て|天気がいい日は、[子供たちを]外で＿[あげよう]。|私|子供たち|В хорошую погоду давайте разрешать детям играть на улице.|On nice days, let's let the children play outside.
+5|c3|食べる|て|誕生日なんだから、[子供に]好きなだけケーキ[を]＿[あげたら]？|あなた|子供|У ребёнка же день рождения, может, дашь ему есть торт сколько хочет?|It's their birthday, so why not let the kid eat as much cake as they like?
 3|c3|する|て|若いうちに、[子供に]いろいろな経験[を]＿[やりたい]。|私|子供|Хочу дать ребёнку получить разный опыт, пока он молод.|I want to let my child have many experiences while young.
 4|c3|眠る|て|疲れているようだから、[彼を]もう少し＿[おきましょう]。|私たち|彼|Он, похоже, устал, так что дадим ему ещё немного поспать.|He seems tired, so let's let him sleep a little longer.
 3|c3|泣く|て|悲しいときは、[相手を]思い切り＿[あげることも必要だ]。|-|相手|Когда человеку грустно, иногда нужно дать ему выплакаться.|When someone is sad, sometimes you need to let them cry their heart out.
@@ -91,14 +91,14 @@
 2|c5|紹介する|て|それでは、[私から]新しいメンバーを＿[いただきます]。|相手|私|А теперь позвольте мне представить нового участника команды.|Now, allow me to introduce our new member.
 4|c5|撮る|て|とてもきれいな庭ですね。[私に]写真を一枚＿[もらえませんか]。|相手|私|Какой красивый сад! Можно мне сделать одно фото?|What a beautiful garden. Would you let me take one photo?
 2|c5|検討する|て|ご提案については、[弊社で]＿[いただきます]。|相手|弊社|Позвольте нам рассмотреть ваше предложение внутри компании.|We will consider your proposal internally, if we may.
-4|c5|聞く|て|[私にも]その話を＿[ください]。面白そうですね。|相手|私|Дайте и мне послушать эту историю. Звучит интересно.|Let me hear that story too. It sounds interesting.
+5|c5|聞く|て|[私にも]その話を＿[ください]。面白そうですね。|相手|私|Дайте и мне послушать эту историю. Звучит интересно.|Let me hear that story too. It sounds interesting.
 2|c5|辞退する|て|申し訳ありませんが、[私は]今回の参加を＿[いただきます]。|相手|私|Прошу прощения, но в этот раз я вынужден отказаться от участия.|I'm sorry, but allow me to decline to participate this time.
 4|c6|する|て|父は[私に]好きなこと[を]＿[くれた]。感謝している。|父|私|Отец позволял мне заниматься тем, что мне нравится. Я благодарен.|My father let me do what I liked. I'm grateful.
 3|c6|留学する|て|両親は[私を]アメリカに＿[くれた]。|両親|私|Родители дали мне возможность поучиться в Америке.|My parents let me study abroad in America.
 4|c6|帰る|て|熱があると言ったら、店長は[私を]早く＿[くれた]。|店長|私|Когда я сказал, что у меня температура, управляющий отпустил меня пораньше.|When I said I had a fever, the manager let me go home early.
-4|c6|乗る|て|友達が[私を]新しい車に＿[くれた]。|友達|私|Друг прокатил меня на своей новой машине.|My friend let me ride in their new car.
+5|c6|乗る|て|友達が[私を]新しい車に＿[くれた]。|友達|私|Друг прокатил меня на своей новой машине.|My friend let me ride in their new car.
 4|c6|使う|て|隣の席の人が[私に]消しゴムを＿[くれた]。|隣の席の人|私|Сосед по парте дал мне попользоваться ластиком.|The person next to me let me use their eraser.
-4|c6|休む|て|子供が熱を出したので、[会社に頼んで]一日＿[もらった]。|会社|私|У ребёнка поднялась температура, и я отпросился с работы на день.|My child had a fever, so I asked the company and got permission to take a day off.
+5|c6|休む|て|子供が熱を出したので、[会社に頼んで]一日＿[もらった]。|会社|私|У ребёнка поднялась температура, и я отпросился с работы на день.|My child had a fever, so I asked the company and got permission to take a day off.
 3|c6|泊まる|て|終電がなくなって、[友達に頼んで、私は]友達の家に＿[もらった]。|友達|私|Последний поезд ушёл, и я напросился переночевать к другу.|I'd missed the last train, so I asked a friend and was allowed to stay at their place.
 3|c6|する|て|お願いしたら、隣の人は[私に]犬の散歩を＿[くれた]。|隣の人|私|Я попросил, и сосед разрешил мне погулять с его собакой.|When I asked, my neighbor let me walk their dog.
 3|c6|着る|て|成人式の日、祖母は[私に]大切な着物を＿[くれた]。|祖母|私|В день совершеннолетия бабушка дала мне надеть своё дорогое кимоно.|On Coming-of-Age Day, my grandmother let me wear her treasured kimono.
@@ -106,7 +106,7 @@
 2|c6|見学する|て|先方にお願いして、[私たちは]工場を＿[もらった]。|先方|私たち|Мы попросили, и нам разрешили осмотреть завод.|We asked the company and were allowed to tour the factory.
 3|c6|触る|て|動物園の人は、[私たちに]蛇を＿[くれた]。|動物園の人|私たち|Сотрудник зоопарка дал нам потрогать змею.|The zookeeper let us touch a snake.
 2|c6|担当する|て|入社一年目なのに、部長は[私に]大事な仕事を＿[くれた]。|部長|私|Я работал всего первый год, а начальник доверил мне важную работу.|Though it was my first year, the manager let me take charge of an important job.
-4|c6|食べる|て|料理教室の先生は、[私たちに]できた料理を＿[くれた]。|先生|私たち|Преподаватель кулинарных курсов дал нам поесть приготовленное.|The cooking teacher let us eat the finished dishes.
+5|c6|食べる|て|料理教室の先生は、[私たちに]できた料理を＿[くれた]。|先生|私たち|Преподаватель кулинарных курсов дал нам поесть приготовленное.|The cooking teacher let us eat the finished dishes.
 2|c7|発展する|た|新しい技術は[この国の経済を]大きく＿。|新しい技術|経済|Новые технологии сильно развили экономику этой страны.|New technology greatly advanced this country's economy.
 2|c7|成功する|る|実験[を]＿[ために]、彼らは何年も努力した。|彼ら|実験|Они трудились годами, чтобы эксперимент удался.|They worked for years to make the experiment succeed.
 2|c7|弾む|た|共通の趣味[は、二人の会話を]＿。|共通の趣味|会話|Общее увлечение оживило их разговор.|A shared hobby made their conversation lively.
@@ -124,3 +124,13 @@
 2|c7|普及する|た|安い価格が、[スマートフォンを]世界中に＿。|安い価格|スマートフォン|Низкая цена распространила смартфоны по всему миру.|Low prices spread smartphones around the world.
 3|c7|走る|て|この会社[は]、山の中にも[電車を]＿いる。|この会社|電車|Эта компания пустила поезда даже в горах.|This company runs trains even in the mountains.
 2|c7|乾燥する|て|花を十分に＿[から、箱に入れてください]。|あなた|花|Хорошо высушите цветы и только потом кладите в коробку.|Dry the flowers thoroughly before putting them in the box.
+1|c1|辞退する|た|監督は不祥事を起こした[選手に]大会への出場[を]＿。|監督|選手|Тренер заставил провинившегося игрока отказаться от участия в турнире.|The manager made the player involved in the scandal withdraw from the tournament.
+1|c1|謝罪する|た|社長は[担当者を]被害者の家へ行かせ、[直接]＿。|社長|担当者|Директор отправил ответственного домой к пострадавшему и велел лично извиниться.|The president sent the person in charge to the victim's home and had them apologise in person.
+1|c1|誓う|た|裁判官は[証人に]真実を述べること[を]＿。|裁判官|証人|Судья привёл свидетеля к присяге говорить правду.|The judge had the witness swear to tell the truth.
+1|c4|落胆する|た|相次ぐ敗戦[は]、[ファンを]大いに＿。|敗戦|ファン|Череда поражений сильно расстроила болельщиков.|The string of defeats greatly disheartened the fans.
+1|c4|憤慨する|た|大臣の無神経な発言[は]、[遺族を]＿。|大臣の発言|遺族|Бестактные слова министра возмутили родственников погибших.|The minister's insensitive remark outraged the bereaved families.
+1|c4|陶酔する|る|彼女の歌声には、[聴衆を]＿[力がある]。|歌声|聴衆|Её голос способен опьянить публику.|Her singing voice has the power to intoxicate an audience.
+1|c7|発酵する|て|この酒は、[酵母の力で米を]＿[造る]。|作り手|米|Это саке делают, сбраживая рис с помощью дрожжей.|This sake is made by fermenting rice with yeast.
+1|c7|低迷する|た|長引く不況[が]、[個人消費を]＿。|不況|個人消費|Затяжной кризис вызвал спад потребления.|The prolonged recession depressed consumer spending.
+1|c5|辞退する|て|誠に恐縮ですが、今回の推薦は[私のほうから]＿[ください]。|相手|私|Прошу прощения, но позвольте мне отказаться от этой рекомендации.|I am terribly sorry, but please allow me to decline this nomination.
+1|c7|よみがえる|た|新しい祭り[が]、[寂れた商店街を]＿。|祭り|商店街|Новый фестиваль возродил захиревшую торговую улицу.|The new festival revitalised the run-down shopping street.

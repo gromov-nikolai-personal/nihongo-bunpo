@@ -4,7 +4,7 @@
 3|h1|見る|ました|[先生の]新しい絵を美術館で＿。すばらしかったです。|私|先生|Я видел в музее вашу новую картину, сэнсэй. Она прекрасна.|I saw your new painting at the museum, Sensei. It was wonderful.
 3|h1|見る|て|[お客様]、チケットを＿[もよろしいでしょうか]。|私|お客様|Можно взглянуть на ваш билет?|May I see your ticket?
 2|h1|見る|たら|[社長の]計画書を＿、質問が三つございました。|私|社長|Я просмотрел ваш план, и у меня появилось три вопроса.|When I looked at the president's plan, I had three questions.
-4|h1|食べる|ました|[先生が]作ってくださったケーキを、[私たちは]おいしく＿。|私たち|先生|Мы с удовольствием съели торт, который испёк для нас учитель.|We enjoyed eating the cake the teacher made for us.
+5|h1|食べる|ました|[先生が]作ってくださったケーキを、[私たちは]おいしく＿。|私たち|先生|Мы с удовольствием съели торт, который испёк для нас учитель.|We enjoyed eating the cake the teacher made for us.
 4|h1|食べる|ます|「どうぞ、召し上がってください。」「ありがとうございます。[では、遠慮なく]＿。」|私|相手|«Угощайтесь, пожалуйста». «Спасибо. С удовольствием».|"Please, help yourself." "Thank you. Then I will."
 3|h1|食べる|ました|昨日は[社長の]お宅で、[私も]夕食を＿。|私|社長|Вчера я поужинал дома у директора.|Yesterday I had dinner at the president's home.
 3|h1|食べる|て|「もう少しいかがですか。」「いいえ、[私は]もう十分＿[おります]。」|私|相手|«Не хотите ещё?» «Нет, спасибо, я уже наелся».|"Would you like some more?" "No, thank you, I've had plenty."
@@ -23,7 +23,7 @@
 2|h3|来る|ます|[お客様]、担当の者がただ今＿。|担当の者|お客様|Ответственный сотрудник сейчас подойдёт.|The person in charge will be with you right away.
 3|h1|来る#2|ました|[先生]、今日は[私から]お願いがあって＿。|私|先生|Сэнсэй, сегодня я пришёл к вам с просьбой.|Sensei, I have come today with a request.
 3|h1|来る#2|ました|こんにちは。[社長に]お会いしたくて＿。私、田中と申します。|私|社長|Здравствуйте. Я пришёл, чтобы встретиться с директором. Меня зовут Танака.|Hello. I have come to see the president. My name is Tanaka.
-4|h2|いる|ます|[先生]、明日は一日中、[私は]家に＿。|私|-|Сэнсэй, завтра я весь день буду дома.|Sensei, I will be at home all day tomorrow.
+5|h2|いる|ます|[先生]、明日は一日中、[私は]家に＿。|私|-|Сэнсэй, завтра я весь день буду дома.|Sensei, I will be at home all day tomorrow.
 4|h2|いる|ます|面接で：「[私は]東京に住んで＿。」|私|-|На собеседовании: «Я живу в Токио».|At an interview: "I live in Tokyo."
 3|h3|いる|ません|電話で：「[申し訳ございません。部長の佐藤は]今、席に＿。」|部長の佐藤|お客様|По телефону: «Простите, начальника отдела Сато сейчас нет на месте».|On the phone: "I'm sorry, our department head Sato is not at the desk right now."
 3|h3|いる|ます|[お客様、社長の山本は]ただ今、会議に出て＿。|社長の山本|お客様|Наш директор Ямамото сейчас на совещании.|Our president, Yamamoto, is in a meeting at the moment.
@@ -62,11 +62,11 @@
 4|h1|借りる|て|[先生]、この辞書を＿[もよろしいですか]。|私|先生|Сэнсэй, можно взять у вас этот словарь?|Sensei, may I borrow this dictionary?
 3|h1|借りる#2|ました|[私は部長に]貴重な資料を＿。|私|部長|Я взял у начальника ценные материалы.|I borrowed some valuable materials from the department head.
 2|h1|借りる#2|たい|[社長]、少しお知恵を＿のですが。|私|社長|Я хотел бы попросить у вас совета.|I would like to ask for a little of your wisdom.
-4|h1|もらう|ました|[私は先生に]辞書を＿。|私|先生|Я получил от учителя словарь.|I received a dictionary from the teacher.
+5|h1|もらう|ました|[私は先生に]辞書を＿。|私|先生|Я получил от учителя словарь.|I received a dictionary from the teacher.
 4|h1|もらう|た|これは去年、[社長から]＿時計です。大切にしております。|私|社長|Это часы, которые мне в прошлом году подарил директор. Я ими дорожу.|This is a watch I received from the president last year. I treasure it.
 3|h1|もらう|て|[お客様]、ここにサインを[して]＿[もよろしいでしょうか]。|私|お客様|Можно вас попросить расписаться здесь?|Could I ask you to sign here?
 3|h1|もらう|ました|[私は先生に]作文を直して＿。|私|先生|Учитель по моей просьбе исправил сочинение.|I had the teacher correct my composition.
-4|h1|あげる|ました|[私は先生に]誕生日のプレゼントを＿。|私|先生|Я подарил учителю подарок на день рождения.|I gave the teacher a birthday present.
+5|h1|あげる|ました|[私は先生に]誕生日のプレゼントを＿。|私|先生|Я подарил учителю подарок на день рождения.|I gave the teacher a birthday present.
 4|h1|あげる|ます|アンケートに答えてくださった[お客様に]、お菓子を＿。|店|お客様|Покупателям, ответившим на анкету, мы дарим сладости.|We give sweets to customers who answer the questionnaire.
 3|h1|あげる|たい|お世話になった[先生に]、[私たちから]何か＿と思います。|私たち|先生|Мы хотели бы что-нибудь подарить учителю, который столько для нас сделал.|We would like to give something to the teacher who did so much for us.
 4|h1|見せる|ましょうか|[お客様]、もっと大きいのを＿。|私|お客様|Показать вам побольше размером?|Shall I show you a bigger one?
@@ -89,10 +89,10 @@
 4|h1|待つ|て|[先生]、[私は]駅の前で＿[おります]。|私|先生|Сэнсэй, я буду ждать вас перед станцией.|Sensei, I will be waiting for you in front of the station.
 4|h1|待つ|て|[お客様]、またのお越しを＿[おります]。|私ども|お客様|Будем ждать вас снова.|We look forward to seeing you again.
 3|h1|待つ|ました|[私たちは社長を]玄関で三十分ほど＿。|私たち|社長|Мы ждали директора у входа минут тридцать.|We waited for the president at the entrance for about thirty minutes.
-4|h1|持つ|ましょうか|[先生]、その荷物を＿。|私|先生|Сэнсэй, помочь вам нести вещи?|Sensei, shall I carry that luggage?
+5|h1|持つ|ましょうか|[先生]、その荷物を＿。|私|先生|Сэнсэй, помочь вам нести вещи?|Sensei, shall I carry that luggage?
 4|h1|持つ|ます|[お客様]、すぐにお水を＿。|私|お客様|Сейчас принесу вам воды.|I will bring you some water right away.
 3|h1|持つ|ました|[部長]、頼まれた資料を＿。こちらです。|私|部長|Я принёс материалы, о которых вы просили. Вот они.|I have brought the materials you asked for. Here they are.
-4|h1|送る|ましょうか|[先生]、雨ですから、[私の車で]駅まで＿。|私|先生|Сэнсэй, идёт дождь. Подвезти вас до станции на машине?|Sensei, it's raining. Shall I drive you to the station?
+5|h1|送る|ましょうか|[先生]、雨ですから、[私の車で]駅まで＿。|私|先生|Сэнсэй, идёт дождь. Подвезти вас до станции на машине?|Sensei, it's raining. Shall I drive you to the station?
 4|h1|送る|ました|[先生]、昨日[私から]メールを＿が、届きましたか。|私|先生|Сэнсэй, вчера я отправил вам письмо. Оно дошло?|Sensei, I sent you an email yesterday. Did it arrive?
 3|h1|送る|ます|[お客様には]、来週、[私どもから]カタログを＿。|私ども|お客様|На следующей неделе мы вышлем вам каталог.|We will send you a catalogue next week.
 4|h1|呼ぶ|ましょうか|[お客様]、タクシーを＿。|私|お客様|Вызвать вам такси?|Shall I call you a taxi?
@@ -103,7 +103,7 @@
 3|h1|手伝う|ました|[私は先生の]引っ越しを＿。|私|先生|Я помог учителю с переездом.|I helped the teacher move house.
 4|h1|渡す|ます|[お客様]、部屋の鍵は[私が]あちらで＿。|私|お客様|Ключ от номера я выдам вам вон там.|I will give you the room key over there.
 3|h1|渡す|ました|書類は、昨日[私が部長に]＿。|私|部長|Документы я вчера передал начальнику.|I handed the documents to the department head yesterday.
-4|h1|返す|ます|[先生]、この本は[私が]来週＿。|私|先生|Сэнсэй, эту книгу я верну вам на следующей неделе.|Sensei, I will return this book to you next week.
+5|h1|返す|ます|[先生]、この本は[私が]来週＿。|私|先生|Сэнсэй, эту книгу я верну вам на следующей неделе.|Sensei, I will return this book to you next week.
 3|h1|返す|る|[先生に]傘を＿のを、[私は]すっかり忘れておりました。|私|先生|Я совсем забыл вернуть учителю зонт.|I completely forgot to return the umbrella to the teacher.
 4|h1|貸す|ましょうか|[先生]、よろしければ[私の]傘を＿。|私|先生|Сэнсэй, если хотите, я одолжу вам зонт.|Sensei, shall I lend you my umbrella?
 3|h1|貸す|ます|[お客様には]、無料で自転車を＿。|当店|お客様|Гостям мы бесплатно даём напрокат велосипеды.|We lend bicycles to our customers free of charge.
@@ -124,11 +124,11 @@
 4|h1|作る|ましょうか|[先生]、[私が]温かいスープを＿。|私|先生|Сэнсэй, приготовить вам горячий суп?|Sensei, shall I make you some hot soup?
 3|h1|作る|ます|[お客様]のご希望に合わせて、[当店が]ケーキを＿。|当店|お客様|Мы испечём торт по вашему желанию.|We will make a cake to suit your wishes.
 3|h1|選ぶ|ましょうか|[お客様]、プレゼント用のワインを[私が]＿。|私|お客様|Подобрать вам вино в подарок?|Shall I choose a wine for you as a gift?
-4|h1|取る|ましょうか|[先生]、塩を＿。|私|先生|Сэнсэй, передать вам соль?|Sensei, shall I pass you the salt?
+5|h1|取る|ましょうか|[先生]、塩を＿。|私|先生|Сэнсэй, передать вам соль?|Sensei, shall I pass you the salt?
 3|h1|取る|ます|[お客様]、高い所の商品は[私が]＿。|私|お客様|Я достану вам товар с верхней полки.|I will get items on the high shelves for you.
 3|h1|調べる|ます|[お客様]、電車の時間を[私が]すぐに＿。|私|お客様|Сейчас посмотрю для вас расписание поездов.|I will look up the train times for you right away.
 2|h1|調べる|ました|[先生に]頼まれたことを、[私が]図書館で＿。|私|先生|Я выяснил в библиотеке то, о чём просил учитель.|I looked up what the teacher had asked about at the library.
-4|h1|入れる|ましょうか|[先生]、コーヒーを＿。|私|先生|Сэнсэй, сделать вам кофе?|Sensei, shall I make you some coffee?
+5|h1|入れる|ましょうか|[先生]、コーヒーを＿。|私|先生|Сэнсэй, сделать вам кофе?|Sensei, shall I make you some coffee?
 3|h1|入れる|ます|[お客様]、お品物は[私が]袋に＿。|私|お客様|Я положу ваши покупки в пакет.|I will put your items in a bag.
 3|h1|答える|ます|[お客様]のご質問に[私が]＿。|私|お客様|Я отвечу на ваши вопросы.|I will answer your questions.
 2|h1|答える|ました|[社長に]聞かれたので、[私は]正直に＿。|私|社長|Директор меня спросил, и я честно ответил.|The president asked me, so I answered honestly.
@@ -171,7 +171,7 @@
 2|h1|協力する|たい|[先生]の研究に、[私も]ぜひ＿と思います。|私|先生|Я тоже очень хотел бы помочь в вашем исследовании, сэнсэй.|I would very much like to cooperate in your research, Sensei.
 3|h1|挨拶する|たい|[社長に]一言＿のですが、今よろしいでしょうか。|私|社長|Я хотел бы поприветствовать директора. Сейчас удобно?|I would like to say a word of greeting to the president. Is now a good time?
 2|h1|提案する|ます|本日は[お客様に]、新しい保険を＿。|私ども|お客様|Сегодня мы предложим вам новую страховку.|Today we would like to propose a new insurance plan to you.
-4|h1|電話する|ます|[先生]、明日の朝、[私から]＿。|私|先生|Сэнсэй, завтра утром я вам позвоню.|Sensei, I will phone you tomorrow morning.
+5|h1|電話する|ます|[先生]、明日の朝、[私から]＿。|私|先生|Сэнсэй, завтра утром я вам позвоню.|Sensei, I will phone you tomorrow morning.
 3|h1|電話する|ました|[私は]先ほど、[社長に]＿が、お出になりませんでした。|私|社長|Я только что звонил директору, но он не ответил.|I phoned the president a little while ago, but there was no answer.
 3|h1|約束する|ます|[お客様]、必ず明日までにお届けすると＿。|私ども|お客様|Обещаем обязательно доставить до завтра.|We promise to deliver it by tomorrow without fail.
 3|h2|出席する|ます|[先生]、来週の会には[私も]＿。|私|-|Сэнсэй, на следующей неделе я тоже приду на встречу.|Sensei, I will also attend next week's gathering.
@@ -190,3 +190,13 @@
 3|h2|卒業する|ました|面接で：「[私は]今年の三月に大学を＿。」|私|-|На собеседовании: «В марте этого года я окончил университет».|At an interview: "I graduated from university in March this year."
 3|h2|心配する|て|[先生]のお体のことを、[私も]ずっと＿[おりました]。|私|-|Сэнсэй, я тоже всё время беспокоился о вашем здоровье.|Sensei, I was also worried about your health all along.
 2|h2|努力する|ます|[お客様]に喜んでいただけるように、[社員一同]＿。|社員一同|-|Все наши сотрудники будут стараться, чтобы вы остались довольны.|All of our staff will work hard to please our customers.
+1|h1|もらう#2|ました|[先生から]身に余るお言葉を＿。[恐縮しております]。|私|先生|Сэнсэй удостоил меня незаслуженной похвалы. Мне даже неловко.|I received words of praise from my teacher that I hardly deserve.
+1|h1|聞く#2|ました|[お客様の]ご要望は、[私どもが]確かに＿。|私ども|お客様|Мы приняли ваши пожелания.|We have duly noted your request.
+1|h2|承諾する|ます|[先方の]ご提案を、[弊社は]謹んで＿。|弊社|-|Наша компания с почтением принимает ваше предложение.|Our company respectfully accepts your proposal.
+1|h2|尽力する|ます|[皆様、]再発防止に、[社員一同]＿。|社員一同|-|Все сотрудники приложат усилия, чтобы это не повторилось.|All our staff will do their utmost to prevent a recurrence.
+1|h2|就任する|ました|[皆様、私は]このたび、代表取締役に＿。|私|-|Уважаемые коллеги, я вступил в должность генерального директора.|Ladies and gentlemen, I have been appointed representative director.
+1|h3|療養する|て|[皆様、弊社の会長は]目下、自宅で＿[おります]。|弊社の会長|皆様|Наш председатель сейчас лечится дома.|Our chairman is currently recuperating at home.
+1|h1|引き受ける|ます|[先生の]ご依頼とあらば、[私が]喜んで＿。|私|先生|Раз просите вы, сэнсэй, я с радостью возьмусь.|If it is your request, Sensei, I will gladly take it on.
+1|h2|執筆する|た|[皆様、]このたび[私が]＿論文は、お手元の冊子に収録されております。|私|-|Статья, которую я написал, помещена в брошюре перед вами.|The paper I wrote is included in the booklet in front of you.
+1|h1|言う#2|ます|[ご遺族の皆様に]、謹んでお悔やみを＿。|私|ご遺族|Приношу семье покойного глубокие соболезнования.|I offer my deepest condolences to the bereaved family.
+1|h1|見る|ました|[先生の]ご論考を、[私も]学術誌で＿。|私|先生|Я ознакомился в научном журнале с вашей статьёй, сэнсэй.|I saw your essay in the academic journal, Sensei.

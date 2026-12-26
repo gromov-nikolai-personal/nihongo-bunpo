@@ -1,9 +1,9 @@
 # уровень|схема|слово|хвост|предложение|RU|EN    хвост: . обычный, ない отрицание; после ! формы, которые тоже подошли бы и потому заменены ошибочными
 # b1 〜ば〜ほど. b2 〜も〜ば〜も. b3 пословицы. b4 さえ〜ば. b5 〜ばよかった. b6 〜なければならない
-4|b1|読む|.|この本は＿[読むほど]面白くなる。|Чем больше читаешь эту книгу, тем она интереснее.|The more you read this book, the more interesting it gets.
-4|b1|練習する|.|＿[練習するほど]上手になりますよ。|Чем больше тренируешься, тем лучше получается.|The more you practise, the better you get.
+5|b1|読む|.|この本は＿[読むほど]面白くなる。|Чем больше читаешь эту книгу, тем она интереснее.|The more you read this book, the more interesting it gets.
+5|b1|練習する|.|＿[練習するほど]上手になりますよ。|Чем больше тренируешься, тем лучше получается.|The more you practise, the better you get.
 4|b1|安い|.|アパートの家賃は＿[安いほど]いい。|Чем дешевле аренда квартиры, тем лучше.|The cheaper the rent, the better.
-4|b1|多い|.|人が＿[多いほど]、パーティーは楽しい。|Чем больше людей, тем веселее вечеринка.|The more people there are, the more fun the party is.
+5|b1|多い|.|人が＿[多いほど]、パーティーは楽しい。|Чем больше людей, тем веселее вечеринка.|The more people there are, the more fun the party is.
 4|b1|食べる|.|この料理は＿[食べるほど]おいしく感じる。|Чем больше ешь это блюдо, тем вкуснее оно кажется.|The more you eat this dish, the better it tastes.
 4|b1|早い|.|返事は＿[早いほど]ありがたいです。|Чем раньше ответите, тем лучше.|The sooner you reply, the better.
 3|b1|考える|.|＿[考えるほど]、分からなくなってきた。|Чем больше я думал, тем меньше понимал.|The more I thought about it, the less I understood.
@@ -36,17 +36,22 @@
 2|b4|そろう|!たら|材料[さえ]＿、すぐに作り始められる。|Были бы все продукты, и можно сразу начинать готовить.|As long as we have all the ingredients, we can start cooking right away.
 3|b4|分かる|!たら|住所[さえ]＿、一人で行けます。|Мне бы только адрес, и я доеду сам.|As long as I know the address, I can go by myself.
 2|b4|守る|!たら|締め切り[さえ]＿、やり方は自由です。|Главное соблюсти срок, а как делать, решайте сами.|As long as you meet the deadline, you can do it however you like.
-4|b5|買う|!たら|安かったのに。もっと[たくさん]＿[よかった]。|Ведь дёшево было. Надо было купить побольше.|It was cheap. I should have bought more.
-4|b5|帰る|!たら|雨が強くなってきた。もっと早く＿[よかった]。|Дождь усиливается. Надо было уйти домой раньше.|The rain is getting heavier. I should have gone home earlier.
+5|b5|買う|!たら|安かったのに。もっと[たくさん]＿[よかった]。|Ведь дёшево было. Надо было купить побольше.|It was cheap. I should have bought more.
+5|b5|帰る|!たら|雨が強くなってきた。もっと早く＿[よかった]。|Дождь усиливается. Надо было уйти домой раньше.|The rain is getting heavier. I should have gone home earlier.
 4|b5|寝る|!たら|眠い。昨日、もっと早く＿[よかった]。|Спать хочется. Надо было вчера лечь пораньше.|I'm sleepy. I should have gone to bed earlier last night.
 4|b5|言う|ない!たら|彼女を怒らせてしまった。あんなことを＿[よかった]。|Я её рассердил. Не надо было такого говорить.|I made her angry. I shouldn't have said that.
 3|b5|予約する|!たら|満席か。先に＿[よかった]。|Мест нет? Надо было забронировать заранее.|It's full? I should have booked in advance.
 3|b5|勉強する|!たら|試験に落ちた。もっと＿[よかった]。|Провалил экзамен. Надо было больше заниматься.|I failed the exam. I should have studied more.
 3|b5|食べる|ない!たら|おなかが痛い。あんなに＿[よかった]。|Живот болит. Не надо было столько есть.|My stomach hurts. I shouldn't have eaten so much.
 2|b5|相談する|!たら|一人で悩まないで、早く先生に＿[よかった]。|Не надо было мучиться одному, стоило сразу посоветоваться с учителем.|I should have talked to the teacher sooner instead of worrying alone.
-4|b6|起きる|ない!と|明日は五時に＿[なりません]。|Завтра надо встать в пять.|I have to get up at five tomorrow.
+5|b6|起きる|ない!と|明日は五時に＿[なりません]。|Завтра надо встать в пять.|I have to get up at five tomorrow.
 4|b6|払う|ない!と|今日中にお金を＿[なりません]。|Сегодня надо заплатить.|I have to pay by the end of today.
-4|b6|返す|ない!と|この本は明日までに＿[ならない]。|Эту книгу нужно вернуть до завтра.|This book has to be returned by tomorrow.
+5|b6|返す|ない!と|この本は明日までに＿[ならない]。|Эту книгу нужно вернуть до завтра.|This book has to be returned by tomorrow.
 3|b6|守る|ない!と|約束は＿[ならない]。|Обещания надо выполнять.|Promises must be kept.
 3|b6|出す|ない!と|レポートを金曜日までに＿[なりません]。|Реферат надо сдать до пятницы.|I have to hand in the report by Friday.
 2|b6|避ける|ない!と|同じ失敗は＿[ならない]。|Нужно избежать повторения той же ошибки.|We must avoid making the same mistake.
+1|b1|掘り下げる|.|この問題は、＿[掘り下げるほど]奥が深い。|Чем глубже вникаешь в этот вопрос, тем он сложнее.|The deeper you dig into this issue, the more there is to it.
+1|b1|著しい|.|変化が＿[著しいほど]、適応は難しくなる。|Чем заметнее перемены, тем труднее приспособиться.|The more marked the change, the harder it is to adapt.
+1|b2|ある|.|彼の主張には、一理[も]＿、矛盾[もある]。|В его доводах есть и резон, и противоречия.|There is both some truth and some contradiction in his argument.
+1|b4|怠る|ない!たら|鍛錬[さえ]＿、技が衰えることはない。|Мастерство не угаснет, лишь бы не бросать тренировки.|As long as you don't neglect your training, your skill won't decline.
+1|b6|履行する|ない!と|契約は誠実に＿[ならない]。|Договор нужно добросовестно исполнять.|A contract must be fulfilled in good faith.

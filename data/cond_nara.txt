@@ -3,7 +3,7 @@
 4|n1|行く|.|京都へ＿、[新幹線が便利ですよ]。|Если едете в Киото, удобнее всего на синкансэне.|If you're going to Kyoto, the Shinkansen is convenient.
 4|n1|買う|.|カメラを＿、[駅前の店が安いですよ]。|Если покупать фотоаппарат, то дешевле в магазине у станции.|If you're going to buy a camera, the shop by the station is cheap.
 4|n1|食べる|.|すしを＿、[あの店が一番です]。|Если есть суши, то лучше всего там.|If you're going to have sushi, that place is the best.
-4|n1|習う|.|料理を＿、[山田先生がいいですよ]。|Если учиться готовить, то у Ямады-сэнсэя.|If you're going to learn cooking, Yamada is a good teacher.
+5|n1|習う|.|料理を＿、[山田先生がいいですよ]。|Если учиться готовить, то у Ямады-сэнсэя.|If you're going to learn cooking, Yamada is a good teacher.
 4|n1|旅行する|.|北海道を＿、[夏がいいですよ]。|Если путешествовать по Хоккайдо, то лучше летом.|If you're going to travel around Hokkaido, summer is best.
 4|n1|泊まる|.|この町に＿、[駅の近くのホテルが便利です]。|Если останавливаться в этом городе, удобна гостиница у станции.|If you're staying in this town, the hotel near the station is convenient.
 4|n1|見る|.|桜を＿、[上野公園が有名です]。|Если смотреть сакуру, то известен парк Уэно.|If you want to see cherry blossoms, Ueno Park is famous.
@@ -25,12 +25,12 @@
 2|n1|撮影する|.|夜景を＿、[三脚が必要だ]。|Чтобы снимать ночной город, нужен штатив.|If you're photographing a night view, you need a tripod.
 2|n1|訪れる|.|この寺を＿、[人の少ない早朝がいい]。|Если посещать этот храм, то ранним утром, пока мало людей.|If you're visiting this temple, early morning is best, when it's quiet.
 2|n1|議論する|.|この問題を＿、[正確なデータが欠かせない]。|Чтобы обсуждать этот вопрос, нужны точные данные.|If we're going to discuss this issue, accurate data is essential.
-4|n2|出かける|.|「ちょっと散歩に行ってくる。」「＿、[傘を持っていって]。」|«Пойду прогуляюсь». «Если уходишь, возьми зонт».|"I'm going for a walk." "If you're going out, take an umbrella."
+5|n2|出かける|.|「ちょっと散歩に行ってくる。」「＿、[傘を持っていって]。」|«Пойду прогуляюсь». «Если уходишь, возьми зонт».|"I'm going for a walk." "If you're going out, take an umbrella."
 4|n2|行く|.|海外へ＿、[その前に]パスポートを[取らなければなりません]。|Если собираетесь за границу, сначала надо получить паспорт.|If you're going abroad, you need to get a passport first.
-4|n2|飲む|.|お酒を＿、[車で来ないでください]。|Если будете пить, не приезжайте на машине.|If you're going to drink, please don't come by car.
-4|n2|来る|.|明日うちに＿、[来る前に電話してください]。|Если завтра придёте ко мне, позвоните заранее.|If you're coming to my place tomorrow, please call before you come.
+5|n2|飲む|.|お酒を＿、[車で来ないでください]。|Если будете пить, не приезжайте на машине.|If you're going to drink, please don't come by car.
+5|n2|来る|.|明日うちに＿、[来る前に電話してください]。|Если завтра придёте ко мне, позвоните заранее.|If you're coming to my place tomorrow, please call before you come.
 4|n2|寝る|.|もう＿、[先に歯を磨きなさい]。|Если уже ложишься, сначала почисти зубы.|If you're going to bed, brush your teeth first.
-4|n2|帰る|.|もう＿、[駅まで一緒に行きませんか]。|Если вы уже домой, пойдёмте вместе до станции?|If you're going home now, shall we walk to the station together?
+5|n2|帰る|.|もう＿、[駅まで一緒に行きませんか]。|Если вы уже домой, пойдёмте вместе до станции?|If you're going home now, shall we walk to the station together?
 4|n2|作る|.|カレーを＿、[先に肉を買ってきます]。|Если делаем карри, я сначала схожу за мясом.|If we're making curry, I'll go and buy the meat first.
 4|n2|泳ぐ|.|ここで＿、[その前に準備運動をしてください]。|Если собираетесь здесь плавать, сначала сделайте разминку.|If you're going to swim here, please warm up first.
 4|n2|使う|.|このパソコンを＿、[先に名前を書いてください]。|Если хотите воспользоваться компьютером, сначала запишитесь.|If you're going to use this computer, please write your name down first.
@@ -50,3 +50,8 @@
 2|n2|参加する|.|大会に＿、[事前の登録が必要です]。|Для участия в соревнованиях нужна предварительная регистрация.|If you're taking part in the tournament, you need to register in advance.
 2|n2|留学する|.|＿、[出発までに語学力をつけておきたい]。|Если ехать учиться за границу, хочется подтянуть язык до отъезда.|If I'm going to study abroad, I want to build up my language skills before I leave.
 2|n2|献血する|.|＿、[前の晩に十分な睡眠を取っておいてください]。|Если собираетесь сдавать кровь, хорошо выспитесь накануне.|If you're giving blood, please get plenty of sleep the night before.
+1|n1|起業する|.|＿、[綿密な計画が欠かせない]。|Если открывать своё дело, без тщательного плана не обойтись.|If you're going to start a business, a meticulous plan is essential.
+1|n1|隠居する|.|＿、[温暖な土地がいい]。|Если уходить на покой, то в тёплые края.|If I'm going to retire from the world, I'd like somewhere warm.
+1|n2|提訴する|.|＿、[その前に]証拠を十分に[集めておくべきだ]。|Если подавать в суд, сначала следует собрать достаточно доказательств.|If you're going to sue, you should gather sufficient evidence first.
+1|n2|棄権する|.|試合を＿、[前日までに届け出てください]。|Если снимаетесь с матча, сообщите не позднее чем накануне.|If you're going to withdraw from the match, please notify us by the day before.
+1|n2|批判する|.|人を＿、[まず相手の言い分に耳を傾けなさい]。|Если критикуешь человека, сначала выслушай его доводы.|If you're going to criticise someone, first listen to what they have to say.

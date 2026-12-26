@@ -1,17 +1,17 @@
 # уровень|схема|слово|хвост|предложение|RU|EN    хвост: . обычный, ない отрицание; после ! формы, которые тоже подошли бы и потому заменены ошибочными
 # t1: тот же человек сразу делает следующее, в прошлом. t2: закономерный результат, инструкция, дорога
-4|t1|帰る|.|[父は]家に＿、[すぐに]お風呂に[入った]。|Придя домой, отец сразу принял ванну.|When my father got home, he took a bath right away.
-4|t1|入る|.|[彼は]部屋に＿、[すぐ]電気を[つけた]。|Войдя в комнату, он сразу включил свет.|On entering the room, he turned on the light at once.
-4|t1|起きる|.|[母は]朝＿、[すぐに]窓を[開けた]。|Встав утром, мама сразу открыла окно.|When my mother got up, she opened the window right away.
-4|t1|座る|.|[兄は]いすに＿、[すぐ]新聞を[読み始めた]。|Сев на стул, брат сразу начал читать газету.|My brother sat down and immediately started reading the newspaper.
+5|t1|帰る|.|[父は]家に＿、[すぐに]お風呂に[入った]。|Придя домой, отец сразу принял ванну.|When my father got home, he took a bath right away.
+5|t1|入る|.|[彼は]部屋に＿、[すぐ]電気を[つけた]。|Войдя в комнату, он сразу включил свет.|On entering the room, he turned on the light at once.
+5|t1|起きる|.|[母は]朝＿、[すぐに]窓を[開けた]。|Встав утром, мама сразу открыла окно.|When my mother got up, she opened the window right away.
+5|t1|座る|.|[兄は]いすに＿、[すぐ]新聞を[読み始めた]。|Сев на стул, брат сразу начал читать газету.|My brother sat down and immediately started reading the newspaper.
 4|t1|読む|.|[彼女は]手紙を＿、[静かに]かばんに[しまった]。|Прочитав письмо, она молча убрала его в сумку.|She read the letter and quietly put it in her bag.
 4|t1|降りる|.|[彼は]電車を＿、[急いで]改札へ[向かった]。|Выйдя из поезда, он поспешил к турникетам.|He got off the train and hurried to the ticket gate.
 4|t1|食べる|.|[弟は]ご飯を＿、[すぐに]遊びに[出かけた]。|Поев, брат сразу ушёл гулять.|My little brother ate and went straight out to play.
-4|t1|閉める|.|[先生は]ドアを＿、[ゆっくり]話し[始めた]。|Закрыв дверь, учитель неторопливо заговорил.|The teacher closed the door and slowly began to speak.
-4|t1|脱ぐ|.|[彼は]コートを＿、いすの上に[置いた]。|Сняв пальто, он положил его на стул.|He took off his coat and put it on the chair.
+5|t1|閉める|.|[先生は]ドアを＿、[ゆっくり]話し[始めた]。|Закрыв дверь, учитель неторопливо заговорил.|The teacher closed the door and slowly began to speak.
+5|t1|脱ぐ|.|[彼は]コートを＿、いすの上に[置いた]。|Сняв пальто, он положил его на стул.|He took off his coat and put it on the chair.
 4|t1|見る|.|[妹は]時計を＿、[慌てて]家を[出た]。|Взглянув на часы, сестра второпях вышла из дома.|My sister looked at the clock and rushed out of the house.
-4|t1|買う|.|[彼は]切符を＿、[すぐに]電車に[乗った]。|Купив билет, он сразу сел в поезд.|He bought a ticket and got straight on the train.
-4|t1|洗う|.|[母は]手を＿、料理を[始めた]。|Вымыв руки, мама принялась готовить.|My mother washed her hands and started cooking.
+5|t1|買う|.|[彼は]切符を＿、[すぐに]電車に[乗った]。|Купив билет, он сразу сел в поезд.|He bought a ticket and got straight on the train.
+5|t1|洗う|.|[母は]手を＿、料理を[始めた]。|Вымыв руки, мама принялась готовить.|My mother washed her hands and started cooking.
 3|t1|着替える|.|[姉は]服を＿、[急いで]会社へ[出かけた]。|Переодевшись, сестра поспешила на работу.|My older sister changed her clothes and hurried off to work.
 3|t1|立ち上がる|.|[社長は]いすから＿、窓の方へ[歩いていった]。|Встав со стула, директор подошёл к окну.|The president stood up from the chair and walked over to the window.
 3|t1|切る|.|[彼は]電話を＿、深いため息を[ついた]。|Положив трубку, он глубоко вздохнул.|He hung up the phone and let out a deep sigh.
@@ -32,8 +32,8 @@
 2|t1|引き出す|.|[男は]現金を＿、[そのまま]姿を[消した]。|Сняв наличные, мужчина скрылся.|The man withdrew the cash and vanished.
 4|t2|押す|!ば,たら|このボタンを＿、切符が[出ます]。|Если нажать эту кнопку, выйдет билет.|When you press this button, a ticket comes out.
 4|t2|なる|!ば,たら|[毎年]、春に＿、桜が[咲きます]。|Каждый год с приходом весны цветёт сакура.|Every year, when spring comes, the cherry trees bloom.
-4|t2|曲がる|!ば,たら|次の角を右に＿、銀行が[あります]。|Если свернуть на следующем углу направо, будет банк.|If you turn right at the next corner, there is a bank.
-4|t2|飲む|!ば,たら|私はお酒を＿、[いつも]顔が赤く[なります]。|Когда я пью алкоголь, у меня всегда краснеет лицо.|Whenever I drink alcohol, my face turns red.
+5|t2|曲がる|!ば,たら|次の角を右に＿、銀行が[あります]。|Если свернуть на следующем углу направо, будет банк.|If you turn right at the next corner, there is a bank.
+5|t2|飲む|!ば,たら|私はお酒を＿、[いつも]顔が赤く[なります]。|Когда я пью алкоголь, у меня всегда краснеет лицо.|Whenever I drink alcohol, my face turns red.
 4|t2|渡る|!ば,たら|この橋を＿、左に公園が[見えます]。|За этим мостом слева будет виден парк.|When you cross this bridge, you will see a park on the left.
 4|t2|足す|!ば,たら|二に三を＿、五に[なる]。|Если к двум прибавить три, будет пять.|If you add three to two, you get five.
 4|t2|開ける|!ば,たら|この箱は、ふたを＿、音楽が[鳴ります]。|Если открыть крышку этой шкатулки, заиграет музыка.|When you open the lid of this box, music plays.
@@ -50,3 +50,8 @@
 2|t2|下がる|!ば,たら|気圧が＿、[いつも]頭が痛く[なる]。|Когда падает давление, у меня всегда болит голова.|Whenever the air pressure drops, I get a headache.
 2|t2|吸う|!ば,たら|この布は水分を＿、色が[変わります]。|Впитывая влагу, эта ткань меняет цвет.|This cloth changes colour when it absorbs moisture.
 2|t2|触れる|!ば,たら|この金属は空気に＿、[すぐに]さびて[しまう]。|При контакте с воздухом этот металл сразу ржавеет.|This metal rusts as soon as it touches air.
+1|t1|一瞥する|.|[彼は]名刺を＿、[無造作に]ポケットに[突っ込んだ]。|Бросив взгляд на визитку, он небрежно сунул её в карман.|He glanced at the business card and casually shoved it in his pocket.
+1|t1|締めくくる|.|[議長は]議論を＿、[足早に]議場を[後にした]。|Подведя итог прениям, председатель быстро покинул зал.|The chairman wrapped up the debate and quickly left the chamber.
+1|t1|振り払う|.|[彼女は]彼の手を＿、[きびすを返して][立ち去った]。|Стряхнув его руку, она развернулась и ушла.|She shook off his hand, turned on her heel and walked away.
+1|t2|怠る|!ば,たら|[一般に]、点検を＿、事故の危険が[高まる]。|Как правило, если пренебрегать осмотром, риск аварии растёт.|Generally, when inspections are neglected, the risk of accidents rises.
+1|t2|高騰する|!ば,たら|原油が＿、[決まって]物価も[上昇する]。|Когда дорожает нефть, неизменно растут и цены.|When crude oil soars, prices invariably rise too.

@@ -18,10 +18,10 @@ function tail(x,t){
     const m=x.match(/^((?:お|ご).+)(?:になる|なさる)$/);return(m?m[1]:s.te)+t}
   if(t[0]==='る')return s.u+t.slice(1);
   if(/^(たい|たく)/.test(t))return(s.wish||s.i)+t; // なさりたい, но なさいます
-  if(/^(ま|ながら|そう)/.test(t))return s.i+t;
+  if(/^(ま|ながら|そう|なさい)/.test(t))return s.i+t;
   if(t[0]==='た')return s.ta+t.slice(1);
   if(t[0]==='て')return s.te+t.slice(1);
-  if(t[0]==='な')return s.a+t;
+  if(t[0]==='な'&&t!=='なさい')return s.a+t;
   throw Error('хвост '+t)}
 const LEX={};
 for(const l of fs.readFileSync(path.join(__dirname,'..','data','keigo_verbs.txt'),'utf8').split(/\r?\n/)){
@@ -41,4 +41,4 @@ function forms(v,t,turn){
   const[k,w]=e.bad[turn%e.bad.length],opts=[...e.f,w].map(x=>tail(x,t)),rules=[...e.rules];
   if(t==='ください'&&!/[てで]ください$/.test(opts[1]))rules[1]='kd';
   return{opts,rules,bad:k}}
-module.exports={forms,bare,LEX};
+module.exports={forms,tail,bare,LEX};

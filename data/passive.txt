@@ -68,7 +68,7 @@
 4|p3|降る|て|帰り道で急に雨[に]＿、[服がぬれてしまった]。|私|雨|По дороге домой меня застал внезапный дождь, и одежда промокла.|I got caught in sudden rain on the way home and my clothes got wet.
 4|p3|泣く|て|夜中に赤ちゃん[に]＿、[全然眠れなかった]。|私|赤ちゃん|Ночью плакал ребёнок, и я совсем не спал.|The baby cried on me in the middle of the night and I couldn't sleep at all.
 3|p3|死ぬ|て|彼は若いころ親[に]＿、[苦労したそうだ]。|彼|親|Говорят, в молодости он потерял родителей и хлебнул горя.|I hear he lost his parents when he was young and had a hard time.
-4|p3|来る|て|忙しいときに友達[に]＿、[仕事が終わらなかった]。|私|友達|Друг пришёл, когда я был занят, и я не закончил работу.|A friend showed up when I was busy, and I couldn't finish my work.
+5|p3|来る|て|忙しいときに友達[に]＿、[仕事が終わらなかった]。|私|友達|Друг пришёл, когда я был занят, и я не закончил работу.|A friend showed up when I was busy, and I couldn't finish my work.
 3|p3|逃げる|て|もう少しで捕まえられたのに、犯人[に]＿[しまった]。|警察|犯人|Ещё чуть-чуть, и преступника бы поймали, но он сбежал.|They almost had the culprit, but he got away from them.
 3|p3|辞める|て|アルバイトの学生[に]急に＿、[店長は困っている]。|店長|アルバイトの学生|Студент-подработчик внезапно уволился, и управляющий в затруднении.|A student part-timer suddenly quit on the store manager, who is now in a bind.
 4|p3|座る|て|前の席に背の高い人[に]＿、[舞台がよく見えなかった]。|私|背の高い人|Передо мной сел высокий человек, и сцену было плохо видно.|A tall person sat down in front of me, and I couldn't see the stage well.
@@ -123,3 +123,13 @@
 2|p6|見る|て|[事故の原因は運転手の不注意と]＿いる。|事故の原因|-|Причиной аварии считают невнимательность водителя.|The accident is believed to have been caused by the driver's carelessness.
 3|p6|知る|て|[青森はりんごの産地として]＿いる。|青森|-|Аомори известна как край яблок.|Aomori is known as an apple-growing region.
 2|p6|期待する|て|[この新薬は多くの患者を救うと]＿いる。|この新薬|-|Ожидается, что новое лекарство спасёт многих больных.|This new drug is expected to save many patients.
+1|p1|罷免する|た|大臣は失言の責任を問われ、[首相に]＿。|大臣|首相|Министра отправил в отставку премьер из-за неосторожных слов.|The minister was dismissed by the prime minister over a gaffe.
+1|p1|咎める|た|無断で席を外したことを、[上司に]厳しく＿。|私|上司|Начальник строго упрекнул меня за то, что я отлучился без спроса.|I was sternly reproached by my boss for leaving my desk without permission.
+1|p1|欺く|た|投資家たちは、[詐欺師の巧みな話術に]まんまと＿。|投資家たち|詐欺師の話術|Инвесторов ловко обманул своими речами мошенник.|The investors were completely deceived by the swindler's smooth talk.
+1|p2|剥奪する|た|その選手は、薬物の使用が発覚し、[連盟に]メダルを＿。|その選手|連盟|У спортсмена вскрылось употребление допинга, и федерация лишила его медали.|The athlete was stripped of the medal by the federation when doping came to light.
+1|p2|踏みにじる|て|彼女は[婚約者に]信頼を＿、[深く傷ついた]。|彼女|婚約者|Жених растоптал её доверие, и это глубоко её ранило.|Her trust was trampled on by her fiancé, and she was deeply hurt.
+1|p4|施行する|た|改正された法律[が]、[四月一日付で]＿。|法律|-|Изменённый закон вступил в силу первого апреля.|The amended law was put into force on April 1.
+1|p4|是正する|る|[男女間の賃金格差は]、早急に＿[べきである]。|賃金格差|-|Разрыв в зарплате мужчин и женщин должен быть скорее устранён.|The gender pay gap should be corrected without delay.
+1|p4|懸念する|て|[少子化による労働力不足が]＿いる。|労働力不足|-|Есть опасения, что из-за низкой рождаемости не хватит рабочих рук.|There are concerns about a labour shortage caused by the falling birth rate.
+1|p5|樹立する|た|新政権[は]、[革命軍によって]＿。|新政権|革命軍|Новую власть установила революционная армия.|The new government was established by the revolutionary army.
+1|p5|解読する|た|古代文字[は]、[若き言語学者によって]＿。|古代文字|若き言語学者|Древнюю письменность расшифровал молодой лингвист.|The ancient script was deciphered by a young linguist.
