@@ -133,6 +133,7 @@ w=c.w;
   write('hazu.js','HAZU','-, предложение, [места из tools/hazu.js], из них четыре',out.hazu);
   write('joshi.js','JOSHI','-, предложение, [で,に,を,へ,と,が,から,の], из них четыре',out.joshi);
   for(const[k,o]of Object.entries(out))console.log(k,o.length,'формы',(k==='yari'?[0,1,2,3,4,5]:k==='sou'||k==='joshi'?[0,1,2,3,4]:k==='hazu'?hazu.E.slice(0,19).map((_,i)=>i):[0,1,2,3]).map(i=>o.filter(x=>x[3]===i).length).join('/'),[5,4,3,2,1].map(i=>'N'+i+':'+o.filter(x=>x[1]===i).length).join(' '));
+  errs.push(...require('./lang.js').check());
   console.log(errs.join('\n'));
   if(process.argv[3]){console.log(Object.entries(verbs).map(x=>x.join('=')).join('  '));console.log(Object.keys(reads).join(' '))}
   if(errs.length)process.exitCode=1});

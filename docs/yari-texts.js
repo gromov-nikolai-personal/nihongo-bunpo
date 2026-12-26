@@ -39,5 +39,5 @@ const YRULE=[
 YRULE[3]=['差し上げる строится так же, как あげる: дающий が, получатель に, вещь を.','差し上げる works like あげる: giver が, receiver に, thing を.','「差し上げる」の使い方は「あげる」と同じです。渡す人が、受け取る人に、物を。'];
 YRULE[4]=['くださる строится так же, как くれる. Форма на ます особая: くださいます, а не くださります.','くださる works like くれる. Its ます form is irregular: くださいます, not くださります.','「くださる」の使い方は「くれる」と同じです。「ます」の形は「くださいます」になります。'];
 YRULE[5]=['いただく строится так же, как もらう: дающий или делающий отмечен に или から.','いただく works like もらう: the giver or doer is marked with に or から.','「いただく」の使い方は「もらう」と同じです。渡す人やする人に「に」か「から」が付きます。'];
-const yWhy=d=>YWHY[d[2]].map((s,n)=>[s,d[3]>2?YPOL[d[3]][n]:'',d[3]===3&&d[2]==='a2'?YPOL.fav[n]:''].filter(Boolean).join(n===2?'':' '));
+const yWhy=d=>parts([YWHY[d[2]],d[3]>2&&YPOL[d[3]],d[3]===3&&d[2]==='a2'&&YPOL.fav].filter(Boolean).map(a=>[a[1]]),YWHY[d[2]].map((s,n)=>[s,d[3]>2?YPOL[d[3]][n]:'',d[3]===3&&d[2]==='a2'?YPOL.fav[n]:''].filter(Boolean).join(n===2?'':' ')));
 const yNot=(d,i)=>i%3===d[3]%3?YSTYLE[i]:YDIR[d[3]%3][i%3];

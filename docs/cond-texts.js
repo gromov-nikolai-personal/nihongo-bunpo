@@ -14,7 +14,7 @@ a2:['Открытие в прошлом: человек что-то сделал
 a3:['Конструкция 〜たらどうですか: совет или предложение, «может, вам…?».','The pattern 〜たらどうですか: advice or a suggestion, "why don\'t you…?".','「〜たらどうですか」の文型です。相手に提案したり勧めたりするときに使います。'],
 n1:['Берём план или тему собеседника как исходную точку и даём по ней совет или оценку: «если речь о том, чтобы…, то…».','You take the plan or topic as a starting point and give advice or an opinion on it: "if it\'s a matter of…, then…".','相手の予定や話題を取り上げて、それについて助言や意見を述べています。この場合は「なら」を使います。'],
 n2:['Совет или просьба относится ко времени до первого действия или к тому, как его делать. Порядок обратный, и передать его может только なら.','The advice or request concerns what comes before the first action, or how to do it. Only なら allows this order.','前の動作より先にすること、またはその動作のしかたについて述べています。このような順序を表せるのは「なら」だけです。']};
-const fix=(p)=>[`не входит в эту конструкцию: ${p[0]}`,`does not fit this pattern: ${p[0]}`,`この文型（${p[0]}）には使えません。`];
+const fix=(p)=>parts([['does not fit this pattern: {R}',p[0]]],[`не входит в эту конструкцию: ${p[0]}`,`does not fit this pattern: ${p[0]}`,`この文型（${p[0]}）には使えません。`]);
 const CNOT={
 t1:[null,
 ['говорит об условии («если бы… то»), а здесь рассказ о том, что один раз произошло на самом деле.','states a condition, but this sentence narrates something that actually happened once.','条件を表します。実際に一度起こった過去の動作の続きには使えません。'],

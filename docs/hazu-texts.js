@@ -57,4 +57,4 @@ const HRULE=[
 ['Совет, решение, правило: словарная форма или ない. Опыт: форма на た. Восклицание: обычная форма + ことか.','Advice, decision, rule: dictionary or ない form. Experience: た form. Exclamation: plain form + ことか.','忠告・決心・規則は辞書形か「ない」の形、経験は「た」の形、「ことか」は普通形に付けます。']];
 // к какой группе относится форма: 0 はず, 1 わけ, 2 べき, 3 もの, 4 こと
 const hGrp=i=>i<3?0:i<7?1:i<10?2:i<13?3:4;
-const hNot=(d,i)=>HMEAN[i].map((s,n)=>s+[' Здесь нужно другое: «',' Here the meaning needed is "','ここで必要なのは「'][n]+[HFORM.ru,HFORM.en,HFORM.ja][n][d[3]].replace(/!$/,'')+['».','".','」の意味です。'][n]);
+const hNot=(d,i)=>parts([[HMEAN[i][1]],['Here the meaning needed is "{R}".',HFORM.en[d[3]]]],HMEAN[i].map((s,n)=>s+[' Здесь нужно другое: «',' Here the meaning needed is "','ここで必要なのは「'][n]+[HFORM.ru,HFORM.en,HFORM.ja][n][d[3]].replace(/!$/,'')+['».','".','」の意味です。'][n]));

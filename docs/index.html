@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <title>日本語の文法の練習</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala and Vietnamese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="文法の練習">
@@ -18,6 +18,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
 [lang=ja],.ja{font-family:var(--jp)}
+:root:lang(zh) body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}:root:lang(ko) body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",var(--jp)}
 rt{font-size:.46em;font-weight:400}.nofuri rt{display:none}
 .c0{background:var(--g);color:#fff}.c1{background:var(--y);color:#1b1600}.c2{background:var(--r);color:#fff}.c3{background:var(--b);color:#fff}
 /* старт */
@@ -51,6 +52,11 @@ h2{font-size:17px;margin:20px 0 6px}
 .quiet{min-height:44px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;padding:0;margin-top:8px}
 #stale,#last{color:var(--soft);font-size:15px;margin:0 0 10px}#stale .quiet{margin:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .go{margin:0 0 8px;min-height:50px;font-size:16px;padding:6px 10px}#io:not(:empty){margin:4px 0 12px}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
+.row.top{border:0;padding:0}
+#langs{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}#langs::backdrop{background:#000a}
+#langs h2{margin:0 0 8px;font-size:20px}#mt{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:var(--mark);font-size:15px;line-height:1.45}
+#more{display:grid;grid-template-columns:1fr 1fr;gap:8px}#more button{min-height:50px;padding:6px 10px;border-radius:8px;background:var(--panel);overflow-wrap:anywhere}#more button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#lmsg{margin:8px 0;color:var(--noc)}#lmsg:empty{margin:0 0 10px}#langs .go{margin:0}
 /* вопрос */
 #quiz{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
 header{display:flex;align-items:center;justify-content:space-between;padding:calc(6px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 6px max(6px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
@@ -88,11 +94,11 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <div class="sign" aria-hidden="true"><b style="color:#fff">文</b><b style="color:#1b1600">法</b><b style="color:#fff">練</b><b style="color:#fff">習</b></div>
  <div class="in">
   <h1 lang="ja">日本語の文法の練習</h1><p id="sub"></p>
+  <div class="row top"><span id="lLang"></span><div class="seg" id="lang"></div></div>
   <h2 id="lTopics"></h2><div id="topics" role="group" aria-labelledby="lTopics"></div>
   <p id="msg" role="status"></p>
   <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
   <p id="stale" hidden><span></span> <button class="quiet"></button></p>
-  <div class="row"><span id="lLang"></span><div class="seg" id="lang"></div></div>
   <div class="row"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
   <h2 id="lForms"></h2><div id="bars"></div>
@@ -107,9 +113,18 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
+<dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script><script src="sou.js"></script><script src="sou-texts.js"></script><script src="hazu.js"></script><script src="hazu-texts.js"></script><script src="joshi.js"></script><script src="joshi-texts.js"></script><script src="backup.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
+// Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
+const MORE={zh:'中文',ko:'한국어',es:'Español',pt:'Português',fr:'Français',ne:'नेपाली',si:'සිංහල',vi:'Tiếng Việt'},isLang=v=>L3.includes(v)||Object.hasOwn(MORE,v),TAG={zh:'zh-Hans'};
+self.LANG={};
+const tr=s=>LANG[S.lang]?.[s]??s;
+const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map(([k,r])=>tr(k).replace('{R}',()=>r&&tr(r))).join(S.lang==='zh'?'':' '):tr(a[1])};
+const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
+const loadLang=v=>L3.includes(v)||LANG[v]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src=`lang/${v}.js`;s.onload=()=>LANG[v]?ok():no();s.onerror=()=>{s.remove();no()};document.head.append(s)});
+const uiOf={};
 // Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
 const TOPICS={
  voice:{data:DATA,form:FORM,forms:[0,1,2,3],ja:'受身・使役・使役受身',sub:['пассив, каузатив, каузатив-пассив','passive, causative, causative-passive','「先生に褒められた」「母に掃除させられた」など']},
@@ -122,16 +137,17 @@ const TOPICS={
  joshi:{data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']}};
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3]):d[3]; // по какой форме считать точность
 const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
-const S={lang:'ru',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},saved:0};
+const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},saved:0};
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
+if(!isLang(S.lang))S.lang='en';
 S.topics=[...new Set([...S.topics,...IDS.filter(k=>S.known&&!S.known.includes(k))])];S.known=[...IDS];
 S.topics=S.topics.filter(k=>TOPICS[k]);if(!S.topics.length)S.topics=[...IDS];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5.5 5.5L20 6"/></svg>',CROSS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 const ruby=s=>s.replace(/\{([^|]*)\|([^}]*)\}/g,'<ruby>$1<rt>$2</rt></ruby>'),bare=s=>s.replace(/\{([^|]*)\|[^}]*\}/g,'$1');
-const li=()=>L3.indexOf(S.lang),T=()=>UI[S.lang];
+const T=()=>UI[S.lang]||(LANG[S.lang]?uiOf[S.lang]??=trAll(UI.en):UI.en);
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pool=()=>S.topics.flatMap(k=>TOPICS[k].data).filter(d=>S.levels.includes(d[1])),missed=()=>pool().filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]);
 // Повторение: S.stat[id]=[верно, неверно, последний ответ, ступень, день]. Ошибка возвращается через 1 день, затем через 3 и 7
@@ -170,12 +186,12 @@ function ask(d){
   $('next').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),step=schedule(cur,good);
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
   good?ok++:no++;save();score();
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
   const none={X:['говорящий','the speaker','話し手'],Y:['другой человек','someone else','ほかの人']};
-  const sub=s=>s.replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):none[k][n]});
+  const sub=(s,i)=>s.replace('{F}',()=>q(fixed[i])).replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):pick(none[k])});
   const fixed=cd?cur[5][1]:{},lab=i=>fixed[i]?4:i; // замещённые формы подписаны как ошибочные
   $('quiz').className='done';
   for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
@@ -184,30 +200,31 @@ function answer(f){
   $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`+(step===null?'':`<p class="task back">${t.back[step]}</p>`);
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].flatMap(m=>m[1].split('＿')).map(m=>bare(m).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
-  const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
-  const g=cur[5],not=jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
-  const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang][lab(i)]}`;
+  const cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase());
+  const g=cur[5],not=jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang]?F[lang][lab(i)]:tr(F.en[lab(i)])}`;
   const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
-  $('exp').lang=lang;
+  $('exp').lang=TAG[lang]||lang;
   $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
-   `<h3>${name(a)}</h3><p>${sub((yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]])[n])}</p>`+
+   `<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
-   `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
-   `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;
+   `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
+   `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`;
   $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0}
 
 let arm=false;
 function home(msg){
-  const t=T();document.documentElement.lang=S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
+  const t=T();document.documentElement.lang=TAG[S.lang]||S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
   document.body.className=S.furi?'':'nofuri';
   $('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';keep();
   const wait=pool().map(dueDay).filter(n=>n!==null),td=wait.filter(n=>n<=today()).length,tm=wait.filter(n=>n===today()+1).length;
   $('due').hidden=!td;$('due').textContent=`${t.due} (${td})`;
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
   const seg=(id,a)=>$(id).innerHTML=a.map(([v,l,on])=>`<button data-v="${v}" aria-pressed="${on}">${l}</button>`).join('');
-  seg('lang',[['ru','Русский'],['en','English'],['ja','日本語']].map(([v,l])=>[v,l,S.lang===v]));
+  seg('lang',[['ru','Русский'],['ja','日本語'],['en','English'],['more','…']].map(([v,l])=>[v,l,v==='more'?!!MORE[S.lang]:S.lang===v]));
+  const mo=$('lang').lastElementChild;mo.setAttribute('aria-label',t.more+(MORE[S.lang]?': '+MORE[S.lang]:''));mo.setAttribute('aria-haspopup','dialog');
   seg('level',[5,4,3,2,1].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
-  $('topics').innerHTML=IDS.map(k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${o.sub[li()]}</small></span><span>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`}).join('');
+  $('topics').innerHTML=IDS.map(k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`}).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
   $('bars').innerHTML=S.topics.slice().sort((a,b)=>IDS.indexOf(a)-IDS.indexOf(b)).map(k=>`<h3 lang="ja">${TOPICS[k].ja}</h3>`+TOPICS[k].forms.map(f=>{let r=0,w=0;for(const d of TOPICS[k].data)if(formOf(k,d)===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
     const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${(TOPICS[k].names||TOPICS[k].form.ja)[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
@@ -239,19 +256,26 @@ async function pickFile(){
 function mergeFile(){
   const d=incoming;if(!d)return;const old={...S},m=BACKUP.merge(S,d);
   if(!Object.keys(S.stat).length){ // на пустом устройстве берём из файла и настройки
-    if(L3.includes(d.lang))S.lang=d.lang;
+    if(isLang(d.lang))S.lang=d.lang;
     if(typeof d.furi==='boolean')S.furi=d.furi;
     if(Array.isArray(d.levels)){const l=[5,4,3,2,1].filter(x=>d.levels.includes(x));if(l.length)S.levels=l}
     if(Array.isArray(d.topics)&&Array.isArray(d.known)){const k=IDS.filter(x=>d.topics.includes(x)||!d.known.includes(x));if(k.length)S.topics=k}
     S.saved=Math.min(d.saved,Date.now())}
   S.stat=m.stat;S.at=m.at;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){Object.assign(S,old);home();say(T().noStore);return}
-  home();say(T().imported)}
+  const show=()=>{home();say(T().imported)};
+  if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(show);else show()}
 $('exp1').onclick=$('stale').lastElementChild.onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
 const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('due').onclick=()=>begin('due');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
-$('lang').onclick=e=>{const b=e.target.closest('button');if(b){S.lang=b.dataset.v;save();home()}};
+$('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}S.lang=b.dataset.v;save();home()};
+function openLangs(){const t=T();$('lMore').textContent=t.more;$('mt').textContent=t.mt;$('shut').textContent=t.close;$('lmsg').textContent='';
+  $('more').innerHTML=Object.entries(MORE).map(([v,l])=>`<button data-v="${v}" lang="${TAG[v]||v}" aria-pressed="${S.lang===v}">${l}</button>`).join('');if(!$('langs').open)$('langs').showModal()}
+$('more').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;
+  try{await loadLang(v)}catch(e){$('lmsg').textContent=T().noLang;return}
+  if(!$('langs').open)return;S.lang=v;save();$('langs').close();home()};
+$('shut').onclick=()=>$('langs').close();$('langs').onclick=e=>{if(e.target===$('langs')){const r=$('langs').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('langs').close()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
 $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];if(!n.length){$('msg').textContent=T().oneTopic;return}S.topics=n;save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
 $('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;save();home()};
@@ -260,6 +284,6 @@ addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altK
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
   else if(answered&&(e.key==='Enter'||e.key===' ')&&document.activeElement!==$('back')){e.preventDefault();ask()}
   else if(e.key==='Escape')home()});
-home();
+if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(()=>home());else home();
 if('serviceWorker'in navigator&&location.protocol==='https:'&&self===top)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }</script></body></html>

@@ -49,4 +49,4 @@ const ZRULE=[
 ['Главное для を: что делают, а с глаголами движения по чему идут и что покидают.','Main uses of を: what is acted on and, with motion verbs, what is passed through or left.','「を」の主な使い方：動作の対象、通る所、離れる所。'],
 ['Главное для へ: в какую сторону. Как частица читается «э». Перед の вместо に всегда へ.','Main use of へ: which way. As a particle it is read "e". Before の, always へ instead of に.','「へ」の主な使い方：方向。助詞のときは「え」と読みます。「の」の前では「に」の代わりに「へ」を使います。'],
 ['Главное для と: вместе с кем, с кем взаимно, что сказано или подумано, «А и Б».','Main uses of と: together with whom, mutually with whom, what is said or thought, "A and B".','「と」の主な使い方：一緒にする人、相手、引用、「AとB」。']];
-const zNot=(d,i)=>ZMEAN[i].map((s,n)=>s+[' Здесь нужно другое: ',' What is needed here is ','ここで必要なのは「'][n]+ZROLE[d[2]][n]+['.','.','」です。'][n]);
+const zNot=(d,i)=>parts([[ZMEAN[i][1]],['What is needed here is {R}.',ZROLE[d[2]][1]]],ZMEAN[i].map((s,n)=>s+[' Здесь нужно другое: ',' What is needed here is ','ここで必要なのは「'][n]+ZROLE[d[2]][n]+['.','.','」です。'][n]));
