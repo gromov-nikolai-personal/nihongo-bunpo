@@ -1,38 +1,103 @@
 # 日本語の文法の練習
 
-Тренажёр 受身形, 使役形 и 使役受身形: предложение с пропуском, четыре формы одного глагола и объяснение ответа на русском, английском или японском. 502 предложения с лексикой N4–N2.
+[日本語](#日本語) · [Русский](#русский) · [English](#english)
 
-**Открыть приложение: https://gromov-nikolai-personal.github.io/nihongo-bunpo/**
+**▶ https://gromov-nikolai-personal.github.io/nihongo-bunpo/**
 
-## Установка
+---
+
+## 日本語
+
+受身形・使役形・使役受身形の練習アプリです。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。N4〜N2レベルの語彙を使った502の例文があります。
+
+### インストール
+
+ブラウザから直接インストールできます。アプリストアは必要ありません。一度開けば、インターネットがなくても使えます。
+
+**iPhone・iPad**
+1. 上のリンクを **Safari** で開きます。
+2. 共有ボタン（四角から上向きの矢印が出ているアイコン）を押します。
+3. 「ホーム画面に追加」を選び、「追加」を押します。
+4. オフラインで使えるように、インターネットに接続した状態で、ホーム画面のアイコンから一度起動します。
+
+**Android**
+1. 上のリンクを **Chrome** で開きます。
+2. メニュー「⋮」から「ホーム画面に追加」または「アプリをインストール」を選びます。
+
+**パソコン**
+
+ChromeまたはEdgeでリンクを開き、アドレスバーのインストールアイコンを押します。タブで開いたままでも使えます。キー操作：`1`〜`4` で回答、`Enter` で次の問題、`Esc` でホームに戻ります。
+
+**サイトを使わない場合**
+
+リポジトリをダウンロードして（Code → Download ZIP）展開し、パソコンのブラウザで `docs/index.html` を開きます。
+
+### 学習記録
+
+記録は端末のブラウザにだけ保存され、ほかの端末とは共有されません。アプリやサイトのデータを削除すると、記録も消えます。
+
+### 自分のサイトとして公開する
+1. このリポジトリをforkします。
+2. Settings → Pages → Source で **Deploy from a branch** を選び、ブランチを `main`、フォルダーを `/docs` にして Save を押します。
+3. 数分後に `https://<ユーザー名>.github.io/nihongo-bunpo/` で公開されます。
+
+### 例文を追加する
+
+[Node.js](https://nodejs.org) が必要です。
+
+1. `data/` のファイルに一行追加します。正解の形によってファイルが分かれています（`plain`、`passive`、`causative`、`causative_passive`）。
+   ```
+   レベル|説明の型|動詞|語尾|例文|X|Y|ロシア語訳|英語訳
+   4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
+   ```
+   `＿` は空欄、`[...]` はヒントになる言葉、XとYは説明に出てくる人や物です（ない場合は `-`）。説明の型（`p1`、`c1`、`k1` など）は `docs/texts.js` にあります。
+2. `npm install` と `npm run build` を実行します。動詞の四つの形とふりがなが自動で作られ、誤りがあれば表示されます。ふりがなの読みは `tools/readings.json` で直せます。
+3. 変更を `main` にpushすると、サイトも更新されます。
+
+### 構成
+- `docs/`：アプリ本体
+- `data/`：例文
+- `tools/`：ビルド用スクリプト
+
+---
+
+## Русский
+
+Тренажёр 受身形, 使役形 и 使役受身形: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. 502 предложения с лексикой N4–N2.
+
+### Установка
 
 Приложение ставится прямо из браузера, магазин не нужен. После первого открытия оно работает и без интернета.
 
-### iPhone и iPad
+**iPhone и iPad**
 1. Откройте ссылку выше в **Safari**.
 2. Нажмите «Поделиться» (квадрат со стрелкой вверх).
 3. Выберите «На экран „Домой“» и нажмите «Добавить».
 4. Запустите приложение с иконки один раз при включённом интернете, чтобы оно сохранилось для работы офлайн.
 
-### Android
+**Android**
 1. Откройте ссылку в **Chrome**.
-2. Меню «⋮» → «Добавить на главный экран» или «Установить приложение».
+2. В меню «⋮» выберите «Добавить на главный экран» или «Установить приложение».
 
-### Компьютер
+**Компьютер**
+
 Откройте ссылку в Chrome или Edge и нажмите значок установки в адресной строке. Можно пользоваться и просто во вкладке. Клавиши: `1`–`4` выбирают ответ, `Enter` открывает следующий вопрос, `Esc` возвращает на главную.
 
-### Без сайта
+**Без сайта**
+
 Скачайте репозиторий (Code → Download ZIP), распакуйте и откройте `docs/index.html` в браузере на компьютере.
 
-## Прогресс
+### Прогресс
+
 Ответы хранятся только в браузере устройства и между устройствами не переносятся. Если удалить приложение или очистить данные сайта, прогресс пропадёт.
 
-## Своя копия сайта
+### Своя копия сайта
 1. Сделайте fork репозитория.
 2. Settings → Pages → Source: **Deploy from a branch**, ветка `main`, папка `/docs` → Save.
-3. Через минуту-две сайт появится по адресу `https://<ваш логин>.github.io/nihongo-bunpo/`.
+3. Через несколько минут сайт появится по адресу `https://<ваш логин>.github.io/nihongo-bunpo/`.
 
-## Как добавить предложения
+### Как добавить предложения
+
 Нужен [Node.js](https://nodejs.org).
 
 1. Допишите строку в файл из `data/`. Файл определяет верную форму: `plain`, `passive`, `causative` или `causative_passive`.
@@ -41,15 +106,65 @@
    4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
    ```
    `＿` отмечает пропуск, `[...]` слова-подсказки, X и Y участников для объяснения (`-`, если не назван). Схемы объяснений (`p1`, `c1`, `k1` и другие) описаны в `docs/texts.js`.
-2. Соберите данные:
-   ```
-   npm install
-   npm run build
-   ```
-   Сборка сама построит четыре формы глагола и фуригану и сообщит об ошибках. Неверное чтение исправляется в `tools/readings.json`.
+2. Выполните `npm install` и `npm run build`. Сборка сама построит четыре формы глагола и фуригану и сообщит об ошибках. Неверное чтение исправляется в `tools/readings.json`.
 3. Отправьте изменения в `main`, сайт обновится сам.
 
-## Структура
+### Структура
 - `docs/`: само приложение
 - `data/`: предложения
 - `tools/`: сборка
+
+---
+
+## English
+
+A trainer for the passive (受身形), causative (使役形) and causative-passive (使役受身形): a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. 502 sentences with N4–N2 vocabulary.
+
+### Installation
+
+The app installs straight from the browser, no app store needed. After the first launch it also works offline.
+
+**iPhone and iPad**
+1. Open the link above in **Safari**.
+2. Tap Share (the square with an upward arrow).
+3. Choose "Add to Home Screen" and tap "Add".
+4. Launch the app from its icon once while online so it is saved for offline use.
+
+**Android**
+1. Open the link in **Chrome**.
+2. In the "⋮" menu, choose "Add to Home screen" or "Install app".
+
+**Computer**
+
+Open the link in Chrome or Edge and click the install icon in the address bar. It also works in an ordinary tab. Keys: `1`–`4` pick an answer, `Enter` opens the next question, `Esc` returns home.
+
+**Without the site**
+
+Download the repository (Code → Download ZIP), unpack it and open `docs/index.html` in a browser on your computer.
+
+### Progress
+
+Answers are stored only in the browser on your device and are not synced between devices. Deleting the app or clearing the site data erases your progress.
+
+### Hosting your own copy
+1. Fork the repository.
+2. Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/docs` → Save.
+3. After a few minutes the site appears at `https://<your username>.github.io/nihongo-bunpo/`.
+
+### Adding sentences
+
+You need [Node.js](https://nodejs.org).
+
+1. Add a line to a file in `data/`. The file determines the correct form: `plain`, `passive`, `causative` or `causative_passive`.
+   ```
+   level|pattern|verb|ending|sentence|X|Y|Russian|English
+   4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
+   ```
+   `＿` marks the gap, `[...]` marks clue words, and X and Y are the participants named in the explanation (`-` if there is none). The explanation patterns (`p1`, `c1`, `k1` and others) are in `docs/texts.js`.
+2. Run `npm install` and `npm run build`. The build generates the four verb forms and the furigana and reports any errors. Wrong readings are fixed in `tools/readings.json`.
+3. Push the changes to `main` and the site updates itself.
+
+### Structure
+- `docs/`: the app itself
+- `data/`: sentences
+- `tools/`: build script
