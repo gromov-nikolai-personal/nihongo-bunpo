@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>日本語の文法の練習</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N4–N2 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N4–N2 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="文法の練習">
@@ -102,13 +102,14 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
-<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script>
+<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
 const TOPICS={
  voice:{data:DATA,form:FORM,forms:[0,1,2,3],ja:'受身・使役・使役受身',sub:['пассив, каузатив, каузатив-пассив','passive, causative, causative-passive','「先生に褒められた」「母に掃除させられた」など']},
- keigo:{data:KEIGO,form:KFORM,forms:[0,1,2],ja:'敬語',sub:['простая речь, 尊敬語, 謙譲語','plain speech, 尊敬語, 謙譲語','普通の形・尊敬語・謙譲語の使い分け']}};
+ keigo:{data:KEIGO,form:KFORM,forms:[0,1,2],ja:'敬語',sub:['простая речь, 尊敬語, 謙譲語','plain speech, 尊敬語, 謙譲語','普通の形・尊敬語・謙譲語の使い分け']},
+ cond:{data:COND,form:CFORM,forms:[0,1,2,3],ja:'と・ば・たら・なら',sub:['условные формы: «если» и «когда»','conditionals: "if" and "when"','条件の表現の使い分け']}};
 const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'ru',topics:[...IDS],levels:[4,3,2],furi:true,stat:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
@@ -143,26 +144,27 @@ function ask(d){
   $('next').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),st=S.stat[cur[0]]||[0,0,0];
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),st=S.stat[cur[0]]||[0,0,0];
   good?ok++:no++;st[good?0:1]++;st[2]=good?1:0;S.stat[cur[0]]=st;save();score();
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
   const none={X:['говорящий','the speaker','話し手'],Y:['другой человек','someone else','ほかの人']};
   const sub=s=>s.replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):none[k][n]});
+  const fixed=cd?cur[5][1]:{},lab=i=>fixed[i]?4:i; // замещённые формы подписаны как ошибочные
   $('quiz').className='done';
   for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
-    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${F.ja[g]}</small>`;
+    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${F.ja[lab(g)]}</small>`;
     if(g!==a&&g!==f)b.classList.add('dim')}
   $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`;
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].map(m=>bare(m[1]).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
   const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
-  const g=cur[5],not=kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
-  const name=i=>lang==='ja'?F.ja[i]:`<span lang="ja">${F.ja[i]}</span>, ${F[lang][i]}`;
+  const g=cur[5],not=cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang][lab(i)]}`;
   const wrong=[0,1,2,3].filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
   $('exp').lang=lang;
   $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
-   `<h3>${name(a)}</h3><p>${sub((kg?KWHY:WHY)[cur[2]][n])}</p>`+
+   `<h3>${name(a)}</h3><p>${sub((cd?CWHY:kg?KWHY:WHY)[cur[2]][n])}</p>`+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
    `<h3>${t.form}</h3><p><b class="ja">${cur[4]} → ${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;

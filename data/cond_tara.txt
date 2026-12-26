@@ -1,0 +1,52 @@
+# уровень|схема|слово|хвост|предложение|RU|EN    хвост: . обычный, ない отрицание; после ! формы, которые тоже подошли бы и потому заменены ошибочными
+# a1: сначала закончится действие, потом просьба, намерение, приглашение. a2: неожиданный результат в прошлом. a3: 〜たらどうですか
+4|a1|着く|.|駅に＿、[電話してください]。|Позвоните, когда приедете на станцию.|Please call me when you get to the station.
+4|a1|帰る|.|家に＿、[すぐに]手を[洗いなさい]。|Как придёшь домой, сразу вымой руки.|Wash your hands as soon as you get home.
+4|a1|読み終わる|.|この本を＿、私にも[貸してください]。|Когда дочитаете книгу, дайте и мне, пожалуйста.|When you've finished this book, please lend it to me.
+4|a1|卒業する|.|大学を＿、国へ[帰るつもりです]。|После университета я собираюсь вернуться на родину.|I plan to go back to my country after I graduate from university.
+4|a1|起きる|.|明日の朝＿、[まず]犬の散歩に[行こう]。|Завтра утром, как встану, первым делом погуляю с собакой.|When I get up tomorrow, I'll walk the dog first.
+4|a1|食べ終わる|.|ご飯を＿、お皿を[洗ってください]。|Когда поедите, помойте, пожалуйста, посуду.|Please wash the dishes when you've finished eating.
+4|a1|着く|.|ホテルに＿、[少し休みましょう]。|Приедем в гостиницу, немного отдохнём.|Let's rest a little once we get to the hotel.
+4|a1|書き終わる|.|作文を＿、先生に[見せてください]。|Когда закончите сочинение, покажите его учителю.|When you finish writing your composition, please show it to the teacher.
+4|a1|洗い終わる|.|お皿を＿、部屋の掃除も[手伝ってください]。|Когда домоешь посуду, помоги и с уборкой комнаты.|When you have finished washing the dishes, please help clean the room too.
+4|a1|帰る|.|今夜、うちに＿、一緒に映画を[見よう]。|Вечером, когда вернёмся домой, посмотрим вместе кино.|When we get home tonight, let's watch a film together.
+4|a1|結婚する|.|＿、大きい犬を[飼いたいです]。|Когда женюсь, хочу завести большую собаку.|When I get married, I want to have a big dog.
+4|a1|使い終わる|.|辞書を＿、元の所に[返してください]。|Когда закончите со словарём, верните его на место.|When you've finished with the dictionary, please put it back.
+3|a1|引っ越す|.|新しい家に＿、[まず]近所に挨拶に[行こう]。|Когда переедем в новый дом, первым делом сходим поздороваться с соседями.|Once we have moved into the new house, let us go and greet the neighbours first.
+3|a1|受け取る|.|荷物を＿、[すぐに]連絡して[ください]。|Когда получите посылку, сразу сообщите, пожалуйста.|Please let me know as soon as you receive the parcel.
+3|a1|退院する|.|＿、[まず]おいしい物を[食べたい]。|Когда выпишусь из больницы, первым делом хочу вкусно поесть.|When I get out of hospital, the first thing I want is good food.
+3|a1|見つける|.|私の眼鏡を＿、[教えてください]。|Если найдёте мои очки, скажите мне.|If you find my glasses, please tell me.
+3|a1|忘れる|.|暗証番号を＿、窓口で[聞いてください]。|Если забудете код, спросите в окошке.|If you forget your PIN, please ask at the counter.
+3|a1|買い終わる|.|必要な物を＿、[すぐ戻ってきなさい]。|Как купишь всё нужное, сразу возвращайся.|Come straight back when you have bought everything you need.
+3|a1|決める|.|日にちを＿、[すぐ知らせてください]。|Сообщите сразу, как выберете дату.|Please let me know as soon as you have chosen a date.
+3|a1|なくす|.|万一パスポートを＿、[すぐに]大使館へ[行きなさい]。|Если вдруг потеряешь паспорт, сразу иди в посольство.|If you happen to lose your passport, go to the embassy at once.
+3|a1|乗る|.|電車に＿、メールを[送ります]ね。|Как сяду в поезд, отправлю тебе сообщение.|I'll text you once I'm on the train.
+3|a1|辞める|.|会社を＿、田舎で小さな店を[開くつもりだ]。|Когда уйду из компании, собираюсь открыть в деревне небольшой магазин.|When I leave the company, I intend to open a small shop in the countryside.
+2|a1|慣れる|.|新しい生活に＿、[ぜひ]遊びに[来てください]。|Когда обустроитесь на новом месте, непременно приезжайте в гости.|Once you've settled into your new life, please come and visit.
+2|a1|仕上げる|.|この書類を＿、部長に[提出してください]。|Когда доделаете документ, сдайте его начальнику.|When you've finished this document, please submit it to the department head.
+2|a1|定年退職する|.|＿、妻と世界一周の旅に[出るつもりだ]。|Выйду на пенсию и отправлюсь с женой в кругосветное путешествие.|When I retire, I intend to travel round the world with my wife.
+4|a2|開ける|!と|窓を＿、猫が部屋に[入ってきた]。|Я открыл окно, и в комнату вошла кошка.|When I opened the window, a cat came into the room.
+4|a2|行く|!と|図書館へ＿、今日は[休みだった]。|Пришёл в библиотеку, а она сегодня закрыта.|When I went to the library, it was closed today.
+4|a2|食べる|!と|初めて納豆を＿、[意外と]おいしかった。|Впервые попробовал натто, и оказалось неожиданно вкусно.|When I tried natto for the first time, it was surprisingly good.
+4|a2|起きる|!と|朝＿、外は雪が[積もっていた]。|Проснулся утром, а на улице лежит снег.|When I woke up in the morning, snow had piled up outside.
+4|a2|飲む|!と|薬を＿、すぐに熱が[下がった]。|Я выпил лекарство, и температура сразу спала.|When I took the medicine, my fever went down right away.
+4|a2|帰る|!と|家に＿、手紙が[届いていた]。|Вернулся домой, а там письмо.|When I got home, a letter had arrived.
+4|a2|電話する|!と|友達に＿、もう[寝ていた]。|Позвонил другу, а он уже спал.|When I called my friend, they were already asleep.
+3|a2|調べる|!と|ネットで＿、[すぐに]答えが[見つかった]。|Поискал в интернете, и ответ сразу нашёлся.|When I looked it up online, I found the answer right away.
+3|a2|聞く|!と|先生に＿、[丁寧に]教えて[くれた]。|Я спросил учителя, и он всё подробно объяснил.|When I asked the teacher, they explained it carefully.
+3|a2|着る|!と|去年の服を＿、[小さくなっていた]。|Надел прошлогоднюю одежду, а она уже мала.|When I put on last year's clothes, they had become too small.
+3|a2|洗う|!と|セーターを＿、[縮んでしまった]。|Постирал свитер, и он сел.|When I washed the sweater, it shrank.
+3|a2|散歩する|!と|公園を＿、[偶然]先生に[会った]。|Гулял в парке и случайно встретил учителя.|I went for a walk in the park and happened to meet my teacher.
+3|a2|押す|!と|変なボタンを＿、画面が[消えてしまった]。|Нажал какую-то странную кнопку, и экран погас.|When I pressed a strange button, the screen went blank.
+2|a2|問い合わせる|!と|店に＿、もう[売り切れだと言われた]。|Я обратился в магазин, и мне сказали, что всё распродано.|When I inquired at the shop, I was told it had sold out.
+2|a2|試す|!と|新しい方法を＿、[思ったより]うまく[いった]。|Попробовал новый способ, и вышло лучше, чем думал.|When I tried the new method, it went better than expected.
+4|a3|休む|!ば|顔色が悪いですよ。少し＿[どうですか]。|Вы плохо выглядите. Может, вам немного отдохнуть?|You look pale. Why don't you rest a little?
+4|a3|聞く|!ば|分からないなら、先生に＿[どうですか]。|Если непонятно, может, спросите учителя?|If you don't understand, why don't you ask the teacher?
+4|a3|行く|!ば|頭が痛いの？病院へ＿[どう]？|Голова болит? Может, сходишь к врачу?|You have a headache? Why don't you go to the doctor?
+4|a3|寝る|!ば|疲れているんでしょう。もう＿[どう]？|Ты ведь устал. Может, уже ляжешь?|You're tired, aren't you? Why don't you go to bed?
+3|a3|謝る|!ば|君が悪いんだから、早く＿[どう]？|Ты же виноват, может, извинишься поскорее?|It's your fault, so why don't you hurry up and apologise?
+3|a3|相談する|!ば|一人で悩まないで、家族に＿[どうですか]。|Не мучайтесь в одиночку, может, поговорите с семьёй?|Don't worry alone. Why don't you talk to your family?
+3|a3|やめる|!ば|体に悪いから、たばこを＿[どうですか]。|Это вредно, может, бросите курить?|It's bad for you. Why don't you give up smoking?
+3|a3|頼む|!ば|一人では無理だよ。だれかに＿[どう]？|Одному не справиться. Может, попросишь кого-нибудь?|You can't do it alone. Why don't you ask someone?
+2|a3|見直す|!ば|うまくいかないなら、計画を＿[どうですか]。|Если не получается, может, пересмотрите план?|If it isn't working, why not review the plan?
+2|a3|申し込む|!ば|興味があるなら、思い切って＿[どうですか]。|Если интересно, может, решитесь и подадите заявку?|If you're interested, why not go ahead and apply?

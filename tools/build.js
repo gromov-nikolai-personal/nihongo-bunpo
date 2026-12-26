@@ -1,4 +1,4 @@
-// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js
+// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),mod=path.resolve(process.argv[2]||root,'node_modules/kuromoji');
 const kuromoji=require(mod);
@@ -27,6 +27,15 @@ function forms(v,g,t){
     p={a:b+r[0],i:b+r[1],u:v,te:b+e+(d?'で':'て'),ta:b+e+(d?'だ':'た')};
     pa=b+r[0]+'れ';ca=b+r[0]+'せ';cp=c==='す'?b+'させられ':b+r[0]+'され'}
   return[tail(p,t),...[pa,ca,cp].map(x=>tail(ichi(x),t))]}
+// と・ば・たら・なら. broken: формы, которые тоже подошли бы; они заменяются ошибочными (押したと, 押すば, 押すたら)
+const adj=b=>({u:b+'い',ba:b+'ければ',ta:b+'かった'});
+function conds(v,g,neg,broken){
+  let s;const b=v.slice(0,-1),c=v.slice(-1);
+  if(g==='a')s=v==='いい'?{u:v,ba:'よければ',ta:'よかった'}:adj(b);
+  else if(neg)s=adj(forms(v,g,'ない')[0].slice(0,-1));
+  else s={u:v,ta:forms(v,g,'た')[0],ba:g==='5'?b+rowOf(c)[3]+'ば':b+'れば'};
+  const ok=[s.u+'と',s.ba,s.ta+'ら',s.u+'なら'],bad=[s.ta+'と',s.u+'ば',s.u+'たら'];
+  return{ok,w:ok.map((x,i)=>broken.includes(i)?bad[i]:x)}}
 // выравнивание чтения по кандзи
 function align(w,r){
   const parts=w.match(/[一-龯々〆]+|[^一-龯々〆]+/g);
@@ -35,10 +44,11 @@ function align(w,r){
   return parts.map(x=>K.test(x)?[x,m[i++]]:[x])}
 const enc=a=>a.map(([x,y])=>y?`{${x}|${y}}`:x).join('');
 kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw err;
-  const out={voice:[],keigo:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
-  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]])];
+  const out={voice:[],keigo:[],cond:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
+  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]])];
   src.forEach(([topic,f,ans,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
     if(!l||l[0]==='#')return; const at=f+':'+(n+1),F=l.split(/\|(?![^{]*\})/);
+    if(topic==='cond')F.splice(5,0,'-','-');
     if(F.length!==9){errs.push(at+' поля '+F.length);return}
     let[lv,pat,v,t,s,X,Y,ru,en]=F;
     if(![2,3,4].includes(+lv))errs.push(at+' уровень');
@@ -50,14 +60,23 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
       opts=r.opts;g=[r.rules[ans],r.bad];w=opts.map(bare);v=v.replace(/#.*/,'');
     }else{
     const kana=FIX.verbs[v]||tk.tokenize(v).map(x=>hira(x.reading||x.surface_form)).join(''),last=tk.tokenize(v).pop();
-    g=group(v)||(FIX.groups[v]||(/一段/.test(last.conjugated_type)?'1':/五段/.test(last.conjugated_type)?'5':null));
+    g=group(v)||(FIX.groups[v]||(/一段/.test(last.conjugated_type)?'1':/五段/.test(last.conjugated_type)?'5':last.pos==='形容詞'?'a':null));
     if(!g){errs.push(at+' группа '+v);return}
     verbs[v]=kana+' '+g;
+    if(topic==='cond'){
+      const[h,x]=t.split('!'),neg=h==='ない',br=(x?x.split(','):[]).map(z=>['と','ば','たら'].indexOf(z));
+      if(!neg&&h&&h!=='.'||br.includes(-1)||br.includes(ans))errs.push(at+' хвост '+t);
+      const c=conds(v,g,neg,br),k=conds(kana,g,neg,br);
+      if(g==='k'){if(neg)errs.push(at+' 来ない не поддержано');k.w[2]=k.w[2].replace('くた','きた');k.w[0]=k.w[0].replace('くたと','きたと')}
+w=c.w;
+      opts=w.map((x,i)=>{const a=align(x,k.w[i]);if(!a){errs.push(at+' align '+x+k.w[i]);return x}return enc(a)});
+      g=[g+(neg?'n':''),Object.fromEntries(br.map(i=>[i,c.ok[i]]))];
+    }else{
     w=forms(v,g,t);
     let k=forms(kana,g,t);
     if(g==='k'){const pre=kana.slice(0,-2);k=forms(pre+'こる','1',t);k[0]=t[0]==='る'?kana+t.slice(1):forms(pre+'きる','1',t)[0]}
     opts=w.map((x,i)=>{const a=align(x,k[i]);if(!a){errs.push(at+' align '+x+k[i]);return x}return enc(a)});
-    }
+    }}
     if(new Set(w).size<4)errs.push(at+' одинаковые варианты');
     // предложение
     let clue=false,chars=[];for(const c of s){if(c==='[')clue=true;else if(c===']')clue=false;else chars.push([c,clue])}
@@ -80,11 +99,12 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
     if(c)q+=']';
     out[topic].push([crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en]);
   }));
-  const all=[...out.voice,...out.keigo];
+  const all=Object.values(out).flat();
   if(new Set(all.map(o=>o[0])).size!==all.length)errs.push('повтор id');
   const write=(file,name,opts,rows)=>fs.writeFileSync(path.join(root,'docs',file),`// Файл создан tools/build.js. Правьте data/*.txt\n// [id, уровень, схема, верная форма, глагол, ${opts}, X, Y, ru, en]\nconst ${name}=[\n`+rows.map(o=>JSON.stringify(o)).join(',\n')+'\n];\n');
   write('data.js','DATA','группа, предложение, [простая,受身,使役,使役受身]',out.voice);
   write('keigo.js','KEIGO','[правило, вид ошибки], предложение, [простая,尊敬語,謙譲語,неправильная]',out.keigo);
+  write('cond.js','COND','[группа, {заменённая форма: правильная}], предложение, [と,ば,たら,なら]',out.cond);
   for(const[k,o]of Object.entries(out))console.log(k,o.length,'формы',[0,1,2,3].map(i=>o.filter(x=>x[3]===i).length).join('/'),[4,3,2].map(i=>'N'+i+':'+o.filter(x=>x[1]===i).length).join(' '));
   console.log(errs.join('\n'));
   if(process.argv[3]){console.log(Object.entries(verbs).map(x=>x.join('=')).join('  '));console.log(Object.keys(reads).join(' '))}

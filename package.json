@@ -1,7 +1,7 @@
 {
   "name": "nihongo-bunpo",
   "private": true,
-  "description": "Тренажёр японской грамматики: 受身形・使役形・使役受身形, 敬語",
+  "description": "Тренажёр японской грамматики: 受身形・使役形・使役受身形, 敬語, と・ば・たら・なら",
   "scripts": { "build": "node tools/build.js" },
   "devDependencies": { "kuromoji": "0.1.2" }
 }
