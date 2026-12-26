@@ -32,6 +32,10 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 リポジトリをダウンロードして（Code → Download ZIP）展開し、パソコンのブラウザで `docs/index.html` を開きます。
 
+### 復習
+
+間違えた問題は1日後にまた出ます。正解すると3日後、次は7日後に出て、そこでも正解すると復習が終わります。途中で間違えると最初に戻ります。
+
 ### 学習記録
 
 記録は端末のブラウザにだけ保存され、ほかの端末とは共有されません。アプリやサイトのデータを削除すると、記録も消えます。
@@ -90,6 +94,10 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 Скачайте репозиторий (Code → Download ZIP), распакуйте и откройте `docs/index.html` в браузере на компьютере.
 
+### Повторение
+
+Вопрос с ошибкой возвращается на следующий день. После верного ответа он появится через 3 дня, потом через 7, и после этого считается выученным. Новая ошибка возвращает его в начало.
+
 ### Прогресс
 
 Ответы хранятся только в браузере устройства и между устройствами не переносятся. Если удалить приложение или очистить данные сайта, прогресс пропадёт.
@@ -147,6 +155,10 @@ Open the link in Chrome or Edge and click the install icon in the address bar. I
 **Without the site**
 
 Download the repository (Code → Download ZIP), unpack it and open `docs/index.html` in a browser on your computer.
+
+### Review
+
+A question you got wrong comes back the next day. After a correct answer it returns in 3 days, then in 7, and is then considered learned. Another mistake sends it back to the start.
 
 ### Progress
 
