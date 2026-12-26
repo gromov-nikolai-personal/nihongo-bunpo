@@ -66,7 +66,7 @@ LANG.ko={"Add to your phone’s home screen so you don’t lose it":"잃어버�
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"불규칙: 来る（くる）→ 来させられる（こさせられる）.",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"す로 끝나는 동사: す → さ + せられる. 축약형은 없으며 〜さされる라고는 하지 않습니다.",
 "Other languages":"다른 언어",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"기계 번역이며 원어민의 검토를 받지 않았습니다. 오류가 있을 수 있습니다. 예문의 번역은 영어로 표시됩니다.",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"기계 번역이며 원어민의 검토를 받지 않았습니다. 오류가 있을 수 있습니다.",
 "Close":"닫기",
 "The language could not be loaded. Check your internet connection.":"언어를 불러오지 못했습니다. 인터넷 연결을 확인하세요.",
 "How it is used":"사용법",

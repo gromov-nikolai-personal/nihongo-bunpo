@@ -66,7 +66,7 @@ LANG.ne={"Add to your phone’s home screen so you don’t lose it":"नहर�
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"अनियमित: 来る（くる）→ 来させられる（こさせられる）।",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"す मा अन्त्य हुने क्रिया: す → さ + せられる। छोटो रूप छैन: 〜さされる प्रयोग हुँदैन।",
 "Other languages":"अन्य भाषाहरू",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"यो मेसिन अनुवाद हो, जसलाई मातृभाषीले जाँचेका छैनन्। यसमा गल्ती हुन सक्छ। उदाहरण वाक्यका अनुवाद अङ्ग्रेजीमै छन्।",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"यो मेसिन अनुवाद हो, जसलाई मातृभाषीले जाँचेका छैनन्। यसमा गल्ती हुन सक्छ।",
 "Close":"बन्द गर्नुहोस्",
 "The language could not be loaded. Check your internet connection.":"भाषा लोड गर्न सकिएन। इन्टरनेट जडान जाँच्नुहोस्।",
 "How it is used":"प्रयोग गर्ने तरिका",

@@ -66,7 +66,7 @@ LANG.zh={"Add to your phone’s home screen so you don’t lose it":"添加到�
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"不规则：来る（くる）→ 来させられる（こさせられる）。",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"以す结尾的动词：す → さ + せられる。没有缩略形式，不说〜さされる。",
 "Other languages":"其他语言",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"这是机器翻译，未经母语者检查，可能有错误。例句的译文仍为英语。",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"这是机器翻译，未经母语者检查，可能有错误。",
 "Close":"关闭",
 "The language could not be loaded. Check your internet connection.":"无法加载该语言。请检查网络连接。",
 "How it is used":"用法",

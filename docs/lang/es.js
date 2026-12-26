@@ -66,7 +66,7 @@ LANG.es={"Add to your phone’s home screen so you don’t lose it":"Añadir a l
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"Irregular: 来る（くる）→ 来させられる（こさせられる）.",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"Verbo terminado en す: す → さ + せられる. No tiene forma corta: no se usa 〜さされる.",
 "Other languages":"Otros idiomas",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"Esta es una traducción automática que ningún hablante nativo ha revisado. Puede contener errores. Las traducciones de las frases de ejemplo siguen en inglés.",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"Esta es una traducción automática que ningún hablante nativo ha revisado. Puede contener errores.",
 "Close":"Cerrar",
 "The language could not be loaded. Check your internet connection.":"No se pudo cargar el idioma. Comprueba tu conexión a internet.",
 "How it is used":"Cómo se usa",

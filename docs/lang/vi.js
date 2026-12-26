@@ -66,7 +66,7 @@ LANG.vi={"Add to your phone’s home screen so you don’t lose it":"Thêm vào 
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"Bất quy tắc: 来る（くる）→ 来させられる（こさせられる）.",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"Động từ kết thúc bằng す: す → さ + せられる. Không có dạng rút gọn: không dùng 〜さされる.",
 "Other languages":"Ngôn ngữ khác",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"Đây là bản dịch máy, chưa được người bản ngữ kiểm tra và có thể có lỗi. Bản dịch của các câu ví dụ vẫn là tiếng Anh.",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"Đây là bản dịch máy, chưa được người bản ngữ kiểm tra và có thể có lỗi.",
 "Close":"Đóng",
 "The language could not be loaded. Check your internet connection.":"Không tải được ngôn ngữ. Hãy kiểm tra kết nối internet.",
 "How it is used":"Cách dùng",

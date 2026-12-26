@@ -66,7 +66,7 @@ LANG.si={"Add to your phone’s home screen so you don’t lose it":"නැත�
 "Irregular: 来る（くる）→ 来させられる（こさせられる）.":"අක්‍රමවත්: 来る（くる）→ 来させられる（こさせられる）.",
 "Verb ending in す: す → さ + せられる. No short form: 〜さされる is not used.":"す වලින් අවසන් වන ක්‍රියාව: す → さ + せられる. කෙටි රූපයක් නැත: 〜さされる නොයෙදේ.",
 "Other languages":"වෙනත් භාෂා",
-"These are machine translations that no native speaker has checked. They may contain mistakes. Translations of the example sentences stay in English.":"මෙය ස්වදේශික කථිකයකු පරීක්ෂා නොකළ යන්ත්‍ර පරිවර්තනයකි. එහි දෝෂ තිබිය හැකිය. උදාහරණ වාක්‍යවල පරිවර්තන ඉංග්‍රීසියෙන්ම පවතී.",
+"These are machine translations that no native speaker has checked. They may contain mistakes.":"මෙය ස්වදේශික කථිකයකු පරීක්ෂා නොකළ යන්ත්‍ර පරිවර්තනයකි. එහි දෝෂ තිබිය හැකිය.",
 "Close":"වසන්න",
 "The language could not be loaded. Check your internet connection.":"භාෂාව පූරණය කළ නොහැකි විය. අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කරන්න.",
 "How it is used":"භාවිත කරන ආකාරය",
