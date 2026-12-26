@@ -8,7 +8,7 @@
 
 ## 日本語
 
-日本語の文法の練習アプリです。テーマは「受身・使役・使役受身」（542文）、「敬語」（530文）、「と・ば・たら・なら」（220文）、「自動詞・他動詞」（215文）、「あげる・くれる・もらう」（178文、「差し上げる・くださる・いただく」を含む）で、一つでも、組み合わせても練習できます。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。語彙はN5〜N1レベルです。敬語では、普通の形・尊敬語・謙譲語のほかに、「お見になる」のような誤った形も選択肢に出ます。
+日本語の文法の練習アプリです。テーマは「受身・使役・使役受身」（542文）、「敬語」（530文）、「と・ば・たら・なら」（220文）、「自動詞・他動詞」（215文）、「あげる・くれる・もらう」（178文、「差し上げる・くださる・いただく」を含む）、「そう・よう・らしい・みたい」（196文）で、一つでも、組み合わせても練習できます。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。語彙はN5〜N1レベルです。敬語では、普通の形・尊敬語・謙譲語のほかに、「お見になる」のような誤った形も選択肢に出ます。
 
 ### インストール
 
@@ -60,6 +60,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
    条件の形は `cond_to`、`cond_ba`、`cond_tara`、`cond_nara` です。XとYはなく、書き方は各ファイルの先頭にあります。説明は `docs/cond-texts.js` です。
    自動詞・他動詞は `jita_i`、`jita_t`、`jita_te`、`jita_aru`、動詞の組は `data/jita_verbs.txt`、説明は `docs/jita-texts.js` です。
    あげる・くれる・もらうは `yari_ageru`、`yari_kureru`、`yari_morau`、`yari_sashi`、`yari_kudasaru`、`yari_itadaku`、説明は `docs/yari-texts.js` です。
+   そう・よう・らしい・みたいは `sou_s`、`sou_d`、`sou_y`、`sou_r`、`sou_m`、誤答の選び方は `tools/sou.js`、説明は `docs/sou-texts.js` です。
    敬語の動詞の形と誤った形は `data/keigo_verbs.txt`、説明は `docs/keigo-texts.js` にあります。新しい動詞は先に `keigo_verbs.txt` に追加します。
 2. `npm install` と `npm run build` を実行します。動詞の四つの形とふりがなが自動で作られ、誤りがあれば表示されます。ふりがなの読みは `tools/readings.json` で直せます。
 3. 変更を `main` にpushすると、サイトも更新されます。
@@ -73,7 +74,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## Русский
 
-Тренажёр японской грамматики: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. Темы: 受身・使役・使役受身 (542 предложения), 敬語 (530 предложений), と・ば・たら・なら (220 предложений), 自動詞・他動詞 (215 предложений) и あげる・くれる・もらう вместе с 差し上げる・くださる・いただく (178 предложений), их можно выбирать по одной или вместе. Лексика N5–N1. В теме 敬語 среди вариантов есть простая речь, 尊敬語, 謙譲語 и несуществующая форма вроде お見になる.
+Тренажёр японской грамматики: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. Темы: 受身・使役・使役受身 (542 предложения), 敬語 (530 предложений), と・ば・たら・なら (220 предложений), 自動詞・他動詞 (215 предложений), あげる・くれる・もらう вместе с 差し上げる・くださる・いただく (178 предложений) и そう・よう・らしい・みたい (196 предложений), их можно выбирать по одной или вместе. Лексика N5–N1. В теме 敬語 среди вариантов есть простая речь, 尊敬語, 謙譲語 и несуществующая форма вроде お見になる.
 
 ### Установка
 
@@ -125,6 +126,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
    Условные формы: `cond_to`, `cond_ba`, `cond_tara`, `cond_nara`. Полей X и Y там нет, формат описан в начале каждого файла, объяснения в `docs/cond-texts.js`.
    自動詞・他動詞: `jita_i`, `jita_t`, `jita_te`, `jita_aru`, пары глаголов в `data/jita_verbs.txt`, объяснения в `docs/jita-texts.js`.
    あげる・くれる・もらう: `yari_ageru`, `yari_kureru`, `yari_morau`, `yari_sashi`, `yari_kudasaru`, `yari_itadaku`, объяснения в `docs/yari-texts.js`.
+   そう・よう・らしい・みたい: `sou_s`, `sou_d`, `sou_y`, `sou_r`, `sou_m`, выбор неверных вариантов в `tools/sou.js`, объяснения в `docs/sou-texts.js`.
    Формы кейго и ошибочные варианты лежат в `data/keigo_verbs.txt`, объяснения в `docs/keigo-texts.js`. Новый глагол сначала добавьте в `keigo_verbs.txt`.
 2. Выполните `npm install` и `npm run build`. Сборка сама построит четыре формы глагола и фуригану и сообщит об ошибках. Неверное чтение исправляется в `tools/readings.json`.
 3. Отправьте изменения в `main`, сайт обновится сам.
@@ -138,7 +140,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## English
 
-A Japanese grammar trainer: a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. Topics: 受身・使役・使役受身 (passive, causative, causative-passive; 542 sentences), 敬語 (keigo; 530 sentences), と・ば・たら・なら (conditionals; 220 sentences), 自動詞・他動詞 (transitivity pairs; 215 sentences) and あげる・くれる・もらう with 差し上げる・くださる・いただく (giving and receiving; 178 sentences), on their own or combined. N5–N1 vocabulary. In the keigo topic the options are plain speech, 尊敬語, 謙譲語 and an incorrect form such as お見になる.
+A Japanese grammar trainer: a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. Topics: 受身・使役・使役受身 (passive, causative, causative-passive; 542 sentences), 敬語 (keigo; 530 sentences), と・ば・たら・なら (conditionals; 220 sentences), 自動詞・他動詞 (transitivity pairs; 215 sentences), あげる・くれる・もらう with 差し上げる・くださる・いただく (giving and receiving; 178 sentences) and そう・よう・らしい・みたい (appearance, hearsay and comparison; 196 sentences), on their own or combined. N5–N1 vocabulary. In the keigo topic the options are plain speech, 尊敬語, 謙譲語 and an incorrect form such as お見になる.
 
 ### Installation
 
@@ -190,6 +192,7 @@ You need [Node.js](https://nodejs.org).
    Conditionals: `cond_to`, `cond_ba`, `cond_tara`, `cond_nara`. They have no X and Y fields, the format is described at the top of each file, and the explanations are in `docs/cond-texts.js`.
    自動詞・他動詞: `jita_i`, `jita_t`, `jita_te`, `jita_aru`, with the verb pairs in `data/jita_verbs.txt` and the explanations in `docs/jita-texts.js`.
    あげる・くれる・もらう: `yari_ageru`, `yari_kureru`, `yari_morau`, `yari_sashi`, `yari_kudasaru`, `yari_itadaku`, with the explanations in `docs/yari-texts.js`.
+   そう・よう・らしい・みたい: `sou_s`, `sou_d`, `sou_y`, `sou_r`, `sou_m`, with wrong options chosen in `tools/sou.js` and the explanations in `docs/sou-texts.js`.
    Keigo forms and the incorrect variants are in `data/keigo_verbs.txt`, and the explanations are in `docs/keigo-texts.js`. Add a new verb to `keigo_verbs.txt` first.
 2. Run `npm install` and `npm run build`. The build generates the four verb forms and the furigana and reports any errors. Wrong readings are fixed in `tools/readings.json`.
 3. Push the changes to `main` and the site updates itself.

@@ -1,0 +1,42 @@
+# уровень|схема|слово|хвост|предложение|RU|EN
+# слово: основа для そう/обычная форма (降り/降る), прилагательное:na, существительное:n. хвост@варианты: S D Y R M, x = с ошибкой
+5|d1|降る|だ|[天気予報によると、]明日は雪が＿。|По прогнозу, завтра пойдёт снег.|According to the forecast, it will snow tomorrow.
+5|d1|雨:n|です|[テレビによると、]明日は＿。|По телевизору сказали, что завтра будет дождь.|According to the TV, it will rain tomorrow.
+5|d1|おいし/おいしい|です|[友達の話では、]あの店はとても＿。|Друг говорит, что в том ресторане очень вкусно.|My friend says that restaurant is very good.
+5|d1|元気:na|です|[母の手紙によると、]祖母は＿。|Мама пишет, что бабушка здорова.|According to my mother's letter, my grandmother is well.
+5|d1|来なさ/来ない|です|[さっき電話がありました。]田中さんは今日、＿。|Только что звонили. Говорят, Танака сегодня не придёт.|There was a phone call just now. I hear Tanaka isn't coming today.
+5|d1|静か:na|です|[友達に聞きましたが、]あの町はとても＿。|Друг рассказал мне, что тот город очень тихий.|A friend told me that town is very quiet.
+5|d1|休み:n|です|[先生の話では、]学校は明日＿。|Учитель сказал, что завтра в школе выходной.|The teacher says there is no school tomorrow.
+4|d1|起き/起きた|だ|[ニュースによると、]昨夜、大きな地震が＿。|В новостях сообщили, что ночью было сильное землетрясение.|According to the news, there was a big earthquake last night.
+4|d1|親切:na|だ|[彼女の話によると、]新しい先生はとても＿。|По её словам, новый учитель очень добрый.|According to her, the new teacher is very kind.
+4|d1|入院し/入院した|だ|[おじから電話があって、]祖父が＿。|Позвонил дядя и сказал, что дедушку положили в больницу.|My uncle phoned to say my grandfather is in hospital.
+4|d1|寒/寒かった|だ|[祖母の話では、]昔の冬はもっと＿。|Бабушка рассказывает, что раньше зимы были холоднее.|My grandmother says winters used to be colder.
+4|d1|留学し/留学する|だ|[本人から聞いたが、]彼は来年アメリカに＿。|Он сам сказал мне, что в следующем году едет учиться в Америку.|He told me himself that he is going to study in America next year.
+4|d1|便利:na|だ|[姉の話では、]新しい電子レンジはとても＿。|Сестра говорит, что новая микроволновка очень удобная.|My sister says the new microwave is very handy.
+4|d1|医者:n|だ|[友達から聞いたのだが、]彼のお父さんは＿。|Друг сказал мне, что его отец врач.|I heard from a friend that his father is a doctor.
+4|d1|祭り:n|だ|[隣の人の話では、]今週末は＿。|Сосед говорит, что в эти выходные праздник.|My neighbour says there is a festival this weekend.
+4|d1|出し/出した|だ|[新聞によると、]あの作家が新しい本を＿。|В газете пишут, что тот писатель выпустил новую книгу.|According to the newspaper, that writer has brought out a new book.
+4|d1|難し/難しかった|だ|[先輩の話では、]去年の試験は＿。|Старшие студенты говорят, что прошлогодний экзамен был трудным.|Older students say last year's exam was hard.
+4|d1|結婚し/結婚した|だ|[手紙によると、]友人が先月＿。|Из письма я узнал, что друг в прошлом месяце женился.|According to the letter, my friend got married last month.
+4|d1|安全:na|だ|[旅行会社の説明では、]その町は＿。|В турфирме объяснили, что тот город безопасный.|The travel agency says that town is safe.
+3|d1|上がり/上がる|だ|[新聞によると、]来月から電気代が＿。|В газете пишут, что со следующего месяца электричество подорожает.|According to the paper, electricity prices will go up next month.
+3|d1|捕まり/捕まった|だ|[ニュースによると、]銀行強盗の犯人が＿。|По новостям, грабителя банка поймали.|According to the news, the bank robber has been caught.
+3|d1|独身:n|だ|[本人の話では、]部長はまだ＿。|Начальник сам говорит, что ещё не женат.|The department head says he is still single.
+3|d1|増え/増えている|だ|[調査によると、]一人で暮らす若者が＿。|По данным опроса, молодёжи, живущей отдельно, становится больше.|According to a survey, more young people are living alone.
+3|d1|中止:n|だ|[主催者によると、]花火大会は強風で＿。|Организаторы сообщили, что фейерверк отменён из-за сильного ветра.|According to the organisers, the fireworks have been cancelled because of strong winds.
+3|d1|重要:na|だ|[専門家によると、]睡眠の質がとても＿。|По словам специалистов, качество сна очень важно.|According to experts, the quality of sleep is very important.
+3|d1|厳し/厳しい|だ|[経験者の話では、]あの会社の面接はかなり＿。|Те, кто проходил, говорят, что собеседование в той компании довольно жёсткое.|People who have been through it say that company's interviews are quite tough.
+3|d1|完成し/完成した|だ|[市の発表によると、]新しい橋が＿。|Город сообщил, что новый мост достроен.|The city has announced that the new bridge is finished.
+3|d1|盛ん:na|だ|[ガイドの説明では、]この地方は漁業が＿。|Гид рассказал, что в этих краях развито рыболовство.|The guide says fishing thrives in this region.
+2|d1|倒産し/倒産した|だ|[新聞によると、]老舗の旅館が＿。|В газете пишут, что старинная гостиница обанкротилась.|According to the paper, a long-established inn has gone bankrupt.
+2|d1|延期:n|だ|[事務局からの連絡によると、]説明会は来月まで＿。|Из секретариата сообщили, что встреча отложена до следующего месяца.|According to the office, the briefing has been postponed until next month.
+2|d1|深刻:na|だ|[報告書によると、]この地域の水不足は＿。|Согласно отчёту, нехватка воды в этом районе серьёзная.|According to the report, the water shortage in this area is serious.
+2|d1|普及し/普及している|だ|[統計によると、]この国では電気自動車がかなり＿。|По статистике, в этой стране электромобили уже довольно распространены.|According to statistics, electric cars are quite widespread in this country.
+2|d1|著し/著しい|だ|[専門家によると、]この分野の進歩は＿。|По словам специалистов, прогресс в этой области поразительный.|According to experts, progress in this field is remarkable.
+2|d1|縮小し/縮小する|だ|[社長の説明では、]来年度は海外事業を＿。|По словам директора, в следующем году зарубежный бизнес сократят.|According to the president, overseas operations will be scaled back next year.
+1|d1|賄い/賄っている|だ|[関係者によると、]運営費は寄付で＿。|По словам причастных, расходы покрываются пожертвованиями.|According to those involved, running costs are covered by donations.
+1|d1|更迭され/更迭された|だ|[報道によると、]不祥事を受けて長官が＿。|По сообщениям СМИ, после скандала главу ведомства сняли.|According to reports, the agency chief has been dismissed over the scandal.
+1|d1|顕著:na|だ|[白書によると、]地方の人口減少はとりわけ＿。|Согласно официальному докладу, убыль населения особенно заметна в провинции.|According to the white paper, population decline is especially marked in rural areas.
+1|d1|末裔:n|だ|[郷土史家によると、]あの一家は武士の＿。|По словам краеведа, эта семья ведёт род от самураев.|According to a local historian, that family are descendants of samurai.
+1|d1|発足し/発足した|だ|[広報によると、]先週、新たな委員会が＿。|Пресс-служба сообщила, что на прошлой неделе начал работу новый комитет.|According to the press office, a new committee was launched last week.
+1|d1|撤廃され/撤廃される|だ|[政府の発表によると、]来春、その規制が＿。|По сообщению правительства, весной это ограничение снимут.|According to the government, the restriction will be abolished next spring.
