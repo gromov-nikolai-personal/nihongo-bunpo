@@ -1,0 +1,192 @@
+# уровень|схема|глагол|хвост|предложение ([..] = подсказка, ＿ = пропуск)|X (кого уважаем)|Y|RU|EN
+# s1: уважаемый человек назван. s2: действует собеседник. s3: просьба к собеседнику (ください)
+4|s1|見る|ました|[社長は]もうこの写真を＿か。|社長|-|Директор уже видел эту фотографию?|Has the president already seen this photo?
+4|s1|見る|て|[先生は]今、教室で学生の作文を＿[います]。|先生|-|Учитель сейчас в классе смотрит сочинения студентов.|The teacher is in the classroom looking at the students' essays.
+3|s2|見る|ました|[お客様]、新しいカタログはもう＿か。|お客様|-|Вы уже посмотрели новый каталог?|Have you already looked at our new catalogue?
+4|s3|見る|ください|[皆様]、右の画面を＿。|皆様|-|Посмотрите, пожалуйста, на экран справа.|Everyone, please look at the screen on the right.
+3|s3|見る|ください|詳しいことは、[お手元の]資料を＿。|皆様|-|Подробности смотрите, пожалуйста, в розданных материалах.|For details, please see the handout in front of you.
+2|s1|見る|て|[会長は]新しい工場を＿、大変満足された[ご様子でした]。|会長|-|Председатель осмотрел новый завод и, судя по всему, остался очень доволен.|The chairman looked around the new factory and seemed very satisfied.
+4|s1|食べる|ました|[先生は]昼ご飯に何を＿か。|先生|-|Что учитель ел на обед?|What did the teacher have for lunch?
+4|s1|食べる|ます|[社長は]毎朝、果物を＿。|社長|-|Директор каждое утро ест фрукты.|The president eats fruit every morning.
+4|s3|食べる|ください|[お客様]、どうぞ温かいうちに＿。|お客様|-|Угощайтесь, пожалуйста, пока не остыло.|Please eat it while it's warm.
+3|s2|食べる|ます|[お客様]、デザートは何を＿か。|お客様|-|Что вы желаете на десерт?|What would you like for dessert?
+3|s1|食べる|た|[部長が]昨日＿ケーキは、駅前の店の物[です]。|部長|-|Торт, который вчера ел начальник, из магазина у станции.|The cake the department head ate yesterday is from the shop by the station.
+4|s1|飲む|ます|[校長先生は]コーヒーを＿か。|校長先生|-|Директор школы пьёт кофе?|Does the principal drink coffee?
+4|s2|飲む|ます|[先生]、お茶とコーヒー、どちらを＿か。|先生|-|Сэнсэй, что вы будете: чай или кофе?|Sensei, would you like tea or coffee?
+3|s1|飲む|ました|[社長は]パーティーでワインを少し＿。|社長|-|На вечере директор выпил немного вина.|The president drank a little wine at the party.
+3|s3|飲む|ください|[お客様]、冷たいお茶です。どうぞ＿。|お客様|-|Вот холодный чай. Пейте, пожалуйста.|Here is some cold tea. Please have some.
+4|s1|行く|ます|[社長は]来週、大阪へ＿。|社長|-|На следующей неделе директор едет в Осаку.|The president is going to Osaka next week.
+4|s2|行く|ました|[先生]、夏休みはどこかへ＿か。|先生|-|Сэнсэй, вы куда-нибудь ездили на летних каникулах?|Sensei, did you go anywhere during the summer holidays?
+3|s1|行く|る|[部長が]出張に＿前に、この書類を見て[いただきましょう]。|部長|-|Давайте попросим начальника посмотреть эти бумаги, пока он не уехал в командировку.|Let's have the department head look at these papers before going on the business trip.
+3|s2|行く|る|[お客様]、空港まで＿なら、バスが便利です。|お客様|-|Если вы едете в аэропорт, удобнее всего на автобусе.|If you're going to the airport, the bus is convenient.
+4|s1|来る|ます|明日、[社長の奥様が]会社へ＿。|社長の奥様|-|Завтра в компанию придёт супруга директора.|The president's wife is coming to the office tomorrow.
+4|s1|来る|ました|受付です。[お客様が]＿。|お客様|-|Это ресепшен. Пришёл посетитель.|This is reception. A visitor has arrived.
+3|s1|来る|る|[先生が]＿まで、みんなで静かに待ちましょう。|先生|-|Давайте тихо подождём, пока придёт учитель.|Let's all wait quietly until the teacher comes.
+4|s2|来る|ました|[お客様]、日本へはいつ＿か。|お客様|-|Когда вы приехали в Японию?|When did you come to Japan?
+3|s3|来る#2|ください|[皆様]、ぜひ一度、私どもの店へ＿。|皆様|-|Непременно загляните как-нибудь в наш магазин.|Everyone, please do come to our shop sometime.
+3|s2|来る#2|る|[お客様]、こちらへ＿際は、地下鉄が便利です。|お客様|-|Добираться к нам удобнее всего на метро.|When you come here, the subway is convenient.
+2|s1|来る#2|ます|来月の式典には、[大臣も]＿。|大臣|-|На церемонию в следующем месяце приедет и министр.|The minister will also come to next month's ceremony.
+2|s1|来る#2|ました|[ご家族の皆様も]一緒に＿か。|ご家族の皆様|-|Ваша семья тоже приехала с вами?|Did your family come along too?
+4|s1|いる|ます|「[社長は]今どちらに＿か。」「会議室です。」|社長|-|«Где сейчас директор?» «В переговорной».|"Where is the president now?" "In the meeting room."
+4|s2|いる|ます|[お客様]、明日の夜はホテルに＿か。|お客様|-|Вы будете завтра вечером в гостинице?|Will you be at the hotel tomorrow evening?
+3|s1|いる|る|[先生が]研究室に＿うちに、質問に行きましょう。|先生|-|Пойдём зададим вопросы, пока учитель у себя в кабинете.|Let's go ask our questions while the professor is in the office.
+4|s1|いる|ます|[先生には]お子さんが三人＿。|先生|-|У учителя трое детей.|The teacher has three children.
+3|s1|いる|ます|[会長は]毎朝、公園を散歩して＿。|会長|-|Председатель каждое утро гуляет в парке.|The chairman takes a walk in the park every morning.
+3|s2|いる|ます|[失礼ですが、]どちらに住んで＿か。|お客様|-|Простите, а где вы живёте?|Excuse me, but where do you live?
+4|s1|する|ます|[社長は]日曜日によくゴルフを＿。|社長|-|По воскресеньям директор часто играет в гольф.|The president often plays golf on Sundays.
+4|s2|する|ます|[お客様]、お飲み物は何に＿か。|お客様|-|Что вы выберете из напитков?|What will you have to drink?
+4|s2|する|ました|[先生]、週末は何を＿か。|先生|-|Сэнсэй, что вы делали на выходных?|Sensei, what did you do at the weekend?
+3|s1|する|て|[先生は]長い間、日本の古い歌の研究を＿[います]。|先生|-|Профессор уже давно изучает старинные японские песни.|The professor has been researching old Japanese songs for a long time.
+2|s1|する|た|[社長が]＿決断は、正しかったと[存じます]。|社長|-|Полагаю, решение, которое принял директор, было верным.|I believe the decision the president made was the right one.
+4|s1|言う|ました|[先生は]「明日は休みです」と＿。|先生|-|Учитель сказал: «Завтра выходной».|The teacher said, "There is no class tomorrow."
+4|s2|言う|ました|[すみません、お客様]、今何と＿か。|お客様|-|Простите, что вы сейчас сказали?|I'm sorry, what did you just say?
+3|s1|言う|た|[部長が]＿とおりに、資料を直しました。|部長|-|Я исправил материалы так, как сказал начальник.|I corrected the materials just as the department head said.
+3|s2|言う|て|[お客様]、何かありましたら、遠慮なく＿[くださいませ]。|お客様|-|Если что-нибудь понадобится, говорите, не стесняйтесь.|If there is anything you need, please don't hesitate to say so.
+2|s1|言う#2|る|確かに、[会長の]＿ことにも一理ございます。|会長|-|Действительно, в словах председателя тоже есть резон.|Indeed, there is some truth in what the chairman says.
+4|s2|聞く|ました|[先生]、もうあのニュースを＿か。|先生|-|Сэнсэй, вы уже слышали эту новость?|Sensei, have you heard that news yet?
+3|s3|聞く|ください|分からないことがあれば、[お客様]、係の者に＿。|お客様|-|Если что-то непонятно, спросите, пожалуйста, у сотрудника.|If anything is unclear, please ask a member of staff.
+3|s1|聞く|て|[社長は]部下の意見をよく＿[います]。|社長|-|Директор хорошо прислушивается к мнению подчинённых.|The president listens carefully to subordinates' opinions.
+2|s1|聞く|たら|この話を[会長が]＿、きっとお喜びになるでしょう。|会長|-|Если председатель услышит об этом, он наверняка обрадуется.|If the chairman hears this, I'm sure it will be welcome news.
+4|s1|会う|ました|[社長は]昨日、銀行の人に＿。|社長|-|Вчера директор встречался с человеком из банка.|The president met someone from the bank yesterday.
+3|s2|会う|ました|[先生は]うちの弟にもう＿か。|先生|-|Сэнсэй, вы уже знакомы с моим младшим братом?|Sensei, have you met my younger brother yet?
+3|s1|会う#2|る|[部長が]新入社員に＿のは、今日が初めて[です]。|部長|-|Начальник сегодня впервые встречается с новыми сотрудниками.|Today is the first time the department head meets the new employees.
+4|s2|知る|={知|し}っていますか/ご{存|ぞん}じですか/{存|ぞん}じておりますか/ご{存|ぞん}じしていますか@f|[先生]、駅前の新しい店を＿。|先生|-|Сэнсэй, вы знаете новый магазин у станции?|Sensei, do you know the new shop by the station?
+3|s1|知る|={知|し}っています/ご{存|ぞん}じです/{存|ぞん}じております/ご{存|ぞん}じしています@f|そのことは[社長も]もう＿。|社長|-|Об этом уже знает и директор.|The president already knows about that, too.
+3|s2|知る|={知|し}っているとおり/ご{存|ぞん}じのとおり/{存|ぞん}じているとおり/ご{存|ぞん}じしているとおり@f|[皆様も]＿、日本は地震の多い国です。|皆様|-|Как вы знаете, в Японии часто бывают землетрясения.|As you all know, Japan has many earthquakes.
+2|s2|知る|={知|し}らなかった/ご{存|ぞん}じなかった/{存|ぞん}じなかった/ご{存|ぞん}じしなかった@f|[お客様が]＿のも無理はございません。|お客様|-|Неудивительно, что вы этого не знали.|It's no wonder you didn't know.
+3|s2|思う|ます|[先生は]この問題について、どう＿か。|先生|-|Сэнсэй, что вы думаете об этом вопросе?|Sensei, what do you think about this issue?
+2|s1|思う|て|[社長も]同じように＿[いらっしゃる]はずです。|社長|-|Директор наверняка думает так же.|The president surely thinks the same.
+2|s2|思う|る|高いと＿[お客様も]いらっしゃるかもしれません。|お客様|-|Возможно, некоторым покупателям это покажется дорогим.|Some customers may think it is expensive.
+4|s1|読む|ました|[先生は]私の手紙を＿か。|先生|-|Учитель прочитал моё письмо?|Did the teacher read my letter?
+4|s1|読む|ます|[社長は]毎朝、新聞を三つ＿。|社長|-|Директор каждое утро читает три газеты.|The president reads three newspapers every morning.
+3|s3|読む|ください|[お客様]、ご使用の前に説明書を＿。|お客様|-|Перед использованием прочитайте, пожалуйста, инструкцию.|Please read the instructions before use.
+4|s1|借りる|ました|[先生は]図書館で本を五冊＿。|先生|-|Учитель взял в библиотеке пять книг.|The teacher borrowed five books from the library.
+3|s2|借りる|る|[お客様]、車を＿場合は、免許証が必要です。|お客様|-|Чтобы взять машину напрокат, вам понадобятся права.|If you rent a car, you will need your driver's licence.
+4|s1|もらう|ました|[先生は]卒業生から花を＿。|先生|-|Учитель получил от выпускников цветы.|The teacher received flowers from the graduates.
+3|s1|あげる|ました|[社長は]お孫さんに時計を＿。|社長|-|Директор подарил внуку часы.|The president gave his grandchild a watch.
+4|s1|見せる|ました|[先生は]私たちに昔の写真を＿。|先生|-|Учитель показал нам старые фотографии.|The teacher showed us old photos.
+3|s3|見せる|ください|[お客様]、入り口でチケットを＿。|お客様|-|Покажите, пожалуйста, на входе билет.|Please show your ticket at the entrance.
+3|s1|訪ねる|ました|[会長は]先月、昔の友人を＿。|会長|-|В прошлом месяце председатель навестил старого друга.|The chairman visited an old friend last month.
+4|s1|寝る|ます|[先生は]いつも何時ごろ＿か。|先生|-|Во сколько учитель обычно ложится спать?|What time does the teacher usually go to bed?
+4|s2|寝る|ました|[お客様]、昨夜はよく＿か。|お客様|-|Вы хорошо спали этой ночью?|Did you sleep well last night?
+3|s1|寝る|て|しっ、静かに。[社長は]隣の部屋で＿[います]。|社長|-|Тсс, тише. Директор спит в соседней комнате.|Shh, quiet. The president is asleep in the next room.
+4|s1|着る|て|[校長先生は]今日、着物を＿[います]。|校長先生|-|Директор школы сегодня в кимоно.|The principal is wearing a kimono today.
+3|s1|着る|て|あの黒いコートを＿いる[方が、]社長[でいらっしゃいます]。|社長|-|Человек в чёрном пальто и есть директор.|The person in the black coat is the president.
+4|s1|帰る|ました|[部長は]もう＿か。|部長|-|Начальник уже ушёл домой?|Has the department head gone home already?
+4|s1|帰る|ます|[先生は]毎日何時に＿か。|先生|-|Во сколько учитель каждый день уходит домой?|What time does the teacher go home every day?
+3|s3|帰る|ください|[お客様]、雨が降っております。お気をつけて＿。|お客様|-|На улице дождь. Возвращайтесь домой осторожно.|It's raining. Please take care on your way home.
+3|s1|帰る|る|[社長が]＿ときに、このお土産を渡してください。|社長|-|Когда директор будет уходить, передайте ему этот подарок.|Please hand over this gift when the president leaves.
+4|s1|休む|ます|[先生は]明日、学校を＿。|先生|-|Завтра учителя не будет в школе.|The teacher will be absent from school tomorrow.
+3|s3|休む|ください|[お客様]、こちらのお部屋でゆっくり＿。|お客様|-|Отдохните, пожалуйста, в этой комнате.|Please have a good rest in this room.
+4|s2|使う|ます|[お客様]、はしを＿か。|お客様|-|Вам нужны палочки?|Will you be using chopsticks?
+4|s3|使う|ください|[お客様]、こちらのペンを＿。|お客様|-|Возьмите, пожалуйста, эту ручку.|Please use this pen.
+3|s1|使う|て|[先生は]十年前から同じ辞書を＿[います]。|先生|-|Учитель уже десять лет пользуется одним и тем же словарём.|The teacher has been using the same dictionary for ten years.
+4|s3|座る|ください|[お客様]、どうぞこちらのいすに＿。|お客様|-|Садитесь, пожалуйста, на этот стул.|Please have a seat in this chair.
+3|s1|座る|ました|[社長は]一番前の席に＿。|社長|-|Директор сел в первый ряд.|The president sat in the front row.
+3|s1|辞める|ました|[前の部長は]去年、会社を＿。|前の部長|-|Прежний начальник отдела ушёл из компании в прошлом году.|The former department head left the company last year.
+3|s2|始める|ました|[先生は]いつ茶道を＿か。|先生|-|Сэнсэй, когда вы начали заниматься чайной церемонией?|Sensei, when did you take up the tea ceremony?
+3|s2|決める|ました|[お客様]、ご注文は＿か。|お客様|-|Вы уже определились с заказом?|Have you decided what to order?
+2|s1|決める|た|これは[社長が]＿方針です。|社長|-|Этот курс определил директор.|This is a policy the president decided on.
+4|s3|待つ|ください|[お客様]、こちらで少々＿。|お客様|-|Подождите здесь немного, пожалуйста.|Please wait here for a moment.
+4|s1|待つ|て|課長、[お客様が]一階で＿[います]。|お客様|-|Шеф, на первом этаже вас ждёт клиент.|Chief, a customer is waiting on the ground floor.
+3|s2|待つ|ました|[お客様]、どのくらい＿か。|お客様|-|Как долго вы ждали?|How long did you wait?
+4|s2|持つ|={持|も}っていますか/お{持|も}ちですか/お{持|も}ちしていますか/ご{持|も}ちですか@b|[お客様]、割引券を＿。|お客様|-|У вас есть купон на скидку?|Do you have a discount coupon?
+3|s1|持つ|={持|も}っています/お{持|も}ちです/お{持|も}ちしています/ご{持|も}ちです@b|[社長は]車を五台も＿。|社長|-|У директора целых пять машин.|The president owns as many as five cars.
+3|s3|持つ|={持|も}ってきてください/お{持|も}ちください/お{持|も}ちしてください/ご{持|も}ちください@b|[皆様]、当日はお弁当と飲み物を＿。|皆様|-|Возьмите с собой, пожалуйста, обед и напитки.|Everyone, please bring a packed lunch and a drink on the day.
+4|s1|送る|ました|[先生は]卒業生に手紙を＿。|先生|-|Учитель отправил письма выпускникам.|The teacher sent letters to the graduates.
+3|s3|送る|ください|[お客様]、申込書はこちらの住所に＿。|お客様|-|Отправьте, пожалуйста, заявление на этот адрес.|Please send the application form to this address.
+4|s1|呼ぶ|て|田中さん、[社長が]＿[います]よ。|社長|-|Танака-сан, вас зовёт директор.|Tanaka, the president is calling for you.
+3|s3|呼ぶ|ください|[お客様]、ご用の際は、このボタンで係の者を＿。|お客様|-|Если что-то понадобится, вызовите сотрудника этой кнопкой.|If you need anything, please call the staff with this button.
+4|s1|話す|ます|[校長先生は]フランス語を＿か。|校長先生|-|Директор школы говорит по-французски?|Does the principal speak French?
+3|s1|話す|た|昨日、[先生が]＿ことを覚えていますか。|先生|-|Вы помните, о чём вчера говорил учитель?|Do you remember what the teacher talked about yesterday?
+3|s1|手伝う|ました|[先生も]文化祭の準備を＿。|先生|-|Учитель тоже помогал готовиться к школьному фестивалю.|The teacher also helped prepare for the school festival.
+4|s1|渡す|ました|[先生は]学生に一枚ずつ紙を＿。|先生|-|Учитель раздал студентам по листку.|The teacher handed each student a sheet of paper.
+3|s2|渡す|ました|[お客様]、パスポートはもう係の者に＿か。|お客様|-|Вы уже передали паспорт сотруднику?|Have you already handed your passport to the staff?
+4|s1|返す|ました|[先生は]学生にテストを＿。|先生|-|Учитель вернул студентам контрольные.|The teacher gave the tests back to the students.
+4|s3|返す|ください|[お客様]、傘は使い終わりましたら受付に＿。|お客様|-|Когда зонт будет не нужен, верните его, пожалуйста, на ресепшен.|Please return the umbrella to reception when you're finished with it.
+4|s1|貸す|ました|[先生は]弟に辞書を＿。|先生|-|Учитель одолжил моему брату словарь.|The teacher lent my brother a dictionary.
+3|s1|届ける|ました|[先生が]忘れ物を交番に＿。|先生|-|Учитель отнёс забытую вещь в полицейский участок.|The teacher took the lost item to the police box.
+3|s3|知らせる|ください|[お客様]、住所が変わりましたら、すぐに＿。|お客様|-|Если ваш адрес изменится, сразу сообщите нам, пожалуйста.|If your address changes, please let us know right away.
+3|s3|伝える|ください|[奥様にも]どうぞよろしく＿。|あなた|-|Передайте, пожалуйста, привет и вашей супруге.|Please give my best regards to your wife as well.
+3|s1|伝える|ました|[社長は]全員に感謝の気持ちを＿。|社長|-|Директор выразил всем благодарность.|The president conveyed his gratitude to everyone.
+4|s1|教える|て|[山田先生は]大学で歴史を＿[います]。|山田先生|-|Профессор Ямада преподаёт в университете историю.|Professor Yamada teaches history at a university.
+3|s3|教える|ください|[お客様]、恐れ入りますが、お電話番号を＿。|お客様|-|Будьте добры, назовите ваш номер телефона.|Excuse me, could you please tell me your phone number?
+3|s1|尋ねる|ました|[先生は]学生一人一人に名前を＿。|先生|-|Учитель спросил имя у каждого студента.|The teacher asked each student's name.
+3|s1|誘う|ました|[部長は]新入社員を食事に＿。|部長|-|Начальник пригласил новых сотрудников поужинать.|The department head invited the new employees to dinner.
+2|s1|預かる|て|大切な鍵は、[社長が]＿[います]。|社長|-|Важный ключ хранится у директора.|The president is keeping the important key.
+3|s2|預ける|ます|[お客様]、お荷物を＿か。|お客様|-|Вы будете сдавать багаж?|Would you like to check your luggage?
+4|s1|書く|ました|この本は[私たちの先生が]＿。|私たちの先生|-|Эту книгу написал наш учитель.|Our teacher wrote this book.
+4|s3|書く|ください|[お客様]、ここにお名前を＿。|お客様|-|Напишите здесь, пожалуйста, ваше имя.|Please write your name here.
+3|s1|書く|た|[社長が]＿手紙を英語に訳しました。|社長|-|Я перевёл на английский письмо, которое написал директор.|I translated the letter the president wrote into English.
+4|s1|作る|ました|このケーキは[先生が]自分で＿。|先生|-|Этот торт учитель испёк сам.|The teacher made this cake personally.
+3|s2|作る|ます|[お客様]、会員カードを＿か。|お客様|-|Хотите оформить карту клиента?|Would you like to have a membership card made?
+4|s2|選ぶ|ました|[お客様]、色はもう＿か。|お客様|-|Вы уже выбрали цвет?|Have you chosen a colour yet?
+3|s3|選ぶ|ください|[お客様]、この中からお好きな物を一つ＿。|お客様|-|Выберите, пожалуйста, что-нибудь одно на ваш вкус.|Please choose one that you like from these.
+4|s3|取る|ください|[皆様]、資料を一枚ずつ＿。|皆様|-|Возьмите, пожалуйста, по одному листу материалов.|Everyone, please take one handout each.
+2|s1|取る|ました|[先生は]若いころ、有名な賞を＿。|先生|-|В молодости профессор получил известную премию.|The professor won a famous prize when young.
+3|s1|調べる|て|[先生は]図書館で古い地図を＿[います]。|先生|-|Профессор изучает в библиотеке старые карты.|The professor is examining old maps in the library.
+4|s2|入れる|ます|[お客様]、コーヒーに砂糖を＿か。|お客様|-|Вы кладёте в кофе сахар?|Do you take sugar in your coffee?
+4|s1|答える|ました|[先生は]子供の質問に優しく＿。|先生|-|Учитель ласково ответил на вопрос ребёнка.|The teacher kindly answered the child's question.
+3|s3|答える|ください|[お客様]、簡単なアンケートに＿。|お客様|-|Ответьте, пожалуйста, на короткую анкету.|Please answer a short questionnaire.
+3|s1|断る|ました|[社長は]テレビの取材を＿。|社長|-|Директор отказался от интервью телевидению.|The president declined the TV interview.
+3|s1|勧める|ました|[先生は]学生にこの本を＿。|先生|-|Учитель посоветовал студентам эту книгу.|The teacher recommended this book to the students.
+2|s1|祝う|ました|[社長は]先週、お孫さんの入学を＿。|社長|-|На прошлой неделе директор отметил поступление внука в школу.|Last week the president celebrated his grandchild's starting school.
+2|s1|招く|ました|[会長は]社員をご自宅に＿。|会長|-|Председатель пригласил сотрудников к себе домой.|The chairman invited the employees to his home.
+2|s1|迎える|ました|[社長は]玄関で新入社員を＿。|社長|-|Директор встретил новых сотрудников у входа.|The president welcomed the new employees at the entrance.
+2|s1|任せる|ました|[部長は]大きな仕事を若い社員に＿。|部長|-|Начальник поручил важную работу молодому сотруднику.|The department head entrusted a big job to a young employee.
+2|s3|任せる|ください|[お客様]、修理のことなら私どもに＿。|お客様|-|Если нужен ремонт, доверьте его нам.|If it's a repair you need, please leave it to us.
+3|s1|頼む|ました|[社長は]秘書に切符の予約を＿。|社長|-|Директор попросил секретаря заказать билеты.|The president asked the secretary to book the tickets.
+3|s1|助ける|ました|[先生は]道で困っている子供を＿。|先生|-|Учитель помог ребёнку, попавшему в беду на улице.|The teacher helped a child in trouble on the street.
+3|s1|運ぶ|ました|[先生は]重い箱を一人で＿。|先生|-|Учитель один перенёс тяжёлую коробку.|The teacher carried the heavy box alone.
+3|s1|直す|ました|[先生は]学生の発音を＿。|先生|-|Учитель поправил произношение студента.|The teacher corrected the student's pronunciation.
+4|s2|探す|={探|さが}していますか/お{探|さが}しですか/お{探|さが}ししていますか/ご{探|さが}しですか@b|[お客様]、何か＿。|お客様|-|Вы что-то ищете?|Are you looking for something?
+2|s1|譲る|ました|[社長は]息子さんに会社を＿。|社長|-|Директор передал компанию сыну.|The president handed the company over to his son.
+4|s1|説明する|ました|[先生は]学生に文法を＿。|先生|-|Учитель объяснил студентам грамматику.|The teacher explained the grammar to the students.
+3|s1|説明する|た|[部長が]＿計画に、社員は全員賛成しました。|部長|-|План, который изложил начальник, поддержали все сотрудники.|All the employees agreed with the plan the department head explained.
+3|s1|案内する|ました|[校長先生は]新入生に学校の中を＿。|校長先生|-|Директор школы провёл новичков по школе.|The principal showed the new students around the school.
+4|s1|紹介する|ました|[先生は]クラスのみんなに留学生を＿。|先生|-|Учитель представил классу иностранного студента.|The teacher introduced the exchange student to the class.
+3|s1|相談する|ました|そのことについて、[社長は]弁護士に＿。|社長|-|По этому вопросу директор посоветовался с юристом.|The president consulted a lawyer about that matter.
+3|s3|相談する|ください|[お客様]、お困りのことがあれば、いつでも＿。|お客様|-|Если возникнут трудности, обращайтесь к нам в любое время.|If you have any problems, please consult us at any time.
+2|s1|報告する|ました|[社長は]今年の売り上げについて社員に＿。|社長|-|Директор доложил сотрудникам о продажах за этот год.|The president reported this year's sales to the employees.
+3|s1|招待する|ました|[先生は]結婚式に昔の学生を＿。|先生|-|Учитель пригласил на свадьбу своих бывших учеников.|The teacher invited former students to the wedding.
+3|s3|用意する|ください|[お客様]、お支払いの前に会員カードを＿。|お客様|-|Перед оплатой приготовьте, пожалуйста, карту клиента.|Please have your membership card ready before paying.
+3|s1|準備する|ました|発表の資料は、[部長が]全部＿。|部長|-|Все материалы к докладу подготовил сам начальник.|The department head prepared all the presentation materials.
+2|s1|依頼する|ました|[社長は]有名なデザイナーに仕事を＿。|社長|-|Директор заказал работу известному дизайнеру.|The president commissioned work from a famous designer.
+2|s3|回答する|ください|[お客様]、お手数ですが、今週中に＿。|お客様|-|Просим вас дать ответ до конца недели.|We apologise for the trouble, but please reply within this week.
+3|s3|返却する|ください|[お客様]、DVDは七日以内に＿。|お客様|-|Верните, пожалуйста, DVD в течение семи дней.|Please return the DVD within seven days.
+2|s1|推薦する|ました|[先生は]この学生を奨学金に＿。|先生|-|Профессор рекомендовал этого студента на стипендию.|The professor recommended this student for a scholarship.
+3|s3|連絡する|ください|[お客様]、遅れる場合は、お店に＿。|お客様|-|Если опаздываете, свяжитесь, пожалуйста, с нами.|If you are going to be late, please contact the shop.
+3|s1|連絡する|ました|[部長は]取引先にもう＿か。|部長|-|Начальник уже связался с клиентом?|Has the department head already contacted the client?
+3|s3|協力する|ください|[お客様]、館内は禁煙です。どうぞ＿。|お客様|-|В здании не курят. Просим вашего содействия.|Smoking is not allowed in the building. We ask for your cooperation.
+3|s1|挨拶する|ました|会の初めに、[社長が]＿。|社長|-|В начале вечера директор произнёс приветственное слово.|The president gave a greeting at the start of the gathering.
+2|s1|提案する|た|[部長が]＿企画が選ばれました。|部長|-|Был выбран проект, который предложил начальник.|The project proposed by the department head was chosen.
+4|s1|電話する|ました|[先生は]学生の家に＿。|先生|-|Учитель позвонил домой студенту.|The teacher phoned the student's home.
+3|s3|電話する|ください|[お客様]、ご予約は、こちらの番号に＿。|お客様|-|Чтобы забронировать, звоните, пожалуйста, по этому номеру.|To make a reservation, please call this number.
+3|s1|約束する|ました|[社長は]給料を上げると社員に＿。|社長|-|Директор пообещал сотрудникам поднять зарплату.|The president promised the employees a pay raise.
+3|s1|出席する|ます|明日の会議には、[社長も]＿。|社長|-|На завтрашнем совещании будет и директор.|The president will also attend tomorrow's meeting.
+3|s2|出席する|ます|[先生]、来週のパーティーに＿か。|先生|-|Сэнсэй, вы будете на вечере на следующей неделе?|Sensei, will you attend next week's party?
+3|s3|参加する|ください|[皆様]、どなたでもお気軽に＿。|皆様|-|Приглашаем всех желающих принять участие.|Everyone is welcome. Please feel free to join in.
+3|s1|参加する|ました|[校長先生も]マラソン大会に＿。|校長先生|-|Директор школы тоже участвовал в марафоне.|The principal also took part in the marathon.
+3|s3|利用する|ください|[お客様]、二階へはエレベーターを＿。|お客様|-|На второй этаж поднимайтесь, пожалуйста, на лифте.|Please use the lift to go up to the second floor.
+3|s2|利用する|る|[お客様]、プールを＿ときは、こちらで着替えてください。|お客様|-|Если пойдёте в бассейн, переоденьтесь, пожалуйста, здесь.|When you use the pool, please change here.
+3|s1|出発する|ます|[社長は]何時に＿か。|社長|-|Во сколько отправляется директор?|What time does the president depart?
+2|s1|到着する|ました|ただいま、[大使が]会場に＿。|大使|-|На место только что прибыл посол.|The ambassador has just arrived at the venue.
+2|s1|帰国する|ます|[先生は]来年の春にフランスから＿。|先生|-|Профессор вернётся на родину из Франции весной будущего года.|The professor will return home from France next spring.
+4|s2|注文する|た|[お客様が]＿のは、こちらのカレーですか。|お客様|-|Вы заказывали это карри?|Is this the curry you ordered?
+2|s2|購入する|る|[お客様]、チケットを＿場合は、二番の窓口へどうぞ。|お客様|-|Для покупки билетов пройдите, пожалуйста, к окну номер два.|If you are purchasing tickets, please go to window two.
+3|s3|記入する|ください|[お客様]、この用紙に住所と電話番号を＿。|お客様|-|Впишите, пожалуйста, в этот бланк адрес и телефон.|Please fill in your address and phone number on this form.
+3|s3|確認する|ください|[お客様]、お忘れ物がないか、もう一度＿。|お客様|-|Ещё раз проверьте, пожалуйста, не забыли ли вы чего-нибудь.|Please check once more that you haven't left anything behind.
+2|s3|検討する|ください|[お客様]、この機会にぜひ＿。|お客様|-|Воспользуйтесь случаем и обдумайте наше предложение.|Please take this opportunity to consider it.
+3|s1|旅行する|ました|[先生は]去年、奥様とイタリアを＿。|先生|-|В прошлом году учитель с супругой путешествовал по Италии.|The teacher travelled around Italy with his wife last year.
+3|s1|結婚する|ました|[先生は]三年前に＿。|先生|-|Учитель вступил в брак три года назад.|The teacher got married three years ago.
+2|s1|退職する|ました|[部長は]先月、三十年勤めた会社を＿。|部長|-|В прошлом месяце начальник ушёл из компании, где проработал тридцать лет.|Last month the department head retired from the company after thirty years.
+3|s2|卒業する|ました|[先生は]どちらの大学を＿か。|先生|-|Сэнсэй, какой университет вы окончили?|Sensei, which university did you graduate from?
+3|s1|心配する|て|田中君、[先生が]君のことを＿[いました]よ。|先生|-|Танака, учитель о тебе беспокоился.|Tanaka, the teacher was worried about you.
+2|s1|努力する|ました|[社長は]会社を守るために、長年＿。|社長|-|Директор долгие годы прилагал усилия, чтобы сохранить компанию.|The president made efforts for many years to protect the company.
+4|s1|待つ|ました|[先生は]駅で一時間も＿。|先生|-|Учитель целый час прождал на станции.|The teacher waited at the station for a whole hour.
+3|s1|使う|る|会議室は、午後から[社長が]＿予定[でございます]。|社長|-|После обеда переговорную займёт директор.|The president is scheduled to use the meeting room this afternoon.
+3|s2|持つ|る|[お客様]、荷物をたくさん＿ときは、カートが便利です。|お客様|-|Если у вас много вещей, удобно взять тележку.|When you are carrying a lot of luggage, a cart is convenient.
+3|s1|書く|て|[先生は]今、新しい小説を＿[います]。|先生|-|Сейчас учитель пишет новый роман.|The teacher is writing a new novel now.
+4|s2|来る|ました|[お客様]、今日は何で＿か。電車ですか。|お客様|-|На чём вы сегодня приехали? На электричке?|How did you come today? By train?
+3|s2|飲む|て|[先生]、お薬はもう＿[います]か。|先生|-|Сэнсэй, вы уже принимаете лекарство?|Sensei, are you taking the medicine already?
+3|s1|選ぶ|た|この絵は、[社長が]＿物[でございます]。|社長|-|Эту картину выбрал директор.|This picture was chosen by the president.

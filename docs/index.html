@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<title>使役・受身ドリル</title>
-<meta name="claude:search" content="Japanese grammar quiz for the passive, causative and causative-passive (受身形, 使役形, 使役受身形). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N4–N2 verb drill, flashcard trainer.">
+<title>日本語の文法の練習</title>
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N4–N2 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="使役・受身">
+<meta name="apple-mobile-web-app-title" content="文法の練習">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <style>
@@ -35,6 +35,16 @@ h1{font:800 clamp(30px,8vw,44px)/1.1 var(--jp);margin:0 0 8px}
 .go{display:block;width:100%;min-height:58px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;margin:0 0 10px}
 .go.two{background:var(--panel);color:var(--ink);font-size:17px;min-height:50px;margin-bottom:18px}
 h2{font-size:17px;margin:20px 0 6px}
+#topics{display:grid;gap:8px}
+#topics button{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;align-items:center;text-align:left;min-height:62px;padding:9px 14px;border-radius:10px;background:var(--panel);border:2px solid transparent}
+#topics button[aria-pressed=true]{border-color:var(--ink)}
+#topics i{width:26px;height:26px;border-radius:6px;border:2px solid var(--soft);display:grid;place-items:center}
+#topics [aria-pressed=true] i{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#topics svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}#topics [aria-pressed=false] svg{display:none}
+#topics b{display:block;font:700 18px/1.4 var(--jp)}#topics small{display:block;font-size:14px;line-height:1.35;color:var(--soft)}
+#topics span:last-child{color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
+.task{margin:0;color:var(--soft);font-size:15px}.task b{color:var(--ink);font-family:var(--jp)}
+#bars h3{font:600 15px/1.4 var(--jp);margin:12px 0 2px}
 .bar{display:grid;grid-template-columns:6.5em 1fr 6.5em;gap:10px;align-items:center;padding:4px 0;font-size:15px}
 .bar i{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}
 .bar span:last-child{text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
@@ -74,14 +84,15 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 @media(hover:hover){#quiz:not(.done) #ans button:hover{filter:brightness(1.1)}}
 </style></head><body>
 <main id="home">
- <div class="sign" aria-hidden="true"><b style="color:#fff">使</b><b style="color:#1b1600">役</b><b style="color:#fff">受</b><b style="color:#fff">身</b></div>
+ <div class="sign" aria-hidden="true"><b style="color:#fff">文</b><b style="color:#1b1600">法</b><b style="color:#fff">練</b><b style="color:#fff">習</b></div>
  <div class="in">
-  <h1 lang="ja">使役・受身ドリル</h1><p id="sub"></p>
+  <h1 lang="ja">日本語の文法の練習</h1><p id="sub"></p>
+  <h2 id="lTopics"></h2><div id="topics" role="group" aria-labelledby="lTopics"></div>
+  <p id="msg" role="status"></p>
   <button class="go" id="start"></button><button class="go two" id="review" hidden></button>
   <div class="row"><span id="lLang"></span><div class="seg" id="lang"></div></div>
   <div class="row"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
-  <p id="msg" role="status"></p>
   <h2 id="lForms"></h2><div id="bars"></div>
   <button class="quiet" id="reset"></button>
  </div>
@@ -91,17 +102,23 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
-<script src="data.js"></script><script src="texts.js"></script>
+<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
-const S={lang:'ru',levels:[4,3,2],furi:true,stat:{}};
+// Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
+const TOPICS={
+ voice:{data:DATA,form:FORM,forms:[0,1,2,3],ja:'受身・使役・使役受身',sub:['пассив, каузатив, каузатив-пассив','passive, causative, causative-passive','「先生に褒められた」「母に掃除させられた」など']},
+ keigo:{data:KEIGO,form:KFORM,forms:[0,1,2],ja:'敬語',sub:['простая речь, 尊敬語, 謙譲語','plain speech, 尊敬語, 謙譲語','普通の形・尊敬語・謙譲語の使い分け']}};
+const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
+const S={lang:'ru',topics:[...IDS],levels:[4,3,2],furi:true,stat:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+S.topics=S.topics.filter(k=>TOPICS[k]);if(!S.topics.length)S.topics=[...IDS];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5.5 5.5L20 6"/></svg>',CROSS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 const ruby=s=>s.replace(/\{([^|]*)\|([^}]*)\}/g,'<ruby>$1<rt>$2</rt></ruby>'),bare=s=>s.replace(/\{([^|]*)\|[^}]*\}/g,'$1');
 const li=()=>L3.indexOf(S.lang),T=()=>UI[S.lang];
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const pool=()=>DATA.filter(d=>S.levels.includes(d[1])),missed=()=>pool().filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]);
+const pool=()=>S.topics.flatMap(k=>TOPICS[k].data).filter(d=>S.levels.includes(d[1])),missed=()=>pool().filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]);
 let mode='all',cur=null,order=[],ok=0,no=0,answered=false,recent=[];
 
 function pickNext(){
@@ -110,8 +127,9 @@ function pickNext(){
   const fresh=c.filter(d=>!recent.includes(d[0]));if(fresh.length)c=fresh;
   if(mode==='all'){ // сначала новые; примерно каждая пятая карточка из прошлых ошибок
     const bad=c.filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]),neu=c.filter(d=>!S.stat[d[0]]);
-    if(bad.length&&(Math.random()<.2||!neu.length))c=bad;else if(neu.length){ // формы поровну
-      const f=shuf([0,1,2,3]).find(f=>neu.some(d=>d[3]===f));c=neu.filter(d=>d[3]===f)}
+    if(bad.length&&(Math.random()<.2||!neu.length))c=bad;else if(neu.length){ // темы поровну, внутри темы формы поровну
+      const k=shuf([...S.topics]).find(k=>neu.some(d=>topicOf[d[0]]===k)),n=neu.filter(d=>topicOf[d[0]]===k);
+      const f=shuf([0,1,2,3]).find(f=>n.some(d=>d[3]===f));c=n.filter(d=>d[3]===f)}
   }
   return c[Math.random()*c.length|0]}
 function score(){$('sOk').innerHTML=CHECK+ok;$('sNo').innerHTML=CROSS+no;$('sOk').setAttribute('aria-label',T().right+': '+ok);$('sNo').setAttribute('aria-label',T().wrong+': '+no)}
@@ -120,12 +138,12 @@ function ask(d){
   cur=d||pickNext();if(!cur){home(T().done);return}
   recent.push(cur[0]);if(recent.length>15)recent.shift();
   answered=false;order=shuf([0,1,2,3]);$('quiz').className='';score();
-  $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');$('exp0').innerHTML='';$('exp').innerHTML='';
+  $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');const k=topicOf[cur[0]];$('exp0').innerHTML=`<p class="task"><b lang="ja">${TOPICS[k].ja}</b> · ${T().task[k]}</p>`;$('exp').innerHTML='';
   $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}"><span>${ruby(cur[7][f])}</span></button>`).join('');
   $('next').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const a=cur[3],good=f===a,t=T(),n=li(),st=S.stat[cur[0]]||[0,0,0];
+  const topic=topicOf[cur[0]],kg=topic==='keigo',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),st=S.stat[cur[0]]||[0,0,0];
   good?ok++:no++;st[good?0:1]++;st[2]=good?1:0;S.stat[cur[0]]=st;save();score();
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
@@ -133,18 +151,18 @@ function answer(f){
   const sub=s=>s.replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):none[k][n]});
   $('quiz').className='done';
   for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
-    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${FORM.ja[g]}</small>`;
+    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${F.ja[g]}</small>`;
     if(g!==a&&g!==f)b.classList.add('dim')}
   $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`;
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].map(m=>bare(m[1]).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
   const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
-  const not=cur[2]==='n4'?NOT4:NOT[a],g=cur[5],rule=g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
-  const name=i=>lang==='ja'?FORM.ja[i]:`${FORM.ja[i]}, ${FORM[lang][i]}`;
+  const g=cur[5],not=kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const name=i=>lang==='ja'?F.ja[i]:`<span lang="ja">${F.ja[i]}</span>, ${F[lang][i]}`;
   const wrong=[0,1,2,3].filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
   $('exp').lang=lang;
   $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
-   `<h3>${name(a)}</h3><p>${sub(WHY[cur[2]][n])}</p>`+
+   `<h3>${name(a)}</h3><p>${sub((kg?KWHY:WHY)[cur[2]][n])}</p>`+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
    `<h3>${t.form}</h3><p><b class="ja">${cur[4]} → ${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;
@@ -154,20 +172,22 @@ let arm=false;
 function home(msg){
   const t=T();document.documentElement.lang=S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
   document.body.className=S.furi?'':'nofuri';
-  $('sub').textContent=t.sub;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';
+  $('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('back').textContent='‹ '+t.home;$('msg').textContent=msg||'';
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
   const seg=(id,a)=>$(id).innerHTML=a.map(([v,l,on])=>`<button data-v="${v}" aria-pressed="${on}">${l}</button>`).join('');
   seg('lang',[['ru','Русский'],['en','English'],['ja','日本語']].map(([v,l])=>[v,l,S.lang===v]));
   seg('level',[4,3,2].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
+  $('topics').innerHTML=IDS.map(k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${o.sub[li()]}</small></span><span>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`}).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
-  $('bars').innerHTML=[0,1,2,3].map(f=>{let r=0,w=0;for(const d of DATA)if(d[3]===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
-    const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${FORM.ja[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')+
+  $('bars').innerHTML=S.topics.slice().sort((a,b)=>IDS.indexOf(a)-IDS.indexOf(b)).map(k=>`<h3 lang="ja">${TOPICS[k].ja}</h3>`+TOPICS[k].forms.map(f=>{let r=0,w=0;for(const d of TOPICS[k].data)if(d[3]===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
+    const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${TOPICS[k].form.ja[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
     `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`}
 const begin=m=>{mode=m;ok=no=0;recent=[];$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(b){S.lang=b.dataset.v;save();home()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
+$('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];if(!n.length){$('msg').textContent=T().oneTopic;return}S.topics=n;save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
 $('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;save();home()};
 $('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};save();home()};
 addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;

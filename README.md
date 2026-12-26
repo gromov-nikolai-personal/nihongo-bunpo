@@ -8,7 +8,7 @@
 
 ## 日本語
 
-受身形・使役形・使役受身形の練習アプリです。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。N4〜N2レベルの語彙を使った502の例文があります。
+日本語の文法の練習アプリです。テーマは「受身・使役・使役受身」（502文）と「敬語」（500文）で、一つでも、組み合わせても練習できます。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。語彙はN4〜N2レベルです。敬語では、普通の形・尊敬語・謙譲語のほかに、「お見になる」のような誤った形も選択肢に出ます。
 
 ### インストール
 
@@ -45,12 +45,13 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 [Node.js](https://nodejs.org) が必要です。
 
-1. `data/` のファイルに一行追加します。正解の形によってファイルが分かれています（`plain`、`passive`、`causative`、`causative_passive`）。
+1. `data/` のファイルに一行追加します。正解の形によってファイルが分かれています（`plain`、`passive`、`causative`、`causative_passive`、敬語は `keigo_plain`、`keigo_sonkei`、`keigo_kenjo`）。
    ```
    レベル|説明の型|動詞|語尾|例文|X|Y|ロシア語訳|英語訳
    4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
    ```
    `＿` は空欄、`[...]` はヒントになる言葉、XとYは説明に出てくる人や物です（ない場合は `-`）。説明の型（`p1`、`c1`、`k1` など）は `docs/texts.js` にあります。
+   敬語の動詞の形と誤った形は `data/keigo_verbs.txt`、説明は `docs/keigo-texts.js` にあります。新しい動詞は先に `keigo_verbs.txt` に追加します。
 2. `npm install` と `npm run build` を実行します。動詞の四つの形とふりがなが自動で作られ、誤りがあれば表示されます。ふりがなの読みは `tools/readings.json` で直せます。
 3. 変更を `main` にpushすると、サイトも更新されます。
 
@@ -63,7 +64,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## Русский
 
-Тренажёр 受身形, 使役形 и 使役受身形: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. 502 предложения с лексикой N4–N2.
+Тренажёр японской грамматики: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. Темы: 受身・使役・使役受身 (502 предложения) и 敬語 (500 предложений), их можно выбирать по одной или вместе. Лексика N4–N2. В теме 敬語 среди вариантов есть простая речь, 尊敬語, 謙譲語 и несуществующая форма вроде お見になる.
 
 ### Установка
 
@@ -100,12 +101,13 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 Нужен [Node.js](https://nodejs.org).
 
-1. Допишите строку в файл из `data/`. Файл определяет верную форму: `plain`, `passive`, `causative` или `causative_passive`.
+1. Допишите строку в файл из `data/`. Файл определяет верную форму: `plain`, `passive`, `causative`, `causative_passive`, для кейго `keigo_plain`, `keigo_sonkei`, `keigo_kenjo`.
    ```
    уровень|схема|глагол|окончание|предложение|X|Y|русский|английский
    4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
    ```
    `＿` отмечает пропуск, `[...]` слова-подсказки, X и Y участников для объяснения (`-`, если не назван). Схемы объяснений (`p1`, `c1`, `k1` и другие) описаны в `docs/texts.js`.
+   Формы кейго и ошибочные варианты лежат в `data/keigo_verbs.txt`, объяснения в `docs/keigo-texts.js`. Новый глагол сначала добавьте в `keigo_verbs.txt`.
 2. Выполните `npm install` и `npm run build`. Сборка сама построит четыре формы глагола и фуригану и сообщит об ошибках. Неверное чтение исправляется в `tools/readings.json`.
 3. Отправьте изменения в `main`, сайт обновится сам.
 
@@ -118,7 +120,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## English
 
-A trainer for the passive (受身形), causative (使役形) and causative-passive (使役受身形): a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. 502 sentences with N4–N2 vocabulary.
+A Japanese grammar trainer: a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. Topics: 受身・使役・使役受身 (passive, causative, causative-passive; 502 sentences) and 敬語 (keigo; 500 sentences), on their own or combined. N4–N2 vocabulary. In the keigo topic the options are plain speech, 尊敬語, 謙譲語 and an incorrect form such as お見になる.
 
 ### Installation
 
@@ -155,12 +157,13 @@ Answers are stored only in the browser on your device and are not synced between
 
 You need [Node.js](https://nodejs.org).
 
-1. Add a line to a file in `data/`. The file determines the correct form: `plain`, `passive`, `causative` or `causative_passive`.
+1. Add a line to a file in `data/`. The file determines the correct form: `plain`, `passive`, `causative`, `causative_passive`, and for keigo `keigo_plain`, `keigo_sonkei`, `keigo_kenjo`.
    ```
    level|pattern|verb|ending|sentence|X|Y|Russian|English
    4|p1|叱る|た|宿題を忘れて、[先生に]＿。|私|先生|Учитель меня отругал.|I got scolded.
    ```
    `＿` marks the gap, `[...]` marks clue words, and X and Y are the participants named in the explanation (`-` if there is none). The explanation patterns (`p1`, `c1`, `k1` and others) are in `docs/texts.js`.
+   Keigo forms and the incorrect variants are in `data/keigo_verbs.txt`, and the explanations are in `docs/keigo-texts.js`. Add a new verb to `keigo_verbs.txt` first.
 2. Run `npm install` and `npm run build`. The build generates the four verb forms and the furigana and reports any errors. Wrong readings are fixed in `tools/readings.json`.
 3. Push the changes to `main` and the site updates itself.
 
