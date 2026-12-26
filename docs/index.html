@@ -121,7 +121,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=14"></script><script src="keigo.js?v=14"></script><script src="texts.js?v=14"></script><script src="keigo-texts.js?v=14"></script><script src="cond.js?v=14"></script><script src="cond-texts.js?v=14"></script><script src="jita.js?v=14"></script><script src="jita-texts.js?v=14"></script><script src="yari.js?v=14"></script><script src="yari-texts.js?v=14"></script><script src="sou.js?v=14"></script><script src="sou-texts.js?v=14"></script><script src="hazu.js?v=14"></script><script src="hazu-texts.js?v=14"></script><script src="joshi.js?v=14"></script><script src="joshi-texts.js?v=14"></script><script src="backup.js?v=14"></script>
+<script src="data.js?v=15"></script><script src="keigo.js?v=15"></script><script src="texts.js?v=15"></script><script src="keigo-texts.js?v=15"></script><script src="cond.js?v=15"></script><script src="cond-texts.js?v=15"></script><script src="jita.js?v=15"></script><script src="jita-texts.js?v=15"></script><script src="yari.js?v=15"></script><script src="yari-texts.js?v=15"></script><script src="sou.js?v=15"></script><script src="sou-texts.js?v=15"></script><script src="hazu.js?v=15"></script><script src="hazu-texts.js?v=15"></script><script src="joshi.js?v=15"></script><script src="joshi-texts.js?v=15"></script><script src="backup.js?v=15"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -130,7 +130,7 @@ self.LANG={};
 const tr=s=>LANG[S.lang]?.[s]??s;
 const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map(([k,r])=>tr(k).replace('{R}',()=>r&&tr(r))).join(S.lang==='zh'?'':' '):tr(a[1])};
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
-const loadLang=v=>L3.includes(v)||LANG[v]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src=`lang/${v}.js?v=14`;s.onload=()=>LANG[v]?ok():no();s.onerror=()=>{s.remove();no()};document.head.append(s)});
+const loadLang=v=>L3.includes(v)||LANG[v]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src=`lang/${v}.js?v=15`;s.onload=()=>LANG[v]?ok():no();s.onerror=()=>{s.remove();no()};document.head.append(s)});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -148,7 +148,8 @@ const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},sa
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
-if(!isLang(S.lang))S.lang='en';
+// язык по умолчанию: первый из языков системы, который у нас есть, иначе английский
+if(!isLang(old.lang))S.lang=(navigator.languages||[]).map(l=>l.toLowerCase().split('-')[0]).find(isLang)||'en';
 S.topics=[...new Set([...S.topics,...IDS.filter(k=>S.known&&!S.known.includes(k))])];S.known=[...IDS];
 S.topics=S.topics.filter(k=>TOPICS[k]);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
