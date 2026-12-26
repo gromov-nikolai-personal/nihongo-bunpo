@@ -1,0 +1,42 @@
+# уровень|схема|предложение|RU|EN    после @ в схеме свои неверные частицы через запятую
+5|o1|毎朝、[水]＿[飲みます]。|Каждое утро я пью воду.|I drink water every morning.
+5|o1|昨日、新しい[かばん]＿[買いました]。|Вчера я купил новую сумку.|I bought a new bag yesterday.
+5|o1|窓[＿開けてください]。|Откройте окно, пожалуйста.|Please open the window.
+5|o1|毎晩、[音楽]＿[聞きます]。|Каждый вечер я слушаю музыку.|I listen to music every evening.
+5|o1|私は[肉]＿[食べません]。|Я не ем мясо.|I don't eat meat.
+5|o1|寒いですから、[コート]＿[着ます]。|Холодно, поэтому я надену пальто.|It's cold, so I'll put on a coat.
+5|o2|次の[角]＿右に[曲がってください]。|На следующем углу поверните направо.|Turn right at the next corner.
+5|o2|おばあさんが[橋]＿[渡っています]。|Бабушка переходит мост.|An old woman is crossing the bridge.
+5|o2|毎朝、犬と[公園]＿[散歩します]。|Каждое утро я гуляю с собакой по парку.|I walk in the park with my dog every morning.
+5|o3|毎朝、八時に[うち]＿[出ます]。|Каждое утро я выхожу из дома в восемь.|I leave home at eight every morning.
+5|o3|次の駅で[電車]＿[降ります]。|Я выхожу из поезда на следующей станции.|I get off the train at the next station.
+4|o1|父は旅行先で[写真]＿[撮った]。|Папа фотографировал в поездке.|My father took photos on his trip.
+4|o1|友達に借りた[傘]＿[返した]。|Я вернул зонт, который одолжил у друга.|I returned the umbrella I had borrowed from a friend.
+4|o1|大切な[約束]＿[忘れてしまった]。|Я забыл о важной договорённости.|I forgot an important appointment.
+4|o1|警官が[泥棒]＿[捕まえた]。|Полицейский поймал вора.|The police officer caught the thief.
+4|o1|弟は[歯]＿[磨いている]。|Брат чистит зубы.|My little brother is brushing his teeth.
+4|o2@が,と,の|鳥が[空]＿[飛んでいる]。|По небу летит птица.|A bird is flying across the sky.
+4|o2@に,と,が|この[道]＿まっすぐ[行くと]、駅がある。|Если идти прямо по этой дороге, будет станция.|If you go straight along this road, there is a station.
+4|o2|車が家の[前]＿[通った]。|Мимо дома проехала машина.|A car passed in front of the house.
+4|o3|姉は去年、[大学]＿[卒業した]。|Сестра в прошлом году окончила университет.|My older sister graduated from university last year.
+4|o3|父は先月、[会社]＿[辞めた]。|Папа в прошлом месяце ушёл с работы.|My father left his company last month.
+3|o1|彼女は将来の[夢]＿[語った]。|Она рассказала о своей мечте.|She talked about her dream for the future.
+3|o1|会社は新しい[商品]＿[開発した]。|Компания разработала новый товар.|The company developed a new product.
+3|o1|お互いの[文化]＿[尊重する]。|Мы уважаем культуру друг друга.|We respect each other's culture.
+3|o1|彼は両親の[期待]＿[裏切った]。|Он обманул ожидания родителей.|He betrayed his parents' expectations.
+3|o2|船は狭い[海峡]＿[通り抜けた]。|Корабль прошёл через узкий пролив.|The ship passed through a narrow strait.
+3|o2|走者は最後の[坂]＿[駆け上がった]。|Бегун взбежал на последний холм.|The runner dashed up the final slope.
+3|o3@に,へ,で|彼は十八歳で[故郷]＿[離れた]。|В восемнадцать лет он покинул родные места.|He left his hometown at eighteen.
+2|o1|政府は消費税の[引き上げ]＿[検討している]。|Правительство рассматривает повышение потребительского налога.|The government is considering a consumption tax rise.
+2|o1|長年の[努力]＿[重ねて]、合格した。|Он сдал благодаря многолетнему труду.|He passed after years of effort.
+2|o4|この作品は実話[＿もとに]作られた。|Это произведение создано на основе реальной истории.|This work was based on a true story.
+2|o4|田中さん[＿はじめ]、多くの社員が参加した。|Участвовали многие сотрудники, начиная с Танаки.|Many employees took part, starting with Tanaka.
+2|o4|この事件[＿きっかけに]、法律が変わった。|Этот случай стал поводом изменить закон.|This incident led to a change in the law.
+2|o3|選手団は大きな声援の中、[空港]＿[後にした]。|Под громкие приветствия команда покинула аэропорт.|The team left the airport to loud cheers.
+1|o4|住民の不安[＿よそに]、工事は進められた。|Стройку продолжили, не обращая внимания на тревогу жителей.|Construction went ahead regardless of the residents' concerns.
+1|o4|東京公演[＿皮切りに]、全国を巡る。|Начав с выступления в Токио, они объедут всю страну.|Starting with the Tokyo show, they will tour the country.
+1|o4|台風で大会は中止[＿余儀なくされた]。|Из-за тайфуна соревнования пришлось отменить.|The typhoon forced the cancellation of the tournament.
+1|o4|この任務を果たせるのは、彼[＿おいて]ほかにいない。|Кроме него, с этой задачей никто не справится.|No one but him can carry out this task.
+1|o4|卑劣な犯行に怒り[＿禁じ得ない]。|Это подлое преступление не может не вызывать гнева.|One cannot help feeling anger at this despicable crime.
+1|o4|雨[＿ものともせず]、観客は声援を送り続けた。|Не обращая внимания на дождь, зрители продолжали болеть.|Undaunted by the rain, the spectators kept cheering.
+1|o1|彼は巧みに[責任]＿[逃れた]。|Он ловко уклонился от ответственности.|He skilfully evaded responsibility.

@@ -1,0 +1,50 @@
+# уровень|схема|предложение|RU|EN    после @ в схеме свои неверные частицы через запятую
+5|n1|[机の上]＿本が[あります]。|На столе лежит книга.|There is a book on the desk.
+5|n1|[庭]＿猫が[います]。|В саду кошка.|There is a cat in the garden.
+5|n1|兄は[東京]＿[住んでいます]。|Старший брат живёт в Токио.|My older brother lives in Tokyo.
+5|n2|毎朝、[六時]＿[起きます]。|Каждое утро я встаю в шесть.|I get up at six every morning.
+5|n2|[日曜日]＿買い物を[します]。|По воскресеньям я хожу за покупками.|I go shopping on Sundays.
+5|n2|私は[四月]＿[生まれました]。|Я родился в апреле.|I was born in April.
+5|n3@で,を,から|[妹]＿花を[あげました]。|Я подарил сестре цветы.|I gave my little sister flowers.
+5|n3@で,を,へ|昨日、[駅で][友達]＿[会いました]。|Вчера на станции я встретил друга.|I met a friend at the station yesterday.
+5|n3|分からない言葉を[先生]＿[聞きました]。|Я спросил у учителя непонятное слово.|I asked the teacher about a word I didn't know.
+5|n4|[いす]＿[座ってください]。|Садитесь на стул.|Please sit on the chair.
+5|n4|[電車]＿[乗ります]。|Я сажусь на поезд.|I get on the train.
+5|n4|[部屋]＿[入りました]。|Я вошёл в комнату.|I went into the room.
+5|n5|デパートへ靴を[買い]＿[行きます]。|Я иду в универмаг купить туфли.|I am going to the department store to buy shoes.
+5|n5@を,へ,と|明日、友達が[遊び]＿[来ます]。|Завтра ко мне придёт в гости друг.|A friend is coming over tomorrow.
+5|n6|妹は[医者]＿[なりました]。|Сестра стала врачом.|My little sister became a doctor.
+5|n7|この薬は[一日]＿[三回]飲みます。|Это лекарство принимают три раза в день.|Take this medicine three times a day.
+4|n4@で,を,から|この[紙]＿住所を[書いてください]。|Напишите, пожалуйста, адрес на этом листе.|Please write your address on this paper.
+4|n4|バスは十時に[空港]＿[着いた]。|Автобус прибыл в аэропорт в десять.|The bus arrived at the airport at ten.
+4|n4@で,を,から|[壁]＿絵を[かける]。|Я вешаю картину на стену.|I hang a picture on the wall.
+4|n3@で,を,と|会議の時間を[部長]＿[伝えた]。|Я сообщил начальнику время собрания.|I told the department head the time of the meeting.
+4|n1|この町には大きな工場がある。父はその[工場]＿[勤めている]。|В этом городе большой завод. Отец там работает.|There is a big factory in this town. My father works for it.
+4|n6@で,を,が|信号が[赤]＿[変わった]。|Светофор переключился на красный.|The light turned red.
+4|n6|部屋の温度を[二十度]＿[した]。|Я установил в комнате двадцать градусов.|I set the room temperature to twenty degrees.
+4|n8|弟は[父]＿よく[似ている]。|Брат очень похож на отца.|My little brother looks a lot like our father.
+4|n8|日本の[生活]＿もう[慣れました]。|Я уже привык к жизни в Японии.|I have got used to life in Japan.
+4|n8@を,へ,が|私はその[意見]＿[賛成だ]。|Я согласен с этим мнением.|I agree with that opinion.
+4|n5|父は空港へ祖母を[迎え]＿[行った]。|Папа поехал в аэропорт встречать бабушку.|My father went to the airport to meet my grandmother.
+4|n7|母は[一週間]＿[二回]プールで泳ぐ。|Мама плавает в бассейне два раза в неделю.|My mother swims at the pool twice a week.
+3|n8@を,へ,が|彼女の[歌声]＿[感動した]。|Её голос меня растрогал.|I was moved by her singing.
+3|n8|彼は[約束の時間]＿[遅れた]。|Он опоздал к назначенному времени.|He was late for the appointment.
+3|n8|その[計画]＿[反対する]人は多い。|Многие против этого плана.|Many people oppose the plan.
+3|n8|たばこは[体]＿[悪い]。|Курить вредно для здоровья.|Smoking is bad for your health.
+3|n3|犬が[弟]＿[かみついた]。|Собака вцепилась в брата.|The dog bit my little brother.
+3|n3@で,を,へ|私は[先生]＿[褒められた]。|Меня похвалил учитель.|I was praised by the teacher.
+3|n6@を,が,から|英語の本を[日本語]＿[翻訳した]。|Я перевёл английскую книгу на японский.|I translated an English book into Japanese.
+3|n4@を,と,から|傘を[電車の中]＿[置き忘れた]。|Я забыл зонт в поезде.|I left my umbrella on the train.
+2|n8|この映画は[事実]＿[基づいている]。|Этот фильм основан на реальных событиях.|This film is based on fact.
+2|n8|会社の[方針]＿[従う]。|Я следую политике компании.|I follow the company's policy.
+2|n8|彼は[責任感]＿[欠けている]。|Ему не хватает чувства ответственности.|He lacks a sense of responsibility.
+2|n8@で,を,と|台風の[被害]＿[備える]。|Мы готовимся к возможному ущербу от тайфуна.|We prepare for typhoon damage.
+2|n8|弁護士は[依頼人]＿[代わって]交渉した。|Адвокат вёл переговоры вместо клиента.|The lawyer negotiated on behalf of the client.
+2|n8|年齢[＿かかわらず]、だれでも参加できる。|Участвовать может любой, независимо от возраста.|Anyone can take part regardless of age.
+1|n8|彼の態度は[批判]＿[値する]。|Его поведение заслуживает критики.|His attitude deserves criticism.
+1|n8|この成功は日頃の[努力]＿[ほかならない]。|Этот успех не что иное, как плод ежедневного труда.|This success is nothing other than the result of daily effort.
+1|n8|遺族の悲しみは[想像]＿[難くない]。|Горе близких нетрудно представить.|It is not hard to imagine the grief of the bereaved.
+1|n8|彼は[信頼する]＿[足る]人物だ。|Он человек, достойный доверия.|He is a person worthy of trust.
+1|n8|[実情]＿[即して]制度を見直す。|Систему пересматривают с учётом реального положения дел.|The system is being revised in line with the actual situation.
+1|n8|その惨状は[見る]＿[堪えない]。|На это бедствие невозможно смотреть.|The devastation is unbearable to look at.
+1|n8|会社は[倒産する]＿[至った]。|Дело дошло до банкротства компании.|The company ended up going bankrupt.

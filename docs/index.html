@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>日本語の文法の練習</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, English or Japanese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="文法の練習">
@@ -107,7 +107,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
-<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script><script src="sou.js"></script><script src="sou-texts.js"></script><script src="hazu.js"></script><script src="hazu-texts.js"></script><script src="backup.js"></script>
+<script src="data.js"></script><script src="keigo.js"></script><script src="texts.js"></script><script src="keigo-texts.js"></script><script src="cond.js"></script><script src="cond-texts.js"></script><script src="jita.js"></script><script src="jita-texts.js"></script><script src="yari.js"></script><script src="yari-texts.js"></script><script src="sou.js"></script><script src="sou-texts.js"></script><script src="hazu.js"></script><script src="hazu-texts.js"></script><script src="joshi.js"></script><script src="joshi-texts.js"></script><script src="backup.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Новая тема: файл с данными, запись здесь и строка task в UI (texts.js)
@@ -118,7 +118,8 @@ const TOPICS={
  jita:{data:JITA,form:JFORM,forms:[0,1,2,3],ja:'自動詞・他動詞',sub:['ドアがあく или ドアを開ける, ている и てある','ドアがあく or ドアを開ける, ている and てある','「ドアがあく」「ドアを開ける」、「ている」「てある」']},
  yari:{data:YARI,form:YFORM,forms:[0,1,2,3,4,5],ja:'あげる・くれる・もらう',sub:['кто кому дал или помог, а также 差し上げる, くださる, いただく','who gave or helped whom, plus 差し上げる, くださる, いただく','「差し上げる」「くださる」「いただく」も練習します']},
  sou:{data:SOU,form:SFORM,forms:[0,1,2,3,4],ja:'そう・よう・らしい・みたい',sub:['на вид, по слухам, похоже на','appearance, hearsay, comparison','様子・伝聞・推量・たとえの使い分け']},
- hazu:{data:HAZU,form:HFORM,forms:[0,1,2,3,4],of:hGrp,names:['はず','わけ','べき','もの','こと'],ja:'わけ・はず・べき・もの・こと',sub:['ожидание, вывод, долг, совет, правило','expectation, conclusion, duty, advice, rules','予想・結論・義務・忠告などの使い分け']}};
+ hazu:{data:HAZU,form:HFORM,forms:[0,1,2,3,4],of:hGrp,names:['はず','わけ','べき','もの','こと'],ja:'わけ・はず・べき・もの・こと',sub:['ожидание, вывод, долг, совет, правило','expectation, conclusion, duty, advice, rules','予想・結論・義務・忠告などの使い分け']},
+ joshi:{data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']}};
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3]):d[3]; // по какой форме считать точность
 const IDS=Object.keys(TOPICS),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'ru',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},saved:0};
@@ -169,7 +170,7 @@ function ask(d){
   $('next').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),step=schedule(cur,good);
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),n=li(),step=schedule(cur,good);
   good?ok++:no++;save();score();
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
@@ -184,14 +185,14 @@ function answer(f){
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`+(step===null?'':`<p class="task back">${t.back[step]}</p>`);
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].flatMap(m=>m[1].split('＿')).map(m=>bare(m).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
   const cap=s=>s.replace(/^[а-я]/,c=>c.toUpperCase()).replace(/^[a-z]/,c=>c.toUpperCase());
-  const g=cur[5],not=hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const g=cur[5],not=jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i].map(s=>s.replace('{F}',q(fixed[i]))):x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
   const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang][lab(i)]}`;
   const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
   $('exp').lang=lang;
   $('exp').innerHTML=(lang==='ja'?'':`<p class="tr">${cur[lang==='ru'?10:11]}</p>`)+
-   `<h3>${name(a)}</h3><p>${sub((yr?yWhy(cur):(hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]])[n])}</p>`+
+   `<h3>${name(a)}</h3><p>${sub((yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]])[n])}</p>`+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
-   `<h3>${t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
+   `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(rule[n])}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(not[i][n]))}</li>`).join('')}</ul>`;
   $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0}
 
