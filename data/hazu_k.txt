@@ -1,0 +1,42 @@
+# уровень|схема|стиль|предложение|RU|EN    стиль: - простой, です вежливый; после @ свои неверные варианты (номера мест из tools/hazu.js через запятую)
+5|k5|です|[私は一度、]富士山に登った＿。|Я один раз поднимался на Фудзи.|I have climbed Mount Fuji once.
+5|k5|です|[私は前に、]この映画を見た＿。[でも、もう忘れました]。|Я раньше смотрел этот фильм. Но уже забыл.|I have seen this film before. But I've forgotten it.
+5|k4|です|[よく考えて、自分で決めました。]来年、日本へ行く＿。|Я хорошо подумал и сам решил: в следующем году поеду в Японию.|I thought it over and decided for myself. I'm going to Japan next year.
+5|k2|です|[大丈夫ですよ。]心配する＿。|Всё в порядке. Не нужно беспокоиться.|It's all right. There's no need to worry.
+5|k3|です|[この学校の規則では、]教室で日本語だけを使う＿。|По правилам этой школы в классе говорят только по-японски.|Under the school rules, only Japanese is used in the classroom.
+4|k1|-|[かぜを早く治したいなら、]ゆっくり寝る＿。|Хочешь быстрее выздороветь, так отлежись.|If you want to get over your cold quickly, get plenty of rest.
+4|k1|-|[日本語が上手になりたければ、]毎日話す＿。|Хочешь хорошо говорить по-японски, говори каждый день.|If you want to get good at Japanese, speak it every day.
+4|k2|-|[電話で済むから、]わざわざ行く＿よ。|Можно решить по телефону, ехать специально незачем.|It can be done by phone, so there's no need to go all the way there.
+4|k2|-|[時間はまだあるから、]急ぐ＿よ。|Время ещё есть, спешить незачем.|There's still time, so there's no need to hurry.
+4|k3|-|[うちの寮では、規則で]夜十時までに帰る＿。|По правилам нашего общежития вернуться нужно до десяти вечера.|Under the rules of our dormitory, we have to be back by ten.
+4|k3|-|[この図書館では、決まりで]本は二週間で返す＿。|По правилам этой библиотеки книги возвращают через две недели.|By the rules of this library, books are to be returned in two weeks.
+4|k4|-|[太ってきたので、自分で決めて、]今日から甘い物をやめる＿。|Я набираю вес и решил: с сегодняшнего дня никаких сладостей.|I've been putting on weight, so I've decided to give up sweets from today.
+4|k5|-|[私は子供のころ、一度だけ]入院した＿。|В детстве я один раз лежал в больнице.|I was in hospital just once as a child.
+4|k5|-@10,7,13|[私はたまに]朝ご飯を食べない＿。|Иногда я не завтракаю.|I sometimes don't eat breakfast.
+4|k6|-|[合格したと聞いて、どんなに]うれしかった＿。|Как же я обрадовался, узнав, что сдал!|How happy I was to hear I had passed!
+4|k6|-|[一人で暮らすのは、なんと]寂しい＿。|Как же одиноко жить одному!|How lonely it is to live alone!
+3|k1|-|[やせたかったら、]夜遅くに食べない＿。|Хочешь похудеть, не ешь поздно вечером.|If you want to lose weight, don't eat late at night.
+3|k1|-|[人に信用されたいなら、まず]時間を守る＿。|Хочешь, чтобы тебе доверяли, для начала не опаздывай.|If you want to be trusted, start by being punctual.
+3|k2|-|[君は悪くないのだから、]謝る＿よ。|Ты не виноват, извиняться незачем.|It's not your fault, so there's no need to apologise.
+3|k2|-|[一度失敗したくらいで、そんなに]落ち込む＿よ。|Из-за одной неудачи не стоит так расстраиваться.|There's no need to get so down over one failure.
+3|k3|-|[社内の規定により、]出張の費用は会社が払う＿。|По правилам компании командировки оплачивает она.|Under company rules, business travel is paid for by the company.
+3|k4|-|[夫婦で話し合って、]来年、家を建てる＿。|Мы с супругом обсудили и решили в следующем году строить дом.|My spouse and I talked it over and decided to build a house next year.
+3|k5|-|[私は以前、一度だけ]あの俳優と話した＿。|Однажды мне довелось поговорить с этим актёром.|I once spoke to that actor.
+3|k6|-|[連絡が取れなくて、どれほど]心配した＿。|Как же я волновался, когда не мог с тобой связаться!|How worried I was when I couldn't reach you!
+3|k6|-|[この日を何年]待った＿。|Сколько же лет я ждал этого дня!|How many years I have waited for this day!
+2|k1|-|[本気で優勝を狙うなら、]基礎を徹底する＿。|Если всерьёз метишь в чемпионы, доведи основы до совершенства.|If you are serious about winning, master the basics.
+2|k1|-|[相手を説得したければ、まず]言い分をよく聞く＿。|Хочешь убедить человека, сперва внимательно его выслушай.|If you want to persuade someone, first listen carefully to their side.
+2|k2|-|[単なるうわさなのだから、]いちいち気にする＿よ。|Это всего лишь слухи, не стоит каждый раз обращать внимание.|It's only gossip, so there's no need to let it bother you.
+2|k3|-|[契約上、]違約金は借り手が負担する＿。|По договору неустойку платит арендатор.|Under the contract, the penalty is borne by the tenant.
+2|k4|-|[散々迷った末、]内定を辞退する＿。|После долгих колебаний я решил отказаться от предложенной работы.|After much hesitation, I decided to turn down the job offer.
+2|k5|-|[私は若いころ、一度だけ]無断で欠勤した＿。|В молодости я один раз прогулял работу.|I skipped work without notice just once when I was young.
+2|k6|-|[恩師の励ましに、どれだけ]救われた＿。|Как же выручала меня поддержка учителя!|How much my teacher's encouragement helped me!
+1|k1|-|[真に再起を期するなら、まず]己の慢心を戒める＿。|Если действительно хочешь подняться вновь, сперва обуздай свою самонадеянность.|If you truly mean to make a comeback, first curb your own conceit.
+1|k1|-|[師の域に達したければ、]日々の鍛錬を怠らない＿。|Хочешь достичь уровня учителя, не пренебрегай ежедневными упражнениями.|If you want to reach your master's level, never neglect daily training.
+1|k2|-|[若気の至りなのだから、今さら]恥じる＿よ。|Это была ошибка молодости, теперь стыдиться незачем.|It was a youthful indiscretion, so there's no need to be ashamed now.
+1|k2|-|[相手の挑発なのだから、]まともに取り合う＿よ。|Это провокация, всерьёз отвечать незачем.|It's just provocation, so there's no need to take it seriously.
+1|k3|-|[条約の規定により、]紛争は国際機関に付託する＿。|По условиям договора споры передаются в международный орган.|Under the treaty, disputes are referred to an international body.
+1|k3|-|[定款により、]取締役の任期は二年とする＿。|По уставу срок полномочий директоров составляет два года.|Under the articles of incorporation, directors serve two-year terms.
+1|k4|-|[熟慮を重ねた末、]家業を継ぐ＿。|После долгих размышлений я решил продолжить семейное дело.|After careful deliberation, I decided to take over the family business.
+1|k6|-|[志半ばで倒れた彼は、どれほど]無念だった＿。|Как же горько было ему погибнуть, не осуществив задуманного!|How bitter it must have been for him to fall before achieving his goal!
+1|k6|-|[故郷を追われた人々の嘆きは、いかばかり]深い＿。|Как же глубока скорбь людей, изгнанных с родины!|How deep must be the grief of those driven from their homes!

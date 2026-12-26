@@ -1,9 +1,9 @@
-// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js
+// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js, docs/hazu.js
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),mod=path.resolve(process.argv[2]||root,'node_modules/kuromoji');
 const kuromoji=require(mod);
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),bare=keigo.bare;
+const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),bare=keigo.bare;
 const K=/[一-龯々〆]/;
 // исправления чтений: [слово целиком, чтение]
 const FIX=JSON.parse(fs.readFileSync(path.join(__dirname,'readings.json'),'utf8'));
@@ -44,16 +44,17 @@ function align(w,r){
   return parts.map(x=>K.test(x)?[x,m[i++]]:[x])}
 const enc=a=>a.map(([x,y])=>y?`{${x}|${y}}`:x).join('');
 kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw err;
-  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
-  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f])];
+  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
+  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f])];
   // чтения для отдельного слова
   const read=w=>{let q='';for(const tok of tk.tokenize(w)){const s=tok.surface_form;if(!K.test(s)){q+=s;continue}const a=tok.reading&&align(s,hira(tok.reading));if(!a){errs.push('чтение варианта '+w);return w}q+=enc(a)}return q};
   const readFix=w=>{let q='',i=0;while(i<w.length){const f=FIX.words.map(([a,b])=>[w.indexOf(a,i),a,b]).filter(x=>x[0]>=0).sort((x,y)=>x[0]-y[0])[0];if(!f){q+=read(w.slice(i));break}if(f[0]>i)q+=read(w.slice(i,f[0]));q+=enc(align(f[1],f[2]));i=f[0]+f[1].length}return q};
-  src.forEach(([topic,f,ans,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
+  src.forEach(([topic,f,place,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
     if(!l||l[0]==='#')return; const at=f+':'+(n+1),F=l.split(/\|(?![^{]*\})/);
     if(topic==='cond'||topic==='jita'||topic==='sou')F.splice(5,0,'-','-');if(topic==='yari')F.splice(2,0,'-');
+    if(topic==='hazu'){F.splice(2,0,'-');F.splice(5,0,'-','-')}
     if(F.length!==9){errs.push(at+' поля '+F.length);return}
-    let[lv,pat,v,t,s,X,Y,ru,en]=F;
+    let[lv,pat,v,t,s,X,Y,ru,en]=F;const ans=topic==='hazu'?hazu.ANS[pat]:place;
     if(![1,2,3,4,5].includes(+lv))errs.push(at+' уровень');
     if(pat[0]!==code)errs.push(at+' паттерн');
     if((s.match(/＿/g)||[]).length!==1)errs.push(at+' пропуск');
@@ -69,6 +70,9 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
     }else if(topic==='sou'){
       const r=sou.forms(v,t,ans,pat,n);if(!r){errs.push(at+' варианты '+v+' '+t);return}
       w=r.w;opts=w.map(x=>x&&readFix(x));g=r.cls;v=r.head;
+    }else if(topic==='hazu'){
+      w=opts=hazu.forms(pat,t);if(!w){errs.push(at+' варианты '+pat+' '+t);return}
+      g='-';v=hazu.E[ans][0];
     }else{
     const kana=FIX.verbs[v]||tk.tokenize(v).map(x=>hira(x.reading||x.surface_form)).join(''),last=tk.tokenize(v).pop();
     g=group(v)||(FIX.groups[v]||(/一段/.test(last.conjugated_type)?'1':/五段/.test(last.conjugated_type)?'5':last.pos==='形容詞'?'a':null));
@@ -119,7 +123,8 @@ w=c.w;
   write('jita.js','JITA','связь пары, предложение, [自動詞,他動詞,自動詞＋ている,他動詞＋てある]',out.jita);
   write('yari.js','YARI','-, предложение, [あげる,くれる,もらう,差し上げる,くださる,いただく], из них четыре',out.yari);
   write('sou.js','SOU','вид слова, предложение, [様態そう,伝聞そう,よう,らしい,みたい, те же пять с ошибкой], из них четыре',out.sou);
-  for(const[k,o]of Object.entries(out))console.log(k,o.length,'формы',(k==='yari'?[0,1,2,3,4,5]:k==='sou'?[0,1,2,3,4]:[0,1,2,3]).map(i=>o.filter(x=>x[3]===i).length).join('/'),[5,4,3,2,1].map(i=>'N'+i+':'+o.filter(x=>x[1]===i).length).join(' '));
+  write('hazu.js','HAZU','-, предложение, [места из tools/hazu.js], из них четыре',out.hazu);
+  for(const[k,o]of Object.entries(out))console.log(k,o.length,'формы',(k==='yari'?[0,1,2,3,4,5]:k==='sou'?[0,1,2,3,4]:k==='hazu'?hazu.E.slice(0,19).map((_,i)=>i):[0,1,2,3]).map(i=>o.filter(x=>x[3]===i).length).join('/'),[5,4,3,2,1].map(i=>'N'+i+':'+o.filter(x=>x[1]===i).length).join(' '));
   console.log(errs.join('\n'));
   if(process.argv[3]){console.log(Object.entries(verbs).map(x=>x.join('=')).join('  '));console.log(Object.keys(reads).join(' '))}
   if(errs.length)process.exitCode=1});

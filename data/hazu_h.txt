@@ -1,0 +1,35 @@
+# уровень|схема|стиль|предложение|RU|EN    стиль: - простой, です вежливый; после @ свои неверные варианты (номера мест из tools/hazu.js через запятую)
+5|h1|です|[田中さんは九時に家を出ましたから、]もう駅に着いている＿。|Танака вышел из дома в девять, так что уже должен быть на станции.|Tanaka left home at nine, so he should be at the station by now.
+5|h1|です|[今日は日曜日ですから、]銀行は休みの＿。|Сегодня воскресенье, так что банк должен быть закрыт.|Today is Sunday, so the bank should be closed.
+5|h1|です|鍵は[さっき机の上に置きましたから、]そこにある＿。|Я только что положил ключ на стол, он должен быть там.|I just put the key on the desk, so it should be there.
+5|h1|です|リーさんは[日本に十年住んでいますから、]日本語が上手な＿。|Ли живёт в Японии десять лет, так что должен хорошо говорить по-японски.|Lee has lived in Japan for ten years, so his Japanese should be good.
+5|h2|です|[山田さんは今アメリカにいます。]ここに来る＿。|Ямада сейчас в Америке. Не может быть, чтобы он сюда пришёл.|Yamada is in America now. There's no way he would come here.
+4|h1|-|[荷物は昨日送ったから、]明日には届く＿。|Посылку я отправил вчера, завтра она должна прийти.|I sent the parcel yesterday, so it should arrive tomorrow.
+4|h1|-|[彼は毎日練習しているから、]次の試合では勝てる＿。|Он тренируется каждый день, так что в следующем матче должен победить.|He practises every day, so he should be able to win the next match.
+4|h1|-|[説明書のとおりに作ったのだから、]ちゃんと動く＿。|Я собрал всё по инструкции, должно работать.|I built it according to the instructions, so it should work.
+4|h1|-|[会議は三時に終わる予定だから、]部長はもうすぐ戻る＿。|Собрание должно закончиться в три, так что начальник скоро вернётся.|The meeting is due to end at three, so the boss should be back soon.
+4|h1|-|[あの店は人気があるから、]予約しないと入れない＿。|Ресторан популярный, без брони туда, скорее всего, не попасть.|That restaurant is popular, so you shouldn't be able to get in without a booking.
+4|h2|-|[まだ三歳の子供に、]こんな難しい本が読める＿。|Не может трёхлетний ребёнок читать такую трудную книгу.|There's no way a three-year-old can read such a hard book.
+4|h2|-|[鍵をかけて出たのだから、]ドアが開いている＿。|Я запер дверь, когда уходил. Она не может быть открыта.|I locked the door when I left, so it can't be open.
+4|h3|-|[今日は海へ行く＿のに、]雨で行けなくなった。|Сегодня мы собирались на море, но из-за дождя не вышло.|We were supposed to go to the sea today, but the rain stopped us.
+4|h3|-|[彼も来る＿が、]急に熱が出て来られなかった。|Он тоже должен был прийти, но у него внезапно поднялась температура.|He was supposed to come too, but he suddenly got a fever.
+3|h1|-|[計算が正しければ、]全部で五万円になる＿。|Если расчёт верен, всего должно выйти пятьдесят тысяч иен.|If the calculation is right, it should come to fifty thousand yen in all.
+3|h1|-|[彼女は経済を専攻していたから、]この分野に詳しい＿。|Она изучала экономику, так что должна хорошо разбираться в этой области.|She majored in economics, so she should know this field well.
+3|h1|-|[薬を飲んだのだから、]一時間もすれば痛みは治まる＿。|Лекарство выпито, через час боль должна утихнуть.|You've taken the medicine, so the pain should ease in an hour.
+3|h1|-|[このデータは昨日保存したから、]パソコンに残っている＿。|Я вчера сохранил эти данные, они должны быть в компьютере.|I saved this data yesterday, so it should still be on the computer.
+3|h2|-|[あんなに正直な人が、]うそをつく＿。|Не может такой честный человек лгать.|Someone that honest would never lie.
+3|h2|-|[何の準備もしていないのだから、]うまくいく＿。|Подготовки никакой не было, хорошо пройти это не могло.|With no preparation at all, there's no way it will go well.
+3|h3|-|[新しい駅は去年完成する＿のに、]工事はまだ続いている。|Новую станцию должны были достроить в прошлом году, но работы всё идут.|The new station was supposed to be finished last year, but work is still going on.
+3|h3|-|[簡単に解決する＿問題が、]かえって複雑になってしまった。|Проблема должна была решиться легко, но только запуталась.|A problem that was supposed to be easy to solve ended up more complicated.
+2|h1|-|[在庫は先週補充したばかりだから、]まだ十分にある＿。|Запасы пополнили только на прошлой неделе, их ещё должно хватать.|We restocked only last week, so there should still be plenty.
+2|h1|-|[両者の合意は文書に残っているのだから、]証拠になる＿。|Соглашение сторон есть на бумаге, так что оно должно послужить доказательством.|The agreement is in writing, so it should serve as evidence.
+2|h1|-|[震度七にも耐えられる設計だから、]この程度の揺れでは倒れない＿。|Здание рассчитано на семь баллов, от такого толчка упасть не должно.|It is designed to withstand the strongest quakes, so it shouldn't collapse from a tremor like this.
+2|h2|-|[慎重な彼が、]確認もせずに契約する＿。|Он человек осторожный и не мог подписать договор без проверки.|He is so cautious, he would never sign a contract without checking.
+2|h2|-|[これほどの損害が、]一日で回復する＿。|Такой ущерб не может восполниться за один день.|Damage on this scale can't possibly be recovered in one day.
+2|h3|-|[予算内に収まる＿工事費が、]結局二倍に膨らんだ。|Стоимость работ должна была уложиться в бюджет, а в итоге удвоилась.|Construction costs that were supposed to stay within budget ended up doubling.
+1|h1|-|[綿密に検証を重ねたのだから、]この理論に矛盾はない＿。|Теорию тщательно проверяли, противоречий в ней быть не должно.|It has been rigorously tested, so there should be no contradictions in this theory.
+1|h1|-|[彼は長年その職に携わってきたのだから、]内情に精通している＿。|Он много лет на этой должности и должен хорошо знать внутреннюю кухню.|He has been in that job for years, so he should know the inside story well.
+1|h1|-|[双方が歩み寄りを見せているから、]交渉は近く妥結する＿。|Обе стороны идут на уступки, так что переговоры скоро должны завершиться соглашением.|Both sides are making concessions, so the talks should be settled soon.
+1|h2|-|[清廉潔白で知られる彼が、]賄賂を受け取る＿。|Он известен своей неподкупностью и не мог взять взятку.|He is known for his integrity. He would never take a bribe.
+1|h2|-|[付け焼き刃の知識で、]専門家を論破できる＿。|С нахватанными наспех знаниями специалиста не переспорить.|There's no way hastily acquired knowledge could defeat an expert in argument.
+1|h3|-|[円滑に進む＿交渉が、]思わぬ横やりで頓挫した。|Переговоры должны были пройти гладко, но сорвались из-за неожиданного вмешательства.|Talks that were supposed to go smoothly collapsed because of unexpected interference.

@@ -1,0 +1,32 @@
+# уровень|схема|стиль|предложение|RU|EN    стиль: - простой, です вежливый; после @ свои неверные варианты (номера мест из tools/hazu.js через запятую)
+5|b1|です|[借りた物は返さないといけません。]あなたは早く本を返す＿。|Взятое нужно возвращать. Вам следует скорее вернуть книгу.|You have to return what you borrow. You should give the book back soon.
+5|b2|です|[体によくないですから、]子供はお酒を飲む＿。|Это вредно, детям не следует пить спиртное.|It's bad for the body, so children should not drink alcohol.
+5|b3|です|[頭が痛いです。]昨日、もっと早く寝る＿。|Болит голова. Надо было вчера лечь пораньше.|I have a headache. I should have gone to bed earlier yesterday.
+4|b1|-|[悪いことをしたのだから、]君は彼女に謝る＿と思う。|Ты поступил плохо и, по-моему, должен перед ней извиниться.|You did something wrong, so I think you should apologise to her.
+4|b1|-|[みんなで使う部屋だから、]使った人が掃除する＿と思う。|Комната общая, и я считаю, что убирать должен тот, кто ею пользовался.|It's a shared room, so I think whoever used it should clean it.
+4|b1|-|[大切なことなのだから、]一人で決めないで、家族に相談する＿と思う。|Дело важное, и я думаю, не стоит решать одному: надо посоветоваться с семьёй.|It's important, so I think you should talk to your family rather than decide alone.
+4|b2|-|[相手に失礼だから、]約束の時間に遅れる＿。|Опаздывать на встречу не следует, это неуважение к человеку.|You shouldn't be late for an appointment, because it's rude.
+4|b2|-|[危ないから、]運転中に電話を使う＿。|За рулём не следует говорить по телефону, это опасно.|You shouldn't use the phone while driving, because it's dangerous.
+4|b3|-|[雨にぬれてしまった。]傘を持ってくる＿。|Я промок. Надо было взять зонт.|I got wet in the rain. I should have brought an umbrella.
+4|b3|-|[試験に落ちた。]もっと勉強する＿。|Я провалил экзамен. Надо было больше заниматься.|I failed the exam. I should have studied more.
+4|b3|-|[売り切れだ。]昨日買っておく＿。|Всё распродано. Надо было купить вчера.|It's sold out. I should have bought it yesterday.
+3|b1|-|[国民の税金なのだから、]政府は使い道をもっと詳しく説明する＿と思う。|Это налоги граждан, и правительство, я считаю, должно подробнее объяснять, на что они идут.|It's taxpayers' money, so I think the government should explain its use in more detail.
+3|b1|-|[環境を守るために、]私たちはごみを減らす＿と思う。|Я считаю, что ради природы мы должны сокращать количество мусора.|I think we should reduce waste to protect the environment.
+3|b1|-|[間違いに気づいたなら、]すぐに訂正する＿と思う。|Я думаю, заметив ошибку, её следует сразу исправить.|I think that if you notice a mistake, you should correct it at once.
+3|b2|-|[偏見につながるから、]人を外見で判断する＿。|Судить о людях по внешности не следует: это ведёт к предубеждениям.|You shouldn't judge people by appearance, because it leads to prejudice.
+3|b2|-|[信頼を失うから、]守れない約束をする＿。|Не следует обещать того, чего не выполнишь: потеряешь доверие.|You shouldn't make promises you can't keep, because you'll lose trust.
+3|b3|-|[歯がひどく痛む。]もっと早く歯医者に行く＿。|Зуб ужасно болит. Надо было раньше пойти к врачу.|My tooth hurts terribly. I should have gone to the dentist sooner.
+3|b3|-|[彼を傷つけてしまった。]言う前によく考える＿。|Я его обидел. Надо было подумать, прежде чем говорить.|I hurt him. I should have thought before I spoke.
+2|b1|-|[利用者の安全に関わる以上、]企業は欠陥を直ちに公表する＿と思う。|Раз речь о безопасности пользователей, компания, я считаю, обязана сразу сообщить о дефекте.|Since users' safety is at stake, I think the company should disclose the defect at once.
+2|b1|-|[同じ仕事をしているのだから、]賃金の格差は是正する＿と思う。|Работа одинаковая, и я считаю, что разницу в зарплатах следует устранить.|They do the same work, so I think the wage gap should be corrected.
+2|b2|-|[誤解を招くから、]根拠のない情報を広める＿。|Не следует распространять непроверенные сведения: это вводит в заблуждение.|You shouldn't spread unfounded information, because it is misleading.
+2|b2|-|[公平さを欠くから、]審査員は特定の候補者に肩入れする＿。|Члены жюри не должны поддерживать отдельных кандидатов: это несправедливо.|Judges should not favour particular candidates, because it is unfair.
+2|b3|-|[契約書の条件を見落としていた。]署名する前に専門家に確認する＿。|Я проглядел условие в договоре. Надо было до подписания показать его специалисту.|I overlooked a condition in the contract. I should have checked with an expert before signing.
+2|b3|-|[株価が暴落した。]もっと早く手放す＿。|Акции рухнули. Надо было продать их раньше.|The share price has crashed. I should have sold sooner.
+1|b1|-|[人命に関わる問題である以上、]当局は抜本的な対策を講じる＿と思う。|Раз речь о жизнях людей, власти, я считаю, обязаны принять коренные меры.|Since lives are at stake, I think the authorities should take drastic measures.
+1|b1|-|[不正が露呈した以上、]会長は潔く退く＿と思う。|Раз махинации вскрылись, председателю, я считаю, следует с достоинством уйти.|Now that the wrongdoing is exposed, I think the chairman should step down gracefully.
+1|b1|-|[言論の自由が脅かされている今こそ、]報道機関は毅然と声を上げる＿と思う。|Именно сейчас, когда свобода слова под угрозой, СМИ, я считаю, должны твёрдо поднять голос.|Now that free speech is threatened, I think the media should speak out firmly.
+1|b2|-|[司法の独立を損なうから、]政治家が判決に介入する＿。|Политики не должны вмешиваться в приговоры: это подрывает независимость суда.|Politicians should not interfere in rulings, because it undermines judicial independence.
+1|b2|-|[遺族の心情を思えば、]憶測で事件を語る＿。|Из уважения к чувствам близких не следует рассуждать о деле на основе догадок.|Out of consideration for the bereaved, one should not talk about the case on speculation.
+1|b3|-|[被害がここまで拡大した。]行政は早急に避難を促す＿。|Последствия оказались столь велики. Властям следовало срочно призвать к эвакуации.|The damage has spread this far. The authorities should have urged evacuation promptly.
+1|b3|-|[友は孤独のうちに逝った。]疎遠になる前に連絡を取る＿。|Друг умер в одиночестве. Надо было связаться с ним, пока мы не отдалились.|My friend died alone. I should have got in touch before we drifted apart.
