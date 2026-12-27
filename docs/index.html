@@ -122,19 +122,23 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=20"></script><script src="keigo.js?v=20"></script><script src="texts.js?v=20"></script><script src="keigo-texts.js?v=20"></script><script src="cond.js?v=20"></script><script src="cond-texts.js?v=20"></script><script src="jita.js?v=20"></script><script src="jita-texts.js?v=20"></script><script src="yari.js?v=20"></script><script src="yari-texts.js?v=20"></script><script src="sou.js?v=20"></script><script src="sou-texts.js?v=20"></script><script src="hazu.js?v=20"></script><script src="hazu-texts.js?v=20"></script><script src="joshi.js?v=20"></script><script src="joshi-texts.js?v=20"></script><script src="backup.js?v=20"></script><script src="voice.js?v=20"></script>
+<script src="data.js?v=21"></script><script src="keigo.js?v=21"></script><script src="texts.js?v=21"></script><script src="keigo-texts.js?v=21"></script><script src="cond.js?v=21"></script><script src="cond-texts.js?v=21"></script><script src="jita.js?v=21"></script><script src="jita-texts.js?v=21"></script><script src="yari.js?v=21"></script><script src="yari-texts.js?v=21"></script><script src="sou.js?v=21"></script><script src="sou-texts.js?v=21"></script><script src="hazu.js?v=21"></script><script src="hazu-texts.js?v=21"></script><script src="joshi.js?v=21"></script><script src="joshi-texts.js?v=21"></script><script src="backup.js?v=21"></script><script src="voice.js?v=21"></script><script src="events.js?v=21"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
 const MORE={zh:'中文',ko:'한국어',es:'Español',pt:'Português',fr:'Français',ne:'नेपाली',si:'සිංහල',vi:'Tiếng Việt',bn:'বাংলা',my:'မြန်မာ'},isLang=v=>L3.includes(v)||Object.hasOwn(MORE,v),TAG={zh:'zh-Hans'};
 self.LANG={};self.TRS={}; // TRS: переводы предложений на те же языки, файлы tr/<код>.js
 
+// Статистика (events.js), словарь событий в ANALYTICS.md. Без модуля вызовы ничего не делают
+const track=(name,params)=>self.EVENTS?.track(name,params);
+const setLang=v=>{if(v!==S.lang)track('LANGUAGE_CHANGED',{VALUE:v});S.lang=v;save()};
+
 const tr=s=>LANG[S.lang]?.[s]??s;
 const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map(([k,r])=>tr(k).replace('{R}',()=>r&&tr(r))).join(S.lang==='zh'?'':' '):tr(a[1])};
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=20`),TRS[v]||script(`tr/${v}.js?v=20`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=21`),TRS[v]||script(`tr/${v}.js?v=21`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -209,6 +213,7 @@ function answer(f){
   if(answered)return;answered=true;
   const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
   good?ok++:no++;save();score();
+  track('QUESTION_ANSWERED',{TOPIC:topic,QUESTION:bare(cur[6]).replace(/[\[\]]/g,''),ANSWER:bare(cur[7][f]),IS_CORRECT:good?1:0});
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
   const none={X:['говорящий','the speaker','話し手'],Y:['другой человек','someone else','ほかの人']};
@@ -278,7 +283,7 @@ async function exportFile(){
     const f=new File([text],name+'.txt',{type:'text/plain'});
     if(navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});done=true}catch(e){if(e.name==='AbortError')return}}
   if(!done){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download=name+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
-  S.saved=now;save();home();say(T().exported)}
+  S.saved=now;save();track('PROGRESS_SAVED');home();say(T().exported)}
 async function pickFile(){
   const f=$('file').files[0];$('file').value='';if(!f)return;keep();
   let d={error:'bad'};if(f.size<5e6)try{d=BACKUP.read(await f.text())}catch(e){}
@@ -296,28 +301,30 @@ function mergeFile(){
     S.saved=Math.min(d.saved,Date.now())}
   S.stat=m.stat;S.at=m.at;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){Object.assign(S,old);home();say(T().noStore);return}
+  track('PROGRESS_LOADED');
   const show=()=>{home();say(T().imported)};
   if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(show);else show()}
 $('exp1').onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
 const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];top3=null;open3=false;$('home').hidden=true;$('quiz').hidden=false;ask()};
-$('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('due').onclick=()=>begin('due');$('back').onclick=()=>home();$('next').onclick=()=>ask();
+$('start').onclick=()=>{track('START_CLICKED');begin('all')};$('review').onclick=()=>{track('REVIEW_MISTAKES_CLICKED');begin('review')};$('due').onclick=()=>{track('DUE_TODAY_CLICKED');begin('due')};
+$('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
-$('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}S.lang=b.dataset.v;save();home()};
+$('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}setLang(b.dataset.v);home()};
 function openLangs(){const t=T();$('lMore').textContent=t.more;$('mt').textContent=t.mt;$('shut').textContent=t.close;$('lmsg').textContent='';
   $('more').innerHTML=Object.entries(MORE).map(([v,l])=>`<button data-v="${v}" lang="${TAG[v]||v}" aria-pressed="${S.lang===v}">${l}</button>`).join('');if(!$('langs').open)$('langs').showModal()}
 $('more').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;
   try{await loadLang(v)}catch(e){$('lmsg').textContent=T().noLang;return}
-  if(!$('langs').open)return;S.lang=v;save();$('langs').close();home()};
+  if(!$('langs').open)return;setLang(v);$('langs').close();home()};
 $('shut').onclick=()=>$('langs').close();$('langs').onclick=e=>{if(e.target===$('langs')){const r=$('langs').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('langs').close()}};
-$('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
-$('voice').onclick=e=>{const b=e.target.closest('button');if(b){S.voice=b.dataset.v;save();home()}};
+$('furi').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v==='1';if(v!==S.furi)track('FURIGANA_CHANGED',{VALUE:v?'on':'off'});S.furi=v;save();home()}};
+$('voice').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;if(v!==S.voice)track('VOICE_CHANGED',{VALUE:v});S.voice=v;save();home()}};
 $('play').onclick=e=>{if(playing)VOICE.stop();else say3();if(e.detail)$('next').focus({preventScroll:true})}; // после мыши Enter снова ведёт к следующему вопросу
 $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.id==='more3'){open3=!open3;if(!open3)top3=null;home();$('more3').focus({preventScroll:true});return}
-  const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];S.topics=n;save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
-$('all').onclick=()=>{S.topics=S.topics.length?[]:[...IDS];save();home()};
-$('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;save();home()};
-$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();home()};
+  if(b.id==='more3'){open3=!open3;track('OTHER_TOPICS_CLICKED',{STATUS:open3?1:0});if(!open3)top3=null;home();$('more3').focus({preventScroll:true});return}
+  const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];S.topics=n;track('TOPIC_SELECTED',{STATUS:n.includes(v)?1:0,VALUE:v});save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
+$('all').onclick=()=>{track(S.topics.length?'CLEAR_ALL_CLICKED':'SELECT_ALL_CLICKED');S.topics=S.topics.length?[]:[...IDS];save();home()};
+$('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;track('JLPT_LEVEL_CHANGED',{STATUS:n.includes(v)?1:0,VALUE:'N'+v});save();home()};
+$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();track('PROGRESS_RESET');home()};
 addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
   else if(answered&&(e.key==='Enter'||e.key===' ')&&![$('back'),$('play')].includes(document.activeElement)&&document.activeElement?.tagName!=='A'){e.preventDefault();ask()}
