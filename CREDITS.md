@@ -12,7 +12,7 @@
 
 ### Предложения и тексты
 - Японские предложения для упражнений сгенерированы с помощью Claude (Anthropic). Это не цитаты из учебников и не выборка из готового корпуса.
-- Код, объяснения и переводы тоже подготовлены с помощью Claude. Переводы на китайский, корейский, испанский, португальский, французский, непальский, сингальский и вьетнамский носители языка не проверяли.
+- Код, объяснения и переводы тоже подготовлены с помощью Claude. Переводы на китайский, корейский, испанский, португальский, французский, непальский, сингальский, вьетнамский, бенгальский и бирманский носители языка не проверяли.
 - В предложениях и объяснениях возможны ошибки.
 - По условиям Anthropic права на сгенерированный текст, если они есть, передаются пользователю ([условия для частных лиц](licenses/anthropic-consumer-terms.txt), [коммерческие условия](licenses/anthropic-commercial-terms.txt)).
 
@@ -39,7 +39,7 @@ What the app uses and where it comes from. The license texts are in [`licenses/`
 
 ### Sentences and texts
 - The Japanese practice sentences were generated with Claude (Anthropic). They are not quoted from textbooks or taken from an existing corpus.
-- The code, explanations and translations were also prepared with Claude. No native speaker has checked the Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala and Vietnamese translations.
+- The code, explanations and translations were also prepared with Claude. No native speaker has checked the Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese translations.
 - The sentences and explanations may contain mistakes.
 - Under Anthropic's terms, any rights in the generated text are assigned to the user ([consumer terms](licenses/anthropic-consumer-terms.txt), [commercial terms](licenses/anthropic-commercial-terms.txt)).
 

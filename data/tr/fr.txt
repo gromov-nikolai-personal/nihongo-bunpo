@@ -1290,3 +1290,965 @@ ba38aa4|Pour créer une entreprise, un plan minutieux est indispensable.
 5b24050|Avant d’intenter un procès, il faut réunir assez de preuves.
 32c4ce2|Si vous déclarez forfait, prévenez au plus tard la veille du match.
 b8c1f60|Si tu critiques quelqu’un, écoute d’abord ce qu’il a à dire.
+de6d39b|Je joue avec mes amis au parc.
+6c62347|J’étudie à la bibliothèque tous les jours.
+4e1607c|J’ai déjeuné à la cantine.
+d76a9e6|J’ai acheté des chaussures au grand magasin.
+07b860e|J’attends mon ami devant la gare.
+403758f|Je vais à l’école en bus.
+c693d22|Je mange avec des baguettes.
+2cf790b|Veuillez écrire votre nom au crayon.
+a1d6a71|J’ai écrit une lettre en japonais.
+e390449|J’ai manqué l’école pour cause de maladie.
+8c979eb|Quelle est la plus haute montagne du monde ?
+d4ab8d3|De tous les fruits, c’est la pomme que je préfère.
+ad214ea|Hier, j’ai regardé un film tout seul.
+c4a4b85|Ces pommes coûtent deux cents yens les trois.
+2de6125|Hier, un match a eu lieu au gymnase.
+6ac3a29|Un policier recueille des témoignages sur les lieux de l’accident.
+ffa06fc|Coupez ce papier avec des ciseaux, s’il vous plaît.
+e106e10|J’ai appris cette nouvelle à la télévision.
+5be1eba|Cette boîte est en bois.
+b3041d3|Ma mère a fait des gâteaux avec du lait et des œufs.
+1c2dafd|Une vieille maison s’est écroulée à cause du séisme.
+96a644e|Les trains sont à l’arrêt à cause du typhon.
+a8eca1a|Toute la famille a pris une photo ensemble.
+dec4261|Ce travail peut être fini en une heure.
+0253666|C’est le plus grand de la classe.
+2a5c28d|Nous vous communiquerons les résultats par e-mail.
+d1f13e1|Il a accueilli les clients avec le sourire.
+c0c7c05|Le saké est fabriqué à partir de riz.
+20c46b9|Il a provoqué un grave accident par inattention.
+efba02c|J’ai la tête dans le brouillard par manque de sommeil.
+3252e6a|Les inscriptions se terminent aujourd’hui.
+b161ff4|À ma connaissance, c’est lui qui s’y connaît le mieux.
+f3ce287|Les habitants ont choisi un représentant par vote.
+d5353b0|Les travaux ont pris beaucoup de retard par manque de main-d’œuvre.
+f9177d5|Il a quitté l’entreprise pour raisons personnelles.
+50121ea|Une nouvelle proposition a été présentée lors de la conférence internationale.
+fdc0f90|Il a achevé son œuvre en seulement trois jours.
+ebc8ac7|Il a captivé l’auditoire par son habile éloquence.
+7e53491|Il a essayé de surmonter la crise avec des connaissances acquises à la hâte.
+c38cc09|Le gouverneur a été arrêté, soupçonné de corruption.
+0b100a1|Les employés qui s’effondrent de surmenage se succèdent sans fin.
+ca812f2|Les deux pays ont réglé le conflit par le dialogue et non par la force.
+173a627|Il y a un livre sur le bureau.
+b8124d0|Il y a un chat dans le jardin.
+296c25c|Mon grand frère habite à Tokyo.
+4039066|Je me lève à six heures tous les matins.
+b05959d|Je fais les courses le dimanche.
+343ab8c|Je suis né en avril.
+dfc8c41|J’ai offert des fleurs à ma petite sœur.
+e869363|Hier, j’ai rencontré un ami à la gare.
+9356fec|J’ai demandé au professeur un mot que je ne connaissais pas.
+82b299d|Asseyez-vous sur la chaise, s’il vous plaît.
+ee60474|Je monte dans le train.
+6401897|Je suis entré dans la pièce.
+8ed563e|Je vais au grand magasin acheter des chaussures.
+359e564|Demain, un ami vient me voir.
+383f2e6|Ma petite sœur est devenue médecin.
+22f0c29|Ce médicament se prend trois fois par jour.
+a87b7b5|Veuillez écrire votre adresse sur ce papier.
+7d68ca1|Le bus est arrivé à l’aéroport à dix heures.
+0968941|J’accroche un tableau au mur.
+817dec3|J’ai communiqué l’heure de la réunion au chef de service.
+8927217|Il y a une grande usine dans cette ville. Mon père y travaille.
+ae3d66d|Le feu est passé au rouge.
+cec737e|J’ai réglé la température de la pièce sur vingt degrés.
+8e4df75|Mon petit frère ressemble beaucoup à notre père.
+183d1f7|Je me suis déjà habitué à la vie au Japon.
+2cd6a5b|Je suis d’accord avec cette opinion.
+d15f8b5|Mon père est allé chercher ma grand-mère à l’aéroport.
+cc1621e|Ma mère nage à la piscine deux fois par semaine.
+33e6283|J’ai été ému par sa voix.
+86b5dc2|Il est arrivé en retard au rendez-vous.
+177d52a|Beaucoup de gens s’opposent à ce projet.
+61bf2f6|Fumer est mauvais pour la santé.
+d2bb40e|Le chien a mordu mon petit frère.
+72e59e6|J’ai été félicité par le professeur.
+de5d634|J’ai traduit un livre anglais en japonais.
+7d1cd25|J’ai oublié mon parapluie dans le train.
+34f3b11|Ce film est basé sur des faits réels.
+acae953|Je me conforme à la politique de l’entreprise.
+a470ec4|Il manque de sens des responsabilités.
+a73ee90|Nous nous préparons aux dégâts du typhon.
+a097c99|L’avocat a négocié au nom de son client.
+4ccff5d|Tout le monde peut participer, quel que soit son âge.
+ba76fb0|Son attitude mérite d’être critiquée.
+0b042fe|Ce succès n’est rien d’autre que le fruit d’efforts quotidiens.
+32284ae|Il n’est pas difficile d’imaginer le chagrin des proches.
+65231f7|C’est une personne digne de confiance.
+85f22c4|Le système est revu en fonction de la situation réelle.
+0afb6d5|Ce désastre est insoutenable à regarder.
+6ac2a24|L’entreprise a fini par faire faillite.
+8f38d66|Je bois de l’eau tous les matins.
+7d9722c|Hier, j’ai acheté un nouveau sac.
+563cf1b|Ouvrez la fenêtre, s’il vous plaît.
+6cd3eb3|J’écoute de la musique tous les soirs.
+a18b680|Je ne mange pas de viande.
+39a3b6c|Il fait froid, alors je mets un manteau.
+5cec4ed|Tournez à droite au prochain coin de rue.
+0d1bb2c|Une vieille dame traverse le pont.
+de426b4|Tous les matins, je me promène au parc avec mon chien.
+1df2a8a|Je pars de chez moi à huit heures tous les matins.
+19c92a5|Je descends du train à la prochaine gare.
+5599029|Mon père a pris des photos pendant son voyage.
+774143d|J’ai rendu le parapluie qu’un ami m’avait prêté.
+c72c26e|J’ai oublié un rendez-vous important.
+fad5575|Le policier a attrapé le voleur.
+27bde76|Mon petit frère se brosse les dents.
+c9653f2|Un oiseau vole dans le ciel.
+7065999|Si on va tout droit sur cette route, il y a une gare.
+f53e285|Une voiture est passée devant la maison.
+d3ce62c|Ma grande sœur a fini l’université l’an dernier.
+31c87c2|Mon père a quitté son entreprise le mois dernier.
+6f66f51|Elle a parlé de son rêve d’avenir.
+7545e21|L’entreprise a mis au point un nouveau produit.
+86b7c14|Nous respectons nos cultures respectives.
+85f3ece|Il a trahi les attentes de ses parents.
+9919ad6|Le bateau a franchi un détroit resserré.
+e299df4|Le coureur a gravi la dernière côte en courant.
+8288d1d|Il a quitté sa ville natale à dix-huit ans.
+ced280f|Le gouvernement étudie une hausse de la taxe sur la consommation.
+2bb7858|Il a réussi après des années d’efforts.
+7c4e440|Cette œuvre a été créée à partir d’une histoire vraie.
+c22c4fc|De nombreux employés ont participé, à commencer par Tanaka.
+edf0a1b|À la suite de cette affaire, la loi a changé.
+58ff6f5|L’équipe a quitté l’aéroport sous les acclamations.
+4bce834|Les travaux se sont poursuivis au mépris des inquiétudes des habitants.
+5320aa8|À commencer par le spectacle de Tokyo, ils feront une tournée dans tout le pays.
+531f8c5|Le typhon a contraint à annuler le tournoi.
+d1f9a41|Personne d’autre que lui ne peut accomplir cette mission.
+d98030d|On ne peut s’empêcher d’être en colère devant ce crime odieux.
+9c00e35|Sans se soucier de la pluie, les spectateurs ont continué d’encourager.
+2574aa4|Il a habilement échappé à ses responsabilités.
+9ac3a82|Demain, je vais à Kyoto.
+736619d|Je rentre chez moi à six heures.
+cda522d|Le mois prochain, un ami vient au Japon.
+73a711a|On tourne à droite au prochain feu.
+52e6e7a|C’est une lettre pour ma mère.
+cd66afb|J’ai acheté un cadeau pour mon ami.
+7b1df00|Les oiseaux se sont envolés vers le sud.
+171e67a|Par ici, je vous prie.
+ca1af7b|Mon père est parti pour Osaka en déplacement professionnel.
+6e0686f|J’ai offert des fleurs au professeur en remerciement.
+dc80fb7|C’est mon premier voyage à l’étranger.
+acfea33|Pouvez-vous m’indiquer le chemin de la gare ?
+80ca93d|Je m’inquiète des effets sur les enfants.
+8f7e409|J’ai décidé de poursuivre mes études à l’université.
+287fd61|Nous avons affiché un avis aux clients à l’entrée.
+af347a4|Le bateau a lentement gagné le large.
+956b8a5|Nous continuons d’aider la région sinistrée.
+814abad|L’intérêt pour les questions environnementales grandit.
+35c3f68|Le mécontentement envers le gouvernement se répand.
+2c5a70d|Il n’y a pas de raccourci vers le succès.
+12c860a|Nous rendons hommage à la mémoire du défunt.
+3ac3160|Son obsession du pouvoir l’a rendu fou.
+e9d8b68|J’éprouve une profonde vénération pour mon ancien maître.
+cc3966b|On manque d’égards envers les minorités.
+add8965|Dimanche, j’ai vu un film avec un ami.
+5669067|Je dîne avec ma famille tous les soirs.
+a7101f4|Ma grande sœur s’est mariée avec un Américain.
+48f5117|Hier, je me suis disputé avec mon petit frère.
+366949b|Mon sac est le même que le vôtre.
+5e0b73d|Le professeur a dit : « Silence, s’il vous plaît. »
+c6865fe|Je pense qu’il pleuvra demain.
+5490a6f|Je m’appelle Lee.
+a738206|J’ai acheté du pain et des œufs.
+3436187|Il y a un livre et un cahier sur le bureau.
+956f71e|Je veux partir en voyage en tête à tête avec mon amoureux.
+2f5b3bb|Je suis arrivé en retard à l’heure convenue avec Tanaka.
+a0f2751|J’en ai discuté avec un ami et nous avons fixé la date du voyage.
+50a3e76|Ce tableau est différent de l’original.
+2b1c66a|Je compare Tokyo à Osaka.
+d0ffc72|Cette fleur s’appelle « sakura » en japonais.
+102c695|Il a dit qu’il rentrerait dans son pays le mois prochain.
+07dd51a|J’ai l’intention de faire du sport tous les jours.
+cc5e733|Que préférez-vous, la viande ou le poisson ?
+c19f544|Il s’est opposé au président à cause d’une divergence d’opinion.
+9201156|J’ai donné rendez-vous à un vieil ami devant la gare.
+e57c2ae|Ce problème concerne notre vie.
+3d0a186|À l’entrée, il est écrit « Entrée interdite ».
+b4463c7|Tout le monde l’appelle un génie.
+8a535d2|Le médecin m’a dit de me reposer un peu.
+0baab33|Notre société fait affaire avec des entreprises étrangères.
+c3886ef|Il a rivalisé à armes égales avec les meilleurs du monde.
+3161f03|La police pense que l’accident est dû à un excès de vitesse.
+147b27b|L’idéal diffère de la réalité.
+a3e6cd2|La force physique décline avec l’âge.
+9f3ed58|Il a donné son avis en tant qu’expert.
+6788782|L’effort allié au talent a donné un résultat magnifique.
+3e7e4f0|Comme c’est le premier jour du long week-end, les routes sont très encombrées.
+e679dcf|Même pour un expert, il est difficile de prévoir.
+cf8f569|Quant à mon fils, il ne fait que jouer aux jeux vidéo tous les jours.
+bf89e09|Si c’est mon enfant qui le demande, je ne peux pas refuser.
+284c4dc|Il s’est associé à des gangsters pour commettre des fraudes.
+fde27b1|Le magasin a ouvert à neuf heures du matin. Beaucoup de gens sont entrés.
+3a73cfe|La bibliothèque ferme dans cinq minutes. Sortons vite.
+75fddff|À six heures, les lumières de la ville se sont allumées.
+79d7ad6|Hier soir à dix heures, la lumière s’est éteinte.
+96a6f3f|Le cours commence à huit heures et demie.
+1aff6db|Le film vient de commencer.
+26ae89c|Le bus s’est arrêté devant la gare. Des gens sont descendus.
+78cc82f|Un nouveau livre est sorti hier.
+5fa0ae9|Un chat vient d’entrer dans la maison.
+b38403c|Dès neuf heures, les gens ont fait la queue devant le magasin.
+f6320ef|Je pars de chez moi à sept heures tous les matins.
+db893bc|Hier, j’ai traversé tout seul un grand pont.
+b270704|Hier, mon ordinateur est soudain tombé en panne.
+b524018|Le verre est tombé par terre et s’est cassé aussitôt.
+badea7f|À l’instant, une feuille est tombée de l’arbre sous le vent.
+363cdd8|Un gros séisme s’est produit hier soir.
+b4ccc1c|La date du voyage a enfin été fixée hier.
+ae1812c|La clé perdue vient d’être retrouvée. Ouf !
+2c44283|J’ai pris un médicament et le lendemain, mon rhume était guéri.
+fba5486|Hier, beaucoup d’enfants se sont rassemblés au parc.
+81b813a|Le nom du magasin a changé l’an dernier.
+7cd2ada|Cinq minutes plus tard, l’eau a bouilli. La bouilloire a sifflé.
+47948e0|Le mois dernier, le prix du bus a soudain augmenté.
+00d04ee|Un colis de ma mère vient d’arriver.
+766eba0|Vingt minutes plus tard, le pain était cuit. Ça sent bon.
+176be7f|Le fil s’est cassé quand j’ai tiré dessus.
+534eb40|Ma grand-mère vient de descendre du bus devant l’hôpital.
+eb50b34|Hier soir, je suis passé tout seul par une rue sombre.
+a6e746a|Une heure plus tard, la climatisation remarchait. Il a fait frais.
+a2d50f2|À l’instant où un vent fort a soufflé, un arbre du jardin est tombé.
+d9ca7ab|L’an dernier, après un passage à la télé, le nombre de clients a soudain augmenté.
+ba420e3|Après trois jours au lit avec un rhume, mon poids a baissé de deux kilos.
+3965b29|Mon pantalon s’est déchiré quand je suis tombé.
+e253a55|En pleine nuit, le téléphone a soudain sonné.
+c981aa7|Un bouton de ma chemise vient de se défaire.
+9a093c9|Dès que le soleil est sorti, le bonhomme de neige a fondu.
+0fd091c|Le petit oiseau s’est échappé quand j’ai ouvert la cage.
+676fc31|Hier, mon petit frère a perdu une dent.
+573f6a4|L’opération d’hier soir a sauvé la vie du chien.
+fe41407|À cet instant, tout le monde a compris ce qu’il ressentait.
+d6bdf5e|Quand j’ai appuyé sur le bouton, la machine s’est soudain mise en marche.
+930f714|Il a quitté sa ville natale quand il avait dix-huit ans.
+c061bc1|La soupe a refroidi pendant que nous parlions.
+3e36d0d|Juste après les fortes pluies, le flanc de la montagne s’est effondré.
+570d44d|Le jour même, la rumeur s’est répandue dans l’école.
+f560f06|Le pull a rétréci au lavage.
+995866b|Après l’incident, l’intérêt pour la sécurité a soudain grandi.
+25b1672|Le mois dernier, un vieux commerce établi de longue date a fait faillite.
+a6517ef|Pendant que je pêchais, un hameçon s’est planté dans mon doigt.
+3489f26|La semaine dernière, un nouveau joueur a rejoint l’équipe.
+a667f08|Juste après la collision, le bateau a coulé.
+3b1959a|La discussion d’hier a d’un coup approfondi notre compréhension mutuelle.
+5c47859|À l’instant où le vent a soufflé, l’affiche s’est décollée.
+1433a40|Une demi-heure plus tard, l’agitation s’est enfin calmée.
+7e01994|En appel hier, le jugement de première instance a été renversé.
+7141b22|Après des guerres civiles répétées, la dynastie s’est éteinte.
+28d641b|Grâce à sa plaisanterie, l’atmosphère tendue s’est détendue en un instant.
+35890fb|Dès que le scandale a éclaté, la confiance envers l’entreprise a vacillé.
+521e2db|Après un long siège, les vivres ont fini par s’épuiser.
+3d1d91a|L’autre jour, des données personnelles de clients ont fuité.
+a992833|Dès que j’ai su que j’étais reçu, ma tension est retombée.
+f2ef87a|Au rappel à l’ordre du président, la salle s’est tue.
+40f6a26|Après de longs débats, la ligne de base a enfin été arrêtée.
+8d2a8aa|Le typhon a faibli dès qu’il a touché terre.
+8db475b|Ma mère a ouvert la fenêtre le matin.
+aee5600|Le professeur vient de fermer la porte.
+3a6ed1f|Comme il faisait sombre, mon père a allumé la lumière.
+952769b|Hier, j’ai éteint la télé à dix heures.
+6fd25d2|Tous les matins, je mets du sucre dans mon café.
+bb170ac|Mon grand frère a sorti un livre de son sac.
+f75c139|Hier, ma petite sœur a aligné des livres sur le bureau.
+77e4563|Mon père a arrêté la voiture devant le magasin.
+f033f10|Ma grande sœur a téléphoné à son amie.
+89cbe0f|Grand-père met ses lunettes pour lire.
+b47b9c5|Il fait froid, fermez la fenêtre, s’il vous plaît.
+098bc54|Il fait sombre. Allumez la lumière, s’il vous plaît.
+68f79e0|Il fait chaud. J’ouvre la fenêtre ?
+54ed775|Éteignez la lumière quand vous vous couchez.
+7ce86e2|Il est neuf heures. Bon, commençons le cours.
+37d747c|Arrêtez la voiture devant cette maison blanche, s’il vous plaît.
+94dbe56|Mon petit frère a cassé mon appareil photo hier.
+5c27f56|Le chat vient de casser le vase.
+10de921|J’ai fait tomber mon portefeuille à la gare.
+679b59f|Ma mère m’a réveillé à six heures.
+f454629|Ma petite sœur a renversé du café et taché ses vêtements.
+36ca9d9|Mon grand frère a collectionné cent vieux timbres en un an.
+9a35c53|La semaine dernière, tous deux ont fixé la date du mariage.
+b8ee6b4|Un policier a retrouvé hier l’enfant perdu.
+3416bab|Mon père a réparé le vélo en une heure.
+4a6c9e7|Le mois dernier, elle a changé de coiffure.
+b5652cd|Mon père a chargé les bagages dans la voiture. Puis nous sommes partis.
+57346a4|Ma mère a fait un gâteau hier.
+46c0e57|Quelqu’un a cassé une branche du cerisier. Quelle honte !
+b940f5b|Excusez-moi, baissez un peu le son de la télé, s’il vous plaît.
+8d2d97e|Vous voulez du thé ? Je fais bouillir de l’eau ?
+2b3f600|Je vous en prie, continuez votre histoire.
+cc10701|Voulez-vous que je livre ce colis chez vous ?
+cabe654|Posez votre parapluie debout ici, s’il vous plaît.
+8f89c13|Le boxeur a mis son adversaire à terre en une minute.
+450fb85|Le président a augmenté l’effectif de cinq personnes l’an dernier.
+acfc745|Sur le conseil du médecin, mon grand-père a réduit l’alcool.
+38a9c6f|En colère, elle a déchiré la lettre.
+ddd0bba|L’agent d’entretien a fait couler de l’eau et lavé le sol.
+1bac33c|Mon petit frère a laissé tous les légumes qu’il n’aime pas.
+2e0511f|Le chien a caché un os dans le jardin.
+e6b1cbc|Elle a élevé seule trois enfants.
+06a3d92|Mon oncle a relâché dans la rivière le poisson qu’il avait pêché.
+e99c3a4|Le chef de service a remis les documents au nouvel employé.
+3bb27e0|Il a tourné la clé à droite et ouvert la porte.
+e154287|Sèche-toi vite les cheveux, tu vas attraper froid.
+5e102e6|Je vous réchauffe votre repas ?
+1bd22e7|Mélangez bien les œufs et le lait.
+47b7750|Retirez vos lunettes avant d’entrer dans le bain.
+82ecca5|Empilez ici les assiettes utilisées, s’il vous plaît.
+6183d99|Elle a penché la tête et dit : « Je me demande… »
+c307b8f|L’ouvrier a comblé le trou avec du sable.
+767abf4|Mon frère a écrasé la canette vide avec le pied.
+4610573|L’entraîneur a renforcé l’endurance des joueurs avec un nouvel entraînement.
+3c45108|Les enfants ont mis la pièce en désordre en un rien de temps.
+5673d00|Ma mère a rempli la boîte à repas de riz et mis le couvercle.
+88234a4|Après un avertissement, il a corrigé son attitude.
+0ceca14|Il a étalé la carte sur le bureau et vérifié l’endroit.
+2c59719|Elle en a trop fait et s’est abîmé la santé.
+d53e4bb|Mettez le jambon et la laitue entre les tranches de pain.
+14cf8e9|Pour finir, ajoutez une pincée de sel.
+8525e0b|Réduisons encore le temps de travail de dix minutes.
+ca7e22e|Un jeune chercheur a renversé une théorie admise de longue date.
+9155cfb|Ce général a anéanti le pays voisin en six mois à peine.
+f70f2a3|Il a ajusté sa tenue devant le miroir et s’est présenté à l’entretien.
+4620db1|Un mot de l’infirmière a apaisé l’inquiétude du patient.
+2f2c1ea|L’équipe de défense a fait tout son possible jusqu’au bout.
+1edc68b|Un ancien employé a divulgué des secrets à un concurrent.
+9dc9585|Cette affaire de corruption a ébranlé les fondements du pouvoir.
+8f0fcf0|Ce journaliste a délibérément déformé les faits.
+5100f32|Le Parlement a fixé de nouvelles normes l’an dernier.
+d67fa88|Après une nuit d’hésitations, elle a pris la ferme décision de démissionner.
+c45508c|Il semble avoir du mal à respirer. Desserrez-lui le col.
+78a8681|Je vous en prie, apaisez votre colère.
+ec5105a|Ce magasin est ouvert toute la journée, du matin au soir.
+cf9c017|Aujourd’hui, c’est dimanche. La banque est fermée depuis ce matin.
+8effa35|Il n’y a personne dans cette pièce, mais la lumière est allumée depuis hier.
+07f18e9|Chez les voisins, la lumière est éteinte depuis hier. Il n’y a personne.
+17893a8|Une voiture inconnue est garée devant la maison depuis un moment.
+65931c6|Oh, il y a un insecte dans le café ! Ne le buvez pas.
+d8d3243|Des gens font la queue devant le magasin depuis une heure.
+72684c6|Cette horloge est cassée depuis l’an dernier, donc elle est inutilisable.
+911d6a6|Regarde, il y a un portefeuille par terre là-bas. À qui est-il ?
+ff6cd79|Cette rivière est polluée depuis longtemps.
+01f9be5|Attention, le verre est cassé là, n’y touche pas.
+af6a7b9|Il est déjà minuit, mais l’enfant est encore éveillé.
+9f118b4|La pluie dure depuis une semaine. Quand s’arrêtera-t-elle ?
+330d241|La radio montre que l’os est cassé. C’est pour ça que ça fait mal.
+537a68b|Oh, il y a un chat sur la voiture. Il dort si bien.
+f95bdce|Une église se dresse sur la colline depuis cent ans.
+771b3ec|C’est grave, quelqu’un est étendu sur la route ! Appelle une ambulance.
+dbfc448|Tiens, ta chaussette est trouée depuis longtemps.
+ea0b01a|On est en mars, mais il reste encore de la neige en montagne.
+f4347d6|Euh, ton bouton est défait depuis tout à l’heure. C’est gênant.
+4a52514|Cette cuillère est tordue depuis que je l’ai achetée.
+85ead77|Regarde ! La montagne brûle depuis hier.
+3c8ecb1|Ne t’assieds pas, la chaise est mouillée à cause de la pluie.
+0a14999|L’arbre du jardin est mort depuis l’été dernier.
+414f652|La lune est cachée derrière les nuages depuis un moment.
+b28ca29|Cette tour penche depuis le séisme.
+e806599|On dirait qu’un voleur est entré : des vêtements et des livres sont éparpillés par terre.
+fbefab3|Le tuyau d’évacuation est bouché depuis la semaine dernière. L’eau ne s’écoule pas.
+db1b8e6|Regarde, ta jupe est coincée dans la porte !
+26a0d6a|Il y a toujours beaucoup de feuilles mortes qui flottent sur l’étang.
+4ee8193|Il a de naissance le don d’attirer les gens.
+801e2c6|La peinture de ce mur est écaillée depuis des années.
+3d1c685|Des papiers s’empilent sur le bureau depuis des jours.
+ac7c58a|Les câbles se sont emmêlés dans le tiroir sans qu’on sache quand.
+a3a83c2|La maison étant vétuste, ses piliers sont déformés depuis plusieurs années.
+da0c680|De l’eau fuit du plafond depuis hier soir.
+f11ccc5|Cette vis est desserrée depuis longtemps. C’est dangereux.
+3a9ab84|À perte de vue, les montagnes sont teintées de rouge par le soleil couchant.
+479f723|Des vestiges sont enfouis sous nos pieds depuis des milliers d’années.
+948258c|Comme un ami vient, on a laissé la lumière allumée dans la pièce.
+0182369|On a mis un parapluie dans le sac au cas où il pleuvrait.
+7590567|Les assiettes sont disposées sur la table pour la fête.
+893c36c|Une carte est accrochée au mur pour que tout le monde la voie.
+07c88eb|Comme il fait chaud, on a laissé la fenêtre ouverte pour le chat.
+ab75989|Comme on s’en sert aujourd’hui, le dictionnaire est sorti sur le bureau.
+cab7778|La bière a été mise au frais pour la fête.
+7ee5912|Les fenêtres ont été fermées pour que la pluie n’entre pas.
+b3a04f7|L’ordre de parole a déjà été fixé pour éviter tout problème à la réunion.
+ae95a1f|On a fait bouillir de l’eau pour pouvoir boire du thé tout de suite.
+67e532a|Des photos ont été rassemblées pour le cours.
+533bfcb|Le vélo est déjà réparé pour qu’on puisse l’utiliser demain.
+12d5c11|La lumière a été éteinte pour que le bébé dorme.
+064b61e|La voiture est garée devant l’entrée pour qu’on puisse partir tout de suite.
+65176b8|Du pain a été cuit pour le petit déjeuner.
+fffde50|La pièce a été chauffée pour les invités.
+c1e8f53|Les bonbons sont cachés au fond de l’étagère pour que mon frère ne les mange pas.
+3793553|On a gardé à manger pour ceux qui arriveront plus tard.
+536eca5|Les rideaux ont été décrochés pour faciliter le ménage.
+dc9298c|Un panneau a été planté au milieu de la route pour empêcher les voitures d’entrer.
+63aebf0|L’uniforme a déjà été séché pour être porté demain.
+af3f450|Les chaises ont été empilées pour ne pas prendre de place.
+ce42928|Le médicament a été mélangé à de la confiture pour être plus facile à avaler.
+23e745a|La viande a été coupée en petits morceaux pour que l’enfant la mange facilement.
+c09a6c1|Le mot de passe a déjà été changé pour que personne d’autre ne puisse voir.
+c3d952e|On a bourré la boîte de papier journal pour que rien ne casse pendant le transport.
+12e5bbd|Du papier journal a été étalé pour ne pas salir le sol.
+24289f5|Un marque-page a été glissé dans le dictionnaire pour l’ouvrir rapidement.
+f87bec4|Des explications ont été ajoutées aux kanji pour que même les enfants puissent lire.
+c06d618|Le vieux puits a été comblé avec de la terre pour que personne n’y tombe.
+ffe7f4d|Le socle a été consolidé avec du béton pour qu’il ne casse pas.
+3147567|Une bouée a été placée en mer comme repère.
+fd40d1f|Un dispositif d’évacuation a été mis en place pour faire face aux catastrophes.
+27b7e5a|Des règles détaillées ont été fixées pour empêcher les fraudes.
+216b902|Le bandage a été desserré pour que le patient respire facilement.
+7caef70|Le bord du tissu a été teint en rouge pour qu’il se remarque.
+1753305|Les étiquettes ont été décollées pour que les bouteilles soient réutilisables.
+338c4ed|De précieux documents ont été déposés aux archives pour être transmis à la postérité.
+84d5419|J’ai offert un livre à mon ami pour son anniversaire. Il était très content.
+a62bd7c|Je donne de l’eau au chien tous les matins.
+3d5e12a|J’ai donné du poisson au chat. Il a tout mangé.
+ae3cc62|J’ai acheté des fleurs et les ai offertes à ma petite sœur.
+8730eb6|Hier, j’ai regardé les devoirs de mon petit frère pour l’aider.
+ecd041f|J’ai lu un livre à l’enfant. Il s’est endormi aussitôt.
+2c7ceb2|J’ai fait un gâteau et l’ai offert à mon ami.
+2217e0c|Arroser les fleurs du jardin tous les jours, c’est mon travail.
+4f15c4d|J’ai consolé ma petite sœur qui pleurait.
+9033b71|J’ai aidé mon ami, dont les bagages semblaient lourds.
+5b0ced6|J’ai raccompagné jusqu’à la gare mon ami qui n’avait pas de parapluie.
+3eec9b8|J’ai emmené au parc un enfant du voisinage.
+ecf3fe0|C’est bientôt l’anniversaire de ma copine. Je veux lui offrir une bague.
+b023bb9|Ne donnez pas de chocolat à ce chien, s’il vous plaît. C’est mauvais pour lui.
+eef748b|Tu ne comprends pas ? Je t’explique ?
+431167b|Mon grand frère a réparé le vélo cassé de son ami. Celui-ci était ravi.
+b37455b|J’ai donné à ma petite sœur des vêtements dont je n’avais plus besoin.
+2a0414c|J’ai emmené un enfant perdu jusqu’au poste de police.
+b2b6b03|Il a relevé un enfant qui était tombé. C’est quelqu’un de gentil.
+0078d8e|C’est l’heure de donner le lait au bébé, alors je rentre.
+8a654c4|Mon ami était déprimé, alors je l’ai invité à manger.
+72cb2da|« Cette écharpe est faite main ? » « Oui, je l’ai tricotée et je la lui ai offerte. Elle a l’air de lui plaire. »
+0d2d2d7|J’ai pris dans mes bras l’enfant qui pleurait et je l’ai calmé.
+c56901d|Le pauvre. Aidez ce chat, s’il vous plaît.
+2c2df40|J’ai encouragé mon cadet, qui avait raté l’examen.
+c678883|Elle a couvert l’erreur du nouveau. Il lui est reconnaissant.
+5d85f7c|J’ai donné de l’argent de poche à mon petit-fils. Il a sauté de joie.
+cf2d618|Mes parents ont tant peiné ; je veux leur rendre la vie plus facile.
+17b8966|J’ai hébergé un ami qui avait raté le dernier train.
+6a055e0|J’ai tiré d’affaire un vieil ami en grande difficulté.
+59c242c|Il a réconforté un subordonné abattu.
+ec18e70|J’ai donné à mon neveu des plants que j’avais élevés avec soin. Il les a plantés dans son jardin.
+5a0f96e|J’ai raccommodé les vêtements décousus de ma nièce.
+473d068|Mon ami m’a donné des bonbons.
+58198e7|Mon grand frère m’a offert une montre pour mon anniversaire.
+ab7e3f6|Mon ami a offert un joli sac à ma petite sœur.
+9c02878|Ma grande sœur m’a appris l’anglais.
+a04a398|Un jour de pluie, mon ami m’a prêté un parapluie.
+029e5dd|Ma mère m’a fait un gâteau.
+ad710ef|C’est l’appareil photo que mon père m’a offert.
+17478e8|Mon ami m’a aidé à déménager, ce qui m’a bien rendu service.
+791498e|J’étais perdu, et mon ami est venu me chercher.
+67796db|J’étais au lit avec un rhume, et mon petit frère est allé m’acheter des médicaments.
+f8fab03|Il m’a accompagné jusqu’à l’aéroport.
+4b510ac|Mon ami m’a rapporté un souvenir de voyage.
+458e677|L’enfant d’à côté a joué avec notre chien.
+7b66f9c|Mon ami a appris le football à mon petit frère.
+8e2d67b|Mon grand frère m’écoute toujours.
+d15a62d|Ma mère me prépare toujours un repas à emporter.
+0b7a0eb|Mon ami ne m’a pas dit la vérité.
+d77f7cf|J’étais fatigué, et ma femme m’a massé les épaules.
+80c3a09|J’avais oublié mon portefeuille, et un collègue m’a prêté de l’argent. Ouf !
+015fdbd|Si tu m’avais dit un mot, je serais venu t’aider.
+0533d2c|Un camarade de classe a invité notre fille à un anniversaire.
+a8709db|J’ai beau lui demander, mon petit frère ne veut pas sortir de ma chambre.
+f6ca60e|Elle m’a remonté le moral quand j’étais déprimé.
+2682790|Il semble que quelqu’un ait ramassé la clé que j’avais perdue.
+055a734|Mon meilleur ami a cru en moi jusqu’au bout.
+a93a3d2|Avant l’entretien, mon frère m’a aidé à me détendre.
+da46126|Un collègue a fait les heures supplémentaires à ma place.
+9aeec37|Une amie a arrosé nos plantes pendant notre absence.
+cf257c7|Je suis vraiment heureux que tu aies été à mes côtés.
+c99890c|Lui seul m’a défendu quand j’étais isolé.
+d6db3b6|Un vieil ami a pris ma dette à sa charge.
+452cc52|Ma femme m’a insufflé du courage quand j’allais baisser les bras.
+4bd909e|Je chéris la bague que ma défunte grand-mère m’a donnée en souvenir.
+1d5cabe|J’ai reçu un cadeau d’anniversaire de mon ami.
+b221801|Ma petite sœur a eu un vieux vélo de notre grand frère.
+a479af3|Hier, j’ai reçu une lettre de ma mère.
+86ba92f|J’ai eu ce livre par un ami.
+45f59a1|Comme je ne comprenais pas, je me suis fait expliquer mes devoirs par mon grand frère.
+5ba7e44|Je n’avais pas d’argent, alors je me suis fait prêter mille yens par un ami.
+57e3baa|« Belle montre. » « Oui, elle me vient de mon père. »
+7a06c2f|Je n’avais pas de parapluie, alors je me suis fait conduire à la gare par un ami.
+f3aa700|C’était trop lourd à porter seul, alors je me suis fait aider par mon petit frère.
+f2943ce|Je n’arrive pas à lire ce kanji. J’aimerais que quelqu’un me l’explique.
+b531327|J’avais mal au dos, alors je me suis fait masser par ma femme.
+cb9fa6e|Mes cheveux avaient poussé, alors je me les suis fait couper par ma sœur.
+d5ea2ee|Je me sentais seul, alors j’ai fait venir un ami et nous avons mangé ensemble.
+b9cb9cc|Mon petit frère a reçu des bonbons d’un ami.
+765c1b2|Mon ordinateur est tombé en panne, alors je l’ai fait réparer par un ami.
+a27d74b|Le déménagement était dur, alors j’ai demandé à mon grand frère de venir.
+9832976|J’ai eu un chaton par un ami et je l’élève maintenant chez moi.
+55b163e|Je m’étais perdu, alors je me suis fait guider au téléphone par un ami.
+5e0743a|Je n’arrive pas à me lever le matin, alors je me suis fait réveiller par ma femme.
+50ebf53|J’avais de la fièvre, alors je me suis fait remplacer par un collègue.
+fd84987|Ne te tracasse pas tout seul. Pourquoi ne pas te confier à un ami ?
+c1870b4|Quand j’aurai reçu ma prime de l’entreprise, je compte partir en voyage.
+6537feb|Peu sûr de mon japonais, je me suis fait servir d’interprète par un ami.
+e25611c|Je ne peux pas porter cette charge seul. Il faut que quelqu’un s’en occupe.
+17ddc16|Pour obtenir mon diplôme, je me suis fait céder un recueil d’exercices par un ami.
+2f19e85|Abattu après une réprimande de mon chef, je me suis plaint à un collègue qui m’a écouté.
+7862891|J’avais perdu ma clé, alors je me suis fait ouvrir la porte de l’intérieur par ma femme.
+2a5edd2|Il paraît qu’elle a reçu une aide importante de ses parents.
+71a3bdf|J’étais occupé, alors j’ai fait réceptionner le colis par mon frère.
+5e05560|Le conflit s’envenimait, alors j’ai demandé à un ami de servir de médiateur.
+15935ff|À court de fonds, je me suis fait avancer de l’argent par mon petit frère.
+63c11c6|Pour prouver mon innocence, j’ai fait témoigner un ami.
+4bc3b6d|Je n’ai révélé à personne l’information que j’avais reçue d’un ami en confidence.
+7229a4c|J’ai acheté des fleurs et les ai offertes au professeur.
+2259e3c|Chers clients, nous vous offrons un catalogue. N’hésitez pas à en prendre un.
+7d0c5e4|Le jour de la remise des diplômes, nous aimerions offrir un cadeau de remerciement au professeur.
+520e00d|J’ai offert au professeur des douceurs de mon pays. Il en a été ravi.
+a24e107|Nous offrons un stylo aux clients qui répondent au questionnaire.
+2e6aed8|J’ai écrit une lettre et l’ai remise à l’épouse du président.
+4e65786|Professeur, vous devez être fatigué. Puis-je vous servir du thé ?
+aee72c1|J’ai choisi une cravate et l’ai offerte au chef de service, qui avait été bon pour moi.
+296adc2|Nous offrons un souvenir à tous les clients de passage.
+739ee11|Nous avons déjà commandé le bouquet que nous offrirons au professeur.
+350ceba|J’ai conduit jusqu’à l’accueil un visiteur qui s’était perdu.
+edf5b0d|J’ai accompagné jusqu’au portillon une personne âgée malvoyante.
+3f991b0|Nous vous téléphonerons ultérieurement.
+62c5379|Désolés, nous n’offrons pas d’échantillons de ce produit.
+d4df427|J’ai offert un livre d’images à la fille du président pour son anniversaire. Elle était ravie.
+3b824f4|J’ai offert au professeur une photo de mon pays, et il l’a accrochée dans son bureau.
+e49f186|Notre société offre un cadeau spécial aux clients qui signent aujourd’hui.
+030c621|En hommage à ses longs services, nous avons remis au président une plaque commémorative.
+744c89e|Pour nous excuser de la gêne occasionnée, nous vous offrons un bon de réduction.
+711bb46|Nous avons choisi ensemble le souvenir à offrir au professeur qui part à la retraite.
+203c3d1|J’ai porté les lourds bagages du professeur jusqu’à la salle de classe.
+8093a4f|J’ai offert un modeste présent à mon ancien maître. Il en était confus.
+7b72edd|Pour vous remercier de votre fidélité, notre société offre des invitations à ses bons clients.
+c3ce347|Nous avons offert à l’ambassadeur, qui rentrait dans son pays, un laque artisanal. Il en a été ému.
+edaaf19|Professeur, j’aimerais vous offrir un exemplaire de mon modeste ouvrage.
+13881d0|Le professeur m’a offert un dictionnaire.
+4762d7b|Le professeur a corrigé ma rédaction.
+3da2b6d|Mon professeur est venu voir mon match, et j’étais content.
+28e7b90|L’épouse du président m’a offert des gâteaux.
+961dcf9|Le professeur a chanté pour moi une chanson de mon pays.
+9143b04|Le professeur m’a accompagné jusqu’à la gare.
+349d596|C’est le stylo que mon professeur m’a offert quand j’ai eu mon diplôme.
+d0e16fc|Le chef de service m’a invité à dîner.
+2f8bd85|Le professeur Yamada nous enseigne toujours avec gentillesse.
+79ef3f1|Un client m’a rapporté un objet que j’avais oublié.
+ba2f050|Le professeur a écrit une lettre de recommandation à ma fille.
+ec76669|Le chef de service m’a conseillé, et je me suis senti mieux.
+791c7f1|Le président a pris la peine de téléphoner à ma famille.
+1d61e01|Le professeur a félicité notre fils.
+d3fad25|Nos clients fréquentent notre magasin chaque année.
+ff8aa8d|Je n’oublierai jamais ce que mon professeur m’a appris.
+99dce9f|Le chef de service ne veut décidément pas écouter mon avis.
+3b40308|Le médecin m’a soigneusement expliqué l’opération.
+bf6bfdb|Le chef de service a hautement apprécié mon projet.
+925e188|Le président a fermé les yeux sur mon erreur.
+06b8f3a|Le professeur m’a prêté de précieux documents.
+2da7570|Le président a fait un précieux exposé aux jeunes de notre société.
+eeadf88|Nous sommes très émus que vous soyez tous venus de si loin pour nous malgré vos obligations.
+30fe946|Mon ancien maître m’a secoué et encouragé quand j’allais abandonner.
+1e43ab2|Le président s’est dévoué au redressement de notre société.
+153d9aa|Le professeur a peaufiné mon article maladroit.
+853cca5|Le président m’a généreusement pardonné ma maladresse.
+687543e|J’ai reçu un livre du professeur.
+104ed60|Hier, j’ai reçu un appel du président.
+8e7a388|Je ne comprenais pas les kanji, alors je me les suis fait expliquer par le professeur.
+bf491d4|Professeur, j’aimerais que vous regardiez cette rédaction.
+796fb0b|Cette montre me vient de mon professeur.
+b2b1a11|Mon japonais étant faible, j’ai fait corriger ma lettre par le professeur.
+3a51695|Je ne connaissais pas le chemin, alors je me suis fait dessiner un plan par le professeur.
+bdd5650|J’ai reçu du chef de service un souvenir de voyage. C’était délicieux.
+d7a3617|Pour mon dossier universitaire, je me suis fait écrire une recommandation par mon professeur.
+aa305ae|Je me rappelle toujours les conseils reçus de mon professeur.
+d5d74c4|Je n’étais pas bien, et j’ai obtenu du chef de service de partir plus tôt.
+53f360a|J’aimerais que le chef de service fasse un discours à mon mariage.
+f39949d|Nous avons reçu une lettre chaleureuse de votre part. Merci.
+96c40b2|Peu sûr de moi, j’ai fait écouter ma prononciation au professeur.
+5e9e191|Chaque année, je reçois des étrennes du président. Ça me fait plaisir.
+ae5053f|La machine étant en panne, nous avons fait venir un expert.
+7ec85e3|Grâce à l’aide du professeur, mon mémoire est terminé.
+6c8dca9|Nous avons reçu de précieux avis de nos clients.
+c531ca9|Peu expérimenté, j’ai demandé au chef de service d’assister à la négociation.
+0ec0f97|J’ai reçu un prix des membres du jury.
+b56d147|Ayant un empêchement, j’ai demandé au client de changer la date.
+a4b2981|Je poursuis les préparatifs selon les instructions reçues du président.
+da7e7d8|Ne trouvant pas les documents, je me suis fait montrer la bibliothèque du professeur.
+7fd4230|J’ai reçu de mon ancien maître des éloges immérités. J’en suis honoré.
+3ead438|Nous avons exposé notre détresse et obtenu du maire un arrangement.
+a41ed97|Nous avons reçu un immense soutien de toutes les personnes concernées. Nous vous en remercions vivement.
+7e3049f|N’étant pas à la hauteur, j’ai été guidé par le professeur en personne.
+4f80363|Oh, ce gâteau a l’air délicieux ! J’ai hâte d’en manger.
+86de516|Oh, cette montre a l’air chère ! Combien coûte-t-elle ?
+352beea|Des enfants jouent joyeusement dans le parc.
+2a43176|Cette personne porte un sac qui a l’air lourd.
+473bb78|La grand-mère sur la photo a l’air en forme.
+b2719aa|Le ciel est sombre. On dirait qu’il va pleuvoir d’un instant à l’autre.
+e6f8047|Oh, ce curry est tout rouge. Rien qu’à le voir, il a l’air épicé.
+431b63a|J’ai trouvé à la librairie un livre qui a l’air intéressant.
+e89eb77|Attention ! Le bagage est sur le point de tomber de l’étagère.
+47a5b57|L’enfant avait l’air sur le point de pleurer.
+fe542b9|Ma sœur a vu le cadeau et a souri de bonheur.
+7c3d698|Le vendeur regarde dehors, l’air désœuvré.
+1ae2790|Regarde, ce fil est sur le point de casser.
+1f227de|J’ai regardé par la fenêtre, et l’endroit avait l’air sympathique.
+ae561f6|Je me suis réveillé tard et j’ai failli rater le train.
+5824185|J’ai failli tomber sur la route enneigée.
+3db4be2|Le professeur, que je rencontrais pour la première fois, avait un regard doux.
+568f3fd|À voir sa tête, il n’a pas l’air très en forme.
+39cf9c8|J’ai trouvé au magasin un sac qui avait l’air solide, alors je l’ai acheté.
+3a405fc|La salle s’est assombrie. Le film est sur le point de commencer.
+ccd93ae|Le vieux mur penche et menace de s’écrouler.
+c401d7e|Arrête vite ! La baignoire est sur le point de déborder.
+33b5538|Le joueur battu s’est mordu la lèvre de dépit.
+72edfc0|Mon frère s’est levé en frottant ses yeux ensommeillés.
+5b10e47|Ce sac est trop plein : il est sur le point de se déchirer.
+fc96756|Il y a trop de travail ; ça n’a pas l’air de pouvoir finir aujourd’hui.
+1789c4f|J’avais tellement faim ce jour-là que j’ai failli mourir.
+fa5f5a1|Il a répondu d’une voix peu assurée.
+71199df|Le couple sur la photo de mariage a l’air très heureux.
+cce359b|J’ai vu la drôle de tête de mon ami et j’ai failli éclater de rire.
+a8f3618|La pile de livres menaçait de s’effondrer, alors je l’ai retenue de la main.
+9b6e277|Tous deux ont détourné les yeux, gênés.
+89f5289|Mon fils porte son uniforme devenu trop petit, l’air à l’étroit.
+da9a7dc|Mon père est têtu : quoi qu’on dise, il n’a pas l’air prêt à renoncer.
+b81e0c0|À ce moment-là, j’étais sur le point d’exploser de colère.
+b15a6e3|L’étudiant a bâillé, l’air ennuyé.
+d3967be|La respiration du patient est faible, sur le point de s’arrêter.
+aa46962|Le vainqueur a brandi fièrement sa médaille.
+8c689f1|Le subordonné a hoché la tête, l’air mécontent.
+849a8a7|Au fond des montagnes se dressait une cabane qui semblait près de tomber en ruine.
+a20e20a|La sortie a été annulée à cause de la pluie, et mon fils a regardé le ciel avec rancune.
+00ebb80|Après des échecs répétés, j’ai failli perdre courage.
+bfd3c83|D’après la météo, il neigera demain.
+37c2ce0|D’après la télévision, il pleuvra demain.
+c456b16|D’après mon ami, ce restaurant est excellent.
+b450695|D’après la lettre de ma mère, ma grand-mère va bien.
+ee8cfdc|On a téléphoné tout à l’heure. Il paraît que Tanaka ne vient pas aujourd’hui.
+5966b79|Un ami m’a dit que cette ville est très calme.
+e3d633b|D’après le professeur, il n’y a pas école demain.
+0735ca7|D’après les informations, un gros séisme s’est produit hier soir.
+11de60d|D’après elle, le nouveau professeur est très gentil.
+c8d707c|Mon oncle a téléphoné : mon grand-père est à l’hôpital.
+27c77ef|D’après ma grand-mère, les hivers étaient plus froids autrefois.
+c0c45aa|Il m’a dit lui-même qu’il va étudier aux États-Unis l’an prochain.
+57442f6|D’après ma sœur, le nouveau micro-ondes est très pratique.
+f3ad232|Un ami m’a dit que son père est médecin.
+bfd10d3|D’après mon voisin, il y a une fête ce week-end.
+52d02bb|D’après le journal, cet écrivain a sorti un nouveau livre.
+faca523|D’après les aînés, l’examen de l’an dernier était difficile.
+7ea3097|D’après la lettre, mon ami s’est marié le mois dernier.
+c6c514f|D’après l’agence de voyages, cette ville est sûre.
+7d501a5|D’après le journal, le prix de l’électricité augmentera le mois prochain.
+ffe351b|D’après les informations, le braqueur de la banque a été arrêté.
+b33f69e|Le chef de service dit lui-même qu’il est encore célibataire.
+47d4a79|D’après une enquête, de plus en plus de jeunes vivent seuls.
+0da1743|D’après les organisateurs, le feu d’artifice est annulé à cause du vent.
+2df005b|D’après les experts, la qualité du sommeil est très importante.
+282b607|D’après ceux qui l’ont passé, l’entretien de cette société est assez dur.
+c789f3c|La ville a annoncé que le nouveau pont est achevé.
+e32b08b|D’après le guide, la pêche est florissante dans cette région.
+073509a|D’après le journal, une auberge de longue tradition a fait faillite.
+c22a0c3|D’après le secrétariat, la réunion d’information est reportée au mois prochain.
+90e0a1e|D’après le rapport, la pénurie d’eau est grave dans cette région.
+3a846a8|D’après les statistiques, les voitures électriques sont assez répandues dans ce pays.
+a05f29d|D’après les experts, les progrès dans ce domaine sont remarquables.
+126cb22|D’après le président, l’activité à l’étranger sera réduite l’an prochain.
+4e3d6ef|D’après les responsables, les frais de fonctionnement sont couverts par des dons.
+4d057f3|D’après la presse, le directeur de l’agence a été limogé à la suite du scandale.
+15d6f5e|D’après le livre blanc, la baisse de la population est particulièrement marquée en province.
+4f66f28|D’après un historien local, cette famille descend de samouraïs.
+e741cc7|D’après le service de presse, un nouveau comité a été lancé la semaine dernière.
+1c8064c|D’après le gouvernement, cette restriction sera supprimée au printemps prochain.
+2e0da1d|On est en février, mais il fait si chaud aujourd’hui qu’on se croirait en été.
+4d24c50|Moi aussi, j’aimerais voler dans le ciel comme un oiseau.
+ba3fbb1|Cette fleur est blanche comme la neige.
+1dbed06|Ma grande sœur est comme une mère pour moi.
+9af63dc|La route est mouillée. Il semble qu’il ait plu hier soir.
+c46a18d|Écrivez la réponse comme suit.
+6cc49f7|Rencontrer le chanteur, c’est comme un rêve.
+c8a249b|Ce bébé est mignon comme une poupée.
+bad2f2a|John est américain, mais il parle japonais comme un Japonais.
+f8a1d9c|J’ai sonné, mais pas de réponse. On dirait qu’il est sorti.
+966db92|J’ai mal à la gorge et de la fièvre. On dirait que j’ai attrapé un rhume.
+60292c0|La chambre est silencieuse. On dirait que les enfants dorment déjà.
+59b0ad7|Elle n’est pas dans mon sac. On dirait que j’ai oublié ma clé chez moi.
+f00428e|Faisons la prochaine expérience comme l’a dit le professeur.
+1e09f67|Mon père a déjà soixante ans, mais en voyant le jouet, il était heureux comme un enfant.
+2e82227|Ses mains étaient froides comme la glace.
+d505fef|Ce n’est pas le bon numéro. Il semble que je me sois trompé.
+2c623c0|Coupez-moi les cheveux comme sur cette photo.
+551249c|Mon frère est épuisé et dort comme un mort.
+501f457|Un tonnerre d’applaudissements a éclaté dans la salle.
+3ce09f7|Les étoiles brillent dans la nuit comme des joyaux.
+d9f8c39|La vitre est brisée et la pièce saccagée. On dirait qu’un cambrioleur est entré.
+ac697c9|Il ne me parle pas. On dirait que je l’ai mis en colère.
+e045460|Comme vous le savez tous, le Japon connaît de nombreux séismes.
+ee0b5b0|Comme je l’ai dit, cette méthode a aussi des défauts.
+3bd3d23|Le lendemain de notre dispute, il m’a parlé comme si de rien n’était.
+8e71ed2|La gare est bondée ces temps-ci. Il semble que les touristes soient plus nombreux.
+ec3d484|La sueur coulait du front comme une cascade.
+2960911|Il n’y a plus personne sur le quai. On dirait que j’ai raté le dernier train.
+07fa74a|Ils n’ont aucun lien de sang, mais ils sont proches comme un vrai parent et son enfant.
+eb4c51c|Il y a eu un bruit bizarre et ça ne bouge plus. On dirait que le moteur est en panne.
+392439d|Le lac sans vent reflétait les montagnes comme un miroir.
+388d724|La nouvelle m’a frappé comme la foudre.
+426fd5a|Nous ne nous comprenons pas. L’autre partie semble avoir mal compris mes explications.
+96c483c|Nous modifierons le calendrier comme indiqué ci-dessous.
+d7eb4a8|Juste après l’annonce, la salle s’est mise en effervescence, comme un nid de guêpes dérangé.
+2ec8289|Comme le montre ce graphique, les ventes progressent pour la troisième année consécutive.
+2b1ef2b|Au cri du président, la salle est devenue totalement silencieuse.
+a578a26|Elle a fondu en larmes comme si une digue avait cédé.
+e55d9fe|Il s’est soudain tu. Il semble que ma remarque l’ait agacé.
+0dc1519|Comme indiqué plus haut, notre société est responsable dans cette affaire.
+e8e78ea|Mes souvenirs de jeunesse ont défilé dans mon esprit comme une lanterne magique.
+a6e327a|Le responsable a la mine sombre. Les négociations semblent dans l’impasse.
+352693f|Avril est arrivé avec un temps doux, vraiment printanier.
+53c2a45|J’ai nagé dans la mer en août. Une vraie journée d’été.
+f19442a|D’après la rumeur entre amis, Yamada s’est marié le mois dernier.
+ca29700|Je ne sais pas trop, mais il paraît que cette personne est célèbre à l’étranger.
+01b460b|D’après ce que tout le monde dit, cette personne est encore étudiante.
+ed7a713|Cet enfant a cinq ans, mais il n’a rien d’enfantin.
+d08491f|La chambre de ma fille est pleine de rose, une vraie chambre de fille.
+b3cb754|Dans un vieux temple de Kyoto, j’ai admiré un paysage typiquement japonais.
+1ce897b|Un étudiant qui va à un entretien devrait s’habiller comme il convient à un étudiant.
+1d0840c|D’après la rumeur, le chef de section quitte l’entreprise.
+cc6bb1d|Les voisins disaient qu’un supermarché va ouvrir devant la gare.
+efadf4e|Je n’y suis jamais allé, mais il paraît que les ramen de ce restaurant sont bons.
+48fe00f|D’après d’anciens élèves, le principal était très sévère dans sa jeunesse.
+8ae1fd5|M. Yamada parle gentiment même aux élèves qui ont oublié leurs devoirs. C’est bien l’attitude d’un professeur.
+59a8f16|D’après la rumeur, la personne qui a emménagé à côté est chanteuse.
+b6af43e|D’après ses amis, il n’aime pas les chiens.
+a087df4|Si tu es un homme, ne cherche pas d’excuses. Demande pardon en homme.
+5e1212f|Ma mère m’a écrit : « Tu manges bien ? » C’est tout à fait elle.
+280aa1c|C’est un peintre célèbre, et il s’habille bien en artiste.
+82cf2d8|D’après la rumeur, ces deux-là se sont séparés.
+ec13d0e|D’après la rumeur du quartier, ce vieux cinéma va être démoli.
+dbedd85|Je ne connais pas les détails, mais il paraît que ce tableau est authentique.
+f14649a|D’après les habitants, cette île est très peu pratique en hiver.
+6401aa2|J’ai entendu dire que mon ancien professeur principal est mort l’an dernier.
+7134931|Octobre venu, une brise fraîche, vraiment automnale, s’est mise à souffler.
+00b3c57|D’après les rumeurs au bureau, la voiture du président a coûté assez cher.
+fd2e3e3|On voit que c’est un député chevronné. C’était une réponse très politicienne.
+54a0fa0|C’était une prestation posée, digne d’un professionnel de longue date.
+f7418b8|Selon les rumeurs du secteur, ces deux sociétés vont bientôt fusionner.
+c376dd7|D’après les rumeurs au bureau, il a été rétrogradé après s’être heurté à son chef.
+ddd6fe0|On dit que ce couple s’entend toujours aussi bien.
+1fef8cd|Il a cinquante ans de métier, et j’ai admiré son travail minutieux, digne d’un artisan.
+23b646c|D’après la rumeur publique, ce ministre est tombé après une lutte de factions.
+621aa19|D’après les ragots, il serait le fils caché du précédent chef.
+5e35801|D’après la rumeur interne, certains administrateurs complotent pour évincer le président.
+24cdc97|Quoi, je peux vraiment y aller ? C’est comme un rêve !
+7f958f4|Mon frère adore le poisson. On dirait un chat.
+5d819ec|Tiens, c’est éteint. On dirait que tout le monde est parti.
+b893df7|C’est mon ami, mais il explique aussi bien qu’un professeur.
+c7b17ad|L’assiette est vide. On dirait que le chat a mangé le poisson.
+8705265|Ce savon a la forme d’un bonbon.
+53096a3|J’ai mal à la gorge. Je crois que j’ai attrapé un rhume.
+105fdf4|Tiens, je ne connais pas cette gare. J’ai dû me tromper de train.
+64714b8|Attendre tout ce temps seule… J’ai l’air d’une idiote.
+63ef4cb|C’est une vraie voiture, mais on dirait un jouet.
+81b7758|Elle ne me répond pas. Je crois que je l’ai fâchée.
+fbcb744|Regarde papa, il dort comme un bébé.
+97d4dfe|Les chambres de cet hôpital ressemblent à celles d’un hôtel.
+c7f368a|Regarde, c’est tout blanc dehors. On dirait qu’il a neigé cette nuit.
+57c4d24|On est en mai, mais il fait froid. On se croirait en hiver.
+28bb15d|Il n’est pas là ! J’ai dû oublier mon portefeuille chez moi.
+687682f|On est à Yokohama, mais ce quartier ressemble à l’étranger.
+a6a463e|J’appuie sur le bouton et rien ne bouge. Ce ventilateur a l’air cassé.
+88ca06c|Ils ne sont qu’amis, mais on dirait un couple.
+b11f627|J’ai gagné au loto. On dirait un mensonge, mais c’est vrai.
+cd04db5|Il n’arrête pas de jouer. On dirait que ce jouet lui plaît.
+1f3bf08|J’étais si nerveux que je marchais comme un robot.
+da02e59|Mon pantalon me serre. J’ai dû encore grossir.
+611e914|J’ai du mal à croire que c’est réel. On dirait un film.
+eeaf8ec|C’est le même magasin que tout à l’heure. On dirait qu’on s’est perdus.
+b17ef21|J’ai le visage brûlant et je titube. Je suis sans doute un peu ivre.
+1064878|La clim est en panne et la pièce est comme un sauna.
+8185b0f|Depuis sa retraite, il est hébété, comme une coquille vide.
+01ec24e|Le téléphone ne répond pas et il n’y a pas de magasin. On dirait qu’on s’est fait avoir.
+25fdec2|L’eau ne s’écoule pas. L’évacuation doit être bouchée.
+ef15480|C’est ta propre erreur, n’en parle pas comme si ça ne te regardait pas.
+b7b919c|Une réunion où tout est déjà décidé, c’est une vraie mascarade.
+8e1609b|Personne ne me parle ; au bureau, c’est comme être sur des charbons ardents.
+5a438e7|Ils ne se regardent même plus. On dirait que la discussion a mal tourné.
+6e9c13c|Il a eu un petit sourire. On dirait qu’il a percé nos intentions.
+54e2e4f|Ne pas connaître le résultat, c’est une lente torture.
+2594671|Tanaka est parti de chez lui à neuf heures, il devrait déjà être à la gare.
+67de5fb|C’est dimanche, la banque devrait être fermée.
+9c70a09|Je viens de poser la clé sur le bureau, elle devrait y être.
+72c61a5|Lee vit au Japon depuis dix ans, il devrait bien parler japonais.
+e4da7e9|Yamada est en Amérique en ce moment. Il est impossible qu’il vienne ici.
+0175efc|J’ai envoyé le colis hier, il devrait arriver demain.
+a14c705|Il s’entraîne tous les jours, il devrait gagner le prochain match.
+05a518a|Je l’ai monté selon la notice, il devrait fonctionner.
+0b3ca1f|La réunion finit à trois heures, le chef devrait bientôt revenir.
+39f9212|Ce restaurant est très prisé ; sans réservation, on ne devrait pas pouvoir entrer.
+fc327e6|Impossible qu’un enfant de trois ans lise un livre aussi difficile.
+4f4b695|J’ai fermé à clé en sortant ; la porte ne peut pas être ouverte.
+ddf00d9|On devait aller à la mer aujourd’hui, mais la pluie nous en a empêchés.
+8ae0c16|Il devait venir aussi, mais il a eu soudain de la fièvre.
+686f07e|Si le calcul est bon, cela devrait faire cinquante mille yens en tout.
+47be883|Elle a étudié l’économie, elle devrait bien connaître ce domaine.
+62f09bc|Tu as pris le médicament, la douleur devrait se calmer dans une heure.
+a842a58|J’ai enregistré ces données hier, elles devraient être sur l’ordinateur.
+a909d6a|Il est impossible que quelqu’un d’aussi honnête mente.
+50ca4d8|Sans aucune préparation, ça ne peut pas bien se passer.
+64ea86a|La nouvelle gare devait être achevée l’an dernier, mais les travaux continuent.
+ad0b1e2|Un problème qui devait être simple est devenu plus compliqué.
+d736ba1|Nous avons réapprovisionné la semaine dernière, il devrait en rester assez.
+745cb13|L’accord est écrit, il devrait donc servir de preuve.
+7f34dfb|C’est conçu pour les plus forts séismes, cette secousse ne devrait pas le faire tomber.
+56566f5|Prudent comme il est, il ne signerait jamais sans vérifier.
+7c026cf|Un préjudice pareil ne peut pas se réparer en un jour.
+1334c34|Le coût des travaux devait tenir dans le budget, mais il a finalement doublé.
+a435c16|Après des vérifications rigoureuses, cette théorie ne devrait contenir aucune contradiction.
+b93fb27|Il exerce ce métier depuis des années, il devrait bien connaître les coulisses.
+663a878|Les deux parties font des concessions, les négociations devraient bientôt aboutir.
+98e3850|Il est réputé pour son intégrité ; il ne peut pas accepter de pot-de-vin.
+b097bce|On ne peut pas confondre un expert avec des connaissances apprises à la hâte.
+7418574|Les négociations devaient bien se passer, mais une ingérence inattendue les a fait échouer.
+a93e73e|Ah, la fenêtre est ouverte. Pas étonnant qu’il fasse froid.
+5e083c6|Ce n’est pas que je n’aime pas la viande, mais j’en mange peu.
+30d7b38|Ce n’est pas que je n’aie pas d’argent, mais je n’achète pas aujourd’hui.
+6f9ca88|Il a passé dix ans au Japon ? Pas étonnant qu’il parle bien japonais.
+2343c3d|C’est un jour férié ? Pas étonnant que les routes soient dégagées.
+c0b8d86|La clim est en panne ? Pas étonnant qu’il fasse chaud.
+04479cb|Ce n’est pas que je ne sache pas cuisiner, mais je n’ai pas le temps.
+8a3d177|Je ne fais pas du sport tous les jours, mais je cours deux fois par semaine.
+4eb79c5|Apprendre mille kanji en un jour, c’est impossible.
+cf8f4af|Nous sommes pauvres ; impossible d’acheter une voiture aussi chère.
+930a155|Demain, c’est un examen important ; je ne peux pas m’absenter, même avec de la fièvre.
+44e1a22|Je suis venu en voiture, je ne peux donc pas boire même si on m’y invite.
+c5752ac|Un grand supermarché a ouvert devant la gare ? Pas étonnant que la rue commerçante soit vide.
+9ad07e9|Ils sont jumeaux ? Pas étonnant qu’ils se ressemblent autant.
+07857dd|C’est un ancien pro ? Pas étonnant qu’il joue si bien au football.
+4109fa9|Ce n’est pas que je sois contre, mais il me faut plus de temps pour réfléchir.
+7919205|Ce qui est cher n’est pas forcément bon.
+1e3839e|Sortir d’une université célèbre ne garantit pas la réussite.
+817c0f0|Il n’a rien révisé ; impossible qu’il réussisse.
+d515221|Impossible de se concentrer dans un endroit aussi bruyant.
+a5a1418|Tout le monde reste travailler ; je ne peux pas partir seul avant.
+3c1e17a|C’est un secret promis à un ami ; je ne peux pas le dire, même si on insiste.
+d7ab170|Arrivé jusque-là, je ne peux pas renoncer, si dur que ce soit.
+b886a08|Les matières premières ont flambé ? Pas étonnant que les hausses se succèdent.
+f0ffefc|Il a tout laissé à ses subordonnés ? Pas étonnant qu’il ignore la situation sur le terrain.
+604e960|Je ne suis pas entièrement d’accord avec lui, mais il n’a pas tort.
+6a3d87a|Respecter les règles ne signifie pas qu’il n’y ait aucun problème.
+a1f738b|Je suis un amateur ; impossible de réparer une machine aussi complexe.
+2d60d86|En tant que responsable, je ne peux pas faire semblant d’ignorer, même une erreur de mon subordonné.
+aa52d65|C’est une demande de mon bienfaiteur ; je ne peux pas refuser, même occupé.
+68978a7|Il y va de la réputation de l’entreprise ; on ne peut pas laisser faire, quel qu’en soit le coût.
+04c53cc|Les deux sociétés étaient de mèche ? Pas étonnant que les offres concordent si étrangement.
+9d0bc6d|Il a reçu une éducation d’élite dès l’enfance ? Pas étonnant qu’il soit si érudit.
+009e23f|Je ne le défends pas, mais ces reproches unilatéraux sont un peu durs.
+9da9c2a|L’absence de précédent ne signifie pas un rejet immédiat.
+d51f200|Une seule personne n’a pas pu monter une fraude aussi élaborée.
+2cac176|Des mesures superficielles ne peuvent pas résoudre la crise financière.
+ba775d9|En tant qu’éducateur, je ne peux pas tolérer le harcèlement, même si les parents m’en veulent.
+cfbc96d|C’est une terre de famille depuis des générations ; je ne peux la céder à aucun prix.
+f54fd0d|C’est une promesse électorale ; on ne peut pas la retirer, même au prix de vives réactions.
+2c693a9|Il faut rendre ce qu’on emprunte. Vous devriez rendre le livre au plus vite.
+cdb919f|C’est mauvais pour la santé ; les enfants ne devraient pas boire d’alcool.
+a081bec|J’ai mal à la tête. J’aurais dû me coucher plus tôt hier.
+c2db235|Tu as mal agi, je pense que tu devrais lui présenter des excuses.
+25b82d7|C’est une pièce commune, je pense que celui qui l’utilise devrait la nettoyer.
+9a204e1|C’est important, je pense que tu devrais en parler à ta famille plutôt que décider seul.
+0dc5b2b|On ne devrait pas arriver en retard à un rendez-vous, c’est impoli.
+234913c|On ne devrait pas téléphoner en conduisant, c’est dangereux.
+5209c5c|J’ai été trempé par la pluie. J’aurais dû prendre un parapluie.
+fa60beb|J’ai raté l’examen. J’aurais dû étudier davantage.
+748da45|C’est épuisé. J’aurais dû l’acheter hier.
+30dd83e|C’est l’argent des contribuables, je pense que le gouvernement devrait mieux en expliquer l’usage.
+8f9b06c|Pour protéger l’environnement, je pense que nous devrions réduire nos déchets.
+ac95ad5|Si l’on remarque une erreur, je pense qu’il faut la corriger tout de suite.
+fb45be8|On ne devrait pas juger les gens sur leur apparence, cela mène aux préjugés.
+83f046c|On ne devrait pas faire de promesses intenables, on y perd la confiance.
+affd1ca|J’ai très mal aux dents. J’aurais dû aller chez le dentiste plus tôt.
+c83f423|Je l’ai blessé. J’aurais dû réfléchir avant de parler.
+ae70a23|La sécurité des usagers étant en jeu, je pense que l’entreprise devrait révéler le défaut sans délai.
+6acc97d|À travail égal, je pense que l’écart de salaire devrait être corrigé.
+15e0d1a|On ne devrait pas répandre d’informations infondées, cela prête à confusion.
+e83a065|Les jurés ne devraient pas favoriser un candidat, ce serait inéquitable.
+6fef40f|J’ai laissé passer une clause du contrat. J’aurais dû consulter un expert avant de signer.
+908e342|L’action s’est effondrée. J’aurais dû vendre plus tôt.
+835a58b|Des vies sont en jeu ; je pense que les autorités devraient prendre des mesures radicales.
+80ed064|La fraude étant révélée, je pense que le président devrait se retirer dignement.
+71a94df|La liberté d’expression étant menacée, je pense que les médias devraient élever la voix fermement.
+abcddb6|Les politiques ne devraient pas s’ingérer dans les jugements, cela nuit à l’indépendance de la justice.
+1546a41|Par égard pour les proches, on ne devrait pas parler de l’affaire sur des conjectures.
+26d5750|Les dégâts se sont étendus à ce point. L’administration aurait dû appeler à évacuer plus vite.
+bace2b1|Mon ami est mort seul. J’aurais dû le contacter avant qu’on s’éloigne.
+0595710|Tout le monde vieillit, c’est ainsi.
+a59b86c|Enfant, je nageais souvent dans cette rivière. Que de souvenirs.
+190c10d|C’est infect ! Je ne reviendrai jamais ici !
+a88f140|Un bébé, ça pleure. Ne vous en faites pas.
+59e70a7|Les bons moments passent toujours vite.
+b723b23|Dis donc, on ne parle pas en mangeant. C’est mal élevé.
+546d526|Non. On ne dit pas ça aux personnes âgées.
+106b69d|Étudiant, je parlais souvent avec mes amis jusqu’au matin. Cette époque me manque.
+9bb9c0d|Jeune, je venais souvent dans ce magasin. Que de souvenirs.
+f1481dc|Je ne parlerai plus jamais à quelqu’un d’aussi grossier !
+90a2e3d|L’adversaire est faible. Pas question de perdre !
+1124945|L’être humain oublie vite.
+3dcd4c4|Un travail inhabituel fatigue tout le monde.
+dd81013|Les sentiments changent avec le temps.
+520d67d|Écoute, on ne se moque pas des échecs des autres.
+630204d|Un adulte ne devrait pas se fâcher sérieusement contre un petit enfant.
+34ad141|Mon père me grondait souvent autrefois. C’est un bon souvenir maintenant.
+112035b|Enfant, je jouais tard les soirs de fête. Que de souvenirs.
+54f9a6a|Je ne croirai plus jamais ce que dit ce menteur !
+314390d|Pas question d’abandonner ici ! Je me battrai jusqu’au bout.
+008561d|En ce monde, les choses vont rarement comme on veut.
+f45f29a|Au pouvoir, les gens deviennent volontiers arrogants.
+d1f399d|Se moquer de ses parents ! On ne traite pas mal ceux qui nous ont élevés.
+2d2eba6|C’est indécent. On ne se plaint pas en public.
+eed2485|À mes débuts, les anciens me criaient souvent dessus. J’y repense maintenant avec nostalgie.
+80c8f5a|En ces temps de pauvreté, on partageait souvent un bol de ramen à deux. Que de souvenirs.
+8227e83|Pas question de céder aux menaces !
+8ecc7c6|Même les plus glorieux finissent par décliner.
+b5481da|Les rumeurs se répandent toujours en s’enjolivant.
+fb85767|Surveille tes paroles. On ne dit pas du mal des morts.
+a44ce69|Ne te vante pas. On n’étale pas ses propres mérites.
+0df2d5a|Dans ma jeunesse, nous débattions souvent de littérature jusqu’à l’aube. Quelle nostalgie.
+0a864ab|Pas question de flatter ces ignobles individus !
+1745bac|Cette humiliation, je ne l’oublierai jamais !
+e9aefb1|J’ai déjà gravi le mont Fuji une fois.
+2aeed07|J’ai déjà vu ce film. Mais je l’ai oublié.
+816573a|J’ai bien réfléchi et décidé moi-même. J’irai au Japon l’an prochain.
+0edf388|Ça va. Inutile de vous inquiéter.
+ce626b3|D’après le règlement de l’école, on n’utilise que le japonais en classe.
+a37ff96|Si tu veux guérir vite de ton rhume, repose-toi bien.
+e0a8ce9|Si tu veux progresser en japonais, parle-le tous les jours.
+ebcd370|Ça se règle par téléphone, pas la peine d’y aller.
+c61fc42|On a encore le temps, pas la peine de se presser.
+e78c4ba|D’après le règlement du foyer, il faut rentrer avant vingt-deux heures.
+f68b3a6|D’après le règlement, les livres se rendent dans les deux semaines.
+b013c84|J’ai grossi, alors j’ai décidé d’arrêter les sucreries dès aujourd’hui.
+4127be6|Enfant, j’ai été hospitalisé une seule fois.
+d2fd8ab|Il m’arrive de ne pas prendre de petit déjeuner.
+28a180c|Quelle joie d’apprendre que j’avais réussi !
+94b8c2a|Que c’est triste de vivre seul !
+861da26|Si tu veux maigrir, ne mange pas tard le soir.
+729e833|Si tu veux qu’on te fasse confiance, commence par être ponctuel.
+4bcfe6a|Ce n’est pas ta faute, tu n’as pas à t’excuser.
+c778e14|Pour un seul échec, inutile de te décourager autant.
+45566fa|D’après le règlement interne, l’entreprise prend en charge les frais de mission.
+9aeefb8|Nous en avons parlé en couple et décidé de faire construire l’an prochain.
+0776078|J’ai parlé une fois avec cet acteur.
+b392e21|Que je me suis inquiété de ne pas pouvoir te joindre !
+68da02f|Que d’années j’ai attendu ce jour !
+110b3e3|Si tu vises vraiment la victoire, maîtrise les bases.
+7f1b648|Si tu veux convaincre quelqu’un, écoute d’abord son point de vue.
+ecb2c9d|Ce n’est qu’une rumeur, pas la peine d’y prêter attention.
+28ef40a|D’après le contrat, la pénalité est à la charge du locataire.
+bfebbea|Après de longues hésitations, j’ai décidé de décliner l’offre d’emploi.
+ef68efe|Jeune, j’ai manqué le travail sans prévenir une seule fois.
+cf8af8d|Que l’encouragement de mon ancien maître m’a soutenu !
+77de0e5|Si tu veux vraiment te relever, réprime d’abord ta suffisance.
+0320ea1|Si tu veux atteindre le niveau du maître, ne néglige pas l’entraînement quotidien.
+deb37df|C’était une erreur de jeunesse, pas la peine d’avoir honte maintenant.
+f03e421|C’est de la provocation, inutile d’y répondre.
+3be9ac8|D’après le traité, les différends sont soumis à un organisme international.
+4773cf4|D’après les statuts, le mandat des administrateurs est de deux ans.
+564c88e|Après mûre réflexion, j’ai décidé de reprendre l’affaire familiale.
+797c338|Quel regret ce dut être pour lui de tomber à mi-chemin !
+aac8750|Qu’elle doit être profonde, la douleur de ceux qu’on a chassés de leur terre !

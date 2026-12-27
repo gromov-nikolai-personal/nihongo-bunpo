@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>日本語の文法の練習</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala and Vietnamese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="文法の練習">
@@ -122,11 +122,11 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=19"></script><script src="keigo.js?v=19"></script><script src="texts.js?v=19"></script><script src="keigo-texts.js?v=19"></script><script src="cond.js?v=19"></script><script src="cond-texts.js?v=19"></script><script src="jita.js?v=19"></script><script src="jita-texts.js?v=19"></script><script src="yari.js?v=19"></script><script src="yari-texts.js?v=19"></script><script src="sou.js?v=19"></script><script src="sou-texts.js?v=19"></script><script src="hazu.js?v=19"></script><script src="hazu-texts.js?v=19"></script><script src="joshi.js?v=19"></script><script src="joshi-texts.js?v=19"></script><script src="backup.js?v=19"></script><script src="voice.js?v=19"></script>
+<script src="data.js?v=20"></script><script src="keigo.js?v=20"></script><script src="texts.js?v=20"></script><script src="keigo-texts.js?v=20"></script><script src="cond.js?v=20"></script><script src="cond-texts.js?v=20"></script><script src="jita.js?v=20"></script><script src="jita-texts.js?v=20"></script><script src="yari.js?v=20"></script><script src="yari-texts.js?v=20"></script><script src="sou.js?v=20"></script><script src="sou-texts.js?v=20"></script><script src="hazu.js?v=20"></script><script src="hazu-texts.js?v=20"></script><script src="joshi.js?v=20"></script><script src="joshi-texts.js?v=20"></script><script src="backup.js?v=20"></script><script src="voice.js?v=20"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
-const MORE={zh:'中文',ko:'한국어',es:'Español',pt:'Português',fr:'Français',ne:'नेपाली',si:'සිංහල',vi:'Tiếng Việt'},isLang=v=>L3.includes(v)||Object.hasOwn(MORE,v),TAG={zh:'zh-Hans'};
+const MORE={zh:'中文',ko:'한국어',es:'Español',pt:'Português',fr:'Français',ne:'नेपाली',si:'සිංහල',vi:'Tiếng Việt',bn:'বাংলা',my:'မြန်မာ'},isLang=v=>L3.includes(v)||Object.hasOwn(MORE,v),TAG={zh:'zh-Hans'};
 self.LANG={};self.TRS={}; // TRS: переводы предложений на те же языки, файлы tr/<код>.js
 
 const tr=s=>LANG[S.lang]?.[s]??s;
@@ -134,7 +134,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=19`),TRS[v]||script(`tr/${v}.js?v=19`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=20`),TRS[v]||script(`tr/${v}.js?v=20`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={

@@ -8,7 +8,7 @@
 
 ## 日本語
 
-日本語の文法の練習アプリです。説明は日本語・ロシア語・英語のほか、中国語・韓国語・スペイン語・ポルトガル語・フランス語・ネパール語・シンハラ語・ベトナム語の機械翻訳（母語話者は未確認）でも読めます。辞書は `docs/lang/` にあり、`node tools/lang.js` で確認できます。テーマは「受身・使役・使役受身」（542文）、「敬語」（530文）、「と・ば・たら・なら」（220文）、「自動詞・他動詞」（215文）、「あげる・くれる・もらう」（178文、「差し上げる・くださる・いただく」を含む）、「そう・よう・らしい・みたい」（196文）、「わけ・はず・べき・もの・こと」（180文）、「で・に・を・へ・と」（193文）で、一つでも、組み合わせても練習できます。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。語彙はN5〜N1レベルです。敬語では、普通の形・尊敬語・謙譲語のほかに、「お見になる」のような誤った形も選択肢に出ます。
+日本語の文法の練習アプリです。説明は日本語・ロシア語・英語のほか、中国語・韓国語・スペイン語・ポルトガル語・フランス語・ネパール語・シンハラ語・ベトナム語・ベンガル語・ビルマ語の機械翻訳（母語話者は未確認）でも読めます。辞書は `docs/lang/` にあり、`node tools/lang.js` で確認できます。テーマは「受身・使役・使役受身」（542文）、「敬語」（530文）、「と・ば・たら・なら」（220文）、「自動詞・他動詞」（215文）、「あげる・くれる・もらう」（178文、「差し上げる・くださる・いただく」を含む）、「そう・よう・らしい・みたい」（196文）、「わけ・はず・べき・もの・こと」（180文）、「で・に・を・へ・と」（193文）で、一つでも、組み合わせても練習できます。文の空欄に合う動詞の形を四つの中から選ぶと、答えの説明が日本語・ロシア語・英語のいずれかで表示されます。語彙はN5〜N1レベルです。敬語では、普通の形・尊敬語・謙譲語のほかに、「お見になる」のような誤った形も選択肢に出ます。
 
 ### インストール
 
@@ -87,7 +87,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## Русский
 
-Тренажёр японской грамматики: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. Есть машинный перевод объяснений на китайский, корейский, испанский, португальский, французский, непальский, сингальский и вьетнамский: словари лежат в `docs/lang/`, проверка `node tools/lang.js`, список английских строк `node tools/lang.js keys`. Носители языка его не проверяли. Темы: 受身・使役・使役受身 (542 предложения), 敬語 (530 предложений), と・ば・たら・なら (220 предложений), 自動詞・他動詞 (215 предложений), あげる・くれる・もらう вместе с 差し上げる・くださる・いただく (178 предложений), そう・よう・らしい・みたい (196 предложений), わけ・はず・べき・もの・こと (180 предложений) и частицы で・に・を・へ・と (193 предложения), их можно выбирать по одной или вместе. Лексика N5–N1. В теме 敬語 среди вариантов есть простая речь, 尊敬語, 謙譲語 и несуществующая форма вроде お見になる.
+Тренажёр японской грамматики: предложение с пропуском, четыре формы одного глагола и объяснение ответа на японском, русском или английском. Есть машинный перевод объяснений на китайский, корейский, испанский, португальский, французский, непальский, сингальский, вьетнамский, бенгальский и бирманский: словари лежат в `docs/lang/`, проверка `node tools/lang.js`, список английских строк `node tools/lang.js keys`. Носители языка его не проверяли. Темы: 受身・使役・使役受身 (542 предложения), 敬語 (530 предложений), と・ば・たら・なら (220 предложений), 自動詞・他動詞 (215 предложений), あげる・くれる・もらう вместе с 差し上げる・くださる・いただく (178 предложений), そう・よう・らしい・みたい (196 предложений), わけ・はず・べき・もの・こと (180 предложений) и частицы で・に・を・へ・と (193 предложения), их можно выбирать по одной или вместе. Лексика N5–N1. В теме 敬語 среди вариантов есть простая речь, 尊敬語, 謙譲語 и несуществующая форма вроде お見になる.
 
 ### Установка
 
@@ -166,7 +166,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ## English
 
-A Japanese grammar trainer: a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. Machine translations of the explanations are available in Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala and Vietnamese: the dictionaries are in `docs/lang/`, `node tools/lang.js` checks them and `node tools/lang.js keys` lists the English strings. No native speaker has checked them. Topics: 受身・使役・使役受身 (passive, causative, causative-passive; 542 sentences), 敬語 (keigo; 530 sentences), と・ば・たら・なら (conditionals; 220 sentences), 自動詞・他動詞 (transitivity pairs; 215 sentences), あげる・くれる・もらう with 差し上げる・くださる・いただく (giving and receiving; 178 sentences), そう・よう・らしい・みたい (appearance, hearsay and comparison; 196 sentences), わけ・はず・べき・もの・こと (expectation, conclusion, duty and advice; 180 sentences) and で・に・を・へ・と (particles; 193 sentences), on their own or combined. N5–N1 vocabulary. In the keigo topic the options are plain speech, 尊敬語, 謙譲語 and an incorrect form such as お見になる.
+A Japanese grammar trainer: a sentence with a gap, four forms of one verb, and an explanation of the answer in Japanese, Russian or English. Machine translations of the explanations are available in Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese: the dictionaries are in `docs/lang/`, `node tools/lang.js` checks them and `node tools/lang.js keys` lists the English strings. No native speaker has checked them. Topics: 受身・使役・使役受身 (passive, causative, causative-passive; 542 sentences), 敬語 (keigo; 530 sentences), と・ば・たら・なら (conditionals; 220 sentences), 自動詞・他動詞 (transitivity pairs; 215 sentences), あげる・くれる・もらう with 差し上げる・くださる・いただく (giving and receiving; 178 sentences), そう・よう・らしい・みたい (appearance, hearsay and comparison; 196 sentences), わけ・はず・べき・もの・こと (expectation, conclusion, duty and advice; 180 sentences) and で・に・を・へ・と (particles; 193 sentences), on their own or combined. N5–N1 vocabulary. In the keigo topic the options are plain speech, 尊敬語, 謙譲語 and an incorrect form such as お見になる.
 
 ### Installation
 
