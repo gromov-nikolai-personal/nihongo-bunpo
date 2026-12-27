@@ -8,6 +8,7 @@ LANG.ne={"Add to your phone’s home screen so you don’t lose it":"नहर�
 "From easier to harder. The approximate JLPT level is on the right.":"सजिलोदेखि गाह्रो क्रममा। दायाँतिर अनुमानित JLPT स्तर छ।",
 "Questions? Write here":"प्रश्न भए यहाँ लेख्नुहोस्",
 "Non-commercial project: free, with no ads.":"गैर-व्यावसायिक परियोजना: निःशुल्क, विज्ञापनरहित।",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"कम्तीमा एउटा विषय छान्नुहोस्।",
 "plain form":"साधारण रूप",
 "passive":"कर्मवाच्य",

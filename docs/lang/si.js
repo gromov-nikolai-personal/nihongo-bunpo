@@ -8,6 +8,7 @@ LANG.si={"Add to your phone’s home screen so you don’t lose it":"නැත�
 "From easier to harder. The approximate JLPT level is on the right.":"පහසු සිට අමාරු දක්වා. දකුණේ ඇත්තේ ආසන්න JLPT මට්ටමයි.",
 "Questions? Write here":"ප්‍රශ්න තිබේද? මෙහි ලියන්න",
 "Non-commercial project: free, with no ads.":"වාණිජ නොවන ව්‍යාපෘතියකි: නොමිලේ, දැන්වීම් නැත.",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"අවම වශයෙන් එක් මාතෘකාවක් තෝරන්න.",
 "plain form":"සරල රූපය",
 "passive":"කර්මකාරකය",

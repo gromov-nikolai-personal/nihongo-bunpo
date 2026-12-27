@@ -8,6 +8,7 @@ LANG.vi={"Add to your phone’s home screen so you don’t lose it":"Thêm vào 
 "From easier to harder. The approximate JLPT level is on the right.":"Từ dễ đến khó. Bên phải là trình độ JLPT gần đúng.",
 "Questions? Write here":"Có câu hỏi? Hãy viết vào đây",
 "Non-commercial project: free, with no ads.":"Dự án phi thương mại: miễn phí, không quảng cáo.",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"Hãy chọn ít nhất một chủ đề.",
 "plain form":"thể thông thường",
 "passive":"thể bị động",

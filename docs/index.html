@@ -51,12 +51,12 @@ h2{font-size:17px;margin:20px 0 6px}
 .bar i{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}
 .bar span:last-child{text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
 .quiet{min-height:44px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;padding:0;margin-top:8px}
-#stale,#last{color:var(--soft);font-size:15px;margin:0 0 10px}#stale .quiet{margin:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .go{margin:0 0 8px;min-height:50px;font-size:16px;padding:6px 10px}#io:not(:empty){margin:4px 0 12px}
+#last{color:var(--soft);font-size:15px;margin:0 0 10px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .go{margin:0 0 8px;min-height:50px;font-size:16px;padding:6px 10px}#io:not(:empty){margin:4px 0 12px}
 .go:disabled{opacity:.35;cursor:not-allowed}#add{background:var(--b);color:#fff;font-size:17px;padding:8px 14px;margin:12px 0 14px}
 .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.head h2{margin-bottom:0}.head .quiet{margin:0;text-align:right}.in>#order{margin:0 0 8px;font-size:14px}
 #topics em{display:block;font-style:normal;font-weight:600;color:var(--ink);text-align:right}#topics span:last-child{text-align:right}
 #topics #more3{grid-template-columns:1fr auto 20px;min-height:54px;background:none;border-color:var(--line)}#topics #more3 b{font-family:inherit;font-size:16px;font-weight:600}#more3 svg,#topics #more3[aria-expanded] svg{display:block;width:20px;height:20px;stroke-width:3;transition:rotate .15s}#more3[aria-expanded=true] svg{rotate:180deg}
-#home footer{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}#home footer a{display:inline-flex;align-items:center;margin:0}#free{margin:4px 0 0;color:var(--soft);font-size:14px}
+#home footer{margin-top:8px}#home footer a{display:inline-flex;align-items:center;margin:0}#free,#by{margin:4px 0 0;color:var(--soft);font-size:14px}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
 #mtNote{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.45}
 #langs{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}#langs::backdrop{background:#000a}
@@ -103,7 +103,6 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <div class="head"><h2 id="lTopics"></h2><button class="quiet" id="all"></button></div><p id="order"></p><div id="topics" role="group" aria-labelledby="lTopics"></div>
   <p id="msg" role="status"></p>
   <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
-  <p id="stale" hidden><span></span> <button class="quiet"></button></p>
   <div class="row opt"><span id="lLang"></span><div class="seg" id="lang"></div><p id="mtNote" hidden></p></div>
   <div class="row opt"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row opt"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
@@ -112,7 +111,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
   <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
   <button class="quiet" id="reset"></button><br><button class="quiet" id="add2" hidden></button>
-  <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="free"></p></footer>
+  <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="free"></p><p id="by"></p></footer>
  </div>
 </main>
 <main id="quiz" hidden>
@@ -121,7 +120,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=17"></script><script src="keigo.js?v=17"></script><script src="texts.js?v=17"></script><script src="keigo-texts.js?v=17"></script><script src="cond.js?v=17"></script><script src="cond-texts.js?v=17"></script><script src="jita.js?v=17"></script><script src="jita-texts.js?v=17"></script><script src="yari.js?v=17"></script><script src="yari-texts.js?v=17"></script><script src="sou.js?v=17"></script><script src="sou-texts.js?v=17"></script><script src="hazu.js?v=17"></script><script src="hazu-texts.js?v=17"></script><script src="joshi.js?v=17"></script><script src="joshi-texts.js?v=17"></script><script src="backup.js?v=17"></script>
+<script src="data.js?v=18"></script><script src="keigo.js?v=18"></script><script src="texts.js?v=18"></script><script src="keigo-texts.js?v=18"></script><script src="cond.js?v=18"></script><script src="cond-texts.js?v=18"></script><script src="jita.js?v=18"></script><script src="jita-texts.js?v=18"></script><script src="yari.js?v=18"></script><script src="yari-texts.js?v=18"></script><script src="sou.js?v=18"></script><script src="sou-texts.js?v=18"></script><script src="hazu.js?v=18"></script><script src="hazu-texts.js?v=18"></script><script src="joshi.js?v=18"></script><script src="joshi-texts.js?v=18"></script><script src="backup.js?v=18"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -133,7 +132,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=17`),TRS[v]||script(`tr/${v}.js?v=17`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=18`),TRS[v]||script(`tr/${v}.js?v=18`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -238,7 +237,7 @@ $('add').onclick=$('add2').onclick=()=>{if(prompt3){const p=prompt3;prompt3=null
 function home(msg){
   const t=T();document.documentElement.lang=TAG[S.lang]||S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
   document.body.className=S.furi?'':'nofuri';
-  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('free').textContent=t.free;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent='‹ '+t.home;keep();
+  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('free').textContent=t.free;$('by').textContent=t.by;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent='‹ '+t.home;keep();
   const wait=pool().map(dueDay).filter(n=>n!==null),td=wait.filter(n=>n<=today()).length,tm=wait.filter(n=>n===today()+1).length;
   $('due').hidden=!td;$('due').textContent=`${t.due} (${td})`;
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
@@ -256,10 +255,7 @@ function home(msg){
 // сохранение в файл
 const ago=ms=>{const d=Math.max(0,Math.floor((Date.now()-ms)/864e5)),f=new Intl.RelativeTimeFormat(S.lang,{numeric:'auto'});return d<14?f.format(-d,'day'):d<60?f.format(-Math.floor(d/7),'week'):f.format(-Math.floor(d/30),'month')};
 const lastSave=()=>S.saved?T().last+' '+ago(S.saved):T().never;
-// напоминание: 30 вопросов без сохранения или две недели с новыми ответами
-const stale=()=>{const n=Object.keys(S.stat).length;return S.saved?Date.now()-S.saved>=14*864e5&&Object.values(S.at).some(t=>t>S.saved):n>=30};
-function keep(){const t=T();$('lKeep').textContent=t.keep;$('last').textContent=lastSave();$('exp1').textContent=t.exp;$('imp').textContent=t.imp;$('merge').textContent=t.merge;$('cancel').textContent=t.cancel;$('io').textContent='';$('ask2').hidden=true;incoming=null;
-  $('stale').hidden=!stale();$('stale').firstElementChild.textContent=lastSave();$('stale').lastElementChild.textContent=t.exp}
+function keep(){const t=T();$('lKeep').textContent=t.keep;$('last').textContent=lastSave();$('exp1').textContent=t.exp;$('imp').textContent=t.imp;$('merge').textContent=t.merge;$('cancel').textContent=t.cancel;$('io').textContent='';$('ask2').hidden=true;incoming=null;}
 let incoming=null;
 const say=s=>{$('io').textContent=s};
 async function exportFile(){
@@ -289,7 +285,7 @@ function mergeFile(){
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){Object.assign(S,old);home();say(T().noStore);return}
   const show=()=>{home();say(T().imported)};
   if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(show);else show()}
-$('exp1').onclick=$('stale').lastElementChild.onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
+$('exp1').onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
 const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];top3=null;open3=false;$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>begin('all');$('review').onclick=()=>begin('review');$('due').onclick=()=>begin('due');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};

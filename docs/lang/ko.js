@@ -8,6 +8,7 @@ LANG.ko={"Add to your phone’s home screen so you don’t lose it":"잃어버�
 "From easier to harder. The approximate JLPT level is on the right.":"쉬운 것부터 어려운 순서입니다. 오른쪽은 대략적인 JLPT 수준입니다.",
 "Questions? Write here":"문의는 여기로 보내 주세요",
 "Non-commercial project: free, with no ads.":"비상업적 프로젝트: 무료이며 광고가 없습니다.",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"주제를 하나 이상 선택하세요.",
 "plain form":"보통형",
 "passive":"수동형",

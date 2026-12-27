@@ -8,6 +8,7 @@ LANG.fr={"Add to your phone’s home screen so you don’t lose it":"Ajouter à 
 "From easier to harder. The approximate JLPT level is on the right.":"Du plus facile au plus difficile. À droite, le niveau JLPT approximatif.",
 "Questions? Write here":"Des questions ? Écrivez ici",
 "Non-commercial project: free, with no ads.":"Projet non commercial : gratuit et sans publicité.",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"Choisissez au moins un thème.",
 "plain form":"forme simple",
 "passive":"passif",

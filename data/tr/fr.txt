@@ -540,3 +540,753 @@ a2c02c7|À contrecœur, le député a été contraint par les dirigeants du part
 624eb60|À l’école primaire, mon grand-père sévère me faisait réciter des poèmes chinois sans que je les comprenne.
 1a1783b|Les mémoires de la famille endeuillée m’ont fait réfléchir de nouveau au prix de la vie.
 0f6437a|Je m’y suis opposé jusqu’au bout, mais la pression de l’entourage m’a contraint au compromis.
+833eb4d|Dis, tu as déjà vu l’épisode d’hier ?
+8327f7c|Mon petit frère regarde un anime dans sa chambre.
+8d76f14|Le PDG est passé à la télé, et mon enfant a aussi regardé l’émission.
+d4826c0|Le chat a mangé le poisson sur la table.
+e99433b|Maman, mon frère a mangé ma glace !
+a956074|Avant l’arrivée du professeur, mon petit frère a mangé tous les gâteaux.
+5297cd8|Notre chien boit beaucoup d’eau.
+39d814f|Hé, toi aussi tu prends une bière, non ?
+523ca23|Le bébé a bu son lait et s’est endormi aussitôt.
+f04c6b6|Dis, on va à la mer ensemble dimanche ?
+4a73569|Ma petite sœur est allée au cinéma avec une amie.
+24e0855|Le professeur était absent, alors on est allés au parc.
+7ef5189|Allô, Kenta ? Tu viens chez moi aujourd’hui ?
+1593503|Hier soir, un ami de mon petit frère est venu chez nous.
+3c48c1e|Un petit oiseau vient dans le jardin tous les matins.
+cd872b2|Il y a trois chiens dans le parc.
+8cf6436|Grand frère, tu es où maintenant ?
+5429feb|Le professeur est en salle des profs, mais Kenta est encore en classe.
+71a0b4d|Ma petite sœur dort dans sa chambre en ce moment.
+379db9a|Dis, tu fais quoi, là ?
+2a74e5e|Mon petit frère a joué aux jeux vidéo jusque tard dans la nuit.
+3380b3c|Alors que le professeur parlait, Kenta bavardait avec son voisin.
+40394ca|Mon petit frère a dit : « Je ne veux pas aller à l’école. »
+b7d9c45|Hein ? Qu’est-ce que tu viens de dire ?
+309ce03|Celui-là, il plaisante tout le temps.
+162f78c|Hé, écoute un peu. J’ai une histoire drôle.
+28a07e9|Mon grand frère aime courir en écoutant de la musique.
+4933755|Hier, j’ai croisé un ami du lycée à la gare. Que de souvenirs !
+d47a4a0|Bon, on se voit demain à l’endroit habituel ?
+5267d75|Dis, tu connais ce nouveau jeu ?
+9be753d|Mon petit frère ne sait encore rien. Ne disons rien.
+256d0a7|Dis, tu penses quoi de ces vêtements ?
+4deb7aa|Ma petite sœur se trouve la plus mignonne.
+f381185|Mon grand frère lisait des mangas au lieu de dormir.
+92d3635|C’est bien, ça. Tu veux le lire aussi ?
+8a17040|Le discours du professeur était long, alors Kenta lisait un manga.
+75ff3cc|Ma petite sœur a pris mon vélo sans demander.
+fd96e3f|Désolé, je t’emprunte cette gomme un instant.
+29a8db9|Ma petite sœur a reçu un joli cahier d’une amie.
+cb67896|Il paraît que mon petit frère a reçu un vieux jeu de notre grand frère.
+035d417|J’ai donné du chocolat à mon petit frère.
+9761488|Ma petite sœur donne du pain aux oiseaux.
+c2e5e9a|Dis, montre-moi un peu ce téléphone.
+af169b0|Mon petit frère a montré ses nouvelles chaussures à un ami.
+ceca807|Pendant les vacances d’été, mon petit frère a rendu visite à un ami à la campagne.
+e0a529f|Le chat dort sur le canapé.
+5a3b2ef|J’ai sommeil. Je vais me coucher le premier.
+7a786d6|Pendant le cours du professeur, Kenta a dormi tout le temps.
+0b8c533|Mon petit frère porte toujours le même tee-shirt.
+e04b351|Il fait froid, mets un manteau avant de sortir.
+dcaf61c|Fatiguée, ma petite sœur est rentrée avant nous.
+29f7d75|Dis, on rentre ?
+18157f3|Mon petit frère a manqué l’école à cause d’un rhume.
+ed60f5d|Tu n’as pas séché hier, hein ? L’entraînement était dur.
+2eb1561|Mon petit frère utilise l’ordinateur, alors j’attends.
+eb41a20|Tiens, tu peux utiliser mon stylo.
+eea103c|Le chat est assis sur la chaise de mon père.
+41b53b8|Mon grand frère a quitté son petit boulot au bout d’un mois.
+0557e3b|Ma petite sœur a commencé le piano en avril.
+ee69571|Allez, tout le monde, on commence le jeu !
+8d49e4c|Dis, tu as déjà choisi ce que tu manges ?
+f33a537|Hé, attends un peu !
+5f73a8b|Le chien attend mon grand frère dans l’entrée tous les jours.
+7407dee|Mon petit frère possède pas moins de dix jeux.
+9bd8085|Désolé, tiens-moi ça un instant.
+985ca5a|Ma petite sœur a envoyé une photo à une amie.
+0439010|Dis, envoie-moi la photo de tout à l’heure plus tard.
+69efd9a|Mon petit frère a appelé le chien d’une voix forte.
+a795dcd|Ma petite sœur est au téléphone avec une amie depuis une heure.
+6c05344|Kenta et Misaki parlaient dans le couloir d’une rumeur sur le professeur.
+2a5e244|Grand frère, aide-moi à faire mes devoirs !
+941cb46|Pour une fois, mon petit frère a aidé notre sœur à faire ses devoirs.
+4b4c1de|Dis, donne ça à Kenta.
+e0d4a68|Hé, rends-moi vite les mille yens que je t’ai prêtés.
+1a8caaa|Mon petit frère met du temps à rendre ce qu’il emprunte.
+0a9b6d5|J’ai prêté un pull à ma petite sœur.
+3e666a0|Dis, prête-moi ta gomme !
+9171a0e|Mon grand frère a apporté à l’école le déjeuner oublié par notre petit frère.
+eaa50f7|Bon, dès que tu as le résultat du match, préviens-moi.
+cc9fc77|Désolé, tu peux dire à Kenta que je rentre avant ?
+fc3b470|Dis, apprends-moi comment se lit ce kanji.
+7042fff|Mon grand frère apprend les maths à notre petit frère tous les soirs.
+a678807|L’enfant a demandé son nom à la poupée policier.
+f0c50da|Mon petit frère a invité un ami à jouer au foot.
+a4582c5|Tu pars en voyage ? Alors on garde ton chat chez nous.
+9361e67|Ma petite sœur a confié le chien à une amie et est partie s’amuser.
+7536b35|Mon petit frère a fait un dessin sur le mur.
+d1f0695|Dis, tu as déjà écrit ton rapport ?
+0d65189|Ma petite sœur a fait un curry toute seule.
+efcb85e|Mon petit frère a choisi la plus grosse part de gâteau.
+2adf178|Dis, passe-moi la télécommande !
+60e6731|Le chat a pris le poisson de mon petit frère.
+6336759|Dis, cherche ce mot sur ton téléphone.
+6304720|Mon petit frère a mis plein de cailloux dans sa poche.
+24705c4|Hé, je te pose une question, alors réponds correctement.
+825bbfc|Il semble que mon grand frère ait refusé l’invitation d’un ami.
+35a44b0|Mon grand frère recommande toujours le même manga à notre petit frère.
+4d3491c|Mon petit frère a demandé à notre sœur de faire les courses.
+53f080f|Mon petit frère a sauvé un chat tombé dans la rivière.
+37bbe3e|Hé, Kenta, on déplace le bureau. Prends de ce côté.
+d289b53|Mon grand frère a réparé le vélo de notre petit frère.
+703616b|Tiens, tu cherches quoi ? Si c’est la clé, elle est ici.
+5614849|Comme le professeur n’était pas là, Kenta expliquait la réponse à ses amis.
+cd902c5|Mon petit frère a conduit un ami dans sa chambre.
+7a21b89|Dis, présente-moi ta copine un de ces jours.
+8cedd1e|Ne fais pas de manières. Si tu as un souci, parle-m’en vite.
+8888ae9|Ma petite sœur a invité ses amies à son anniversaire.
+c6dd15e|Mon petit frère prépare ses affaires pour la sortie scolaire.
+90929b4|Bon, préviens-moi quand tu arrives à la gare.
+3bffb64|Grand frère, hier tu m’as promis de jouer avec moi !
+cb78457|Salut. Appelle-moi quand tu arrives chez toi.
+efb2f0c|Mon petit frère a participé au tournoi de foot de la ville.
+e33cee8|Mon grand frère va à la salle de sport devant la gare.
+681eb87|Mon grand frère voyage à Okinawa avec des amis.
+1e2af65|Il paraît que mon ami Kenta s’est marié le mois dernier.
+d578afa|Ça va aller. Ne t’inquiète pas autant.
+27cef82|Mon petit frère a travaillé dur chaque jour pour gagner le match.
+0a98de7|Le directeur est absent, alors entre collègues de même promotion, nous étudions un autre projet.
+c674895|Mon petit frère vérifie sans cesse s’il a fermé à clé.
+19efeaa|Ma petite sœur a enfin fini le lycée cette année.
+9560b88|Mon petit frère a pris un air de défi et a dit : « Ce n’est pas ma faute. »
+049f5a1|Notre chat somnole sur la véranda.
+cf12ad4|Dis, regarde un peu cette photo comique.
+8bfc421|Pour se faire valoir, mon grand frère a accepté la corvée d’organisateur.
+4d680e0|Même grondé pour avoir grignoté, mon petit frère continue de manger tranquillement.
+53d338b|Profitant de l’absence du professeur, Kenta attendait un ami dans le couloir.
+1d452e9|Hé, écoute aussi mes plaintes.
+2026e51|Mon petit frère a réparé habilement la maquette cassée.
+b781f9e|Mon grand frère s’est heurté à son chef et a quitté l’entreprise sans hésiter.
+a7f6fe8|Ma petite sœur a piqué une crise et est vite rentrée.
+f616997|Le PDG a-t-il déjà vu cette photo ?
+1993b02|Le professeur est en classe et regarde les rédactions des élèves.
+0dda288|Avez-vous déjà vu notre nouveau catalogue ?
+dff9d09|Mesdames et messieurs, veuillez regarder l’écran de droite.
+a96ae22|Pour les détails, veuillez consulter les documents devant vous.
+1b615cb|Le président du conseil a visité la nouvelle usine et semblait très satisfait.
+f60e32e|Qu’est-ce que le professeur a mangé à midi ?
+c54ee34|Le PDG mange des fruits tous les matins.
+d400d73|Mangez pendant que c’est chaud, je vous en prie.
+10a2930|Que désirez-vous comme dessert ?
+f3e7678|Le gâteau que le directeur a mangé hier vient de la boutique devant la gare.
+6e35823|Le directeur de l’école boit-il du café ?
+40cb797|Professeur, que prendrez-vous, du thé ou du café ?
+529ffb0|Le PDG a bu un peu de vin à la réception.
+edd0456|Voici du thé froid. Servez-vous, je vous en prie.
+a2c4e3a|Le PDG va à Osaka la semaine prochaine.
+6bc75ee|Professeur, êtes-vous allé quelque part pendant les vacances d’été ?
+8ef32b9|Faisons voir ces papiers au directeur avant son départ en déplacement.
+1907e1e|Si vous allez à l’aéroport, le bus est pratique.
+c02d3b5|Demain, l’épouse du PDG vient au bureau.
+6741f39|Ici l’accueil. Un visiteur est arrivé.
+ada1147|Attendons tous en silence jusqu’à l’arrivée du professeur.
+b870c3b|Quand êtes-vous venu au Japon ?
+a14715a|Venez tous un jour dans notre magasin, je vous en prie.
+2b4f535|Pour venir ici, le métro est pratique.
+42d2add|Le ministre viendra aussi à la cérémonie du mois prochain.
+4cb5939|Votre famille est-elle venue avec vous ?
+1ce9a9d|« Où est le PDG en ce moment ? » « Dans la salle de réunion. »
+d375936|Serez-vous à l’hôtel demain soir ?
+d37db36|Allons poser nos questions pendant que le professeur est dans son bureau.
+325c62a|Le professeur a trois enfants.
+c5051fd|Le président du conseil se promène au parc tous les matins.
+f21c9f5|Excusez-moi, où habitez-vous ?
+d586f28|Le PDG joue souvent au golf le dimanche.
+5fd1e52|Que désirez-vous boire ?
+c0b42c4|Professeur, qu’avez-vous fait ce week-end ?
+1fc91db|Le professeur étudie depuis longtemps de vieilles chansons japonaises.
+85a62ee|Je pense que la décision prise par le PDG était la bonne.
+ba5bc69|Le professeur a dit : « Demain, il n’y a pas cours. »
+f6e1193|Pardon, que venez-vous de dire ?
+a4a0de7|J’ai corrigé les documents exactement comme le directeur l’avait dit.
+2dfd6b3|Si vous avez besoin de quoi que ce soit, dites-le sans hésiter.
+1c9012d|En effet, il y a du vrai dans ce que dit le président.
+23b7340|Professeur, avez-vous déjà entendu cette nouvelle ?
+7aec089|Si quelque chose n’est pas clair, veuillez demander au personnel.
+e85ad95|Le PDG écoute attentivement l’avis de ses subordonnés.
+82252e4|Si le président apprend cela, il s’en réjouira sûrement.
+d151ed9|Le PDG a rencontré hier quelqu’un de la banque.
+b8b64f4|Professeur, avez-vous déjà rencontré mon petit frère ?
+05d3bf8|C’est aujourd’hui que le directeur rencontre les nouveaux employés pour la première fois.
+2bc4b36|Professeur, connaissez-vous la nouvelle boutique devant la gare ?
+96a0c0b|Le PDG le sait déjà aussi.
+529a114|Comme vous le savez tous, le Japon connaît de nombreux séismes.
+ff4a497|Il est bien naturel que vous ne l’ayez pas su.
+53368e1|Professeur, que pensez-vous de ce problème ?
+fc36e2e|Le PDG pense sûrement la même chose.
+8852a26|Certains clients trouveront peut-être que c’est cher.
+83e18f0|Le professeur a-t-il lu ma lettre ?
+a2b0fe4|Le PDG lit trois journaux tous les matins.
+dc55d4a|Veuillez lire le mode d’emploi avant utilisation.
+b253c19|Le professeur a emprunté cinq livres à la bibliothèque.
+12defc3|Pour louer une voiture, il vous faut un permis de conduire.
+efc4bf8|Le professeur a reçu des fleurs des diplômés.
+3019837|Le PDG a offert une montre à son petit-fils.
+d14fb71|Le professeur nous a montré de vieilles photos.
+7a694f7|Veuillez montrer votre billet à l’entrée.
+7b7e4f6|Le président a rendu visite à un vieil ami le mois dernier.
+123ab52|Vers quelle heure le professeur se couche-t-il d’habitude ?
+51ab4c4|Avez-vous bien dormi la nuit dernière ?
+ccc550f|Chut, silence. Le PDG dort dans la pièce d’à côté.
+1d55563|Le directeur de l’école porte un kimono aujourd’hui.
+8c13000|La personne au manteau noir est le PDG.
+e988de1|Le directeur est-il déjà rentré ?
+d780995|À quelle heure le professeur rentre-t-il chaque jour ?
+85947ed|Il pleut. Faites attention en rentrant.
+c58aa8a|Quand le PDG partira, remettez-lui ce cadeau, s’il vous plaît.
+d527245|Le professeur sera absent de l’école demain.
+f2f7350|Reposez-vous bien dans cette chambre.
+f82f791|Allez-vous utiliser des baguettes ?
+f388dcb|Veuillez utiliser ce stylo.
+bd4c93b|Le professeur utilise le même dictionnaire depuis dix ans.
+cd72ca1|Veuillez vous asseoir sur cette chaise.
+8d755fe|Le PDG s’est assis au premier rang.
+1a7b65c|L’ancien directeur a quitté l’entreprise l’an dernier.
+fe69a6d|Professeur, quand avez-vous commencé la cérémonie du thé ?
+db56aa2|Avez-vous choisi votre commande ?
+249537f|Voici la ligne que le PDG a décidée.
+a88fc73|Veuillez patienter ici un instant.
+d53bd7b|Chef, un client vous attend au rez-de-chaussée.
+c9ca950|Combien de temps avez-vous attendu ?
+3e1d9de|Avez-vous un bon de réduction ?
+f2461d5|Le PDG possède pas moins de cinq voitures.
+c46e127|Ce jour-là, veuillez tous apporter un repas et une boisson.
+2a37d1c|Le professeur a envoyé des lettres aux diplômés.
+1177eca|Veuillez envoyer le formulaire à cette adresse.
+0c6de6e|Tanaka, le PDG vous appelle.
+575d4a5|Si vous avez besoin de quelque chose, appelez le personnel avec ce bouton.
+706dd9e|Le directeur de l’école parle-t-il français ?
+d708307|Tu te souviens de ce dont le professeur a parlé hier ?
+cf17ee0|Le professeur a aussi aidé à préparer la fête de l’école.
+719c24d|Le professeur a remis une feuille à chaque élève.
+5cd5a6d|Avez-vous déjà remis votre passeport au personnel ?
+a96d284|Le professeur a rendu les contrôles aux élèves.
+7fa348e|Quand vous n’aurez plus besoin du parapluie, rendez-le à l’accueil, s’il vous plaît.
+01d6d6a|Le professeur a prêté un dictionnaire à mon petit frère.
+f6c12a4|Le professeur a apporté l’objet trouvé au poste de police.
+f406d21|Si votre adresse change, veuillez nous en informer aussitôt.
+8657e60|Transmettez aussi mes salutations à votre épouse.
+21b2c06|Le PDG a exprimé à tous sa gratitude.
+d93b6b9|Le professeur Yamada enseigne l’histoire à l’université.
+31c4ce7|Excusez-moi, pourriez-vous me donner votre numéro de téléphone ?
+89a5037|Le professeur a demandé son nom à chacun des élèves.
+109ef92|Le directeur a invité les nouveaux employés à dîner.
+24ef655|C’est le PDG qui garde la clé importante.
+52645c7|Souhaitez-vous déposer vos bagages ?
+72e281f|Ce livre a été écrit par notre professeur.
+d43ff44|Veuillez écrire votre nom ici.
+8062c36|J’ai traduit en anglais la lettre écrite par le PDG.
+8665afd|Ce gâteau, le professeur l’a fait lui-même.
+46e6b8f|Souhaitez-vous une carte de membre ?
+3ef5a81|Avez-vous choisi la couleur ?
+a612449|Veuillez en choisir un à votre goût parmi ceux-ci.
+b6e3d77|Veuillez tous prendre un document chacun.
+bd2ccd2|Le professeur a remporté un prix célèbre dans sa jeunesse.
+6544468|Le professeur étudie de vieilles cartes à la bibliothèque.
+429335e|Mettez-vous du sucre dans votre café ?
+8de5c3c|Le professeur a répondu gentiment à la question de l’enfant.
+15416ff|Veuillez répondre à un court questionnaire.
+1527428|Le PDG a refusé l’interview télévisée.
+265edf9|Le professeur a recommandé ce livre aux élèves.
+1e4bf31|La semaine dernière, le PDG a fêté l’entrée à l’école de son petit-enfant.
+b43e739|Le président a invité les employés chez lui.
+421fd0e|Le PDG a accueilli les nouveaux employés dans l’entrée.
+08ca91f|Le directeur a confié un gros travail à un jeune employé.
+72e51da|Pour les réparations, faites-nous confiance.
+8d8b4f2|Le PDG a demandé à sa secrétaire de réserver les billets.
+fad51ac|Le professeur a aidé un enfant en difficulté dans la rue.
+502b8b6|Le professeur a porté seul le lourd carton.
+92c050e|Le professeur a corrigé la prononciation de l’élève.
+957a31a|Cherchez-vous quelque chose ?
+ffea2f2|Le PDG a cédé l’entreprise à son fils.
+b0525bd|Le professeur a expliqué la grammaire aux élèves.
+7a2497a|Tous les employés ont approuvé le plan expliqué par le directeur.
+c90d75a|Le directeur a fait visiter l’école aux nouveaux élèves.
+42206bb|Le professeur a présenté l’étudiant étranger à toute la classe.
+e507fe3|Le PDG a consulté un avocat à ce sujet.
+846b630|Si vous avez un problème, consultez-nous à tout moment.
+4ddc115|Le PDG a présenté aux employés les ventes de cette année.
+ff174b4|Le professeur a invité d’anciens élèves à son mariage.
+c974936|Veuillez préparer votre carte de membre avant de payer.
+597b8ac|Le directeur a préparé tous les documents de la présentation.
+3b78499|Le PDG a confié un travail à un designer célèbre.
+428136c|Pardon de vous déranger, mais veuillez répondre avant la fin de la semaine.
+d25631f|Veuillez rendre le DVD sous sept jours.
+4cc2323|Le professeur a recommandé cet étudiant pour une bourse.
+b449ee0|En cas de retard, veuillez prévenir le magasin.
+72acb5d|Le directeur a-t-il déjà contacté le client ?
+012924f|Il est interdit de fumer dans le bâtiment. Merci de votre coopération.
+ca49c40|Au début de la réception, le PDG a prononcé un mot d’accueil.
+9660129|Le projet proposé par le directeur a été retenu.
+ca84435|Le professeur a téléphoné chez l’élève.
+ed189cc|Pour réserver, veuillez appeler ce numéro.
+851b25b|Le PDG a promis aux employés d’augmenter les salaires.
+a94d06c|Le PDG assistera aussi à la réunion de demain.
+698a1c5|Professeur, assisterez-vous à la fête de la semaine prochaine ?
+0db2966|Tout le monde est bienvenu. N’hésitez pas à participer.
+d48ade0|Le directeur de l’école a aussi participé au marathon.
+9382081|Pour monter au deuxième niveau, veuillez utiliser l’ascenseur.
+dc606be|Pour utiliser la piscine, veuillez vous changer ici.
+85f5eea|À quelle heure le PDG part-il ?
+ade250e|L’ambassadeur vient d’arriver sur les lieux.
+da80a7b|Le professeur rentrera de France au printemps prochain.
+8050ec2|Est-ce bien ce curry que vous avez commandé ?
+d592144|Pour acheter des billets, veuillez vous rendre au guichet deux.
+a230a1a|Veuillez inscrire votre adresse et votre téléphone sur ce formulaire.
+a41c5f0|Veuillez vérifier encore une fois que vous n’oubliez rien.
+9ecf31d|Profitez de cette occasion pour y réfléchir.
+0a1c4f3|Le professeur a voyagé en Italie avec son épouse l’an dernier.
+7a93ae3|Le professeur s’est marié il y a trois ans.
+4c416dd|Le mois dernier, le directeur a pris sa retraite après trente ans dans l’entreprise.
+9c73e1a|Professeur, de quelle université êtes-vous diplômé ?
+a0151cc|Tanaka, le professeur s’inquiétait pour toi.
+cdbe598|Le PDG a œuvré de longues années pour protéger l’entreprise.
+d789ce3|Le professeur a attendu une heure entière à la gare.
+4f622ff|Le PDG doit utiliser la salle de réunion cet après-midi.
+08a6839|Quand vous avez beaucoup de bagages, le chariot est pratique.
+82bd5bd|Le professeur écrit en ce moment un nouveau roman.
+176c06f|Comment êtes-vous venu aujourd’hui ? En train ?
+b7d8d2a|Professeur, prenez-vous déjà le médicament ?
+2a4d408|Ce tableau a été choisi par le PDG.
+15f0e85|Le gouverneur a inspecté hier la zone sinistrée.
+0bb139c|Voici un essai que mon maître a écrit à la fin de sa vie.
+2e9a296|Des ambassadeurs de divers pays assisteront aussi à la remise du prix.
+214426e|Le président a œuvré de longues années à la transmission de l’artisanat traditionnel.
+f8a74c0|Le professeur a pris le mois dernier la présidence de la société savante.
+fad0263|Le PDG a-t-il accepté la proposition de l’autre partie ?
+b9e6e7e|Le professeur est actuellement en convalescence dans un établissement de banlieue.
+b35d2c8|Le professeur a volontiers accepté de donner la conférence commémorative.
+f6e47b2|Avant de signer le contrat, vérifiez bien les conditions.
+81bfc7d|Je comprends parfaitement le sens des propos du président.
+e9d1801|Professeur, j’ai regardé les photos que vous m’avez envoyées hier.
+18a748e|J’ai vu votre nouveau tableau au musée, professeur. Il était magnifique.
+4a40f47|Puis-je voir votre billet ?
+65b7ee0|En regardant le plan du PDG, j’ai eu trois questions.
+b0cd910|Nous avons savouré le gâteau que le professeur nous avait fait.
+664b4f6|« Servez-vous, je vous en prie. » « Merci. Alors, avec plaisir. »
+cada9fa|Hier, j’ai moi aussi dîné chez le PDG.
+856eaf5|« En voulez-vous encore un peu ? » « Non merci, j’ai déjà bien mangé. »
+9987769|J’ai bu un thé délicieux chez le professeur.
+4e1b04f|Je bois en famille le vin que le directeur nous a offert.
+180c8c6|Le mois prochain, je vais à Hokkaido pour le travail.
+3840351|En entretien : « L’an dernier, je suis allé seul en Inde. »
+b3f2808|Je suis désolé. Notre PDG, Kimura, est en déplacement à Osaka.
+0bb055b|Professeur, je viendrai à votre bureau demain à trois heures.
+2a813ee|Professeur, puis-je venir chez vous maintenant ?
+e49effb|J’aimerais vous consulter, aussi voudrais-je vous rendre visite demain.
+ee353fa|Nous vous téléphonerons avant de venir chez vous.
+e586a29|Le bus arrive bientôt. Veuillez patienter un instant.
+ad8af91|Enchanté. Je viens de Russie.
+92840cc|Notre directeur, Takahashi, arrive tout de suite ; veuillez attendre ici.
+a77d464|La personne responsable arrive tout de suite.
+bb47fdd|Professeur, je suis venu aujourd’hui vous demander un service.
+05713d6|Bonjour. Je suis venu voir le PDG. Je m’appelle Tanaka.
+4bd731b|Professeur, demain je serai chez moi toute la journée.
+a492002|En entretien : « J’habite à Tokyo. »
+bd50fc2|Au téléphone : « Je suis désolé, notre directeur, Sato, n’est pas à son bureau. »
+4917817|Notre PDG, Yamamoto, est actuellement en réunion.
+291e9a8|« Comment va votre père ? » « Il va bien, merci. »
+b5711f2|« Avez-vous des frères et sœurs ? » « Oui, j’ai un petit frère. »
+5456869|Je m’occupe du ménage.
+28a4bd5|En entretien : « J’ai étudié l’économie à l’université. »
+a839b7e|Notre directeur, Nakamura, vous a manqué de respect tout à l’heure. Nous en sommes désolés.
+9525d32|Souhaitez-vous une place côté fenêtre ?
+c1049d9|Notre société commerce avec trente pays.
+3beb176|Enchanté. Je m’appelle Tanaka.
+8d5fda7|Professeur, ma mère vous adresse ses salutations.
+baca7e9|Comme l’a dit tout à l’heure notre PDG, Kobayashi, les prix changent le mois prochain.
+db74f88|Il y a deux personnes nommées Kimura dans notre société.
+f5d17a9|Hier, j’ai remercié le professeur.
+3de33f0|Je tiens à vous exprimer à tous ma sincère gratitude.
+a20f1e4|J’ai pensé qu’il valait mieux dire la vérité au PDG.
+b17ef11|Professeur, j’aimerais vous demander une chose.
+f43b297|J’ai entendu cela du professeur.
+e70fbe6|Puis-je prendre votre commande ?
+cf47fa3|Je ferai le planning après avoir entendu l’avis du PDG.
+363d1bc|Enchanté. Je suis heureux de vous rencontrer, professeur.
+4cda277|Hier, j’ai rencontré l’épouse du PDG pour la première fois.
+1cfa1cb|J’attends avec joie le jour où je pourrai vous rencontrer, professeur.
+c5fe482|Professeur, j’aimerais vous voir demain. Auriez-vous le temps ?
+7f66571|Nous nous sommes vus une fois à Kyoto. Vous souvenez-vous de moi ?
+8069cab|« Connaissez-vous ce magasin ? » « Oui, je le connais bien aussi. »
+11f246c|« Connaissez-vous le numéro de Yamada ? » « Je suis désolé, je ne le connais pas. »
+d9146ea|J’ignorais totalement que vous aviez été hospitalisé, professeur.
+d6f055c|Je pense que cette couleur vous irait mieux.
+c2d7b60|Je suis moi aussi très heureux de vous avoir rencontré, professeur.
+11a7290|Professeur, j’ai lu votre lettre.
+5a84e8b|En lisant votre livre, professeur, j’ai eu moi aussi envie d’étudier à l’étranger.
+0db1813|J’ai lu l’interview du PDG dans le journal. J’ai été ému.
+5387204|Professeur, je vous rendrai demain le livre que vous m’avez prêté.
+bb3ecae|Professeur, puis-je emprunter ce dictionnaire ?
+4e7f147|J’ai emprunté des documents précieux au directeur.
+a5463d2|J’aimerais vous demander un petit conseil.
+dec76eb|J’ai reçu un dictionnaire du professeur.
+2de0481|Cette montre, je l’ai reçue du PDG l’an dernier. J’y tiens beaucoup.
+edf8831|Pourriez-vous signer ici, s’il vous plaît ?
+f3c4f47|Le professeur m’a corrigé ma rédaction.
+acab6fc|J’ai offert un cadeau d’anniversaire au professeur.
+90c9d60|Nous offrons des friandises aux clients qui répondent au questionnaire.
+0be9288|Nous voulons offrir quelque chose au professeur qui nous a tant aidés.
+768f2e3|Voulez-vous que je vous en montre un plus grand ?
+ca74dea|J’ai montré au professeur des photos de ma famille au pays.
+1e31138|J’ai apporté quelque chose que je tiens à montrer au PDG.
+edc9193|Nous allons maintenant vous montrer notre nouveau produit.
+c3dfd7b|Hier, j’ai rendu visite au professeur chez lui.
+aec7e6c|Professeur, j’aimerais passer à votre bureau la semaine prochaine. Cela vous convient-il ?
+380317a|Professeur, je me lève tôt demain, alors, avec votre permission, je vais me coucher.
+5d807d0|Pour le mariage, le professeur m’a prêté un kimono et j’ai eu l’honneur de le porter.
+dfd6fbc|J’ai mal à la tête. Me permettez-vous de rentrer plus tôt aujourd’hui ?
+3da866b|Professeur, il est tard, alors, avec votre permission, je vais rentrer.
+028c6b7|J’ai de la fièvre, aussi voudrais-je m’absenter aujourd’hui.
+a26f353|À nos clients : le magasin sera fermé du 10 au 15 août.
+7cc7544|Professeur, puis-je utiliser cette salle ?
+5d486ee|J’utilise chaque jour le stylo que vous m’avez offert, professeur.
+5377ed3|Excusez-moi, puis-je m’asseoir à côté de vous ?
+20d7816|C’est soudain, mais je souhaiterais quitter l’entreprise ce mois-ci.
+c0d3502|Merci d’avoir attendu. Nous allons maintenant commencer la séance d’information.
+c729743|Professeur, je vous attendrai devant la gare.
+16589eb|Au plaisir de vous revoir.
+9e28185|Nous avons attendu le PDG dans l’entrée une trentaine de minutes.
+ec2e712|Professeur, voulez-vous que je porte ce bagage ?
+a5c97cd|Je vous apporte de l’eau tout de suite.
+f3534f9|Je vous apporte les documents demandés. Les voici.
+59f5c11|Professeur, il pleut. Voulez-vous que je vous conduise à la gare ?
+1f53fd8|Professeur, je vous ai envoyé un e-mail hier. L’avez-vous reçu ?
+4e8196c|Nous vous enverrons un catalogue la semaine prochaine.
+b430825|Voulez-vous que je vous appelle un taxi ?
+41cdeb0|Quand ce sera votre tour, nous vous appellerons. Veuillez patienter encore un peu.
+3a82692|Professeur, j’aimerais vous parler de mon avenir.
+35bfc1c|J’ai parlé de cette affaire au PDG hier.
+436c07f|Professeur, ça a l’air difficile. Voulez-vous que je vous aide ?
+9c864ac|J’ai aidé le professeur à déménager.
+d3dba1b|Je vous remettrai la clé de la chambre là-bas.
+bd8cd6a|J’ai remis les documents au directeur hier.
+7b33af9|Professeur, je vous rendrai ce livre la semaine prochaine.
+b96839b|J’ai complètement oublié de rendre son parapluie au professeur.
+1b0ec6b|Professeur, voulez-vous que je vous prête mon parapluie ?
+1a7ff38|Nous prêtons gratuitement des vélos à nos clients.
+c4b4d8c|Nous livrerons le colis chez vous demain.
+7b4b37c|Je viens d’apporter au client l’objet qu’il avait oublié.
+03d99c4|Professeur, dès que j’aurai le résultat, je vous préviendrai.
+db1c982|Nous vous informons de notre nouveau service.
+bdbdaf2|J’ai déjà communiqué l’heure de la réunion au PDG.
+a765a0e|Voulez-vous que je vous indique le chemin de la gare ?
+7981577|J’ai montré au PDG comment utiliser le nouveau logiciel.
+b0f57c6|Excusez-moi, j’aimerais vous demander mon chemin.
+b31fa16|Nous avons invité le professeur à voir les cerisiers en fleurs.
+031b741|Je prends votre manteau. Par ici, je vous prie.
+621c204|Vos bagages sont gardés à la réception.
+868403b|J’ai laissé les documents à l’épouse du PDG.
+70d94d9|Professeur, voulez-vous que je vous dessine un plan jusqu’à la gare ?
+0127885|J’ai écrit une lettre de remerciement au professeur, mais je n’ai pas encore de réponse.
+d6075d5|Professeur, voulez-vous que je vous prépare une soupe chaude ?
+3b51472|Nous réalisons le gâteau selon les souhaits du client.
+ac9e7fd|Voulez-vous que je vous choisisse un vin à offrir ?
+4458e2c|Professeur, voulez-vous que je vous passe le sel ?
+fb9f31a|Je vous prends les articles placés en hauteur.
+0b0ab0c|Je regarde tout de suite l’horaire des trains pour vous.
+4cfdfec|J’ai cherché à la bibliothèque ce que le professeur m’avait demandé.
+01bc6bd|Professeur, voulez-vous que je vous fasse un café ?
+f2dd037|Je mets vos articles dans un sac.
+9a66fa9|Je répondrai à vos questions.
+e125f7c|Le PDG m’a interrogé et j’ai répondu honnêtement.
+3776cf4|J’ai décliné l’invitation du professeur. J’en suis désolé.
+551c50d|Les photos ne sont pas autorisées dans notre magasin.
+59c395b|Ce que je vous recommande le plus, c’est ce menu.
+f9cde00|Nous avons tous fêté les soixante ans du professeur.
+02da289|Nous avons invité le maire à la cérémonie d’ouverture.
+7ddbcf3|Demain matin, je vous accueillerai à l’aéroport.
+2cb23b2|Je vous laisse choisir la date ; dites-moi quel jour vous convient.
+5112533|Professeur, puis-je vous demander une lettre de recommandation ?
+c7950f4|Si vous avez des ennuis, nous vous aiderons toujours.
+6cf5f94|Je porte votre valise jusqu’à votre chambre.
+f5a32fa|J’ai porté les bagages du PDG jusqu’à la voiture.
+3abc157|Nous réparerons votre montre dans la journée.
+c6fe8f1|Si c’est un cadeau, voulez-vous que je l’emballe dans un joli papier ?
+3cab103|Voulez-vous que je cherche une autre taille ?
+92cc048|Dans le train, j’ai cédé ma place au professeur.
+6ca15bb|Professeur, je compte sur vous demain encore.
+c89e624|J’aimerais vous demander un service.
+8719937|Je vais vous expliquer comment l’utiliser.
+abbc878|J’ai expliqué au PDG la cause de l’accident.
+32c5be3|Je vous conduis à votre chambre.
+10c4ff6|Ce week-end, j’ai fait visiter des temples de Kyoto au professeur.
+7e256b8|Professeur, je vous présente ma famille. Voici ma mère.
+d2f4e1a|J’ai présenté un ami de l’université au PDG.
+bb97ca6|Professeur, j’aimerais vous consulter au sujet d’études à l’étranger.
+122758b|J’ai déjà consulté le directeur sur ce problème.
+555f742|Monsieur le directeur, je vais vous rapporter les résultats de la réunion.
+25ab324|J’ai déjà informé le PDG au sujet du contrat.
+4b962de|Professeur, nous aimerions vous inviter à notre mariage.
+2b83ac1|Nous vous avons préparé des boissons. Servez-vous, je vous en prie.
+23f128e|Professeur, nous vous avons préparé une place.
+81da299|Nous souhaiterions demander au professeur de donner une conférence.
+40c25a4|Nous répondrons à votre demande sous trois jours.
+ae9033e|Une fois l’examen terminé, nous vous rendrons vos documents.
+485ff74|J’aimerais recommander le professeur Yamada comme président du comité.
+8cd207b|Quand le livre arrivera, nous vous contacterons.
+cb5e9a3|Hier, j’ai contacté le professeur par e-mail.
+06dd588|Professeur, j’aimerais moi aussi vraiment collaborer à vos recherches.
+1523212|J’aimerais saluer le PDG. Est-ce le bon moment ?
+472580f|Aujourd’hui, nous vous proposons une nouvelle assurance.
+8e43300|Professeur, je vous téléphonerai demain matin.
+8570676|J’ai téléphoné au PDG tout à l’heure, mais il n’a pas répondu.
+94a0972|Nous vous promettons de livrer demain sans faute.
+6a17554|Professeur, j’assisterai moi aussi à la réunion de la semaine prochaine.
+bd7c57d|Notre PDG assistera aussi à la réunion de demain.
+8bd749e|En entretien : « Quand j’étais étudiant, j’ai participé à des activités bénévoles. »
+4c7cf09|En entretien : « J’utilise souvent la bibliothèque municipale. »
+5f0304f|Ce train va bientôt partir de la voie trois.
+94f114a|Mesdames et messieurs, nous arriverons à l’aéroport de Narita dans dix minutes.
+9184adf|Professeur, je suis bien rentré dans mon pays la semaine dernière. Merci pour tout.
+4c73b4d|Nous sommes en train de commander cette pièce.
+79f049f|Je vérifie tout de suite s’il y en a en stock.
+ed7a66e|Notre société étudiera votre proposition avec intérêt.
+d5d2f1a|Professeur, mes parents voyagent en ce moment à Kyushu.
+3056807|Professeur, nous nous sommes mariés le mois dernier.
+b62d49b|Je suis désolé. La personne précédemment chargée du dossier a quitté la société le mois dernier.
+00a8db2|En entretien : « J’ai obtenu mon diplôme universitaire en mars de cette année. »
+4c2cf2f|Professeur, je me suis moi aussi inquiété de votre santé tout ce temps.
+1ce7b39|Tout le personnel s’efforcera de satisfaire nos clients.
+6b675b7|J’ai reçu du professeur des éloges que je ne mérite pas. J’en suis confus.
+d739ed5|Nous avons bien pris note de votre demande.
+ea174c1|Notre société accepte respectueusement votre proposition.
+5633df6|Tout le personnel fera son possible pour éviter que cela se reproduise.
+7165297|Mesdames et messieurs, j’ai pris les fonctions d’administrateur représentant.
+5caacbe|Mesdames et messieurs, le président de notre société se rétablit actuellement chez lui.
+650c7c8|Si c’est vous qui le demandez, professeur, j’accepte avec plaisir.
+c85f6a1|L’article que j’ai rédigé figure dans la brochure que vous avez en main.
+718a4ab|Je présente mes plus sincères condoléances à la famille.
+3a4f8b6|Professeur, j’ai moi aussi lu votre essai dans la revue scientifique.
+7fc227d|Mon père est rentré et a aussitôt pris un bain.
+987278f|En entrant dans la pièce, il a aussitôt allumé la lumière.
+254d485|Ma mère s’est levée et a aussitôt ouvert la fenêtre.
+33dd713|Mon grand frère s’est assis et a aussitôt commencé à lire le journal.
+fedfc40|Elle a lu la lettre et l’a rangée en silence dans son sac.
+255fad3|Il est descendu du train et s’est hâté vers les portillons.
+5dcbd0f|Mon petit frère a mangé et est aussitôt sorti jouer.
+84baa1d|Le professeur a fermé la porte et s’est mis à parler lentement.
+6f97bb6|Il a enlevé son manteau et l’a posé sur la chaise.
+29d0c85|Ma petite sœur a regardé l’heure et est sortie en hâte.
+78c4f25|Il a acheté un billet et est aussitôt monté dans le train.
+9ce86b5|Ma mère s’est lavé les mains et a commencé à cuisiner.
+ab9d034|Ma grande sœur s’est changée et est vite partie au travail.
+2fd7797|Le PDG s’est levé de sa chaise et a marché vers la fenêtre.
+02b3d90|Il a raccroché et a poussé un profond soupir.
+a18e132|Elle a reçu le colis et a ouvert la boîte sur place.
+398e11e|Le policier a sorti un carnet et a noté le numéro.
+950282d|Il a éteint la télé et a quitté la pièce sans rien dire.
+3e85e66|Le conducteur a arrêté la voiture et a regardé par la vitre.
+79f934a|Il a fini l’université et est aussitôt rentré dans son pays.
+201ed06|Le patient a pris le médicament et s’est allongé sur le lit.
+0e340a7|Il m’a donné la clé et est parti en courant je ne sais où.
+bd4b584|Le directeur a réuni les employés et a expliqué le nouveau plan.
+ee875ba|Elle a posé les fleurs sur le bureau et est sortie en silence.
+47cbfa6|Il s’est retourné et m’a fait signe de la main.
+530e3cd|Il a terminé son repas et a vite quitté la table.
+84d9852|Le vendeur a vérifié le prix et l’a saisi à la caisse.
+9523e32|Le maire a annoncé sa démission et a quitté la salle d’un pas rapide.
+f8b6dca|Le professeur a parcouru la salle du regard et a posément commencé son cours.
+d0471b5|L’homme a retiré l’argent et a aussitôt disparu.
+56d9a64|Quand on appuie sur ce bouton, un ticket sort.
+5ed2642|Chaque année, quand vient le printemps, les cerisiers fleurissent.
+649e4cd|Si vous tournez à droite au prochain coin, il y a une banque.
+82249bc|Quand je bois de l’alcool, je deviens toujours rouge.
+9c7c2cf|Quand on traverse ce pont, on voit un parc à gauche.
+a888337|Si on ajoute trois à deux, on obtient cinq.
+b0657f8|Quand on ouvre le couvercle de cette boîte, une musique joue.
+2492f17|Si on mange beaucoup de sucreries, n’importe qui grossit.
+0e86002|Quand le soleil se couche, il fait sombre dehors.
+ac3a8f5|Si on tourne ce bouton à droite, le son augmente.
+d69b45e|Si on chauffe de la glace, elle devient de l’eau.
+6dbcd7a|Si on mélange du bleu et du jaune, on obtient du vert.
+2bfb7d2|Quand on ne dort pas, la concentration baisse.
+c53ab55|L’eau, refroidie à zéro degré, devient de la glace.
+6754761|Quand on insère la carte ici, la machine démarre.
+11545d5|Quand on monte cette pente, on voit la mer.
+68754df|En général, quand la demande augmente, les prix montent.
+4c154ec|Quand la pression baisse, j’ai toujours mal à la tête.
+f0524e2|Ce tissu change de couleur quand il absorbe l’humidité.
+11a9fa5|Ce métal rouille vite au contact de l’air.
+8e25391|Il a jeté un coup d’œil à la carte de visite et l’a fourrée dans sa poche.
+ce890fc|Le président a conclu le débat et a quitté l’hémicycle d’un pas rapide.
+2456a39|Elle s’est dégagée de sa main, a tourné les talons et est partie.
+cbe1755|En général, quand on néglige les contrôles, le risque d’accident augmente.
+7417f63|Quand le pétrole flambe, les prix montent immanquablement.
+0cd7269|Plus on lit ce livre, plus il devient intéressant.
+5aa174d|Plus tu t’entraînes, plus tu progresses.
+bdfda6f|Pour le loyer d’un appartement, moins c’est cher, mieux c’est.
+fa01d4e|Plus il y a de monde, plus la fête est amusante.
+dea5212|Plus on mange ce plat, plus on le trouve bon.
+45f0721|Plus la réponse sera rapide, plus je vous en serai reconnaissant.
+66b8600|Plus j’y pensais, moins je comprenais.
+08521cb|Plus on mâche ce calmar séché, plus il a de goût.
+f95fcd9|Plus j’entends cette histoire, plus je la trouve bizarre.
+e2b04f5|Plus le poisson est frais, meilleur il est.
+74986b8|Plus j’apprenais à le connaître, plus il me plaisait.
+71028ca|Plus on se presse, plus on fait d’erreurs.
+a65dc4a|Plus on polit cette pierre, plus elle brille.
+1e5ca85|Un vin n’a pas forcément plus de valeur parce qu’il est plus vieux.
+0d74f8b|Dans la vie, il y a de bons et de mauvais moments.
+4f791b8|Il chante et il danse aussi. Il a de nombreux talents.
+4a6b77e|Il y a des gens pour et il y a aussi des gens contre.
+32d2e0b|Ma grande sœur joue du piano et aussi de la guitare.
+e6d4131|Mon père boit et il fume aussi.
+6398be0|Elle est intelligente et elle a aussi bon caractère.
+260d1ed|Ce restaurant est bon marché, et en plus c’est bon.
+84954fa|Avec ce rhume, j’ai de la toux et aussi de la fièvre.
+d5d0bb4|Je trouvais cette ville peu pratique, mais « on s’habitue là où l’on vit », et elle me plaît à présent.
+96329f8|J’économise cent yens par jour. « Les petits ruisseaux font les grandes rivières. »
+bbfbb0f|J’ai trouvé un portefeuille en promenade. « Chien qui marche finit par tomber sur quelque chose », hein ?
+003ff47|Réfléchissons ensemble. « Il y a plus d’idées dans plusieurs têtes que dans une. »
+0a0dfab|Ah, voilà Tanaka. « Quand on parle du loup… »
+034e80e|« Le danger passé, on l’oublie » : il a refait la même erreur.
+e0f7bff|Pensez-vous qu’on puisse tout acheter pourvu qu’on ait de l’argent ?
+ff265d1|Il suffit de prendre ce médicament pour guérir vite.
+39e06ae|Pourvu que tu sois là, je n’ai besoin de rien d’autre.
+6f04b1f|Il suffit de s’entraîner pour que n’importe qui y arrive.
+589ac2e|Pourvu qu’il ne pleuve pas, le match aura lieu.
+041f144|Dès que tous les ingrédients sont là, on peut commencer à préparer.
+605d4f8|Il me suffit de connaître l’adresse pour y aller seul.
+0aeb6ba|Pourvu que vous respectiez le délai, la méthode est libre.
+46914a1|C’était pourtant bon marché. J’aurais dû en acheter plus.
+ab1e69c|La pluie redouble. J’aurais dû rentrer plus tôt.
+d3a148f|J’ai sommeil. Hier, j’aurais dû me coucher plus tôt.
+d84b23e|Je l’ai mise en colère. Je n’aurais pas dû dire ça.
+7f59324|C’est complet ? J’aurais dû réserver avant.
+7f645b2|J’ai raté l’examen. J’aurais dû étudier davantage.
+2eec99c|J’ai mal au ventre. Je n’aurais pas dû autant manger.
+3bcb0a6|Au lieu de m’inquiéter seul, j’aurais dû parler plus tôt au professeur.
+d59ea38|Demain, je dois me lever à cinq heures.
+99bdce3|Je dois payer d’ici la fin de la journée.
+73d3fbf|Il faut rendre ce livre d’ici demain.
+38f4d92|Il faut tenir ses promesses.
+58db0ca|Je dois rendre le rapport d’ici vendredi.
+34378f8|Il faut éviter de refaire la même erreur.
+c777a17|Plus on creuse ce problème, plus il est profond.
+fe5d19f|Plus le changement est marqué, plus l’adaptation devient difficile.
+65e692d|Dans son argument, il y a du vrai, mais aussi des contradictions.
+1a87441|Tant qu’on ne néglige pas l’entraînement, la technique ne faiblit pas.
+899d314|Un contrat doit être exécuté de bonne foi.
+e6e2253|Quand vous arriverez à la gare, téléphonez-moi, s’il vous plaît.
+9f6f728|Quand tu rentres à la maison, lave-toi tout de suite les mains.
+5e0b236|Quand tu auras fini ce livre, prête-le-moi aussi.
+753b0e3|Quand j’aurai fini l’université, je compte rentrer dans mon pays.
+f6559c8|Demain, quand je me lèverai, je promènerai d’abord le chien.
+0ee1c2f|Quand tu auras fini de manger, fais la vaisselle, s’il te plaît.
+78a6ee7|Une fois à l’hôtel, reposons-nous un peu.
+f42f574|Quand vous aurez fini votre rédaction, montrez-la au professeur.
+d4991c2|Quand tu auras fini la vaisselle, aide aussi à ranger la chambre.
+db544d5|Ce soir, quand on sera rentrés, regardons un film ensemble.
+00ed417|Quand je me marierai, je veux avoir un grand chien.
+dd5e56d|Quand vous aurez fini avec le dictionnaire, remettez-le à sa place.
+9f39422|Une fois installés dans la nouvelle maison, allons d’abord saluer les voisins.
+e1b1239|Dès que vous aurez reçu le colis, prévenez-moi, s’il vous plaît.
+66ac0ff|Quand je sortirai de l’hôpital, je veux d’abord manger quelque chose de bon.
+4a2576b|Si vous trouvez mes lunettes, dites-le-moi, s’il vous plaît.
+f305f77|Si vous oubliez votre code, demandez au guichet.
+78d5baa|Quand tu auras acheté le nécessaire, reviens tout de suite.
+643d9f0|Dès que vous aurez choisi la date, prévenez-moi, s’il vous plaît.
+9c6102a|Si jamais tu perds ton passeport, va tout de suite à l’ambassade.
+923ad7a|Quand je serai dans le train, je t’enverrai un message.
+f351a06|Quand je quitterai l’entreprise, je compte ouvrir une petite boutique à la campagne.
+b34f0c3|Quand vous serez habitué à votre nouvelle vie, venez me voir.
+5ee98d6|Quand vous aurez terminé ce document, remettez-le au directeur.
+9f993ec|Quand je serai à la retraite, je compte faire le tour du monde avec ma femme.
+0e3e2ee|Quand j’ai ouvert la fenêtre, un chat est entré dans la pièce.
+9aaf1b3|Je suis allé à la bibliothèque, mais elle était fermée aujourd’hui.
+8a1250e|J’ai goûté du natto pour la première fois, et c’était étonnamment bon.
+65f245f|Quand je me suis levé ce matin, la neige recouvrait tout dehors.
+1318809|J’ai pris le médicament et la fièvre est vite tombée.
+c71dbaa|Quand je suis rentré, une lettre était arrivée.
+89c42a5|J’ai appelé un ami, mais il dormait déjà.
+d0d7147|J’ai cherché sur Internet et j’ai vite trouvé la réponse.
+6820b75|J’ai demandé au professeur et il m’a expliqué avec soin.
+c693cb7|J’ai mis mes vêtements de l’an dernier : ils étaient devenus trop petits.
+4578e58|J’ai lavé le pull et il a rétréci.
+5ec6879|En me promenant au parc, j’ai croisé par hasard le professeur.
+4f64571|J’ai appuyé sur un drôle de bouton et l’écran s’est éteint.
+e15c6ad|J’ai demandé au magasin, et on m’a dit que c’était déjà épuisé.
+9bdb8c8|J’ai essayé la nouvelle méthode, et ça a mieux marché que prévu.
+c5d74ca|Vous avez mauvaise mine. Pourquoi ne pas vous reposer un peu ?
+d41950e|Si vous ne comprenez pas, pourquoi ne pas demander au professeur ?
+bccfac5|Tu as mal à la tête ? Et si tu allais chez le médecin ?
+fdf7ab4|Tu es fatigué, non ? Et si tu allais te coucher ?
+bbfc0a9|C’est ta faute, alors si tu t’excusais vite ?
+799f800|Ne vous inquiétez pas seul. Et si vous en parliez à votre famille ?
+b406214|C’est mauvais pour la santé. Et si vous arrêtiez de fumer ?
+ff44eff|Seul, c’est impossible. Et si tu demandais à quelqu’un ?
+34239df|Si ça ne marche pas, pourquoi ne pas revoir le plan ?
+f0adb1a|Si cela vous intéresse, pourquoi ne pas vous lancer et vous inscrire ?
+9efa11c|Une fois en poste, saluez d’abord les personnes concernées.
+a2dd561|Quand vous aurez affiné la proposition, faites-m’en part.
+bdae24d|J’ai osé confier mes soucis et, curieusement, je me suis senti mieux.
+4889ce6|J’ai pressé mon fils de questions et il a vite avoué son mensonge.
+1f9ebe9|Ne vous entêtez pas. Et si vous faisiez un petit compromis ?
+7d50705|Si vous allez à Kyoto, le Shinkansen est pratique.
+922ac48|Si vous achetez un appareil photo, la boutique devant la gare est bon marché.
+6d65dca|Si vous voulez manger des sushis, ce restaurant est le meilleur.
+26c2469|Si vous apprenez la cuisine, le professeur Yamada est bien.
+ff34491|Si vous voyagez à Hokkaido, l’été est la meilleure saison.
+c2f57d7|Si vous logez dans cette ville, l’hôtel près de la gare est pratique.
+bc41c42|Pour voir les cerisiers en fleurs, le parc d’Ueno est réputé.
+8dddcd5|Si vous prenez le bus, l’arrêt est là-bas.
+a20db79|Si vous voulez un café, je recommande le café devant la gare.
+47c5335|Si vous louez un appartement, cette ville est bien et bon marché.
+aeb677f|Pour un animal en appartement, mieux vaut un chat qu’un chien.
+76c5a26|Si vous commencez un sport, je recommande la natation.
+ee88d68|Pour offrir des fleurs à la fête des Mères, ce sont bien sûr des œillets.
+5a11eb3|Pour gravir le mont Fuji, mieux vaut juillet ou août.
+1e1db4e|Si je dois vivre à Tokyo, j’aimerais un endroit calme.
+a0f07e4|Pour une traduction, je pense que Hayashi est la bonne personne.
+cde7cdb|Pour étudier au calme, la bibliothèque est l’idéal.
+1c4f71d|Si vous payez par carte, c’est à cette caisse là-bas.
+9dd9b47|Si je fais construire, je veux une maison en bois.
+b8a2e48|Pour un colis urgent, l’envoi express est le plus sûr.
+a3e1ca8|Pour changer d’emploi, on dit qu’il vaut mieux le faire avant trente-cinq ans.
+0b80973|Si l’on investit, on ne devrait utiliser que l’argent dont on n’a pas besoin.
+a1a9e0d|Pour photographier une vue nocturne, il faut un trépied.
+5e107c9|Pour visiter ce temple, mieux vaut tôt le matin, quand il y a peu de monde.
+d5dd509|Pour débattre de ce problème, des données exactes sont indispensables.
+c2963fe|« Je vais me promener un peu. » « Si tu sors, prends un parapluie. »
+6ab2993|Si vous allez à l’étranger, vous devez d’abord obtenir un passeport.
+a24a5e1|Si vous comptez boire, ne venez pas en voiture, s’il vous plaît.
+21b3471|Si vous venez chez moi demain, appelez-moi avant de venir.
+f098808|Si tu vas te coucher, brosse-toi d’abord les dents.
+314781e|Si vous rentrez, voulez-vous aller ensemble jusqu’à la gare ?
+8cab718|Si on fait un curry, je vais d’abord acheter la viande.
+c189435|Si vous nagez ici, échauffez-vous d’abord.
+acccd27|Si vous utilisez cet ordinateur, écrivez d’abord votre nom.
+e319290|Si tu jettes ce magazine, donne-le-moi.
+de257c3|Si tu déménages le mois prochain, fais tes cartons dès maintenant.
+15ffdad|Si vous passez l’examen, inscrivez-vous avant la fin du mois.
+aeb4046|Si vous êtes en retard, prévenez-nous à l’avance.
+283a6cb|Si tu fais de la montagne en hiver, prépare-toi bien avant de partir.
+e659c34|Si vous manquez la réunion de demain, prévenez-moi aujourd’hui.
+15c3a74|Si vous devez vous battre, faites-le dehors.
+3ea71f1|Si tu comptes l’épouser, présente-le d’abord à tes parents.
+583214c|Si tu quittes l’entreprise, mieux vaut d’abord chercher un autre emploi.
+5838d86|Si tu prêtes de l’argent, fais-le en te disant qu’il ne reviendra pas.
+794ab17|Si vous conduisez jusque tard dans la nuit, faites absolument des pauses.
+14c3527|Si vous êtes contre, exposez clairement vos raisons.
+b1d3475|Si l’on signe un contrat, il faut bien en vérifier le contenu avant.
+aa8d44c|Pour participer au tournoi, il faut s’inscrire à l’avance.
+16c7bba|Si je pars étudier à l’étranger, je veux progresser en langue avant le départ.
+f173aad|Si vous donnez votre sang, dormez suffisamment la veille.
+ba38aa4|Pour créer une entreprise, un plan minutieux est indispensable.
+39702d1|Si je me retire du monde, je voudrais un endroit au climat doux.
+5b24050|Avant d’intenter un procès, il faut réunir assez de preuves.
+32c4ce2|Si vous déclarez forfait, prévenez au plus tard la veille du match.
+b8c1f60|Si tu critiques quelqu’un, écoute d’abord ce qu’il a à dire.

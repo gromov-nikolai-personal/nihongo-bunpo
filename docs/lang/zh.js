@@ -8,6 +8,7 @@ LANG.zh={"Add to your phone’s home screen so you don’t lose it":"添加到�
 "From easier to harder. The approximate JLPT level is on the right.":"由易到难。右侧为大致的JLPT等级。",
 "Questions? Write here":"有问题请写信到这里",
 "Non-commercial project: free, with no ads.":"非商业项目：免费，无广告。",
+"Created by Gromov Nikolai":"Created by Gromov Nikolai",
 "Choose at least one topic.":"请至少选择一个主题。",
 "plain form":"普通形",
 "passive":"被动形",
