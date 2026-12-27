@@ -42,6 +42,16 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 「記録を保存する」でファイルに書き出し、「記録を読み込む」で同じ端末や別の端末に取り込めます。すでに記録がある場合はまとめられ、問題ごとに新しい答えの記録が残ります。
 
+### 読み上げ
+
+答えたあとに「聞く」を押すと、正解を入れた文が読み上げられます。設定で「答えたらすぐ」や「オフ」も選べます。端末やブラウザにある日本語の音声を使い、アプリは何もダウンロードしません。
+
+日本語の音声がない場合は、次のように追加してから、アプリやブラウザを開き直してください。メニューの名前はバージョンによって少し違います。
+- **iPhone・iPad**：設定 → アクセシビリティ → 読み上げコンテンツ → 声 → 日本語
+- **Android**：設定で「テキスト読み上げ」を検索 → 音声エンジンの設定 → 音声データをインストール → 日本語
+- **Windows**：設定 → 時刻と言語 → 言語と地域 → 日本語を追加し、「音声合成」も入れる
+- **Mac**：システム設定 → アクセシビリティ → 読み上げコンテンツ → システムの声 → 声を管理 → 日本語
+
 ### 自分のサイトとして公開する
 1. このリポジトリをforkします。
 2. Settings → Pages → Source で **Deploy from a branch** を選び、ブランチを `main`、フォルダーを `/docs` にして Save を押します。
@@ -71,6 +81,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`：アプリ本体
 - `data/`：例文
 - `tools/`：ビルド用スクリプト
+- `CREDITS.md`：使っているものと出どころ、`licenses/`：ライセンスの本文
 
 ---
 
@@ -110,6 +121,16 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 Кнопка «Сохранить прогресс» создаёт файл, а «Загрузить прогресс» восстанавливает его на этом или другом устройстве. Если прогресс уже есть, он объединяется с файлом: по каждому вопросу остаётся более поздний ответ.
 
+### Озвучка
+
+После ответа кнопка «Прослушать» читает предложение с верной формой. В настройках можно выбрать «Сразу после ответа» или выключить озвучку. Читает японский голос, который уже есть на устройстве или в браузере, приложение ничего не скачивает.
+
+Если японского голоса нет, добавьте его и перезапустите приложение или браузер. Названия пунктов зависят от версии системы.
+- **iPhone и iPad**: Настройки → Универсальный доступ → Устный контент → Голоса → Японский
+- **Android**: в настройках найдите «Синтез речи» → параметры движка → установка голосовых данных → Японский
+- **Windows**: Параметры → Время и язык → Язык и регион → добавьте японский вместе с компонентом «Преобразование текста в речь»
+- **Mac**: Системные настройки → Универсальный доступ → Устный контент → Системный голос → Управлять голосами → Японский
+
 ### Своя копия сайта
 1. Сделайте fork репозитория.
 2. Settings → Pages → Source: **Deploy from a branch**, ветка `main`, папка `/docs` → Save.
@@ -139,6 +160,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`: само приложение
 - `data/`: предложения
 - `tools/`: сборка
+- `CREDITS.md`: что и откуда взято, `licenses/`: тексты лицензий
 
 ---
 
@@ -178,6 +200,16 @@ Answers are stored only in the browser on your device. Deleting the app or clear
 
 "Save progress" creates a file and "Load progress" restores it on the same or another device. If there is already progress, the two are merged, keeping the later answer for each question.
 
+### Read aloud
+
+After you answer, "Listen" reads the sentence with the correct form. In the settings you can choose "Right after the answer" or turn it off. It uses a Japanese voice already on the device or in the browser, and the app downloads nothing.
+
+If there is no Japanese voice, add one and restart the app or browser. Menu names vary by system version.
+- **iPhone and iPad**: Settings → Accessibility → Spoken Content → Voices → Japanese
+- **Android**: search the settings for "Text-to-speech" → engine settings → install voice data → Japanese
+- **Windows**: Settings → Time & language → Language & region → add Japanese with its text-to-speech component
+- **Mac**: System Settings → Accessibility → Spoken Content → System voice → Manage Voices → Japanese
+
 ### Hosting your own copy
 1. Fork the repository.
 2. Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/docs` → Save.
@@ -207,3 +239,4 @@ You need [Node.js](https://nodejs.org).
 - `docs/`: the app itself
 - `data/`: sentences
 - `tools/`: build script
+- `CREDITS.md`: sources and credits, `licenses/`: license texts

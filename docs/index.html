@@ -56,7 +56,8 @@ h2{font-size:17px;margin:20px 0 6px}
 .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.head h2{margin-bottom:0}.head .quiet{margin:0;text-align:right}.in>#order{margin:0 0 8px;font-size:14px}
 #topics em{display:block;font-style:normal;font-weight:600;color:var(--ink);text-align:right}#topics span:last-child{text-align:right}
 #topics #more3{grid-template-columns:1fr auto 20px;min-height:54px;background:none;border-color:var(--line)}#topics #more3 b{font-family:inherit;font-size:16px;font-weight:600}#more3 svg,#topics #more3[aria-expanded] svg{display:block;width:20px;height:20px;stroke-width:3;transition:rotate .15s}#more3[aria-expanded=true] svg{rotate:180deg}
-#home footer{margin-top:8px}#home footer a{display:inline-flex;align-items:center;margin:0}#free,#by{margin:4px 0 0;color:var(--soft);font-size:14px}
+#home footer{margin-top:8px}#home footer a{display:inline-flex;align-items:center;margin:0}#by{margin:4px 0 0;color:var(--soft);font-size:14px}
+#play{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;background:var(--panel);font-size:16px}#play svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#say{margin:4px 0 10px}#sayMsg{margin:6px 0 0;color:var(--soft);font-size:15px}#sayMsg:empty{display:none}#sayMsg a{color:inherit}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
 #mtNote{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.45}
 #langs{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}#langs::backdrop{background:#000a}
@@ -106,21 +107,22 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <div class="row opt"><span id="lLang"></span><div class="seg" id="lang"></div><p id="mtNote" hidden></p></div>
   <div class="row opt"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row opt"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
+  <div class="row opt" id="voiceRow" hidden><span id="lVoice"></span><div class="seg" id="voice"></div></div>
   <h2 id="lForms"></h2><div id="bars"></div>
   <h2 id="lKeep"></h2><p id="last"></p>
   <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
   <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
   <button class="quiet" id="reset"></button><br><button class="quiet" id="add2" hidden></button>
-  <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="free"></p><p id="by"></p></footer>
+  <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="by"></p></footer>
  </div>
 </main>
 <main id="quiz" hidden>
  <header><button id="back"></button><div class="score"><span class="ok" id="sOk"></span><span class="no" id="sNo"></span></div></header>
- <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="exp"></div></div></section>
+ <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="say" hidden><button id="play"></button><p id="sayMsg" role="status"></p></div><div id="exp"></div></div></section>
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=18"></script><script src="keigo.js?v=18"></script><script src="texts.js?v=18"></script><script src="keigo-texts.js?v=18"></script><script src="cond.js?v=18"></script><script src="cond-texts.js?v=18"></script><script src="jita.js?v=18"></script><script src="jita-texts.js?v=18"></script><script src="yari.js?v=18"></script><script src="yari-texts.js?v=18"></script><script src="sou.js?v=18"></script><script src="sou-texts.js?v=18"></script><script src="hazu.js?v=18"></script><script src="hazu-texts.js?v=18"></script><script src="joshi.js?v=18"></script><script src="joshi-texts.js?v=18"></script><script src="backup.js?v=18"></script>
+<script src="data.js?v=19"></script><script src="keigo.js?v=19"></script><script src="texts.js?v=19"></script><script src="keigo-texts.js?v=19"></script><script src="cond.js?v=19"></script><script src="cond-texts.js?v=19"></script><script src="jita.js?v=19"></script><script src="jita-texts.js?v=19"></script><script src="yari.js?v=19"></script><script src="yari-texts.js?v=19"></script><script src="sou.js?v=19"></script><script src="sou-texts.js?v=19"></script><script src="hazu.js?v=19"></script><script src="hazu-texts.js?v=19"></script><script src="joshi.js?v=19"></script><script src="joshi-texts.js?v=19"></script><script src="backup.js?v=19"></script><script src="voice.js?v=19"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -132,7 +134,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=18`),TRS[v]||script(`tr/${v}.js?v=18`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=19`),TRS[v]||script(`tr/${v}.js?v=19`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -146,7 +148,7 @@ const TOPICS={
  joshi:{lv:'N5',data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']}};
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3]):d[3]; // по какой форме считать точность
 const IDS=['joshi','jita','yari','cond','sou','voice','keigo','hazu'],topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
-const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,stat:{},at:{},saved:0};
+const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0};
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
@@ -171,6 +173,13 @@ function schedule(d,good){ // ступень после ответа: 0..2, 3 в
   st[good?0:1]++;st[2]=good?1:0;S.stat[d[0]]=st;S.at[d[0]]=Date.now();
   if(k===3)st.length=3;else if(k!==null){st[3]=k;st[4]=today()+STEPS[k]}
   return k}
+// Озвучка (voice.js). Если модуль выключен или браузер её не умеет, VOICE пуст и ничего не показываем
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg>',STP='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7z"/></svg>';
+let playing=false;
+function sayState(s){const t=T();playing=s==='play';$('play').innerHTML=playing?STP+t.stop:SPK+t.play;
+  $('sayMsg').textContent=s==='noVoice'?t.noVoice+' ':s==='error'?t.voiceErr:'';
+  if(s==='noVoice'){const a=document.createElement('a');a.href=README+encodeURIComponent({ru:'озвучка',ja:'読み上げ'}[S.lang]||'read-aloud');a.target='_blank';a.rel='noopener';a.textContent=t.voiceHow;$('sayMsg').append(a)}}
+const say3=()=>VOICE.speak(VOICE.plain(cur[6].replace('＿',()=>cur[7][cur[3]])),sayState);
 let mode='all',cur=null,order=[],ok=0,no=0,answered=false,recent=[];
 
 function pickNext(){
@@ -189,6 +198,7 @@ function score(){$('sOk').innerHTML=CHECK+ok;$('sNo').innerHTML=CROSS+no;$('sOk'
 const sentence=fill=>ruby(cur[6].replace('＿','\u0001')).replace(/\[/g,'<mark>').replace(/\]/g,'</mark>').replace('\u0001',fill);
 const uses=d=>d[7].flatMap((x,i)=>x?[i]:[]); // какие варианты есть у вопроса
 function ask(d){
+  self.VOICE?.stop();$('say').hidden=true;
   cur=d||pickNext();if(!cur){home(mode==='due'?T().dueDone:T().done);return}
   recent.push(cur[0]);if(recent.length>15)recent.shift();
   answered=false;order=shuf(uses(cur));$('quiz').className='';score();
@@ -221,7 +231,8 @@ function answer(f){
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
    `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`;
-  $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0}
+  $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
+  if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}
 
 let arm=false;
 // Наверху три темы: сначала выбранные, на свободных местах остальные. Пока человек нажимает, порядок не меняется
@@ -235,9 +246,10 @@ addEventListener('appinstalled',()=>{installed=true;prompt3=null;$('add').hidden
 $('add').onclick=$('add2').onclick=()=>{if(prompt3){const p=prompt3;prompt3=null;p.prompt();return}
   open(README+encodeURIComponent({ru:'установка',ja:'インストール'}[S.lang]||'installation'),'_blank','noopener')};
 function home(msg){
+  self.VOICE?.stop();
   const t=T();document.documentElement.lang=TAG[S.lang]||S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
   document.body.className=S.furi?'':'nofuri';
-  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('free').textContent=t.free;$('by').textContent=t.by;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent='‹ '+t.home;keep();
+  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('by').textContent=t.by;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent='‹ '+t.home;keep();
   const wait=pool().map(dueDay).filter(n=>n!==null),td=wait.filter(n=>n<=today()).length,tm=wait.filter(n=>n===today()+1).length;
   $('due').hidden=!td;$('due').textContent=`${t.due} (${td})`;
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
@@ -246,6 +258,7 @@ function home(msg){
   $('mtNote').hidden=!MORE[S.lang];$('mtNote').textContent=t.mt;
   const mo=$('lang').lastElementChild;mo.setAttribute('aria-label',t.more+(MORE[S.lang]?': '+MORE[S.lang]:''));mo.setAttribute('aria-haspopup','dialog');
   seg('level',[5,4,3,2,1].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
+  $('voiceRow').hidden=!self.VOICE;$('lVoice').textContent=t.voice;seg('voice',[['btn',t.voiceBtn],['auto',t.voiceAuto],['off',t.off]].map(([v,l])=>[v,l,S.voice===v]));
   top3??=topThree();const rest=IDS.filter(k=>!top3.includes(k)),card=k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"${open3||top3.includes(k)?'':' hidden'}><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span><em>${o.lv}</em>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`};
   $('topics').innerHTML=top3.map(card).join('')+`<button id="more3" aria-expanded="${open3}"><b>${t.others3}</b><span>${t.picked.replace('{A}',rest.filter(k=>S.topics.includes(k)).length).replace('{B}',rest.length)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>`+rest.map(card).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
@@ -297,6 +310,8 @@ $('more').onclick=async e=>{const b=e.target.closest('button');if(!b)return;cons
   if(!$('langs').open)return;S.lang=v;save();$('langs').close();home()};
 $('shut').onclick=()=>$('langs').close();$('langs').onclick=e=>{if(e.target===$('langs')){const r=$('langs').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('langs').close()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){S.furi=b.dataset.v==='1';save();home()}};
+$('voice').onclick=e=>{const b=e.target.closest('button');if(b){S.voice=b.dataset.v;save();home()}};
+$('play').onclick=e=>{if(playing)VOICE.stop();else say3();if(e.detail)$('next').focus({preventScroll:true})}; // после мыши Enter снова ведёт к следующему вопросу
 $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='more3'){open3=!open3;if(!open3)top3=null;home();$('more3').focus({preventScroll:true});return}
   const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];S.topics=n;save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
@@ -305,7 +320,7 @@ $('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+
 $('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();home()};
 addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
-  else if(answered&&(e.key==='Enter'||e.key===' ')&&document.activeElement!==$('back')){e.preventDefault();ask()}
+  else if(answered&&(e.key==='Enter'||e.key===' ')&&![$('back'),$('play')].includes(document.activeElement)&&document.activeElement?.tagName!=='A'){e.preventDefault();ask()}
   else if(e.key==='Escape')home()});
 if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(()=>home());else home();
 if('serviceWorker'in navigator&&location.protocol==='https:'&&self===top)navigator.serviceWorker.register('sw.js').catch(()=>{});
