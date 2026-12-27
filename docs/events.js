@@ -1,16 +1,18 @@
 // Статистика: события уходят в PostHog (сервер в ЕС) без его библиотеки. Словарь событий и порядок включения: ANALYTICS.md
 // MODE: 'off'  выключено: ничего не отправляется и не записывается на устройство
-//       'log'  проверка разметки: события только печатаются в консоль браузера
+//       'log'  проверка разметки: всё как при отправке, вместе с вопросом о согласии, но события только печатаются в консоль браузера
 //       'send' отправка в PostHog, нужен TOKEN
 {const MODE='off';
 const TOKEN=''; // ключ проекта, начинается с phc_. Он публичный; личный ключ phx_ сюда не вставлять
-const CONSENT=true; // true: до согласия (EVENTS.allow(true)) ничего не отправляется
+const CONSENT=true; // true: при первом запуске спрашиваем, до согласия ничего не отправляется. false: включено сразу, выключить можно внизу главного экрана
 const URL_='https://eu.i.posthog.com/batch/',HOST='gromov-nikolai-personal.github.io',KEY='bunpo-events'; // с других адресов (копии, localhost) не отправляем
-const live=MODE==='send'&&TOKEN.startsWith('phc_')&&location.hostname===HOST;
+const live=MODE==='log'||MODE==='send'&&TOKEN.startsWith('phc_')&&location.hostname===HOST;
 let mem={};try{mem=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}};
 const userId=()=>{if(!/^[0-9a-z]{6}$/.test(mem.id||'')){mem.id=[...crypto.getRandomValues(new Uint32Array(6))].map(n=>(n%36).toString(36)).join('');store()}return mem.id};
-const may=()=>MODE==='log'||live&&(!CONSENT||mem.ok===1);
+// null: модуль выключен; 'ask': ещё не ответили; 'on', 'off': решение человека
+const state=()=>!live?null:mem.ok===1?'on':mem.ok===0?'off':CONSENT?'ask':'on';
+const may=()=>state()==='on';
 // iPad выдаёт себя за Mac, отличаем по сенсорному экрану. ios_app и android_app появятся вместе с приложениями из магазинов
 const platform=()=>{const u=navigator.userAgent;return/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1?'ios_web':/Android/.test(u)?'android_web':'desktop_web'};
 let queue=[],timer=0,active=false;
@@ -32,8 +34,8 @@ const start=()=>{if(!active&&may()&&document.visibilityState==='visible'){active
 const close=()=>{if(active){active=false;track('APP_CLOSE');flush()}};
 // ответ на вопрос о согласии. Отказ удаляет user_id с устройства
 function allow(yes){mem=yes?{...mem,ok:1}:{ok:0};store();if(yes)start();else{queue=[];active=false;clearTimeout(timer);timer=0}}
-if(MODE==='log'||live){
+if(live){
   addEventListener('visibilitychange',()=>document.visibilityState==='hidden'?close():start());
   addEventListener('pagehide',close);addEventListener('pageshow',start);start()}
-// asked: спрашивали ли уже; null, если статистика выключена и спрашивать не о чем
-self.EVENTS={track,allow,asked:live&&CONSENT?()=>mem.ok!==undefined:null}}
+// id: номер для показа в настройках, по нему человек может попросить удалить данные
+self.EVENTS={track,allow,state,id:()=>state()==='on'?userId():null}}

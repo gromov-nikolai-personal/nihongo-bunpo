@@ -59,11 +59,14 @@ h2{font-size:17px;margin:20px 0 6px}
 #home footer{margin-top:8px}#home footer a{display:inline-flex;align-items:center;margin:0}#by{margin:4px 0 0;color:var(--soft);font-size:14px}
 #play{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;background:var(--panel);font-size:16px}#play svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#say{margin:4px 0 10px}#sayMsg{margin:6px 0 0;color:var(--soft);font-size:15px}#sayMsg:empty{display:none}#sayMsg a{color:inherit}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
-#mtNote{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.45}
+#mtNote,#statInfo{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.45}
 #langs{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}#langs::backdrop{background:#000a}
 #langs h2{margin:0 0 8px;font-size:20px}#mt{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:var(--mark);font-size:15px;line-height:1.45}
 #more{display:grid;grid-template-columns:1fr 1fr;gap:8px}#more button{min-height:50px;padding:6px 10px;border-radius:8px;background:var(--panel);overflow-wrap:anywhere}#more button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 #lmsg{margin:8px 0;color:var(--noc)}#lmsg:empty{margin:0 0 10px}#langs .go{margin:0}
+#consent{position:fixed;inset:auto 0 0;z-index:1;max-height:70vh;overflow-y:auto;background:var(--bg);border-top:2px solid var(--ink);box-shadow:0 -6px 24px #0003;padding:14px max(18px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+#consent a,#statInfo a{color:inherit;display:inline-block;padding:6px 0}#statInfo b{color:var(--ink);font-family:ui-monospace,Consolas,monospace;user-select:all}
+#consent>div{max-width:724px;margin:0 auto}#consent h2{margin:0 0 4px}#consent p{margin:0 0 12px;font-size:15px;line-height:1.45}
 /* вопрос */
 #quiz{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
 header{display:flex;align-items:center;justify-content:space-between;padding:calc(6px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 6px max(6px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
@@ -112,9 +115,12 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <h2 id="lKeep"></h2><p id="last"></p>
   <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
   <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
-  <button class="quiet" id="reset"></button><br><button class="quiet" id="add2" hidden></button>
+  <button class="quiet" id="reset"></button><br>
+  <div class="row opt" id="statRow" hidden><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div>
+  <button class="quiet" id="add2" hidden></button>
   <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="by"></p></footer>
  </div>
+ <section id="consent" aria-labelledby="cHead" hidden><div><h2 id="cHead"></h2><p id="cText"></p><div class="pair"><button class="go two" id="cNo"></button><button class="go two" id="cYes"></button></div></div></section>
 </main>
 <main id="quiz" hidden>
  <header><button id="back"></button><div class="score"><span class="ok" id="sOk"></span><span class="no" id="sNo"></span></div></header>
@@ -122,7 +128,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=21"></script><script src="keigo.js?v=21"></script><script src="texts.js?v=21"></script><script src="keigo-texts.js?v=21"></script><script src="cond.js?v=21"></script><script src="cond-texts.js?v=21"></script><script src="jita.js?v=21"></script><script src="jita-texts.js?v=21"></script><script src="yari.js?v=21"></script><script src="yari-texts.js?v=21"></script><script src="sou.js?v=21"></script><script src="sou-texts.js?v=21"></script><script src="hazu.js?v=21"></script><script src="hazu-texts.js?v=21"></script><script src="joshi.js?v=21"></script><script src="joshi-texts.js?v=21"></script><script src="backup.js?v=21"></script><script src="voice.js?v=21"></script><script src="events.js?v=21"></script>
+<script src="data.js?v=22"></script><script src="keigo.js?v=22"></script><script src="texts.js?v=22"></script><script src="keigo-texts.js?v=22"></script><script src="cond.js?v=22"></script><script src="cond-texts.js?v=22"></script><script src="jita.js?v=22"></script><script src="jita-texts.js?v=22"></script><script src="yari.js?v=22"></script><script src="yari-texts.js?v=22"></script><script src="sou.js?v=22"></script><script src="sou-texts.js?v=22"></script><script src="hazu.js?v=22"></script><script src="hazu-texts.js?v=22"></script><script src="joshi.js?v=22"></script><script src="joshi-texts.js?v=22"></script><script src="backup.js?v=22"></script><script src="voice.js?v=22"></script><script src="events.js?v=22"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -138,7 +144,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=21`),TRS[v]||script(`tr/${v}.js?v=21`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=22`),TRS[v]||script(`tr/${v}.js?v=22`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -264,12 +270,21 @@ function home(msg){
   const mo=$('lang').lastElementChild;mo.setAttribute('aria-label',t.more+(MORE[S.lang]?': '+MORE[S.lang]:''));mo.setAttribute('aria-haspopup','dialog');
   seg('level',[5,4,3,2,1].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
   $('voiceRow').hidden=!self.VOICE;$('lVoice').textContent=t.voice;seg('voice',[['btn',t.voiceBtn],['auto',t.voiceAuto],['off',t.off]].map(([v,l])=>[v,l,S.voice===v]));
+  // согласие на статистику: плашка до ответа и переключатель внизу; если модуль выключен, их нет
+  const st=self.EVENTS?.state()??null;$('statRow').hidden=!st;$('lStat').textContent=t.stat;seg('stat',[[1,t.on,st==='on'],[0,t.off,st!=='on']]);
+  $('consent').hidden=st!=='ask';$('cHead').textContent=t.statAsk;$('cText').textContent=t.statText+' ';$('cText').append(policy());
+  const id=self.EVENTS?.id();$('statInfo').replaceChildren(...(id?[t.statId+': ',Object.assign(document.createElement('b'),{textContent:id}),' · ']:[]),policy());$('cYes').textContent=t.statYes;$('cNo').textContent=t.statNo;fit();
   top3??=topThree();const rest=IDS.filter(k=>!top3.includes(k)),card=k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"${open3||top3.includes(k)?'':' hidden'}><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span><em>${o.lv}</em>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`};
   $('topics').innerHTML=top3.map(card).join('')+`<button id="more3" aria-expanded="${open3}"><b>${t.others3}</b><span>${t.picked.replace('{A}',rest.filter(k=>S.topics.includes(k)).length).replace('{B}',rest.length)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>`+rest.map(card).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
   $('bars').innerHTML=S.topics.slice().sort((a,b)=>IDS.indexOf(a)-IDS.indexOf(b)).map(k=>`<h3 lang="ja">${TOPICS[k].ja}</h3>`+TOPICS[k].forms.map(f=>{let r=0,w=0;for(const d of TOPICS[k].data)if(formOf(k,d)===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
     const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${(TOPICS[k].names||TOPICS[k].form.ja)[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
     `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`+(wait.length?`<div class="row" id="plan"><span>${t.plan}</span><span>${wait.length}${tm?` (${t.planTmr}: ${tm})`:''}</span></div>`:'')}
+// политика конфиденциальности: PRIVACY.md в репозитории
+function policy(){const a=document.createElement('a');a.href=README.replace('#','/blob/main/PRIVACY.md#')+encodeURIComponent({ru:'политика-конфиденциальности',ja:'プライバシーポリシー'}[S.lang]||'privacy-policy');a.target='_blank';a.rel='noopener';a.textContent=T().statMore;return a}
+// плашка не должна закрывать низ страницы
+function fit(){$('home').style.paddingBottom=$('consent').offsetHeight+'px'}
+addEventListener('resize',fit);
 // сохранение в файл
 const ago=ms=>{const d=Math.max(0,Math.floor((Date.now()-ms)/864e5)),f=new Intl.RelativeTimeFormat(S.lang,{numeric:'auto'});return d<14?f.format(-d,'day'):d<60?f.format(-Math.floor(d/7),'week'):f.format(-Math.floor(d/30),'month')};
 const lastSave=()=>S.saved?T().last+' '+ago(S.saved):T().never;
@@ -307,6 +322,8 @@ function mergeFile(){
 $('exp1').onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').onchange=pickFile;$('merge').onclick=mergeFile;$('cancel').onclick=keep;
 const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];top3=null;open3=false;$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>{track('START_CLICKED');begin('all')};$('review').onclick=()=>{track('REVIEW_MISTAKES_CLICKED');begin('review')};$('due').onclick=()=>{track('DUE_TODAY_CLICKED');begin('due')};
+const consent=yes=>{EVENTS.allow(yes);home()};
+$('cYes').onclick=()=>consent(true);$('cNo').onclick=()=>consent(false);$('stat').onclick=e=>{const b=e.target.closest('button');if(b)consent(b.dataset.v==='1')};
 $('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}setLang(b.dataset.v);home()};
