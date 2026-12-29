@@ -40,7 +40,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 記録は端末のブラウザにだけ保存されます。アプリやサイトのデータを削除すると、記録も消えます。
 
-「記録を保存する」でファイルに書き出し、「記録を読み込む」で同じ端末や別の端末に取り込めます。すでに記録がある場合はまとめられ、問題ごとに新しい答えの記録が残ります。
+ホーム画面の一番下の「記録の移行とリセット」を開きます。「記録を保存する」でファイルに書き出し、「記録を読み込む」で同じ端末や別の端末に取り込めます。すでに記録がある場合はまとめられ、問題ごとに新しい答えの記録が残ります。
 
 ### 読み上げ
 
@@ -119,7 +119,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 Ответы хранятся только в браузере устройства. Если удалить приложение или очистить данные сайта, прогресс пропадёт.
 
-Кнопка «Сохранить прогресс» создаёт файл, а «Загрузить прогресс» восстанавливает его на этом или другом устройстве. Если прогресс уже есть, он объединяется с файлом: по каждому вопросу остаётся более поздний ответ.
+Внизу главного экрана откройте «Перенос и сброс прогресса». Кнопка «Сохранить прогресс» создаёт файл, а «Загрузить прогресс» восстанавливает его на этом или другом устройстве. Если прогресс уже есть, он объединяется с файлом: по каждому вопросу остаётся более поздний ответ.
 
 ### Озвучка
 
@@ -200,7 +200,7 @@ A question you got wrong comes back the next day. After a correct answer it retu
 
 Answers are stored only in the browser on your device. Deleting the app or clearing the site data erases your progress.
 
-"Save progress" creates a file and "Load progress" restores it on the same or another device. If there is already progress, the two are merged, keeping the later answer for each question.
+Open "Transfer or reset progress" at the bottom of the home screen. "Save progress" creates a file and "Load progress" restores it on the same or another device. If there is already progress, the two are merged, keeping the later answer for each question.
 
 ### Read aloud
 

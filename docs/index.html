@@ -64,6 +64,8 @@ dialog{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overfl
 dialog h2{margin:0 0 8px;font-size:20px}#mt{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:var(--mark);font-size:15px;line-height:1.45}
 #more{display:grid;grid-template-columns:1fr 1fr;gap:8px}#more button{min-height:50px;padding:6px 10px;border-radius:8px;background:var(--panel);overflow-wrap:anywhere}#more button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 #lmsg{margin:8px 0;color:var(--noc)}#lmsg:empty{margin:0 0 10px}dialog .go{margin:0}
+#det .go{position:sticky;bottom:0;margin-top:20px;box-shadow:0 0 0 18px var(--bg)}#detBtn{margin:10px 0 14px}
+#prog h1{font-family:inherit;font-size:26px;line-height:1.25}#cNo{color:var(--soft);font-weight:400}
 #dPolicy{margin:0 0 6px}#data .row{margin-bottom:14px}#statInfo:empty{display:none}
 #consent{position:fixed;inset:auto 0 0;z-index:1;max-height:70vh;overflow-y:auto;background:var(--bg);border-top:2px solid var(--ink);box-shadow:0 -6px 24px #0003;padding:14px max(18px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
 #consent a,#dPolicy a{color:inherit;display:inline-block;padding:6px 0}#statInfo b{color:var(--ink);font-family:ui-monospace,Consolas,monospace;user-select:all}
@@ -112,15 +114,18 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <div class="row opt"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row opt"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
   <div class="row opt" id="voiceRow" hidden><span id="lVoice"></span><div class="seg" id="voice"></div></div>
-  <h2 id="lForms"></h2><div id="bars"></div>
-  <h2 id="lKeep"></h2><p id="last"></p>
-  <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
-  <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
-  <button class="quiet" id="reset"></button><br>
+  <h2 id="lSum"></h2><div id="sum"></div><button class="go two" id="detBtn" aria-haspopup="dialog"></button>
   <button class="quiet" id="add2" hidden></button>
-  <footer><button class="quiet" id="dataBtn" aria-haspopup="dialog" hidden></button><a class="quiet" id="mail" href="mailto:bunporenshu@proton.me"></a><p id="by"></p></footer>
+  <footer><button class="quiet" id="progBtn"></button><button class="quiet" id="dataBtn" aria-haspopup="dialog" hidden></button><a class="quiet" id="mail" href="mailto:bunporenshu@proton.me"></a><p id="by"></p></footer>
  </div>
  <section id="consent" aria-labelledby="cHead" hidden><div><h2 id="cHead"></h2><p id="cText"></p><div class="pair"><button class="go two" id="cNo"></button><button class="go two" id="cYes"></button></div></div></section>
+</main>
+<main id="prog" hidden>
+ <header><button id="progBack"></button></header>
+ <div class="in"><h1 id="lKeep"></h1><p id="last"></p>
+  <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
+  <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
+  <button class="quiet" id="reset"></button></div>
 </main>
 <main id="quiz" hidden>
  <header><button id="back"></button><div class="score"><span class="ok" id="sOk"></span><span class="no" id="sNo"></span></div></header>
@@ -128,8 +133,9 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
+<dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=24"></script><script src="keigo.js?v=24"></script><script src="texts.js?v=24"></script><script src="keigo-texts.js?v=24"></script><script src="cond.js?v=24"></script><script src="cond-texts.js?v=24"></script><script src="jita.js?v=24"></script><script src="jita-texts.js?v=24"></script><script src="yari.js?v=24"></script><script src="yari-texts.js?v=24"></script><script src="sou.js?v=24"></script><script src="sou-texts.js?v=24"></script><script src="hazu.js?v=24"></script><script src="hazu-texts.js?v=24"></script><script src="joshi.js?v=24"></script><script src="joshi-texts.js?v=24"></script><script src="backup.js?v=24"></script><script src="voice.js?v=24"></script><script src="events.js?v=24"></script>
+<script src="data.js?v=25"></script><script src="keigo.js?v=25"></script><script src="texts.js?v=25"></script><script src="keigo-texts.js?v=25"></script><script src="cond.js?v=25"></script><script src="cond-texts.js?v=25"></script><script src="jita.js?v=25"></script><script src="jita-texts.js?v=25"></script><script src="yari.js?v=25"></script><script src="yari-texts.js?v=25"></script><script src="sou.js?v=25"></script><script src="sou-texts.js?v=25"></script><script src="hazu.js?v=25"></script><script src="hazu-texts.js?v=25"></script><script src="joshi.js?v=25"></script><script src="joshi-texts.js?v=25"></script><script src="backup.js?v=25"></script><script src="voice.js?v=25"></script><script src="events.js?v=25"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -145,7 +151,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=24`),TRS[v]||script(`tr/${v}.js?v=24`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=25`),TRS[v]||script(`tr/${v}.js?v=25`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -248,7 +254,10 @@ function answer(f){
   $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
   if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}
 
-let arm=false;
+let arm=false,view='home',homeY=0; // view: главный экран 'home' или страница прогресса 'prog'
+function go(v){if(v!=='home')homeY=scrollY;view=v;home();scrollTo(0,v==='home'?homeY:0);(v==='home'?$('progBtn'):$('progBack')).focus({preventScroll:true})}
+// доля в процентах: 0% и 100% только когда это точно так
+const share=(n,all)=>{const p=100*n/all;return(n&&p<1?'<1':n<all?Math.min(99,Math.round(p)):100)+'%'};
 // Наверху три темы: сначала выбранные, на свободных местах остальные. Пока человек нажимает, порядок не меняется
 let top3=null,open3=false;
 const topThree=()=>[...IDS.filter(k=>S.topics.includes(k)),...IDS.filter(k=>!S.topics.includes(k))].slice(0,3);
@@ -261,9 +270,9 @@ $('add').onclick=$('add2').onclick=()=>{if(prompt3){const p=prompt3;prompt3=null
   open(README+encodeURIComponent({ru:'установка',ja:'インストール'}[S.lang]||'installation'),'_blank','noopener')};
 function home(msg){
   self.VOICE?.stop();
-  const t=T();document.documentElement.lang=TAG[S.lang]||S.lang;$('quiz').hidden=true;$('home').hidden=false;arm=false;
+  const t=T();document.documentElement.lang=TAG[S.lang]||S.lang;$('quiz').hidden=true;$('home').hidden=view!=='home';$('prog').hidden=view!=='prog';arm=false;
   document.body.className=S.furi?'':'nofuri';
-  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('by').textContent=t.by;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent='‹ '+t.home;keep();
+  $('msg').textContent=msg||'';$('sub').textContent=t.sub;$('lTopics').textContent=t.topics;$('start').textContent=t.start;$('lLang').textContent=t.lang;$('lLevel').textContent=t.level;$('lFuri').textContent=t.furi;$('lForms').textContent=t.forms;$('reset').textContent=t.reset;$('add').textContent=t.add;$('add2').textContent=t.add2;$('add').hidden=installed||!firstRun;$('add2').hidden=installed||firstRun;$('mail').textContent=t.mail;$('by').textContent=t.by;$('order').textContent=t.order;$('all').textContent=S.topics.length?t.none3:t.all3;$('start').disabled=!S.topics.length;if(!S.topics.length&&!msg)$('msg').textContent=t.oneTopic;$('back').textContent=$('progBack').textContent='‹ '+t.home;$('progBtn').textContent=t.keep;$('lSum').textContent=t.mine;$('detBtn').textContent=t.details;$('detBtn').disabled=!S.topics.length;$('detShut').textContent=t.close;keep();
   const wait=pool().map(dueDay).filter(n=>n!==null),td=wait.filter(n=>n<=today()).length,tm=wait.filter(n=>n===today()+1).length;
   $('due').hidden=!td;$('due').textContent=`${t.due} (${td})`;
   const m=missed().length;$('review').hidden=!m;$('review').textContent=`${t.review} (${m})`;
@@ -279,7 +288,8 @@ function home(msg){
   const id=self.EVENTS?.id();$('statInfo').replaceChildren(...(id?[c.statId+': ',Object.assign(document.createElement('b'),{textContent:id})]:[]));$('cYes').textContent=c.statYes;$('cNo').textContent=c.statNo;fit();
   top3??=topThree();const rest=IDS.filter(k=>!top3.includes(k)),card=k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"${open3||top3.includes(k)?'':' hidden'}><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span><em>${o.lv}</em>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`};
   $('topics').innerHTML=top3.map(card).join('')+`<button id="more3" aria-expanded="${open3}"><b>${t.others3}</b><span>${t.picked.replace('{A}',rest.filter(k=>S.topics.includes(k)).length).replace('{B}',rest.length)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>`+rest.map(card).join('');
-  const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
+  const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length,right=seen-m; // верно: последний ответ на вопрос правильный
+  $('sum').innerHTML=[[t.seen,seen,p.length],[t.rightOf,right,seen],[t.plan,wait.length]].map(([l,n,all])=>`<div class="row"><span>${l}</span><span>${all===undefined?n:all?`${n} ${t.of} ${all} (${share(n,all).replace('<','&lt;')})`:'–'}</span></div>`).join('');
   $('bars').innerHTML=S.topics.slice().sort((a,b)=>IDS.indexOf(a)-IDS.indexOf(b)).map(k=>`<h3 lang="ja">${TOPICS[k].ja}</h3>`+TOPICS[k].forms.map(f=>{let r=0,w=0;for(const d of TOPICS[k].data)if(formOf(k,d)===f&&S.stat[d[0]]){r+=S.stat[d[0]][0];w+=S.stat[d[0]][1]}
     const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${(TOPICS[k].names||TOPICS[k].form.ja)[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
     `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`+(wait.length?`<div class="row" id="plan"><span>${t.plan}</span><span>${wait.length}${tm?` (${t.planTmr}: ${tm})`:''}</span></div>`:'')}
@@ -327,6 +337,8 @@ const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('ms
 $('start').onclick=()=>{track('START_CLICKED');begin('all')};$('review').onclick=()=>{track('REVIEW_MISTAKES_CLICKED');begin('review')};$('due').onclick=()=>{track('DUE_TODAY_CLICKED');begin('due')};
 const consent=yes=>{EVENTS.allow(yes);home()};
 $('cYes').onclick=()=>consent(true);$('cNo').onclick=()=>consent(false);$('stat').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;consent(v==='1');$('stat').querySelector(`[data-v="${v}"]`).focus({preventScroll:true})}};
+$('detBtn').onclick=()=>{$('det').showModal();$('det').scrollTop=0};$('detShut').onclick=()=>$('det').close();
+$('progBtn').onclick=()=>go('prog');$('progBack').onclick=()=>go('home');
 $('dataBtn').onclick=()=>$('data').showModal();$('dataShut').onclick=()=>$('data').close();
 $('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
@@ -338,7 +350,7 @@ $('more').onclick=async e=>{const b=e.target.closest('button');if(!b)return;cons
   if(!$('langs').open)return;setLang(v);$('langs').close();home()};
 $('shut').onclick=()=>$('langs').close();
 // нажатие мимо окна закрывает его
-for(const d of [$('langs'),$('data')])d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}};
+for(const d of [$('langs'),$('data'),$('det')])d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v==='1';if(v!==S.furi)track('FURIGANA_CHANGED',{VALUE:v?'on':'off'});S.furi=v;save();home()}};
 $('voice').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;if(v!==S.voice)track('VOICE_CHANGED',{VALUE:v});S.voice=v;save();home()}};
 $('play').onclick=e=>{if(playing)VOICE.stop();else say3();if(e.detail)$('next').focus({preventScroll:true})}; // после мыши Enter снова ведёт к следующему вопросу
@@ -347,8 +359,8 @@ $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];S.topics=n;track('TOPIC_SELECTED',{STATUS:n.includes(v)?1:0,VALUE:v});save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
 $('all').onclick=()=>{track(S.topics.length?'CLEAR_ALL_CLICKED':'SELECT_ALL_CLICKED');S.topics=S.topics.length?[]:[...IDS];save();home()};
 $('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;track('JLPT_LEVEL_CHANGED',{STATUS:n.includes(v)?1:0,VALUE:'N'+v});save();home()};
-$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();track('PROGRESS_RESET');home()};
-addEventListener('keydown',e=>{if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+$('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();track('PROGRESS_RESET');home();say(T().wiped)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&view==='prog'){go('home');return}if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
   else if(answered&&(e.key==='Enter'||e.key===' ')&&![$('back'),$('play')].includes(document.activeElement)&&document.activeElement?.tagName!=='A'){e.preventDefault();ask()}
   else if(e.key==='Escape')home()});
