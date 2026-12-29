@@ -56,16 +56,17 @@ h2{font-size:17px;margin:20px 0 6px}
 .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.head h2{margin-bottom:0}.head .quiet{margin:0;text-align:right}.in>#order{margin:0 0 8px;font-size:14px}
 #topics em{display:block;font-style:normal;font-weight:600;color:var(--ink);text-align:right}#topics span:last-child{text-align:right}
 #topics #more3{grid-template-columns:1fr auto 20px;min-height:54px;background:none;border-color:var(--line)}#topics #more3 b{font-family:inherit;font-size:16px;font-weight:600}#more3 svg,#topics #more3[aria-expanded] svg{display:block;width:20px;height:20px;stroke-width:3;transition:rotate .15s}#more3[aria-expanded=true] svg{rotate:180deg}
-#home footer{margin-top:8px}#home footer a{display:inline-flex;align-items:center;margin:0}#by{margin:4px 0 0;color:var(--soft);font-size:14px}
+#home footer{margin-top:8px}#home footer .quiet{display:flex;align-items:center;width:fit-content;margin:0;text-align:left}#by{margin:4px 0 0;color:var(--soft);font-size:14px}
 #play{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;background:var(--panel);font-size:16px}#play svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#say{margin:4px 0 10px}#sayMsg{margin:6px 0 0;color:var(--soft);font-size:15px}#sayMsg:empty{display:none}#sayMsg a{color:inherit}
 #msg{color:var(--noc);min-height:1.5em;margin:0}
 #mtNote,#statInfo{margin:2px 0 4px;color:var(--soft);font-size:14px;line-height:1.45}
-#langs{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}#langs::backdrop{background:#000a}
-#langs h2{margin:0 0 8px;font-size:20px}#mt{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:var(--mark);font-size:15px;line-height:1.45}
+dialog{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow-y:auto;border:0;border-radius:14px;padding:18px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000a}
+dialog h2{margin:0 0 8px;font-size:20px}#mt{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:var(--mark);font-size:15px;line-height:1.45}
 #more{display:grid;grid-template-columns:1fr 1fr;gap:8px}#more button{min-height:50px;padding:6px 10px;border-radius:8px;background:var(--panel);overflow-wrap:anywhere}#more button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
-#lmsg{margin:8px 0;color:var(--noc)}#lmsg:empty{margin:0 0 10px}#langs .go{margin:0}
+#lmsg{margin:8px 0;color:var(--noc)}#lmsg:empty{margin:0 0 10px}dialog .go{margin:0}
+#dPolicy{margin:0 0 6px}#data .row{margin-bottom:14px}#statInfo:empty{display:none}
 #consent{position:fixed;inset:auto 0 0;z-index:1;max-height:70vh;overflow-y:auto;background:var(--bg);border-top:2px solid var(--ink);box-shadow:0 -6px 24px #0003;padding:14px max(18px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
-#consent a,#statInfo a{color:inherit;display:inline-block;padding:6px 0}#statInfo b{color:var(--ink);font-family:ui-monospace,Consolas,monospace;user-select:all}
+#consent a,#dPolicy a{color:inherit;display:inline-block;padding:6px 0}#statInfo b{color:var(--ink);font-family:ui-monospace,Consolas,monospace;user-select:all}
 #consent>div{max-width:724px;margin:0 auto}#consent h2{margin:0 0 4px}#consent p{margin:0 0 12px;font-size:15px;line-height:1.45}
 /* вопрос */
 #quiz{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
@@ -116,9 +117,8 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
   <div class="pair"><button class="go two" id="exp1"></button><button class="go two" id="imp"></button></div><input type="file" id="file" hidden>
   <div id="io" role="status"></div><div class="pair" id="ask2" hidden><button class="go two" id="cancel"></button><button class="go" id="merge"></button></div>
   <button class="quiet" id="reset"></button><br>
-  <div class="row opt" id="statRow" hidden><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div>
   <button class="quiet" id="add2" hidden></button>
-  <footer><a class="quiet" id="mail" href="mailto:edinorozhk737@gmail.com"></a><p id="by"></p></footer>
+  <footer><button class="quiet" id="dataBtn" aria-haspopup="dialog" hidden></button><a class="quiet" id="mail" href="mailto:bunporenshu@proton.me"></a><p id="by"></p></footer>
  </div>
  <section id="consent" aria-labelledby="cHead" hidden><div><h2 id="cHead"></h2><p id="cText"></p><div class="pair"><button class="go two" id="cNo"></button><button class="go two" id="cYes"></button></div></div></section>
 </main>
@@ -128,7 +128,8 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
  <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
-<script src="data.js?v=22"></script><script src="keigo.js?v=22"></script><script src="texts.js?v=22"></script><script src="keigo-texts.js?v=22"></script><script src="cond.js?v=22"></script><script src="cond-texts.js?v=22"></script><script src="jita.js?v=22"></script><script src="jita-texts.js?v=22"></script><script src="yari.js?v=22"></script><script src="yari-texts.js?v=22"></script><script src="sou.js?v=22"></script><script src="sou-texts.js?v=22"></script><script src="hazu.js?v=22"></script><script src="hazu-texts.js?v=22"></script><script src="joshi.js?v=22"></script><script src="joshi-texts.js?v=22"></script><script src="backup.js?v=22"></script><script src="voice.js?v=22"></script><script src="events.js?v=22"></script>
+<dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
+<script src="data.js?v=23"></script><script src="keigo.js?v=23"></script><script src="texts.js?v=23"></script><script src="keigo-texts.js?v=23"></script><script src="cond.js?v=23"></script><script src="cond-texts.js?v=23"></script><script src="jita.js?v=23"></script><script src="jita-texts.js?v=23"></script><script src="yari.js?v=23"></script><script src="yari-texts.js?v=23"></script><script src="sou.js?v=23"></script><script src="sou-texts.js?v=23"></script><script src="hazu.js?v=23"></script><script src="hazu-texts.js?v=23"></script><script src="joshi.js?v=23"></script><script src="joshi-texts.js?v=23"></script><script src="backup.js?v=23"></script><script src="voice.js?v=23"></script><script src="events.js?v=23"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -144,7 +145,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=22`),TRS[v]||script(`tr/${v}.js?v=22`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=23`),TRS[v]||script(`tr/${v}.js?v=23`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -170,6 +171,8 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const firstRun=!Object.keys(old).length;save(); // первый запуск: в хранилище ещё ничего не было
 const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5.5 5.5L20 6"/></svg>',CROSS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 const ruby=s=>s.replace(/\{([^|]*)\|([^}]*)\}/g,'<ruby>$1<rt>$2</rt></ruby>'),bare=s=>s.replace(/\{([^|]*)\|[^}]*\}/g,'$1');
+// Согласие и окно о сборе данных есть только на русском, английском и японском, для остальных языков по-английски
+const TC=()=>UI[L3.includes(S.lang)?S.lang:'en'];
 const T=()=>UI[S.lang]||(LANG[S.lang]?uiOf[S.lang]??=trAll(UI.en):UI.en);
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pool=()=>S.topics.flatMap(k=>TOPICS[k].data).filter(d=>S.levels.includes(d[1])),missed=()=>pool().filter(d=>S.stat[d[0]]&&!S.stat[d[0]][2]);
@@ -270,10 +273,10 @@ function home(msg){
   const mo=$('lang').lastElementChild;mo.setAttribute('aria-label',t.more+(MORE[S.lang]?': '+MORE[S.lang]:''));mo.setAttribute('aria-haspopup','dialog');
   seg('level',[5,4,3,2,1].map(v=>[v,'N'+v,S.levels.includes(v)]));seg('furi',[[1,t.on,S.furi],[0,t.off,!S.furi]]);
   $('voiceRow').hidden=!self.VOICE;$('lVoice').textContent=t.voice;seg('voice',[['btn',t.voiceBtn],['auto',t.voiceAuto],['off',t.off]].map(([v,l])=>[v,l,S.voice===v]));
-  // согласие на статистику: плашка до ответа и переключатель внизу; если модуль выключен, их нет
-  const st=self.EVENTS?.state()??null;$('statRow').hidden=!st;$('lStat').textContent=t.stat;seg('stat',[[1,t.on,st==='on'],[0,t.off,st!=='on']]);
-  $('consent').hidden=st!=='ask';$('cHead').textContent=t.statAsk;$('cText').textContent=t.statText+' ';$('cText').append(policy());
-  const id=self.EVENTS?.id();$('statInfo').replaceChildren(...(id?[t.statId+': ',Object.assign(document.createElement('b'),{textContent:id}),' · ']:[]),policy());$('cYes').textContent=t.statYes;$('cNo').textContent=t.statNo;fit();
+  // согласие на статистику: плашка до ответа и окно с политикой и переключателем по ссылке внизу; если модуль выключен, их нет
+  const st=self.EVENTS?.state()??null,c=TC();for(const i of['dataBtn','data','consent'])$(i).lang=L3.includes(S.lang)?S.lang:'en';$('dataBtn').hidden=!st;$('dataBtn').textContent=$('dataHead').textContent=c.statLink;$('dataShut').textContent=c.close;$('dPolicy').replaceChildren(policy());$('lStat').textContent=c.stat;seg('stat',[[1,c.on,st==='on'],[0,c.off,st!=='on']]);
+  $('consent').hidden=st!=='ask';$('cHead').textContent=c.statAsk;$('cText').textContent=c.statText+' ';$('cText').append(policy());
+  const id=self.EVENTS?.id();$('statInfo').replaceChildren(...(id?[c.statId+': ',Object.assign(document.createElement('b'),{textContent:id})]:[]));$('cYes').textContent=c.statYes;$('cNo').textContent=c.statNo;fit();
   top3??=topThree();const rest=IDS.filter(k=>!top3.includes(k)),card=k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"${open3||top3.includes(k)?'':' hidden'}><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span><em>${o.lv}</em>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`};
   $('topics').innerHTML=top3.map(card).join('')+`<button id="more3" aria-expanded="${open3}"><b>${t.others3}</b><span>${t.picked.replace('{A}',rest.filter(k=>S.topics.includes(k)).length).replace('{B}',rest.length)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>`+rest.map(card).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length;
@@ -281,7 +284,7 @@ function home(msg){
     const c=r+w?Math.round(100*r/(r+w)):0;return`<div class="bar"><span lang="ja">${(TOPICS[k].names||TOPICS[k].form.ja)[f]}</span><i style="--w:${c}%"></i><span>${r+w?`${c}% (${r+w})`:'–'}</span></div>`}).join('')).join('')+
     `<div class="row"><span>${t.seen}</span><span>${seen} ${t.of} ${p.length}</span></div>`+(wait.length?`<div class="row" id="plan"><span>${t.plan}</span><span>${wait.length}${tm?` (${t.planTmr}: ${tm})`:''}</span></div>`:'')}
 // политика конфиденциальности: PRIVACY.md в репозитории
-function policy(){const a=document.createElement('a');a.href=README.replace('#','/blob/main/PRIVACY.md#')+encodeURIComponent({ru:'политика-конфиденциальности',ja:'プライバシーポリシー'}[S.lang]||'privacy-policy');a.target='_blank';a.rel='noopener';a.textContent=T().statMore;return a}
+function policy(){const a=document.createElement('a');a.href=README.replace('#','/blob/main/PRIVACY.md#')+encodeURIComponent({ru:'политика-конфиденциальности',ja:'プライバシーポリシー'}[S.lang]||'privacy-policy');a.target='_blank';a.rel='noopener';a.textContent=TC().statMore;return a}
 // плашка не должна закрывать низ страницы
 function fit(){$('home').style.paddingBottom=$('consent').offsetHeight+'px'}
 addEventListener('resize',fit);
@@ -323,7 +326,8 @@ $('exp1').onclick=exportFile;$('imp').onclick=()=>$('file').click();$('file').on
 const begin=m=>{if(m==='all'&&!pool().length){$('msg').textContent=T().noQ;$('msg').scrollIntoView({block:'center'});return}navigator.storage?.persist?.().catch(()=>{});mode=m;ok=no=0;recent=[];top3=null;open3=false;$('home').hidden=true;$('quiz').hidden=false;ask()};
 $('start').onclick=()=>{track('START_CLICKED');begin('all')};$('review').onclick=()=>{track('REVIEW_MISTAKES_CLICKED');begin('review')};$('due').onclick=()=>{track('DUE_TODAY_CLICKED');begin('due')};
 const consent=yes=>{EVENTS.allow(yes);home()};
-$('cYes').onclick=()=>consent(true);$('cNo').onclick=()=>consent(false);$('stat').onclick=e=>{const b=e.target.closest('button');if(b)consent(b.dataset.v==='1')};
+$('cYes').onclick=()=>consent(true);$('cNo').onclick=()=>consent(false);$('stat').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;consent(v==='1');$('stat').querySelector(`[data-v="${v}"]`).focus({preventScroll:true})}};
+$('dataBtn').onclick=()=>$('data').showModal();$('dataShut').onclick=()=>$('data').close();
 $('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}setLang(b.dataset.v);home()};
@@ -332,7 +336,9 @@ function openLangs(){const t=T();$('lMore').textContent=t.more;$('mt').textConte
 $('more').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;
   try{await loadLang(v)}catch(e){$('lmsg').textContent=T().noLang;return}
   if(!$('langs').open)return;setLang(v);$('langs').close();home()};
-$('shut').onclick=()=>$('langs').close();$('langs').onclick=e=>{if(e.target===$('langs')){const r=$('langs').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('langs').close()}};
+$('shut').onclick=()=>$('langs').close();
+// нажатие мимо окна закрывает его
+for(const d of [$('langs'),$('data')])d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}};
 $('furi').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v==='1';if(v!==S.furi)track('FURIGANA_CHANGED',{VALUE:v?'on':'off'});S.furi=v;save();home()}};
 $('voice').onclick=e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;if(v!==S.voice)track('VOICE_CHANGED',{VALUE:v});S.voice=v;save();home()}};
 $('play').onclick=e=>{if(playing)VOICE.stop();else say3();if(e.detail)$('next').focus({preventScroll:true})}; // после мыши Enter снова ведёт к следующему вопросу

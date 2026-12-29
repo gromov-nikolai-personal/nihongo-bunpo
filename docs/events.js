@@ -3,8 +3,8 @@
 //       'log'  проверка разметки: всё как при отправке, вместе с вопросом о согласии, но события только печатаются в консоль браузера
 //       'send' отправка в PostHog, нужен TOKEN
 {const MODE='off';
-const TOKEN=''; // ключ проекта, начинается с phc_. Он публичный; личный ключ phx_ сюда не вставлять
-const CONSENT=true; // true: при первом запуске спрашиваем, до согласия ничего не отправляется. false: включено сразу, выключить можно внизу главного экрана
+const TOKEN='phc_tkNfMGAs7AK6usT2Jfav8jUWHACZLrh4crt5Wd8Ndess'; // ключ проекта, начинается с phc_. Он публичный; личный ключ phx_ сюда не вставлять
+const CONSENT=true; // true: при первом запуске спрашиваем, до согласия ничего не отправляется. false: включено сразу, выключить можно в окне «Сбор данных» по ссылке внизу главного экрана
 const URL_='https://eu.i.posthog.com/batch/',HOST='gromov-nikolai-personal.github.io',KEY='bunpo-events'; // с других адресов (копии, localhost) не отправляем
 const live=MODE==='log'||MODE==='send'&&TOKEN.startsWith('phc_')&&location.hostname===HOST;
 let mem={};try{mem=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}

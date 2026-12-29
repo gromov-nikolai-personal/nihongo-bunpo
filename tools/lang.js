@@ -12,6 +12,7 @@ function keys(){
     if(Array.isArray(o)&&o.length===3&&o.every(x=>typeof x==='string')){str(o[1]);return}
     if(o.en&&o.ru){all(o.en);return}
     Object.values(o).forEach(walk)};
+  for(const k in tabs.UI.en)if(k.startsWith('stat'))delete tabs.UI.en[k]; // согласие на статистику: только ru, en, ja
   walk(tabs);
   ['Here the meaning needed is "{R}".','What is needed here is {R}.'].forEach(str);
   const h=rd('index.html');for(const m of h.matchAll(/(?:sub|X|Y):\['((?:[^'\\]|\\.)*)','((?:[^'\\]|\\.)*)','/g))str(m[2]);
