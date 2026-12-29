@@ -1,0 +1,41 @@
+// Слова по темам (漢字・語彙): data/kanji_<тема>.txt и общий разбор data/kanji_parts.txt -> docs/kanji.js
+// Из каждой строки приложение делает до пяти вопросов: 0 чтение, 1 значение, 2 значение -> слово, 3 чтение -> слово, 4 предложение -> слово. У слов каной нет 0 и 3
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),D=path.join(__dirname,'..','data');
+const TOPICS=['shigoto'];
+const md=s=>crypto.createHash('md5').update(s).digest('hex'),lines=f=>fs.readFileSync(path.join(D,f),'utf8').split(/\r?\n/).map((l,n)=>({l,n:n+1})).filter(x=>x.l&&x.l[0]!=='#');
+// близкие по смыслу слова: не предлагаем вместе там, где выбирают по значению
+const NEAR=['退職 辞める 退社 解雇 リストラ クビ 失業 定年','会議 打ち合わせ 相談 朝礼 交渉','出勤 通勤 勤務 働く 勤める','給料 月給 時給 ボーナス','業務 作業 仕事 勤務 事務 職業 事業','締め切り 納期 定時','計画 企画 予定 スケジュール プロジェクト 提案 事業','休暇 有給休暇 休憩 欠勤 早退','雇う 採用 募集','会社 企業 株式会社 本社 支社 職場 事務所','社員 会社員 従業員 サラリーマン 店員','アルバイト パート フリーター','商品 製品 在庫','顧客 取引先','募集 応募','就職 入社 転職 採用 勤める','利益 黒字 売り上げ','赤字 経費 倒産','先輩 上司','後輩 部下 新人','生産 開発 工場','担当 責任 任せる 引き受ける','報告 連絡','昇給 昇進','書類 資料','上司 部長 課長 係長','頼む 任せる','契約 注文','働く 稼ぐ 勤める','手伝う 引き受ける','社長 偉い','予算 経費','営業 経営 事業'].map(s=>s.split(' '));
+const near=(a,b)=>NEAR.some(g=>g.includes(a)&&g.includes(b));
+const K=/[一-龯々]/,ks=w=>[...w].filter(c=>K.test(c));
+const NA=['まじめ','わがまま','でたらめ','きれい'];
+const pos=w=>NA.includes(w)?'na':!K.test(w)?'n':/[ぁ-ん]/.test(w)&&/[うくぐすつぬぶむる]$/.test(w)?'v':/[一-龯]し?い$/.test(w)?'adj':'n';
+const errs=[],parts={},usedP=new Set();
+for(const{l,n}of lines('kanji_parts.txt')){const[k,...m]=l.split('|');if(m.length!==3||!m.every(Boolean)||parts[k])errs.push('kanji_parts:'+n+' '+l);parts[k]=m}
+const all=TOPICS.flatMap(t=>lines(`kanji_${t}.txt`).map(({l,n})=>{
+  const f=l.split('|'),[lv,word,read,pt,mr,me,mj,bad,s,sb,ru,en]=f,at=`kanji_${t}:${n}`,kana=!K.test(word);
+  if(f.length!==12)errs.push(at+' поля '+f.length);
+  const o={t,at,lv,word,read,kana,mean:[mr,me,mj],bad:bad?bad.split(','):null,s,sb:sb.split(','),ru,en,parts:pt==='-'?[]:pt.split('+')};
+  if(kana!==!bad||bad&&new Set([...o.bad,read]).size!==4)errs.push(at+' неверные чтения');
+  for(const p of o.parts)usedP.add(p);for(const p of o.parts)if(!parts[p])errs.push(at+' нет части '+p);else if(![...p].some(c=>word.includes(c)))errs.push(at+' часть не из слова '+p);
+  return o}));
+for(const p in parts)if(!usedP.has(p))errs.push('kanji_parts: лишняя часть '+p);
+for(const t of TOPICS){const T=all.filter(o=>o.t===t),by=Object.fromEntries(T.map(o=>[o.word,o])),used=[{},{},{}];
+  if(new Set(T.map(o=>o.word)).size!==T.length)errs.push(t+' повтор слова');
+  for(const o of T){
+    if(o.sb.length!==3||new Set([...o.sb,o.word]).size!==4)errs.push(o.at+' варианты предложения');for(const w of o.sb)if(!by[w])errs.push(o.at+' нет слова '+w);
+    const pick=(n,ok)=>{const u=used[n],cost=c=>-9*ks(c.word).filter(k=>o.word.includes(k)).length+(pos(c.word)===pos(o.word)?0:60)+(c.kana===o.kana?0:30)+2*Math.abs(c.word.length-o.word.length)+3*(u[c.word]||0)+parseInt(md(o.word+n+c.word).slice(0,4),16)/65536,r=[];
+      for(const c of T.filter(c=>c!==o&&ok(c)).sort((a,b)=>cost(a)-cost(b))){if(r.length<3&&!r.some(x=>near(x.word,c.word)&&n<2&&ks(x.word).every(k=>!o.word.includes(k)))){r.push(c);u[c.word]=(u[c.word]||0)+1}}
+      if(r.length!==3)errs.push(o.at+' мало вариантов');return r.map(c=>c.word)};
+    const far=c=>!near(o.word,c.word)&&c.mean.every((m,i)=>m!==o.mean[i]);
+    o.o1=pick(0,far);o.o2=pick(1,far);o.o3=o.kana?null:pick(2,c=>!c.kana&&c.read!==o.read)}}
+const idOf=(o,i)=>md(`kanji:${o.t}:${o.word}:${i}`).slice(0,7);
+// rows: строки из сборки (id, предложение с фуриганой, слово с фуриганой)
+function write(rows,file){
+  const ids=[],out={};
+  for(const o of all){const r=rows.find(r=>r[12]===o);if(!r)continue;
+    const id=[0,1,2,3,4].map(i=>idOf(o,i));ids.push(...id.slice(0,4));
+    (out[o.t]??=[]).push([id,+o.lv,o.word,r[7][0],o.read,o.parts.map(p=>[p,...parts[p]]),o.mean,r[6],o.ru,o.en,o.bad,o.o1,o.o2,o.o3,o.sb])}
+  fs.writeFileSync(file,`// Файл создан tools/build.js. Правьте data/kanji_*.txt\n// [id пяти вопросов, уровень, слово, слово с фуриганой, чтение, [часть, ru, en, ja], значение [ru, en, ja], предложение, ru, en, неверные чтения, неверные слова для вопросов 1, 2, 3, 4]\nconst KANJI={\n`+Object.entries(out).map(([t,a])=>t+':[\n'+a.map(x=>JSON.stringify(x)).join(',\n')+'\n]').join(',\n')+'\n};\n');
+  return ids}
+module.exports={TOPICS,all,errs,idOf,write};
+if(require.main===module){console.log(errs.join('\n'));for(const o of all)console.log(o.word,'|',o.o1.join(' '),'|',o.o2.join(' '),'|',(o.o3||[]).join(' '))}

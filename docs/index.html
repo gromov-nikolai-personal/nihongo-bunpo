@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>練習問題</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と), and 500 onomatopoeic and mimetic words (オノマトペ). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と), and 500 onomatopoeic and mimetic words (オノマトペ), and kanji words by theme: reading, meaning, spelling and use in a sentence (work and company words). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="練習問題">
@@ -101,6 +101,8 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 #ans small{font-size:13px;font-weight:500;line-height:1.3}
 .done #ans button{min-height:58px;font-size:clamp(15px,4.2vw,19px);line-height:1.35;padding:5px 30px;cursor:default}
 .done #ans rt{display:none}.done #ans .dim{opacity:.38}
+#sent .word{font-size:clamp(38px,11vw,60px);line-height:1.6;overflow-wrap:anywhere}.done #sent .word{font-size:clamp(28px,8vw,40px)}#sent .mean{font-family:-apple-system,"Segoe UI",Roboto,var(--jp);line-height:1.45;overflow-wrap:anywhere;hyphens:auto}.means #ans button{font:600 clamp(15px,4.2vw,19px)/1.3 -apple-system,"Segoe UI",Roboto,var(--jp);overflow-wrap:anywhere}.done.means #ans button{font-size:14px}
+.rd{font-weight:400;color:var(--soft)}#exp .parts li{padding:5px 0;border:0}#exp .parts b{display:inline-block;min-width:2.6em;font-size:18px}
 .mk{position:absolute;left:5px;top:50%;translate:0 -50%;line-height:0}
 #after{display:grid;grid-template-columns:1fr 1fr}#later,#next{min-height:calc(58px + env(safe-area-inset-bottom));padding:4px 10px calc(4px + env(safe-area-inset-bottom));font-size:17px;font-weight:600;line-height:1.25}#later{background:var(--panel)}#next{background:var(--ink);color:var(--bg);font-size:19px;font-weight:700}
 @media(min-width:800px){#ans{grid-template-columns:repeat(4,1fr)}}
@@ -138,7 +140,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=28"></script><script src="keigo.js?v=28"></script><script src="texts.js?v=28"></script><script src="keigo-texts.js?v=28"></script><script src="cond.js?v=28"></script><script src="cond-texts.js?v=28"></script><script src="jita.js?v=28"></script><script src="jita-texts.js?v=28"></script><script src="yari.js?v=28"></script><script src="yari-texts.js?v=28"></script><script src="sou.js?v=28"></script><script src="sou-texts.js?v=28"></script><script src="hazu.js?v=28"></script><script src="hazu-texts.js?v=28"></script><script src="joshi.js?v=28"></script><script src="joshi-texts.js?v=28"></script><script src="giongo.js?v=28"></script><script src="backup.js?v=28"></script><script src="voice.js?v=28"></script><script src="events.js?v=28"></script>
+<script src="data.js?v=29"></script><script src="keigo.js?v=29"></script><script src="texts.js?v=29"></script><script src="keigo-texts.js?v=29"></script><script src="cond.js?v=29"></script><script src="cond-texts.js?v=29"></script><script src="jita.js?v=29"></script><script src="jita-texts.js?v=29"></script><script src="yari.js?v=29"></script><script src="yari-texts.js?v=29"></script><script src="sou.js?v=29"></script><script src="sou-texts.js?v=29"></script><script src="hazu.js?v=29"></script><script src="hazu-texts.js?v=29"></script><script src="joshi.js?v=29"></script><script src="joshi-texts.js?v=29"></script><script src="giongo.js?v=29"></script><script src="kanji.js?v=29"></script><script src="backup.js?v=29"></script><script src="voice.js?v=29"></script><script src="events.js?v=29"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -154,8 +156,14 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=28`),TRS[v]||script(`tr/${v}.js?v=28`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=29`),TRS[v]||script(`tr/${v}.js?v=29`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
+// Слова по темам (kanji.js). Каждое слово даёт до пяти вопросов: 0 чтение, 1 значение, 2 значение → слово, 3 чтение → слово, 4 предложение; верный вариант всегда первый
+const WORDS={};
+const words=k=>{const W=WORDS[k]={};return KANJI[k].flatMap(([id,lv,w,rb,rd,parts,mean,s,ru,en,bad,o1,o2,o3,sb])=>{
+ const it=W[w]={k,w,rb,rd,parts,mean},q=(n,o)=>o&&[id[n],lv,n,0,w,'-',n===4?s:w,o,'-','-',ru,en,it];
+ return[q(0,bad&&[rd,...bad]),q(1,[w,...o1]),q(2,[w,...o2]),q(3,o3&&[w,...o3]),q(4,[w,...sb])].filter(Boolean)})};
+const wordTopic=(k,lv,ja,sub)=>({lv,data:words(k),form:{ja:[]},forms:[0,1,2,3,4],of:(_,d)=>d[2],names:['読み','意味','意味→言葉','読み→漢字','文'],ja,sub});
 // Новая тема: файл с данными, запись здесь, место в SECT и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
  voice:{lv:'N4–N3',data:DATA,form:FORM,forms:[0,1,2,3],ja:'受身・使役・使役受身',sub:['пассив, каузатив, каузатив-пассив','passive, causative, causative-passive','「先生に褒められた」「母に掃除させられた」など']},
@@ -167,11 +175,12 @@ const TOPICS={
  hazu:{lv:'N3–N2',data:HAZU,form:HFORM,forms:[0,1,2,3,4],of:hGrp,names:['はず','わけ','べき','もの','こと'],ja:'わけ・はず・べき・もの・こと',sub:['ожидание, вывод, долг, совет, правило','expectation, conclusion, duty, advice, rules','予想・結論・義務・忠告などの使い分け']},
  joshi:{lv:'N5',data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']},
  // слова: схема строки это группа по смыслу, последним полем идёт значение [ru, en, ja]; неверные варианты тоже слова из списка
- giongo:{lv:'N4–N1',data:GIONGO,form:{ja:[]},forms:[...'awhsmqebltkopz'].map((_,i)=>i),of:(_,d)=>'awhsmqebltkopz'.indexOf(d[2]),names:['動物の声','水・天気','光・熱','物音','動き','速さ・変化','気持ち','体・痛み','笑う・話す','手ざわり','食べ物','形・量','態度','眠り'],ja:'オノマトペ',sub:['звукоподражания и образные слова: ペラペラ, モフモフ','sound and mimetic words: ペラペラ, モフモフ','「ペラペラ」「モフモフ」など']}};
+ giongo:{lv:'N4–N1',data:GIONGO,form:{ja:[]},forms:[...'awhsmqebltkopz'].map((_,i)=>i),of:(_,d)=>'awhsmqebltkopz'.indexOf(d[2]),names:['動物の声','水・天気','光・熱','物音','動き','速さ・変化','気持ち','体・痛み','笑う・話す','手ざわり','食べ物','形・量','態度','眠り'],ja:'オノマトペ',sub:['звукоподражания и образные слова: ペラペラ, モフモフ','sound and mimetic words: ペラペラ, モフモフ','「ペラペラ」「モフモフ」など']},
+ shigoto:{...wordTopic('shigoto','N5–N1','仕事・会社'),sub:['слова о работе и компании: 残業, 名刺, 締め切り','words about work and companies: 残業, 名刺, 締め切り','「残業」「名刺」「締め切り」など']}};
 const MEAN=Object.fromEntries(GIONGO.map(d=>[d[4],d[12]]));
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3],d):d[3]; // по какой форме считать точность
 // Разделы на главном экране, у каждого свой раскрываемый список тем
-const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo']}];
+const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo','shigoto']}];
 const IDS=SECT.flatMap(s=>s.ids),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0,open:[]}; // open: раскрытые разделы
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
@@ -207,12 +216,17 @@ function sayState(s){const t=T();playing=s==='play';$('play').innerHTML=playing?
   $('sayMsg').textContent=s==='noVoice'?t.noVoice+' ':s==='error'?t.voiceErr:'';
   if(s==='noVoice'){const a=document.createElement('a');a.href=README+encodeURIComponent({ru:'озвучка',ja:'読み上げ'}[S.lang]||'read-aloud');a.target='_blank';a.rel='noopener';a.textContent=t.voiceHow;$('sayMsg').append(a)}}
 const say3=()=>VOICE.speak(VOICE.plain(cur[6].replace('＿',()=>cur[7][cur[3]])),sayState);
+// слова: вариант ответа, вопрос и текст для статистики
+const wOf=(d,f)=>WORDS[d[12].k][d[7][f]],cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase()),mAttr=()=>` lang="${MORE[S.lang]?'en':S.lang}"`,meanOf=it=>`<span${mAttr()}>${cap(pick(it.mean))}</span>`;
+const wOpt=(d,f,done)=>d[2]===0?`<span>${d[7][f]}</span>`:d[2]===1?meanOf(wOf(d,f)):`<span>${d[2]===3&&!done?d[7][f]:ruby(wOf(d,f).rb)}</span>`;
+const wAsk=(d,done)=>d[2]===2?`<span class="mean">${meanOf(d[12])}</span>`:`<span class="word">${d[2]===3?d[12].rd:d[2]===0&&!done?d[12].w:ruby(d[12].rb)}</span>`;
+const isW=d=>!!d[12]?.rb,KIND=['漢字→読み','漢字→意味','意味→漢字','読み→漢字'],qText=d=>isW(d)&&d[2]<4?KIND[d[2]]+': '+d[4]:bare(d[6]).replace(/[\[\]]/g,''),keyOf=d=>isW(d)?d[4]:d[0]; // одно слово не спрашиваем дважды подряд
 let mode='all',cur=null,order=[],ok=0,no=0,answered=false,recent=[];
 
 function pickNext(){
   let c=mode==='review'?missed():mode==='due'?pool().filter(isDue):pool();
   if(!c.length)return null;
-  const fresh=c.filter(d=>!recent.includes(d[0]));if(fresh.length)c=fresh;
+  const fresh=c.filter(d=>!recent.includes(keyOf(d)));if(fresh.length)c=fresh;
   // тема выбирается случайно для каждого вопроса, даже если в ней всё уже пройдено
   const k=shuf([...S.topics]).find(k=>c.some(d=>topicOf[d[0]]===k));c=c.filter(d=>topicOf[d[0]]===k);
   if(mode==='all'){ // внутри темы сначала новые; примерно каждая третья карточка из тех, что пора повторить
@@ -227,37 +241,37 @@ const uses=d=>d[7].flatMap((x,i)=>x?[i]:[]); // какие варианты ес
 function ask(d){
   self.VOICE?.stop();$('say').hidden=true;
   cur=d||pickNext();if(!cur){home(mode==='due'?T().dueDone:T().done);return}
-  recent.push(cur[0]);if(recent.length>15)recent.shift();
-  answered=false;order=shuf(uses(cur));$('quiz').className='';score();
-  $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');const k=topicOf[cur[0]];$('exp0').innerHTML=`<p class="task"><b lang="ja">${TOPICS[k].ja}</b> · ${T().task[k]}</p>`;$('exp').innerHTML='';
-  $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}"><span>${ruby(cur[7][f])}</span></button>`).join('');
+  recent.push(keyOf(cur));if(recent.length>15)recent.shift();
+  answered=false;order=shuf(uses(cur));const k=topicOf[cur[0]],w=isW(cur);$('quiz').className=w&&cur[2]===1?'means':'';score();
+  $('sent').innerHTML=w&&cur[2]<4?wAsk(cur):sentence('<span class="gap" role="img" aria-label="___"></span>');$('exp0').innerHTML=`<p class="task"><b lang="ja">${TOPICS[k].ja}</b> · ${w?T().kask[cur[2]]:T().task[k]}</p>`;$('exp').innerHTML='';
+  $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}">${w?wOpt(cur,f):`<span>${ruby(cur[7][f])}</span>`}</button>`).join('');
   $('after').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',gi=topic==='giongo',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',ka=isW(cur),gi=topic==='giongo',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
   good?ok++:no++;save();score();
-  track('QUESTION_ANSWERED',{TOPIC:topic,QUESTION:bare(cur[6]).replace(/[\[\]]/g,''),ANSWER:bare(cur[7][f]),IS_CORRECT:good?1:0});
+  track('QUESTION_ANSWERED',{TOPIC:topic,QUESTION:qText(cur),ANSWER:bare(cur[7][f]),IS_CORRECT:good?1:0});
   const lang=S.lang,x=s=>s==='-'?null:s;
   const q=s=>lang==='ja'?`「${s}」`:`<span lang="ja">「${s}」</span>`;
   const none={X:['говорящий','the speaker','話し手'],Y:['другой человек','someone else','ほかの人']};
   const sub=(s,i)=>s.replace('{F}',()=>q(fixed[i])).replace(/\{(X|Y)\}/g,(m,k)=>{const v=x(cur[k==='X'?8:9]);return v?q(v):pick(none[k])});
   const fixed=cd?cur[5][1]:{},lab=i=>fixed[i]?4:i; // замещённые формы подписаны как ошибочные
-  $('quiz').className='done';
+  $('quiz').className=ka&&cur[2]===1?'done means':'done';
   for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
-    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span>${gi?'':`<small>${F.ja[lab(g)]}</small>`}`;
+    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+(ka?wOpt(cur,g,1):`<span>${ruby(cur[7][g])}</span>`)+`${gi||ka?'':`<small>${F.ja[lab(g)]}</small>`}`;
     if(g!==a&&g!==f)b.classList.add('dim')}
-  $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
+  $('sent').innerHTML=ka&&cur[2]<4?wAsk(cur,1):sentence(`<span class="fill">${ruby(ka?cur[12].rb:cur[7][a])}</span>`);
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`+(step===null?'':`<p class="task back">${t.back[step]}</p>`);
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].flatMap(m=>m[1].split('＿')).map(m=>bare(m).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
-  const cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase());
-  const g=cur[5],not=gi?[]:jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=gi?null:jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const g=cur[5],not=gi||ka?[]:jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=gi||ka?null:jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
   const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang]?F[lang][lab(i)]:tr(F.en[lab(i)])}`;
   const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
   $('exp').lang=TAG[lang]||lang;const en3=MORE[lang]?' lang="en"':''; // значения слов есть на ru, en, ja; для остальных языков по-английски
-  $('exp').innerHTML=(lang==='ja'?'':(x=>`<p class="tr"${x||!MORE[lang]?'':' lang="en"'}>${x||cur[lang==='ru'?10:11]}</p>`)(TRS[lang]?.[cur[0]]))+
-   (gi?`<h3 lang="ja">${cur[7][a]}</h3><p${en3}>${cap(pick(MEAN[cur[7][a]]))}</p>`:`<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`)+
+  const it=cur[12],head=w=>`<b lang="ja">${w.rb}</b>`.replace(/\{([^|]*)\|[^}]*\}/g,'$1')+(w.rb===w.w?'':` <span class="rd" lang="ja">${w.rd}</span>`);
+  $('exp').innerHTML=(lang==='ja'||ka&&cur[2]<4?'':(x=>`<p class="tr"${x||!MORE[lang]?'':' lang="en"'}>${x||cur[lang==='ru'?10:11]}</p>`)(TRS[lang]?.[cur[0]]))+
+   (ka?`<h3>${head(it)}</h3><p>${meanOf(it)}</p>`+(it.parts.length?`<h3>${t.parts}</h3><ul class="parts">${it.parts.map(([p,...m])=>`<li><b lang="ja">${p}</b> <span${mAttr()}>${pick(m)}</span></li>`).join('')}</ul>`:''):gi?`<h3 lang="ja">${cur[7][a]}</h3><p${en3}>${cap(pick(MEAN[cur[7][a]]))}</p>`:`<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`)+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
-   (gi?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b lang="ja">${cur[7][i]}</b>${i===f?` <small>${t.your}</small>`:''}<br><span${en3}>${cap(pick(MEAN[cur[7][i]]))}</span></li>`).join('')}</ul>`:`<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
+   (ka?cur[2]?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}>${head(wOf(cur,i))}${i===f?` <small>${t.your}</small>`:''}<br>${meanOf(wOf(cur,i))}</li>`).join('')}</ul>`:'':gi?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b lang="ja">${cur[7][i]}</b>${i===f?` <small>${t.your}</small>`:''}<br><span${en3}>${cap(pick(MEAN[cur[7][i]]))}</span></li>`).join('')}</ul>`:`<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`);
   $('next').textContent=t.next;$('later').textContent=t.later;$('after').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
   if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}
@@ -355,7 +369,7 @@ $('dataBtn').onclick=()=>$('data').showModal();$('dataShut').onclick=()=>$('data
 $('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
 // «Повторить позже»: вопрос вернётся завтра, как после ошибки, но ответ остаётся засчитанным
 $('later').onclick=()=>{const st=S.stat[cur[0]];st[3]=0;st[4]=today()+STEPS[0];save();
-  track('QUESTION_REPEAT_CLICKED',{TOPIC:topicOf[cur[0]],QUESTION:bare(cur[6]).replace(/[\[\]]/g,''),IS_CORRECT:st[2]});ask()};
+  track('QUESTION_REPEAT_CLICKED',{TOPIC:topicOf[cur[0]],QUESTION:qText(cur),IS_CORRECT:st[2]});ask()};
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}setLang(b.dataset.v);home()};
 function openLangs(){const t=T();$('lMore').textContent=t.more;$('mt').textContent=t.mt;$('shut').textContent=t.close;$('lmsg').textContent='';

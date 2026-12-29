@@ -1,9 +1,9 @@
-// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js, docs/hazu.js, docs/joshi.js, docs/giongo.js
+// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js, docs/hazu.js, docs/joshi.js, docs/giongo.js, docs/kanji.js
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),mod=path.resolve(process.argv[2]||root,'node_modules/kuromoji');
 const kuromoji=require(mod);
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),giongo=require('./giongo.js'),bare=keigo.bare;
+const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),giongo=require('./giongo.js'),kanji=require('./kanji.js'),bare=keigo.bare;
 const K=/[一-龯々〆]/;
 // исправления чтений: [слово целиком, чтение]
 const FIX=JSON.parse(fs.readFileSync(path.join(__dirname,'readings.json'),'utf8'));
@@ -45,14 +45,15 @@ function align(w,r){
   return parts.map(x=>K.test(x)?[x,m[i++]]:[x])}
 const enc=a=>a.map(([x,y])=>y?`{${x}|${y}}`:x).join('');
 kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw err;
-  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[],giongo:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
-  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f]),...['de','ni','wo','he','to'].map((f,i)=>['joshi','joshi_'+f,i,'dnoht'[i]]),...giongo.G.map(g=>['giongo','giongo_'+g,0,g])];
+  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[],giongo:[],kanji:[]},seen=new Set(),errs=[...kanji.errs],reads={},verbs={},turn={};
+  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f]),...['de','ni','wo','he','to'].map((f,i)=>['joshi','joshi_'+f,i,'dnoht'[i]]),...giongo.G.map(g=>['giongo','giongo_'+g,0,g]),...kanji.TOPICS.map(t=>['kanji','kanji_'+t,0,'k'])];
   // чтения для отдельного слова
   const read=w=>{let q='';for(const tok of tk.tokenize(w)){const s=tok.surface_form;if(!K.test(s)){q+=s;continue}const a=tok.reading&&align(s,hira(tok.reading));if(!a){errs.push('чтение варианта '+w);return w}q+=enc(a)}return q};
   const readFix=w=>{let q='',i=0;while(i<w.length){const f=FIX.words.map(([a,b])=>[w.indexOf(a,i),a,b]).filter(x=>x[0]>=0).sort((x,y)=>x[0]-y[0])[0];if(!f){q+=read(w.slice(i));break}if(f[0]>i)q+=read(w.slice(i,f[0]));q+=enc(align(f[1],f[2]));i=f[0]+f[1].length}return q};
   src.forEach(([topic,f,place,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
     if(!l||l[0]==='#')return; const at=f+':'+(n+1);let F=l.split(/\|(?![^{]*\})/);
     const gi=topic==='giongo'&&giongo.all.find(o=>o.at===at);if(gi){if(gi.bad)errs.push(at+' поля');F=[gi.lv,gi.g,gi.word,'-',gi.s,'-','-',gi.ru,gi.en]}
+    const ka=topic==='kanji'&&kanji.all.find(o=>o.at===at);if(ka)F=[ka.lv,'k',ka.word,'-',ka.s,'-','-',ka.ru,ka.en];
     if(topic==='cond'||topic==='jita'||topic==='sou')F.splice(5,0,'-','-');if(topic==='yari')F.splice(2,0,'-');
     if(topic==='joshi'){F.splice(2,0,'-','-');F.splice(5,0,'-','-')}
     if(topic==='hazu'){F.splice(2,0,'-');F.splice(5,0,'-','-')}
@@ -80,6 +81,7 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
       const r=joshi.forms(pat);if(!r){errs.push(at+' варианты '+pat);return}
       w=opts=r.w;g='-';v=r.head;pat=r.pat;
     }else if(gi){w=opts=gi.w;g='-';
+    }else if(ka){w=[ka.word,...ka.sb];const a=align(ka.word,ka.read);if(!a){errs.push(at+' чтение не по слову');return}opts=[enc(a)];g='-';
     }else{
     const kana=FIX.verbs[v]||tk.tokenize(v).map(x=>hira(x.reading||x.surface_form)).join(''),last=tk.tokenize(v).pop();
     g=group(v)||(FIX.groups[v]||(/一段/.test(last.conjugated_type)?'1':/五段/.test(last.conjugated_type)?'5':last.pos==='形容詞'?'a':null));
@@ -121,10 +123,11 @@ w=c.w;
       if(R[i]){const[x,y]=R[i];if(chars.slice(i,i+x.length).some(z=>z[1]!==cl))errs.push(at+' подсказка режет '+x);q+=`{${x}|${y}}`;i+=x.length}else{q+=ch;i++}}
     if(c)q+=']';
     if(K.test(q.replace(/\{[^}]*\}/g,'')))errs.push(at+' кандзи без чтения: '+q);
-    out[topic].push([crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en,...(gi?[gi.mean]:[])]);
+    out[topic].push([ka?kanji.idOf(ka,4):crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en,...(gi?[gi.mean]:ka?[ka]:[])]);
   }));
   const all=Object.values(out).flat();
-  if(new Set(all.map(o=>o[0])).size!==all.length)errs.push('повтор id');
+  const more=kanji.write(out.kanji,path.join(root,'docs','kanji.js'));
+  if(new Set([...all.map(o=>o[0]),...more]).size!==all.length+more.length)errs.push('повтор id');
   const write=(file,name,opts,rows)=>fs.writeFileSync(path.join(root,'docs',file),`// Файл создан tools/build.js. Правьте data/*.txt\n// [id, уровень, схема, верная форма, глагол, ${opts}, X, Y, ru, en]\nconst ${name}=[\n`+rows.map(o=>JSON.stringify(o)).join(',\n')+'\n];\n');
   write('data.js','DATA','группа, предложение, [простая,受身,使役,使役受身]',out.voice);
   write('keigo.js','KEIGO','[правило, вид ошибки], предложение, [простая,尊敬語,謙譲語,неправильная]',out.keigo);

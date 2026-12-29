@@ -74,6 +74,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
    わけ・はず・べき・もの・ことは `hazu_h`、`hazu_w`、`hazu_b`、`hazu_m`、`hazu_k`、誤答の選び方は `tools/hazu.js`、説明は `docs/hazu-texts.js` です。
    助詞は `joshi_de`、`joshi_ni`、`joshi_wo`、`joshi_he`、`joshi_to`、誤答の選び方は `tools/joshi.js`、説明は `docs/joshi-texts.js` です。
    オノマトペは `giongo_*.txt`（意味のグループごと。意味も同じ行に書きます）、誤答の選び方は `tools/giongo.js` です。
+   テーマ別の言葉は `kanji_<テーマ>.txt`、漢字の意味は `kanji_parts.txt` に書きます。誤答の選び方と一行の形式は `tools/kanji.js` にあります。一つの言葉から最大五つの問題ができます。
    敬語の動詞の形と誤った形は `data/keigo_verbs.txt`、説明は `docs/keigo-texts.js` にあります。新しい動詞は先に `keigo_verbs.txt` に追加します。
 2. `npm install` と `npm run build` を実行します。動詞の四つの形とふりがなが自動で作られ、誤りがあれば表示されます。ふりがなの読みは `tools/readings.json` で直せます。
 3. 変更を `main` にpushすると、サイトも更新されます。
@@ -154,6 +155,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
    わけ・はず・べき・もの・こと: `hazu_h`, `hazu_w`, `hazu_b`, `hazu_m`, `hazu_k`, выбор неверных вариантов в `tools/hazu.js`, объяснения в `docs/hazu-texts.js`.
    Частицы: `joshi_de`, `joshi_ni`, `joshi_wo`, `joshi_he`, `joshi_to`, выбор неверных вариантов в `tools/joshi.js`, объяснения в `docs/joshi-texts.js`.
    オノマトペ: `giongo_*.txt`, по файлу на группу, значение слова в той же строке. Неверные варианты подбирает `tools/giongo.js`, там же список запрещённых пар.
+   Слова по темам: `kanji_<тема>.txt`, значения частей слова в `kanji_parts.txt`. Неверные варианты подбирает `tools/kanji.js`. Из одного слова получается до пяти вопросов.
    Формы кейго и ошибочные варианты лежат в `data/keigo_verbs.txt`, объяснения в `docs/keigo-texts.js`. Новый глагол сначала добавьте в `keigo_verbs.txt`.
 2. Выполните `npm install` и `npm run build`. Сборка сама построит четыре формы глагола и фуригану и сообщит об ошибках. Неверное чтение исправляется в `tools/readings.json`.
 3. Отправьте изменения в `main`, сайт обновится сам.
@@ -236,6 +238,7 @@ You need [Node.js](https://nodejs.org).
    わけ・はず・べき・もの・こと: `hazu_h`, `hazu_w`, `hazu_b`, `hazu_m`, `hazu_k`, with wrong options chosen in `tools/hazu.js` and the explanations in `docs/hazu-texts.js`.
    Particles: `joshi_de`, `joshi_ni`, `joshi_wo`, `joshi_he`, `joshi_to`, with wrong options chosen in `tools/joshi.js` and the explanations in `docs/joshi-texts.js`.
    オノマトペ: `giongo_*.txt`, one file per group, with the meaning on the same line. `tools/giongo.js` picks the wrong options and holds the list of banned pairs.
+   Words by theme: `kanji_<theme>.txt`, with the meanings of word parts in `kanji_parts.txt`. `tools/kanji.js` picks the wrong options. One word makes up to five questions.
    Keigo forms and the incorrect variants are in `data/keigo_verbs.txt`, and the explanations are in `docs/keigo-texts.js`. Add a new verb to `keigo_verbs.txt` first.
 2. Run `npm install` and `npm run build`. The build generates the four verb forms and the furigana and reports any errors. Wrong readings are fixed in `tools/readings.json`.
 3. Push the changes to `main` and the site updates itself.
