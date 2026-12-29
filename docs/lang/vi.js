@@ -123,6 +123,7 @@ LANG.vi={"Add to your phone’s home screen so you don’t lose it":"Thêm vào 
 "How the form is built":"Cách tạo dạng này",
 "Why not the others":"Vì sao không phải các đáp án khác",
 "Next":"Tiếp",
+"Repeat later":"Làm lại sau",
 "Home":"Trang chủ",
 "Choose the verb form":"Chọn dạng động từ",
 "No mistakes left to review.":"Không còn câu sai nào để ôn.",

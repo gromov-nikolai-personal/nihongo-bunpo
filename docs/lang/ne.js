@@ -123,6 +123,7 @@ LANG.ne={"Add to your phone’s home screen so you don’t lose it":"नहर�
 "How the form is built":"रूप कसरी बन्छ",
 "Why not the others":"अरू किन होइनन्",
 "Next":"अर्को",
+"Repeat later":"पछि फेरि गर्नुहोस्",
 "Home":"गृहपृष्ठ",
 "Choose the verb form":"क्रियाको रूप छान्नुहोस्",
 "No mistakes left to review.":"दोहोर्‍याउनुपर्ने गल्ती बाँकी छैन।",

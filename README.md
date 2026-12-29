@@ -1,4 +1,4 @@
-# 日本語の文法の練習
+# 練習問題
 
 [日本語](#日本語) · [Русский](#русский) · [English](#english)
 
@@ -34,7 +34,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ### 復習
 
-間違えた問題は1日後にまた出ます。正解すると3日後、次は7日後に出て、そこでも正解すると復習が終わります。途中で間違えると最初に戻ります。
+間違えた問題は1日後にまた出ます。正解すると3日後、次は7日後に出て、そこでも正解すると復習が終わります。途中で間違えると最初に戻ります。答えたあとに「あとでもう一度」を押すと、正解した問題も翌日また出ます。
 
 ### 学習記録
 
@@ -113,7 +113,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 
 ### Повторение
 
-Вопрос с ошибкой возвращается на следующий день. После верного ответа он появится через 3 дня, потом через 7, и после этого считается выученным. Новая ошибка возвращает его в начало.
+Вопрос с ошибкой возвращается на следующий день. После верного ответа он появится через 3 дня, потом через 7, и после этого считается выученным. Новая ошибка возвращает его в начало. Кнопка «Повторить позже» после ответа тоже вернёт вопрос на следующий день, даже если ответ верный.
 
 ### Прогресс
 
@@ -194,7 +194,7 @@ Download the repository (Code → Download ZIP), unpack it and open `docs/index.
 
 ### Review
 
-A question you got wrong comes back the next day. After a correct answer it returns in 3 days, then in 7, and is then considered learned. Another mistake sends it back to the start.
+A question you got wrong comes back the next day. After a correct answer it returns in 3 days, then in 7, and is then considered learned. Another mistake sends it back to the start. After any answer, even a correct one, "Repeat later" also brings the question back the next day.
 
 ### Progress
 

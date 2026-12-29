@@ -123,6 +123,7 @@ LANG.pt={"Add to your phone’s home screen so you don’t lose it":"Adicionar �
 "How the form is built":"Como a forma é construída",
 "Why not the others":"Por que não as outras",
 "Next":"Próxima",
+"Repeat later":"Repetir mais tarde",
 "Home":"Início",
 "Choose the verb form":"Escolha a forma do verbo",
 "No mistakes left to review.":"Não há mais erros para revisar.",

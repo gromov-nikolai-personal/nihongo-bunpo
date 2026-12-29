@@ -123,6 +123,7 @@ LANG.fr={"Add to your phone’s home screen so you don’t lose it":"Ajouter à 
 "How the form is built":"Formation",
 "Why not the others":"Pourquoi pas les autres",
 "Next":"Suivant",
+"Repeat later":"Répéter plus tard",
 "Home":"Accueil",
 "Choose the verb form":"Choisissez la forme du verbe",
 "No mistakes left to review.":"Il ne reste plus d’erreurs à revoir.",

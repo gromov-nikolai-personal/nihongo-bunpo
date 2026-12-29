@@ -6,7 +6,7 @@
 
 **1. Общие положения**
 
-1.1. Эта политика описывает, какие данные собирает приложение **日本語の文法の練習** (далее «Приложение»), как они используются и кому передаются. Она действует для сайта Приложения и для версии, добавленной на главный экран устройства.
+1.1. Эта политика описывает, какие данные собирает приложение **練習問題** (далее «Приложение»), как они используются и кому передаются. Она действует для сайта Приложения и для версии, добавленной на главный экран устройства.
 
 1.2. За обработку данных отвечает разработчик Приложения: Громов Николай, частное лицо, Япония (далее «Разработчик»). Почта: bunporenshu@proton.me.
 
@@ -105,7 +105,7 @@
 
 **1. 総則**
 
-1.1. 本ポリシーは、アプリ **日本語の文法の練習**（以下「本アプリ」）が収集する情報、その利用方法、提供先について説明するものです。本アプリのウェブサイトと、端末のホーム画面に追加したものに適用されます。
+1.1. 本ポリシーは、アプリ **練習問題**（以下「本アプリ」）が収集する情報、その利用方法、提供先について説明するものです。本アプリのウェブサイトと、端末のホーム画面に追加したものに適用されます。
 
 1.2. 情報の取り扱いについては、本アプリの開発者であるグロモフ・ニコライ（個人、所在国：日本。以下「開発者」）が責任を負います。メールアドレス：bunporenshu@proton.me
 
@@ -204,7 +204,7 @@ Last updated: December 29, 2026
 
 **1. General provisions**
 
-1.1. This policy describes what data the **日本語の文法の練習** app (the "App") collects, how it is used and who receives it. It applies to the App's website and to the version added to a device's home screen.
+1.1. This policy describes what data the **練習問題** app (the "App") collects, how it is used and who receives it. It applies to the App's website and to the version added to a device's home screen.
 
 1.2. The App's developer is responsible for the data: Gromov Nikolai, a private individual, Japan (the "Developer"). Email: bunporenshu@proton.me.
 

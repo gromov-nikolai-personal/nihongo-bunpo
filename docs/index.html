@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>日本語の文法の練習</title>
+<title>練習問題</title>
 <meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="文法の練習">
+<meta name="apple-mobile-web-app-title" content="練習問題">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <style>
@@ -99,21 +99,21 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 .done #ans button{min-height:58px;font-size:clamp(15px,4.2vw,19px);line-height:1.35;padding:5px 30px;cursor:default}
 .done #ans rt{display:none}.done #ans .dim{opacity:.38}
 .mk{position:absolute;left:5px;top:50%;translate:0 -50%;line-height:0}
-#next{grid-column:1/-1;min-height:calc(58px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--ink);color:var(--bg);font-size:19px;font-weight:700;width:100%}
+#after{display:grid;grid-template-columns:1fr 1fr}#later,#next{min-height:calc(58px + env(safe-area-inset-bottom));padding:4px 10px calc(4px + env(safe-area-inset-bottom));font-size:17px;font-weight:600;line-height:1.25}#later{background:var(--panel)}#next{background:var(--ink);color:var(--bg);font-size:19px;font-weight:700}
 @media(min-width:800px){#ans{grid-template-columns:repeat(4,1fr)}}
 @media(hover:hover){#quiz:not(.done) #ans button:hover{filter:brightness(1.1)}}
 </style></head><body>
 <main id="home">
- <div class="sign" aria-hidden="true"><b style="color:#fff">文</b><b style="color:#1b1600">法</b><b style="color:#fff">練</b><b style="color:#fff">習</b></div>
+ <div class="sign" aria-hidden="true"><b style="color:#fff">練</b><b style="color:#1b1600">習</b><b style="color:#fff">問</b><b style="color:#fff">題</b></div>
  <div class="in">
-  <h1 lang="ja">日本語の文法の練習</h1><button class="go" id="add" hidden></button><p id="sub"></p>
-  <div class="head"><h2 id="lTopics"></h2><button class="quiet" id="all"></button></div><p id="order"></p><div id="topics" role="group" aria-labelledby="lTopics"></div>
-  <p id="msg" role="status"></p>
-  <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
+  <h1 lang="ja">練習問題</h1><button class="go" id="add" hidden></button><p id="sub"></p>
   <div class="row opt"><span id="lLang"></span><div class="seg" id="lang"></div><p id="mtNote" hidden></p></div>
   <div class="row opt"><span id="lLevel"></span><div class="seg" id="level"></div></div>
   <div class="row opt"><span id="lFuri"></span><div class="seg" id="furi"></div></div>
   <div class="row opt" id="voiceRow" hidden><span id="lVoice"></span><div class="seg" id="voice"></div></div>
+  <div class="head"><h2 id="lTopics"></h2><button class="quiet" id="all"></button></div><p id="order"></p><div id="topics" role="group" aria-labelledby="lTopics"></div>
+  <p id="msg" role="status"></p>
+  <button class="go" id="start"></button><button class="go two" id="due" hidden></button><button class="go two" id="review" hidden></button>
   <h2 id="lSum"></h2><div id="sum"></div><button class="go two" id="detBtn" aria-haspopup="dialog"></button>
   <button class="quiet" id="add2" hidden></button>
   <footer><button class="quiet" id="progBtn"></button><button class="quiet" id="dataBtn" aria-haspopup="dialog" hidden></button><a class="quiet" id="mail" href="mailto:bunporenshu@proton.me"></a><p id="by"></p></footer>
@@ -130,12 +130,12 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <main id="quiz" hidden>
  <header><button id="back"></button><div class="score"><span class="ok" id="sOk"></span><span class="no" id="sNo"></span></div></header>
  <section id="mid"><div><div id="exp0" role="status"></div><div id="sent" lang="ja"></div><div id="say" hidden><button id="play"></button><p id="sayMsg" role="status"></p></div><div id="exp"></div></div></section>
- <footer><div id="ans" lang="ja"></div><button id="next" hidden></button></footer>
+ <footer><div id="ans" lang="ja"></div><div id="after" hidden><button id="later"></button><button id="next"></button></div></footer>
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=25"></script><script src="keigo.js?v=25"></script><script src="texts.js?v=25"></script><script src="keigo-texts.js?v=25"></script><script src="cond.js?v=25"></script><script src="cond-texts.js?v=25"></script><script src="jita.js?v=25"></script><script src="jita-texts.js?v=25"></script><script src="yari.js?v=25"></script><script src="yari-texts.js?v=25"></script><script src="sou.js?v=25"></script><script src="sou-texts.js?v=25"></script><script src="hazu.js?v=25"></script><script src="hazu-texts.js?v=25"></script><script src="joshi.js?v=25"></script><script src="joshi-texts.js?v=25"></script><script src="backup.js?v=25"></script><script src="voice.js?v=25"></script><script src="events.js?v=25"></script>
+<script src="data.js?v=26"></script><script src="keigo.js?v=26"></script><script src="texts.js?v=26"></script><script src="keigo-texts.js?v=26"></script><script src="cond.js?v=26"></script><script src="cond-texts.js?v=26"></script><script src="jita.js?v=26"></script><script src="jita-texts.js?v=26"></script><script src="yari.js?v=26"></script><script src="yari-texts.js?v=26"></script><script src="sou.js?v=26"></script><script src="sou-texts.js?v=26"></script><script src="hazu.js?v=26"></script><script src="hazu-texts.js?v=26"></script><script src="joshi.js?v=26"></script><script src="joshi-texts.js?v=26"></script><script src="backup.js?v=26"></script><script src="voice.js?v=26"></script><script src="events.js?v=26"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -151,7 +151,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=25`),TRS[v]||script(`tr/${v}.js?v=25`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=26`),TRS[v]||script(`tr/${v}.js?v=26`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -223,7 +223,7 @@ function ask(d){
   answered=false;order=shuf(uses(cur));$('quiz').className='';score();
   $('sent').innerHTML=sentence('<span class="gap" role="img" aria-label="___"></span>');const k=topicOf[cur[0]];$('exp0').innerHTML=`<p class="task"><b lang="ja">${TOPICS[k].ja}</b> · ${T().task[k]}</p>`;$('exp').innerHTML='';
   $('ans').innerHTML=order.map((f,i)=>`<button class="c${i}" data-f="${f}"><span>${ruby(cur[7][f])}</span></button>`).join('');
-  $('next').hidden=true;$('mid').scrollTop=0}
+  $('after').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
   const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
@@ -251,7 +251,7 @@ function answer(f){
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
    `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`;
-  $('next').textContent=t.next;$('next').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
+  $('next').textContent=t.next;$('later').textContent=t.later;$('after').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
   if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}
 
 let arm=false,view='home',homeY=0; // view: главный экран 'home' или страница прогресса 'prog'
@@ -341,6 +341,9 @@ $('detBtn').onclick=()=>{$('det').showModal();$('det').scrollTop=0};$('detShut')
 $('progBtn').onclick=()=>go('prog');$('progBack').onclick=()=>go('home');
 $('dataBtn').onclick=()=>$('data').showModal();$('dataShut').onclick=()=>$('data').close();
 $('mail').onclick=()=>track('CONTACT_LINK_CLICKED');$('back').onclick=()=>home();$('next').onclick=()=>ask();
+// «Повторить позже»: вопрос вернётся завтра, как после ошибки, но ответ остаётся засчитанным
+$('later').onclick=()=>{const st=S.stat[cur[0]];st[3]=0;st[4]=today()+STEPS[0];save();
+  track('QUESTION_REPEAT_CLICKED',{TOPIC:topicOf[cur[0]],QUESTION:bare(cur[6]).replace(/[\[\]]/g,''),IS_CORRECT:st[2]});ask()};
 $('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.f)};
 $('lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='more'){openLangs();return}setLang(b.dataset.v);home()};
 function openLangs(){const t=T();$('lMore').textContent=t.more;$('mt').textContent=t.mt;$('shut').textContent=t.close;$('lmsg').textContent='';
@@ -358,11 +361,11 @@ $('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='more3'){open3=!open3;track('OTHER_TOPICS_CLICKED',{STATUS:open3?1:0});if(!open3)top3=null;home();$('more3').focus({preventScroll:true});return}
   const v=b.dataset.v,n=S.topics.includes(v)?S.topics.filter(x=>x!==v):[...S.topics,v];S.topics=n;track('TOPIC_SELECTED',{STATUS:n.includes(v)?1:0,VALUE:v});save();home();$('topics').querySelector(`[data-v=${v}]`).focus({preventScroll:true})};
 $('all').onclick=()=>{track(S.topics.length?'CLEAR_ALL_CLICKED':'SELECT_ALL_CLICKED');S.topics=S.topics.length?[]:[...IDS];save();home()};
-$('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;return}S.levels=n;track('JLPT_LEVEL_CHANGED',{STATUS:n.includes(v)?1:0,VALUE:'N'+v});save();home()};
+$('level').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v,n=S.levels.includes(v)?S.levels.filter(x=>x!==v):[...S.levels,v];if(!n.length){$('msg').textContent=T().one;$('msg').scrollIntoView({block:'nearest'});return}S.levels=n;track('JLPT_LEVEL_CHANGED',{STATUS:n.includes(v)?1:0,VALUE:'N'+v});save();home()};
 $('reset').onclick=()=>{if(!arm){arm=true;$('reset').textContent=T().sure;return}S.stat={};S.at={};S.saved=0;save();track('PROGRESS_RESET');home();say(T().wiped)};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&view==='prog'){go('home');return}if($('quiz').hidden||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
   if(!answered&&/^[1-4]$/.test(e.key))answer(order[e.key-1]);
-  else if(answered&&(e.key==='Enter'||e.key===' ')&&![$('back'),$('play')].includes(document.activeElement)&&document.activeElement?.tagName!=='A'){e.preventDefault();ask()}
+  else if(answered&&(e.key==='Enter'||e.key===' ')&&![$('back'),$('play'),$('later')].includes(document.activeElement)&&document.activeElement?.tagName!=='A'){e.preventDefault();ask()}
   else if(e.key==='Escape')home()});
 if(MORE[S.lang])loadLang(S.lang).catch(()=>{}).then(()=>home());else home();
 if('serviceWorker'in navigator&&location.protocol==='https:'&&self===top)navigator.serviceWorker.register('sw.js').catch(()=>{});

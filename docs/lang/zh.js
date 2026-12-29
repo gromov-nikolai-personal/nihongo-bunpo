@@ -123,6 +123,7 @@ LANG.zh={"Add to your phone’s home screen so you don’t lose it":"添加到�
 "How the form is built":"形式的构成",
 "Why not the others":"为什么不是其他选项",
 "Next":"下一题",
+"Repeat later":"稍后再练",
 "Home":"首页",
 "Choose the verb form":"请选择动词形式",
 "No mistakes left to review.":"没有需要复习的错题了。",

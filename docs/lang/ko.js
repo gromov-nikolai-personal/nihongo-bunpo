@@ -123,6 +123,7 @@ LANG.ko={"Add to your phone’s home screen so you don’t lose it":"잃어버�
 "How the form is built":"형태 만드는 법",
 "Why not the others":"다른 답이 아닌 이유",
 "Next":"다음",
+"Repeat later":"나중에 다시",
 "Home":"홈",
 "Choose the verb form":"동사의 형태를 고르세요",
 "No mistakes left to review.":"복습할 오답이 없습니다.",

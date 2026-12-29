@@ -123,6 +123,7 @@ LANG.si={"Add to your phone’s home screen so you don’t lose it":"නැත�
 "How the form is built":"රූපය සෑදෙන ආකාරය",
 "Why not the others":"අනෙක් ඒවා නොවන්නේ ඇයි",
 "Next":"ඊළඟ",
+"Repeat later":"පසුව නැවත",
 "Home":"මුල් පිටුව",
 "Choose the verb form":"ක්‍රියා රූපය තෝරන්න",
 "No mistakes left to review.":"නැවත බැලීමට වැරදි ඉතිරි නැත.",
