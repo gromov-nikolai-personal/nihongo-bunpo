@@ -1,0 +1,22 @@
+# Темп и перемены
+4|ゆっくり!|時間があるから、[急がないで]＿[歩きましょう]。|медленно, не спеша|slowly, taking one's time|急がない様子|Время есть, давайте пойдём не спеша.|We have time, so let's walk slowly without hurrying.
+4|どんどん!|[春になって]、[草が]＿[伸びていく]。|быстро, всё больше и больше|rapidly, more and more|速い調子で進む様子|Пришла весна, и трава растёт всё быстрее.|Spring has come and the grass is growing rapidly.
+2|グングン|中学生になって、[背が]＿[と伸びた]。|стремительно (расти)|by leaps and bounds|勢いよく伸びたり進んだりする様子|В средней школе он стремительно вырос.|In junior high he shot up in height.
+2|メキメキ|毎日練習して、[ピアノが]＿[と上達した]。|заметно, на глазах (прогрессировать)|remarkably fast, of progress|目立って上手になる様子|Она занималась каждый день и на глазах стала играть лучше.|She practised every day and her piano improved remarkably.
+2|じわじわ|[薬が]＿[と効いてきた]。|понемногу, исподволь|gradually, little by little|少しずつゆっくり進む様子|Лекарство понемногу подействовало.|The medicine slowly took effect.
+2|さっさと|[もう遅いから]、＿[寝なさい]。|живо, без промедления|quickly, without delay|急いで、すぐにする様子|Уже поздно, живо спать.|It is late, so hurry up and go to bed.
+2|チャッチャと|時間がないから、＿[片付けて][早く帰ろう]。|раз-два и готово|briskly, in no time|手早くする様子|Времени нет, давай быстренько приберём и домой.|We have no time, so let's tidy up quickly and go home.
+2|テキパキ|彼女は[仕事を]＿[とこなす]ので、[残業しない]。|чётко и расторопно|efficiently, briskly|仕事などを速く正しくする様子|Она работает чётко и быстро и не задерживается.|She handles her work briskly, so she never does overtime.
+2|キビキビ|[選手たちは]＿[と][よく動く]。|энергично, чётко (двигаться)|briskly, with snappy movements|動作が元気で速い様子|Игроки двигаются энергично и чётко.|The players move briskly.
+2|モタモタ|＿[していると]、[電車に遅れる]よ。|копаться, мешкать|dawdling, being slow|動作が遅くて進まない様子|Будешь копаться, опоздаем на поезд.|If you dawdle, we will miss the train.
+2|グズグズ|＿[しないで]、[早く決めなさい]。|тянуть, медлить; хныкать|dawdling, hesitating; grumbling|決められなかったり遅かったりする様子|Не тяни, решай скорее.|Stop dawdling and make up your mind.
+1|ダラダラ|[会議が]＿[と続き]、三時間もかかった。|вяло тянуться; течь струйками|dragging on; dripping|しまりなく長く続く様子。液体が流れる様子|Собрание вяло тянулось целых три часа.|The meeting dragged on for three whole hours.
+2|みるみる|[空が]＿[暗くなって]、[すぐに雨が降り出した]。|прямо на глазах|before one's eyes, in no time|見ている間に速く変わる様子|Небо потемнело прямо на глазах, и тут же пошёл дождь.|The sky darkened before our eyes and it soon started to rain.
+3|そろそろ!|[もう十時だ]。＿[帰ろう]。|пора бы уже; осторожно, медленно|about time to; slowly and carefully|時期が近い様子。ゆっくり動く様子|Уже десять. Пора домой.|It is already ten. It is about time to go home.
+1|トントン拍子|[話が]＿[に進み]、[半年で店を開いた]。|как по маслу|without a hitch, swimmingly|物事が順調に進む様子|Дело пошло как по маслу, и через полгода открылся магазин.|Things went without a hitch and the shop opened in half a year.
+2|がらりと|髪を切ったら、[印象が]＿[変わった]。|полностью (измениться)|completely, of a change|すっかり変わる様子|После стрижки впечатление полностью изменилось.|After the haircut her look changed completely.
+2|ガラッと|[店の雰囲気が]＿[変わって]、[別の店のようだ]。|резко, совершенно (измениться)|drastically, of a change|急にすっかり変わる様子|Атмосфера совершенно изменилась, будто другое заведение.|The atmosphere changed drastically, as if it were a different shop.
+2|ころりと|彼は[昨日と]＿[意見を変えた]。|разом, вмиг (изменить, поддаться)|suddenly and easily|簡単にすぐ変わる様子|Он вмиг изменил мнение по сравнению со вчерашним.|He suddenly changed his opinion from yesterday.
+2|ぐっと!|去年に比べて、[売り上げが]＿[伸びた]。|заметно, сильно; рывком|markedly; with a strong effort|程度が大きく変わる様子。力を入れる様子|По сравнению с прошлым годом продажи заметно выросли.|Sales rose markedly compared with last year.
+2|ガクンと|夏休みの間に、[成績が]＿[下がった]。|резко упасть|dropping sharply|急に大きく下がる様子|За летние каникулы оценки резко упали.|My grades dropped sharply over the summer break.
+2|ちびちび|[お金がないので]、[高いお酒を]＿[と飲む]。|понемножку, экономя|in tiny sips, sparingly|少しずつする様子|Денег нет, и я пью дорогой сакэ понемножку.|I have no money, so I sip the expensive sake sparingly.

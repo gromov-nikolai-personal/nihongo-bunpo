@@ -1,0 +1,11 @@
+# Сон и отдых
+3|ぐっすり|[昨夜は疲れていて]、[朝まで]＿[眠った]。|крепко (спать)|soundly, of sleep|深くよく眠る様子|Вчера я устал и крепко проспал до утра.|I was tired last night and slept soundly until morning.
+3|スヤスヤ|[赤ちゃんが]＿[と][眠っている]。|мирно посапывать|sleeping peacefully|静かに気持ちよく眠る様子|Малыш мирно спит.|The baby is sleeping peacefully.
+2|ウトウト|[電車で]＿[して]、[降りる駅を過ぎてしまった]。|дремать, клевать носом|nodding off, dozing|浅く眠る様子|Я задремал в поезде и проехал свою станцию.|I dozed off on the train and missed my stop.
+2|ウツラウツラ|[暖かい部屋で]、[祖父が]＿[している]。|подрёмывать|drifting in and out of sleep|半分眠っている様子|Дедушка подрёмывает в тёплой комнате.|My grandfather is dozing in the warm room.
+2|こっくり|[本を読みながら]、＿[と][居眠りした]。|клюнуть носом|nodding off with one's head|眠くて頭が下がる様子|Читая, я клюнул носом.|I nodded off while reading.
+2|グースカ|[みんなが働いているのに]、[彼は]＿[寝ている]。|дрыхнуть|sleeping like a log, snoring away|よく眠っている様子|Все работают, а он дрыхнет.|Everyone is working while he snores away.
+2|ぱっちり|[朝六時に][目が]＿[と覚めた]。|широко (раскрыть глаза)|wide open, wide awake|目が大きく開く様子|В шесть утра глаза сами широко открылись.|At six in the morning my eyes popped wide open.
+2|とろんと|[眠くて][目が]＿[している]。|осоловело|drowsy-eyed|眠そうな目の様子|Хочется спать, глаза осоловели.|He is sleepy and his eyes are drooping.
+2|ごろりと|[畳の上に]＿[横になった]。|завалиться набок|flopping down to lie|無造作に横になる様子|Я завалился на татами.|I flopped down on the tatami.
+2|むっくり|[寝ていた犬が]＿[と起き上がった]。|медленно приподняться|sitting up slowly|ゆっくり起き上がる様子|Спавшая собака медленно поднялась.|The sleeping dog slowly got up.

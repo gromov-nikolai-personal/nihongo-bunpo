@@ -1,0 +1,47 @@
+# Вид, количество, порядок
+3|バラバラ|[おもちゃを分解して]、[部品が]＿[になった]。|в разнобой, по частям|in pieces, scattered|一つの物が分かれた様子。まとまらない様子|Я разобрал игрушку, и детали рассыпались.|I took the toy apart and it was in pieces.
+3|ゴチャゴチャ|[机の上に物が多くて]、＿[している]。|беспорядок, всё вперемешку|messy, jumbled|整理されていない様子|На столе куча вещей, полный беспорядок.|There are so many things on my desk that it is a mess.
+3|メチャクチャ|[台風で]、[畑が]＿[になった]。|в полном хаосе, разрушен|ruined, in chaos|ひどく壊れたり乱れたりした様子|Тайфун разорил поле.|The typhoon wrecked the field.
+2|グチャグチャ|[落とした][ケーキが]＿[になった]。|размазанный, всмятку|squashed, a gooey mess|形が崩れて汚い様子|Упавший торт превратился в месиво.|The cake I dropped was a squashed mess.
+3|ボロボロ|[十年使った][かばんが]＿[になった]。|изношенный, в лохмотьях|worn out, tattered|古くて壊れそうな様子|Сумка, которой я пользовался десять лет, износилась.|The bag I used for ten years is worn out.
+2|ヨレヨレ|[何年も着た][Ｔシャツは]＿[だ]。|потерявший вид, мятый|shabby, out of shape|服などが古くて形が崩れた様子|Футболка, которую я ношу годами, совсем потеряла вид.|The T-shirt I have worn for years is shabby.
+3|ギリギリ|[電車が出る一分前に]、＿[で間に合った]。|впритык, в последний момент|just barely, at the last moment|余裕がほとんどない様子|Я успел впритык, за минуту до отхода поезда.|I just barely made it, one minute before the train left.
+2|ギュウギュウ|[朝の電車は][人で]＿[だ]。|битком|jam-packed|詰め込まれている様子|Утренний поезд набит битком.|The morning train is jam-packed.
+2|ぎっしり|[本棚に][本が]＿[と並んでいる]。|плотно, без пустого места|packed tightly|隙間なく詰まっている様子|Полка плотно заставлена книгами.|The bookshelf is packed tightly with books.
+2|びっしり|[予定表に][予定が]＿[と書いてある]。|сплошь, густо|densely, completely covered|隙間なく並んでいる様子|Весь ежедневник исписан делами.|My schedule is completely filled with plans.
+3|たっぷり|[時間は]＿[あるから]、[慌てなくていい]。|вдоволь, с запасом|plenty|十分にある様子|Времени предостаточно, можно не спешить.|There is plenty of time, so there is no need to rush.
+2|どっさり|[田舎の母から][野菜が]＿[届いた]。|целая куча|loads of|たくさんある様子|Мама из деревни прислала целую кучу овощей.|Loads of vegetables arrived from my mother in the country.
+2|どっしり|[この机は][重くて]＿[している]。|массивный, основательный|massive, solid|重くて安定している様子|Этот стол тяжёлый и основательный.|This desk is heavy and solid.
+2|ずっしり|[お米の袋を持つと]、＿[と重い]。|увесистый|heavy in the hands|重さを強く感じる様子|Мешок риса увесистый.|The bag of rice is heavy in my hands.
+2|ちょっぴり|[デザートを]＿[だけ][味見した]。|самую малость|just a tiny bit|ほんの少しの様子|Я попробовал самую малость десерта.|I tasted just a tiny bit of the dessert.
+2|ポツンと|[野原に]、[家が一軒だけ]＿[立っている]。|одиноко|standing all alone|一つだけある様子|В поле одиноко стоит единственный дом.|A single house stands all alone in the field.
+2|ズラリと|[店の前に][客が]＿[並んでいる]。|длинным рядом|in a long row|たくさん並んでいる様子|Перед магазином вытянулась длинная очередь.|Customers are lined up in a long row in front of the shop.
+2|ガラン|[引っ越しの後]、[部屋は]＿[としていた]。|пусто и просторно|empty, deserted|中に何もなくて広い様子|После переезда комната была пустой.|After the move, the room was empty.
+2|スカスカ|[箱は大きいが]、[中は]＿[だ]。|полупустой, рыхлый|half-empty, full of gaps|中身が少ない様子|Коробка большая, но внутри полупусто.|The box is big but half-empty.
+2|すっぽり|[雪が][車を]＿[と覆った]。|целиком (накрыть)|completely covering|全体を覆う様子|Снег целиком накрыл машину.|The snow covered the car completely.
+3|くっきり|[晴れた日は][富士山が]＿[見える]。|чётко, контрастно|clearly, in sharp outline|形がはっきり見える様子|В ясный день Фудзи видна очень чётко.|On a clear day Mount Fuji stands out sharply.
+3|ぼんやり!|[霧で][山が]＿[としか見えない]。|смутно; рассеянно|dimly, vaguely; absent-mindedly|はっきり見えない様子。集中していない様子|Из-за тумана гору видно лишь смутно.|The mountain is only dimly visible in the fog.
+2|ボサボサ|[朝起きたら]、[髪が]＿[だった]。|растрёпанный|dishevelled, unkempt|髪などが乱れた様子|Утром я проснулся с растрёпанными волосами.|My hair was a mess when I woke up.
+2|クネクネ|[山の道は]＿[と][曲がっている]。|извилистый|winding, twisting|何度も曲がっている様子|Горная дорога извилистая.|The mountain road twists and winds.
+2|ジグザグ|[山道を]＿[に][曲がりながら登った]。|зигзагом|zigzag|何度も鋭く曲がる様子|Мы поднимались по горе зигзагами.|We climbed the mountain path in zigzags.
+2|ピンと|[ロープを]＿[張ってください]。|туго натянуто|taut, stretched tight|まっすぐ強く張る様子|Натяните верёвку туго.|Please pull the rope taut.
+2|きちんと!|[脱いだ靴は]＿[並べなさい]。|аккуратно, как положено|neatly, properly|整っていて正しい様子|Снял обувь, поставь её аккуратно.|Line up your shoes neatly after taking them off.
+2|ちゃんと!|[食事の前に]＿[手を洗いなさい]。|как следует|properly|正しく、間違いなくする様子|Как следует помой руки перед едой.|Wash your hands properly before eating.
+2|ピシッと|[スーツを]＿[着こなしている]。|безупречно, с иголочки|sharply, smartly dressed|姿や態度が整っている様子|Костюм сидит на нём безупречно.|He wears his suit sharply.
+2|しっかり!|[手すりに]＿[つかまってください]。|крепко, надёжно|firmly, securely|強く、確かな様子|Крепко держитесь за поручень.|Please hold the handrail firmly.
+2|がっちり|[二人は]＿[と握手した]。|крепко, накрепко|firmly, solidly|強く組み合う様子|Они крепко пожали руки.|The two shook hands firmly.
+2|ぎゅっと|[母は][子供を]＿[抱きしめた]。|крепко (обнять, сжать)|tightly|強く締めたり握ったりする様子|Мама крепко обняла ребёнка.|The mother hugged her child tightly.
+2|ちぐはぐ|[左右の靴下が]＿[だ]。|разный, невпопад|mismatched|合っていない様子|Носки на ногах разные.|My socks are mismatched.
+2|まちまち|[集まった人の][年齢は]＿[だ]。|разный, кто как|varied, diverse|それぞれ違う様子|Возраст собравшихся самый разный.|The people who gathered are of various ages.
+2|うねうね|[川が]＿[と][曲がって流れる]。|извиваясь волнами|meandering|波のように曲がる様子|Река течёт, извиваясь.|The river meanders along.
+2|そっくり!|[妹は][母に]＿[だ]。|как две капли воды; целиком|exactly alike; entirely|とてもよく似ている様子。全部|Сестра как две капли воды похожа на маму.|My sister looks exactly like our mother.
+2|すっかり!|[約束を]＿[忘れていた]。|совсем, полностью|completely|全部、完全に|Я совсем забыл о встрече.|I had completely forgotten the appointment.
+3|ぴたりと|[占いが]＿[当たった]。|точно; разом (остановиться)|exactly; dead (stop)|少しも違わない様子。急に止まる様子|Предсказание точно сбылось.|The fortune came exactly true.
+2|チラホラ|[桜の花が]＿[と][咲き始めた]。|кое-где, понемногу|here and there|少しずつ、あちこちにある様子|Кое-где начала зацветать сакура.|Cherry blossoms have begun to bloom here and there.
+2|ちらりと|[カーテンの隙間から][顔が]＿[見えた]。|мельком|in a glimpse|ほんの少し見える様子|В щёлке между шторами мелькнуло лицо.|I caught a glimpse of a face through the curtains.
+2|こぢんまり|[小さくて]＿[とした][店だ]。|маленький и уютный|small and cosy|小さいがまとまっている様子|Это маленькое уютное заведение.|It is a small, cosy shop.
+2|ゆったり|[この服は][大きめで]＿[している]。|просторно, свободно|roomy, relaxed|余裕がある様子|Эта одежда просторная и свободная.|These clothes are large and roomy.
+2|ズタズタ|[ナイフで][シートが]＿[に切られていた]。|изрезан в лоскуты|cut to ribbons|細かく切り裂かれた様子|Сиденье было изрезано ножом в лоскуты.|The seat had been slashed to ribbons with a knife.
+2|こなごな|[窓ガラスが]＿[に割れた]。|вдребезги|smashed to bits|細かく砕けた様子|Оконное стекло разбилось вдребезги.|The window pane was smashed to bits.
+2|ペシャンコ|[箱を踏んで]、＿[にした]。|в лепёшку|squashed flat|つぶれて平らになった様子|Я наступил на коробку и расплющил её.|I stepped on the box and squashed it flat.
+2|ひょろりと|[彼は][背が高くて]、＿[細い]。|долговязый|lanky|細長くて弱そうな様子|Он высокий и долговязый.|He is tall and lanky.

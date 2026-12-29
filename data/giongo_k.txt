@@ -1,0 +1,39 @@
+# Еда и питьё
+3|モグモグ|[口いっぱいに][パンを入れて]、＿[食べている]。|жевать с набитым ртом|munching, chewing with a full mouth|口を閉じてかむ様子|Он набил рот хлебом и жуёт.|He is munching with his mouth full of bread.
+3|パクパク|[お腹がすいていた子は]、[ご飯を]＿[食べた]。|уплетать за обе щеки|gobbling, eating heartily|口を大きく開けて元気に食べる様子|Проголодавшийся ребёнок уплетал рис за обе щеки.|The hungry child gobbled up the rice.
+2|ぱくりと|[大きな魚が][えさを]＿[食べた]。|цапнуть, проглотить разом|in one bite|一口で食べる様子|Большая рыба цапнула наживку.|The big fish took the bait in one bite.
+2|ガツガツ|[三日ぶりの食事を]＿[と食べた]。|жадно есть|wolfing down|お腹がすいて急いで食べる様子|Он жадно набросился на первую за три дня еду.|He wolfed down his first meal in three days.
+2|ムシャムシャ|[羊が][草を]＿[食べている]。|жевать, чавкая|munching noisily|音を立てて食べる様子|Овца жуёт траву.|The sheep is munching grass.
+3|ゴクゴク|[のどが渇いて]、[水を]＿[飲んだ]。|пить большими глотками|gulping down|勢いよく飲む様子|Меня мучила жажда, и я жадно пил воду.|I was thirsty and gulped down the water.
+2|ごくりと|[おいしそうな料理を見て]、[つばを]＿[飲んだ]。|сглотнуть|with a gulp|一度に飲み込む音|Увидев аппетитное блюдо, я сглотнул слюну.|I gulped at the sight of the delicious-looking food.
+2|グビグビ|[父は][ビールを]＿[飲む]。|хлестать (о выпивке)|swigging, of alcohol|酒などを勢いよく飲む様子|Папа большими глотками пьёт пиво.|My father swigs his beer.
+2|グイグイ|[お酒を]＿[と][何杯も飲んだ]。|пить залпом; тянуть с силой|knocking back; pulling hard|勢いよく飲む様子。強く引く様子|Он опрокидывал рюмку за рюмкой.|He knocked back drink after drink.
+2|チビリと|[熱いお酒を]＿[一口飲んだ]。|чуть отпить|taking a tiny sip|少しだけ飲む様子|Он чуть отпил горячего сакэ.|He took a tiny sip of the hot sake.
+2|チュルチュル|[子供が][うどんを]＿[吸い込む]。|втягивать лапшу|slurping noodles lightly|麺などを吸う音|Ребёнок втягивает лапшу удон.|The child slurps up the udon noodles.
+2|ペロリと|[大盛りのカレーを]＿[食べてしまった]。|умять подчистую; высунуть язык|polishing off; sticking out the tongue|残さず簡単に食べる様子。舌を出す様子|Он умял огромную порцию карри.|He polished off a huge plate of curry.
+3|ペロペロ|[子供が][あめを]＿[なめている]。|лизать|licking|舌で何度もなめる様子|Ребёнок лижет леденец.|The child is licking a lollipop.
+3|サクサク|[揚げたての天ぷらは]＿[していて][おいしい]。|рассыпчато-хрустящий; быстро, без задержек|crispy, light and crunchy; quickly|軽い歯ごたえの様子。速く進む様子|Свежая тэмпура хрустит, вкусно.|Freshly fried tempura is crispy and delicious.
+2|シャキシャキ|[新鮮なレタスは]＿[している]。|сочно-хрустящий (об овощах)|crisp, of fresh vegetables|野菜などの新鮮な歯ごたえの様子|Свежий салат хрустит.|Fresh lettuce is crisp.
+2|バリバリ|[固いせんべいを]＿[食べる]。|громко хрустеть; работать энергично|crunching loudly; working energetically|固い物をかむ音。元気に働く様子|Громко хрустеть твёрдым рисовым крекером.|I crunch on a hard rice cracker.
+2|ポリポリ|[漬物を]＿[と食べる]。|похрустывать; почёсываться|crunching lightly; scratching|小さくて固い物をかむ音。かく様子|Похрустывать соленьями.|I crunch on pickles.
+2|ボリボリ|[ビスケットを]＿[食べる]音がする。|грызть с хрустом; чесать|munching something hard; scratching|固い物をかむ音。かく様子|Слышно, как кто-то грызёт печенье.|I can hear someone munching biscuits.
+2|プチプチ|[いくらを][かむと]、[口の中で]＿[する]。|лопаться на зубах|popping in the mouth|小さい粒がつぶれる様子|Икринки лопаются во рту.|Salmon roe pops in your mouth.
+3|モチモチ|[このパンは]＿[した][歯ごたえだ]。|упругий, тягучий|chewy, springy|柔らかくて弾力がある様子|У этого хлеба упругий мякиш.|This bread has a chewy texture.
+2|プリプリ|[新鮮なえびは]＿[していて][おいしい]。|упругий; сердитый|plump and firm; in a huff|弾力がある様子。怒っている様子|Свежие креветки упругие и вкусные.|Fresh prawns are plump, firm and delicious.
+2|トロトロ|[長く煮込んだ][肉が]＿[になった]。|разварившийся, тающий; дремать|meltingly soft; dozing|柔らかく溶けそうな様子|Мясо долго тушилось и стало таять во рту.|The meat, stewed for hours, became meltingly soft.
+2|とろりと|[温めた][チーズが]＿[溶けた]。|тягуче растаять|melting thickly|濃い液体が流れる様子|Подогретый сыр тягуче расплавился.|The warmed cheese melted thickly.
+3|ホクホク|[焼きたての][芋は]＿[していて甘い]。|рассыпчатый и горячий; довольный|fluffy and hot, of potatoes; pleased|芋などが水分が少なくておいしい様子。うれしい様子|Печёный батат рассыпчатый и сладкий.|Freshly baked sweet potato is fluffy and sweet.
+3|アツアツ|[できたての][ラーメンは]＿[で]、[すぐには食べられない]。|горячий, с пылу с жару|piping hot|とても熱い様子|Свежий рамен такой горячий, что сразу не съешь.|The ramen is piping hot, so you cannot eat it right away.
+3|ホカホカ|[炊きたての][ご飯が]＿[と][湯気を立てている]。|тёплый, с парком|steaming warm|温かくて気持ちいい様子|Свежесваренный рис горячий, от него идёт пар.|The freshly cooked rice is steaming.
+3|グツグツ|[鍋が]＿[と煮えている]。|бурлить, кипеть|simmering, bubbling|煮える音や様子|В кастрюле всё бурлит.|The pot is bubbling away.
+2|コトコト|[弱い火で][スープを]＿[煮込む]。|тихо кипеть на слабом огне|simmering gently|弱火でゆっくり煮る様子|Томить суп на слабом огне.|Simmer the soup gently over a low heat.
+2|ジュージュー|[肉が][鉄板の上で]＿[と焼けている]。|шкворчать|sizzling|肉などを焼く音|Мясо шкворчит на железной плите.|The meat is sizzling on the hot plate.
+2|ジュッと|[熱いフライパンに][水が落ちて]、＿[音がした]。|пшик, короткое шипение|with a hiss|熱い物に水が触れる音|Вода капнула на горячую сковороду и зашипела.|Water dripped on the hot pan and hissed.
+2|こんがり|[パンが]＿[と][きつね色に焼けた]。|до золотистой корочки|golden brown|ちょうどいい色に焼けた様子|Хлеб зарумянился до золотистой корочки.|The bread toasted to a golden brown.
+2|シュワシュワ|[サイダーの泡が]、[口の中で]＿[する]。|шипеть (о газировке)|fizzy, sparkling|炭酸の泡が出る様子|Пузырьки лимонада шипят во рту.|The soda fizzes in my mouth.
+2|キンキン|[冷蔵庫で]＿[に冷えた][ビールを飲む]。|ледяной (о напитке); звонкий, резкий (о голосе)|ice-cold; shrill|とても冷えた様子。高い音の様子|Пить ледяное пиво из холодильника.|I drink an ice-cold beer from the fridge.
+2|パサパサ|[古い][パンは]＿[していて][のどを通らない]。|сухой, чёрствый|dry and crumbly|水分がなくておいしくない様子|Старый хлеб сухой, в горло не лезет.|The old bread is so dry that it is hard to swallow.
+2|こってり|[このラーメンは][脂が多くて]＿[している]。|жирный, насыщенный|rich, heavy, of food|味や脂が濃い様子|Этот рамен жирный и наваристый.|This ramen is fatty and rich.
+2|あっさり!|[夏は][脂の少ない]＿[した料理がいい]。|лёгкий (о вкусе); легко, без борьбы|light, plain; easily|味が薄くて食べやすい様子。簡単な様子|Летом хорошо идут лёгкие, нежирные блюда.|In summer, light dishes with little fat are best.
+2|ピリッと|[この料理は][唐辛子が利いて]、＿[辛い味がする]。|с острой ноткой|with a spicy kick|辛さなどの刺激を感じる様子|В этом блюде чувствуется перчинка.|This dish has a spicy kick of chilli.
+2|ツンと|[わさびが][鼻に]＿[きた]。|ударить в нос; важничать|stinging the nose; aloof|鼻を刺激する様子。冷たい態度の様子|Васаби ударил в нос.|The wasabi stung my nose.

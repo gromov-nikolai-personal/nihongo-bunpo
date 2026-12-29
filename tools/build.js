@@ -1,9 +1,9 @@
-// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js, docs/hazu.js, docs/joshi.js
+// Сборка: npm install && npm run build  →  docs/data.js, docs/keigo.js, docs/cond.js, docs/jita.js, docs/yari.js, docs/sou.js, docs/hazu.js, docs/joshi.js, docs/giongo.js
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),mod=path.resolve(process.argv[2]||root,'node_modules/kuromoji');
 const kuromoji=require(mod);
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),bare=keigo.bare;
+const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),giongo=require('./giongo.js'),bare=keigo.bare;
 const K=/[一-龯々〆]/;
 // исправления чтений: [слово целиком, чтение]
 const FIX=JSON.parse(fs.readFileSync(path.join(__dirname,'readings.json'),'utf8'));
@@ -45,13 +45,14 @@ function align(w,r){
   return parts.map(x=>K.test(x)?[x,m[i++]]:[x])}
 const enc=a=>a.map(([x,y])=>y?`{${x}|${y}}`:x).join('');
 kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw err;
-  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
-  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f]),...['de','ni','wo','he','to'].map((f,i)=>['joshi','joshi_'+f,i,'dnoht'[i]])];
+  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[],giongo:[]},seen=new Set(),errs=[],reads={},verbs={},turn={};
+  const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f]),...['de','ni','wo','he','to'].map((f,i)=>['joshi','joshi_'+f,i,'dnoht'[i]]),...giongo.G.map(g=>['giongo','giongo_'+g,0,g])];
   // чтения для отдельного слова
   const read=w=>{let q='';for(const tok of tk.tokenize(w)){const s=tok.surface_form;if(!K.test(s)){q+=s;continue}const a=tok.reading&&align(s,hira(tok.reading));if(!a){errs.push('чтение варианта '+w);return w}q+=enc(a)}return q};
   const readFix=w=>{let q='',i=0;while(i<w.length){const f=FIX.words.map(([a,b])=>[w.indexOf(a,i),a,b]).filter(x=>x[0]>=0).sort((x,y)=>x[0]-y[0])[0];if(!f){q+=read(w.slice(i));break}if(f[0]>i)q+=read(w.slice(i,f[0]));q+=enc(align(f[1],f[2]));i=f[0]+f[1].length}return q};
   src.forEach(([topic,f,place,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
-    if(!l||l[0]==='#')return; const at=f+':'+(n+1),F=l.split(/\|(?![^{]*\})/);
+    if(!l||l[0]==='#')return; const at=f+':'+(n+1);let F=l.split(/\|(?![^{]*\})/);
+    const gi=topic==='giongo'&&giongo.all.find(o=>o.at===at);if(gi){if(gi.bad)errs.push(at+' поля');F=[gi.lv,gi.g,gi.word,'-',gi.s,'-','-',gi.ru,gi.en]}
     if(topic==='cond'||topic==='jita'||topic==='sou')F.splice(5,0,'-','-');if(topic==='yari')F.splice(2,0,'-');
     if(topic==='joshi'){F.splice(2,0,'-','-');F.splice(5,0,'-','-')}
     if(topic==='hazu'){F.splice(2,0,'-');F.splice(5,0,'-','-')}
@@ -78,6 +79,7 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
     }else if(topic==='joshi'){
       const r=joshi.forms(pat);if(!r){errs.push(at+' варианты '+pat);return}
       w=opts=r.w;g='-';v=r.head;pat=r.pat;
+    }else if(gi){w=opts=gi.w;g='-';
     }else{
     const kana=FIX.verbs[v]||tk.tokenize(v).map(x=>hira(x.reading||x.surface_form)).join(''),last=tk.tokenize(v).pop();
     g=group(v)||(FIX.groups[v]||(/一段/.test(last.conjugated_type)?'1':/五段/.test(last.conjugated_type)?'5':last.pos==='形容詞'?'a':null));
@@ -119,7 +121,7 @@ w=c.w;
       if(R[i]){const[x,y]=R[i];if(chars.slice(i,i+x.length).some(z=>z[1]!==cl))errs.push(at+' подсказка режет '+x);q+=`{${x}|${y}}`;i+=x.length}else{q+=ch;i++}}
     if(c)q+=']';
     if(K.test(q.replace(/\{[^}]*\}/g,'')))errs.push(at+' кандзи без чтения: '+q);
-    out[topic].push([crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en]);
+    out[topic].push([crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en,...(gi?[gi.mean]:[])]);
   }));
   const all=Object.values(out).flat();
   if(new Set(all.map(o=>o[0])).size!==all.length)errs.push('повтор id');
@@ -132,6 +134,7 @@ w=c.w;
   write('sou.js','SOU','вид слова, предложение, [様態そう,伝聞そう,よう,らしい,みたい, те же пять с ошибкой], из них четыре',out.sou);
   write('hazu.js','HAZU','-, предложение, [места из tools/hazu.js], из них четыре',out.hazu);
   write('joshi.js','JOSHI','-, предложение, [で,に,を,へ,と,が,から,の], из них четыре',out.joshi);
+  write('giongo.js','GIONGO','-, предложение, [верное слово и три неверных]',out.giongo.map(o=>o));
   for(const[k,o]of Object.entries(out))console.log(k,o.length,'формы',(k==='yari'?[0,1,2,3,4,5]:k==='sou'||k==='joshi'?[0,1,2,3,4]:k==='hazu'?hazu.E.slice(0,19).map((_,i)=>i):[0,1,2,3]).map(i=>o.filter(x=>x[3]===i).length).join('/'),[5,4,3,2,1].map(i=>'N'+i+':'+o.filter(x=>x[1]===i).length).join(' '));
   // номер версии из sw.js ставится в адреса скриптов
   const D=path.join(__dirname,'..','docs'),ver=fs.readFileSync(path.join(D,'sw.js'),'utf8').match(/drill-v(\d+)/)[1],page=path.join(D,'index.html');

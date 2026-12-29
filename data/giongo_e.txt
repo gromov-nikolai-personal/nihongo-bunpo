@@ -1,0 +1,41 @@
+# Чувства
+3|ドキドキ|[発表の前は]、[緊張して][胸が]＿[する]。|сердце колотится|one's heart pounding|緊張や期待で心臓が速く打つ様子|Перед выступлением от волнения колотится сердце.|Before a presentation my heart pounds with nerves.
+3|ワクワク|[明日から旅行]なので、[楽しみで]＿[している]。|радостное предвкушение|excited, thrilled with anticipation|期待や喜びで心が落ち着かない様子|Завтра в поездку, я в радостном предвкушении.|I leave on a trip tomorrow and I am so excited.
+2|ウキウキ|[デートの日]、姉は＿[と出かけていった]。|в приподнятом настроении|cheerful, in high spirits|うれしくて心が弾む様子|В день свидания сестра ушла в приподнятом настроении.|On the day of her date, my sister left in high spirits.
+3|イライラ|[電車が来なくて]、＿[する]。|раздражаться, нервничать|irritated, on edge|思い通りにならず、落ち着かない様子|Поезд не идёт, и это раздражает.|The train is not coming and I am getting irritated.
+2|ハラハラ|[サーカスの綱渡りを]＿[しながら見た]。|замирать от страха за кого-то|in suspense, anxious|危なくて心配する様子|Я с замиранием сердца смотрел на канатоходца.|I watched the tightrope walker with my heart in my mouth.
+2|ソワソワ|[合格発表の日]、弟は[朝から]＿[していた]。|не находить себе места|restless, fidgety|気持ちが落ち着かない様子|В день объявления результатов брат с утра не находил себе места.|On the day the results came out, my brother was restless from morning.
+2|ビクビク|[怒られるのではないかと]、＿[している]。|трястись от страха|nervous, timid with fear|怖くて落ち着かない様子|Я трясусь: вдруг меня отругают.|I am nervous that I will be told off.
+3|びっくり|[急に名前を呼ばれて]、＿[した]。|удивиться, испугаться от неожиданности|surprised, startled|急なことに驚く様子|Меня вдруг окликнули, и я вздрогнул от неожиданности.|I was startled when my name was suddenly called.
+4|がっかり|[試合が中止になって]、＿[した]。|разочароваться|disappointed|期待が外れて残念な様子|Матч отменили, и я огорчился.|The match was cancelled and I was disappointed.
+3|ほっと|[試験が終わって]、＿[した]。|вздохнуть с облегчением|relieved|安心する様子|Экзамен закончился, и я вздохнул с облегчением.|The exam was over and I felt relieved.
+2|むっと|[失礼なことを言われて]、＿[した]。|рассердиться, надуться|offended, sullen|急に怒りを感じる様子|Мне нагрубили, и я обиделся.|I was offended by the rude remark.
+2|かっと|[侮辱されて]、[思わず]＿[なった]。|вспылить|flaring up in anger|急に激しく怒る様子|Меня оскорбили, и я невольно вспылил.|I was insulted and flew into a rage before I knew it.
+2|プンプン|待たせたので、[彼女は]＿[怒っている]。|сердиться, дуться; резко пахнуть|fuming, in a huff; smelling strongly|怒っている様子。強くにおう様子|Я заставил её ждать, и она страшно сердится.|I made her wait and she is fuming.
+2|カリカリ|締め切り前で、[課長は]＿[していて][話しかけにくい]。|на взводе; хрустящий|on edge, edgy; crisp|神経質に怒っている様子。固くてよい歯ごたえの様子|Перед сроком начальник на взводе, к нему не подойти.|The deadline is near and the section chief is so on edge that he is hard to talk to.
+1|ムカムカ|[彼の態度を思い出すと]、[腹が立って]＿[する]。|кипеть от злости; подташнивать|seething; feeling sick|怒りがこみ上げる様子。吐きたい様子|Вспомню его поведение, и всё во мне закипает.|When I remember his attitude, I seethe with anger.
+2|クヨクヨ|[過ぎたことを]いつまでも＿[と][悩むな]。|изводить себя, переживать|brooding, moping|小さいことをいつまでも悩む様子|Не изводи себя тем, что уже прошло.|Stop brooding over what is past.
+2|しょんぼり|[先生にしかられて]、[子供は]＿[としていた]。|поникший, грустный|downcast, crestfallen|元気がなく寂しそうな様子|Учитель отругал ребёнка, и тот поник.|Scolded by the teacher, the child looked downcast.
+2|しみじみ|[古い写真を見て]、＿[と][昔を思い出した]。|глубоко, всей душой (чувствовать)|deeply, with feeling|心に深く感じる様子|Глядя на старые фото, я с чувством вспомнил прошлое.|Looking at old photos, I thought deeply of the past.
+2|じーんと|[感動的な話を聞いて]、[胸が]＿[した]。|тронуть до глубины души|deeply touched|感動が心に広がる様子|Я услышал трогательную историю, и защемило в груди.|I was deeply touched by the moving story.
+2|うっとり|[美しい音楽に]＿[と][聞き入った]。|заворожённо, в упоении|enraptured, spellbound|美しさに心を奪われる様子|Я заворожённо слушал прекрасную музыку.|I listened spellbound to the beautiful music.
+2|ひやっと|[車にぶつかりそうになって]、＿[した]。|похолодеть от испуга|feeling a chill of fear|危険を感じて一瞬怖くなる様子|Меня чуть не сбила машина, и я похолодел.|I was nearly hit by a car and felt a chill of fear.
+2|ヒヤヒヤ|[うそがばれないかと]、[ずっと]＿[していた]。|сидеть как на иголках|on tenterhooks, afraid of what may happen|心配で落ち着かない様子|Я всё время боялся, что обман раскроется.|I was on tenterhooks the whole time in case my lie came out.
+2|ぎょっと|[暗い道で][人影を見て]、＿[した]。|вздрогнуть от ужаса|startled, taken aback with fear|急に見て、とても驚く様子|На тёмной улице я увидел силуэт и вздрогнул.|I was startled to see a figure on the dark road.
+2|どきっと|[秘密を聞かれて]、[心臓が]＿[した]。|сердце ёкнуло|one's heart skipping a beat|驚きなどで一瞬心臓が強く打つ様子|Меня спросили о секрете, и сердце ёкнуло.|My heart skipped a beat when I was asked about my secret.
+2|ぎくりと|[犯人は][名前を呼ばれて]＿[した]。|вздрогнуть, как пойманный|starting with a guilty shock|隠し事を言い当てられて驚く様子|Преступника окликнули по имени, и он вздрогнул.|The culprit started when his name was called.
+2|ぞっと|[その怖い話を聞くと]、＿[する]。|мороз по коже|shuddering, horrified|怖くて寒く感じる様子|От этой страшной истории мороз по коже.|That scary story makes me shudder.
+2|オドオド|新人は[自信がなさそうに]＿[している]。|робко, испуганно|timidly, nervously|自信がなく、怖がっている様子|Новичок держится робко и неуверенно.|The newcomer is timid and lacks confidence.
+2|オロオロ|[子供が急に倒れて]、母親は＿[するばかりだった]。|растеряться, не знать, что делать|flustered, at a loss|どうしていいか分からず慌てる様子|Ребёнок вдруг упал, и мать только растерянно металась.|The child suddenly collapsed and the mother was completely at a loss.
+2|あたふた|[突然の来客に]、＿[と][部屋を片付けた]。|впопыхах, в суматохе|in a fluster|慌てて行動する様子|Из-за внезапных гостей я впопыхах прибрал комнату.|Flustered by the sudden visitor, I hurriedly tidied the room.
+2|ドギマギ|[好きな人に話しかけられて]、＿[した]。|смутиться и растеряться|flustered, bashful|予想外のことに慌てる様子|Со мной заговорил тот, кто мне нравится, и я смутился.|I got flustered when the person I like spoke to me.
+2|キョトンと|[質問の意味が分からず]、＿[している]。|недоумённо хлопать глазами|with a blank look|意味が分からず、目を開いている様子|Он не понял вопроса и недоумённо смотрит.|He did not understand the question and has a blank look.
+2|すっきり|[悩みを全部話したら]、[気持ちが]＿[した]。|стало легко, ясно; опрятно, просто|refreshed, clear; neat|余計なものがなく気持ちいい様子|Я выговорился, и на душе стало легко.|I felt so much lighter after talking about all my worries.
+2|さっぱり!|[お風呂に入って]、＿[した]。|освежиться; совсем (не)|refreshed; not at all|清潔で気持ちいい様子。全く|Я принял ванну и освежился.|I took a bath and felt refreshed.
+2|モヤモヤ|[彼の返事があいまいで]、[気持ちが]＿[する]。|неясный осадок на душе|uneasy, unresolved, hazy|はっきりせず、すっきりしない様子|Он ответил уклончиво, и на душе неясный осадок.|His vague reply left me with an uneasy feeling.
+1|うんざり|[毎日同じ話を聞かされて]、もう＿[だ]。|надоесть до смерти|fed up, sick of|飽きて嫌になる様子|Каждый день слушаю одно и то же, уже надоело.|I hear the same story every day and I am fed up.
+2|げんなり|[また残業だと聞いて]、＿[した]。|пасть духом, потерять охоту|dismayed, losing all energy|嫌になって元気をなくす様子|Услышав, что снова переработка, я пал духом.|I was dismayed to hear there was overtime again.
+1|ほのぼの|[家族の温かい話を読んで]、＿[とした気持ちになった]。|тепло на душе|heartwarming|心が温かくなる様子|Я прочёл добрую историю о семье, и на душе потеплело.|I read a warm family story and it was heartwarming.
+2|ルンルン|[給料日なので]、[妹は]＿[と歌を歌っている]。|весёлый, окрылённый|happy as a lark|楽しくて気分がいい様子|Сегодня зарплата, и сестра весело напевает.|It is payday and my little sister is happily singing.
+2|キュンと|[恋愛映画を見て]、[胸が]＿[した]。|сердце сладко сжалось|one's heart aching sweetly|恋や感動で胸が締め付けられる様子|Я смотрела фильм о любви, и сердце сладко сжалось.|Watching the romance film made my heart flutter.
+1|ギスギス|[けんかの後]、[職場の雰囲気が]＿[している]。|натянутые, враждебные отношения; худой|strained, frosty; bony|関係が冷たく、とげとげしい様子。やせた様子|После ссоры на работе натянутая атмосфера.|After the quarrel the mood at work is strained.

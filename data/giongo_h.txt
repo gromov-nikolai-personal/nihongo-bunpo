@@ -1,0 +1,25 @@
+# Свет, огонь, тепло
+4|キラキラ|夜空に[星が]＿[光っている]。|сверкать, блестеть|twinkling, sparkling|美しく輝く様子|В ночном небе сверкают звёзды.|Stars are twinkling in the night sky.
+2|ギラギラ|[真夏の太陽が]＿[と照りつける]。|ослепительно, резко сверкать|glaring, dazzling|強すぎるくらいに光る様子|Середина лета, солнце палит ослепительно.|The midsummer sun is glaring down.
+4|ピカピカ|靴を磨いたら、＿[に光った]。|блестящий, начищенный; новенький|shiny, spotless; brand new|きれいで光っている様子。新しい様子|Я начистил ботинки, и они заблестели.|I polished my shoes until they shone.
+3|ぴかっと|暗い空が＿[光って]、[すぐに雷が鳴った]。|вспыхнуть на миг|with a flash|一瞬強く光る様子|Тёмное небо на миг вспыхнуло, и сразу загремел гром.|The dark sky flashed and thunder followed at once.
+2|チカチカ|[蛍光灯が古くて]、＿[していて]目が疲れる。|мигать; рябить в глазах|flickering; dazzling the eyes|光がついたり消えたりする様子。目が刺激される様子|Лампа старая и мигает, глаза устают.|The fluorescent light is old and flickers, which tires my eyes.
+1|テカテカ|[脂で][顔が]＿[に光っている]。|лосниться, жирно блестеть|shiny, greasy-looking|表面が脂などで光る様子|Лицо лоснится от жира.|My face is shiny with oil.
+2|ツヤツヤ|いいシャンプーを使ったら、[髪が]＿[になった]。|блестящий и гладкий, здоровый на вид|glossy, lustrous|光って美しい様子|От хорошего шампуня волосы стали блестящими.|A good shampoo made my hair glossy.
+2|メラメラ|紙に火がつくと、＿[と][燃え上がった]。|ярко полыхать|blazing, flaring up|炎が勢いよく燃える様子|Бумага загорелась и ярко вспыхнула.|The paper caught fire and blazed up.
+1|ボーボー|[古い小屋が]＿[燃えている]。|гореть сильным пламенем; буйно зарастать|burning fiercely; overgrown|火が激しく燃える様子。草や毛が伸びた様子|Старый сарай горит сильным пламенем.|The old hut is burning fiercely.
+3|パチパチ|キャンプで、[たき火が]＿[と音を立てている]。|треск огня; хлопки в ладоши|crackling of fire; clapping|火や拍手などの音|В лагере потрескивает костёр.|At the campsite, the bonfire is crackling.
+2|モクモク|工場の[煙突から][煙が]＿[と出ている]。|клубами (о дыме, облаках)|billowing, of smoke or clouds|煙や雲がたくさん出る様子|Из заводской трубы клубами валит дым.|Smoke is billowing from the factory chimney.
+2|ジリジリ!|[強い日差しで][肌が]＿[焼ける]。|жечь, припекать; понемногу приближаться|scorching; edging closer little by little|太陽が強く照る様子。少しずつ進む様子|Под сильным солнцем жжёт кожу.|My skin is burning under the strong sun.
+2|カンカン|[太陽が]＿[に照って]、とても[暑い]。|палить (о солнце); быть в ярости; звон металла|blazing, of the sun; furious; clanging|太陽が強く照る様子。とても怒っている様子|Солнце палит, очень жарко.|The sun is blazing and it is very hot.
+2|ほんのり|お酒を一口飲んで、[ほおが]＿[と][赤くなった]。|слегка, чуть-чуть (о цвете, запахе, тепле)|faintly, slightly|色や香りなどがかすかに感じられる様子|После глотка вина щёки чуть порозовели.|After one sip of alcohol, her cheeks turned faintly pink.
+3|ぱっと!|スイッチを押すと、[部屋が]＿[明るくなった]。|вмиг, внезапно|in a flash, suddenly|急に変化する様子|Я нажал на выключатель, и в комнате вмиг стало светло.|I pressed the switch and the room lit up in an instant.
+1|きらり|彼女の[目に]＿[と][涙が光った]。|блеснуть на миг|with a glint|一瞬美しく光る様子|В её глазах блеснула слеза.|A tear glistened in her eye.
+1|ぎらり|暗闇の中で、[ナイフが]＿[と光った]。|зловеще блеснуть|with a sharp, menacing glint|一瞬鋭く光る様子|В темноте зловеще блеснул нож.|A knife glinted menacingly in the dark.
+1|ブスブス|[消えたはずの火が]まだ＿[と][くすぶっている]。|тлеть и дымить; вонзать раз за разом|smouldering; stabbing repeatedly|炎を出さずに煙を出して燃える様子|Огонь вроде бы погас, но всё ещё тлеет.|The fire was supposed to be out, but it is still smouldering.
+1|ムンムン|満員の会場は、[人の熱気で]＿[していた]。|духота от жара и толпы|stuffy with heat, steamy|熱気やにおいがいっぱいの様子|В переполненном зале было душно от жара толпы.|The packed venue was stuffy with body heat.
+1|サンサン|[太陽の光が]＿[と][降り注ぐ]。|ярко и щедро (о солнечном свете)|brilliantly, of sunlight|太陽の光が明るく降り注ぐ様子|Щедро льётся яркий солнечный свет.|Bright sunlight pours down.
+1|とっぷり|気がつくと、[日は]＿[と][暮れていた]。|совсем (стемнело)|completely, of nightfall|日がすっかり暮れる様子|Я и не заметил, как совсем стемнело.|Before I knew it, night had completely fallen.
+1|カッカ|熱が出て、[体が]＿[と熱い]。|гореть, пылать; кипятиться от злости|burning hot; fuming with anger|体が熱くなる様子。怒る様子|Поднялась температура, всё тело горит.|I have a fever and my body is burning hot.
+1|ちかっと|遠くで[小さな光が]＿[した]。|коротко мигнуть|with a brief flicker|一瞬小さく光る様子|Вдалеке коротко мигнул огонёк.|A small light flickered for a moment in the distance.
+1|ぽっと|恥ずかしくて、[ほおが]＿[赤くなった]。|вдруг слегка (покраснеть, засветиться)|with a sudden soft glow or blush|急に少し赤くなったり明るくなったりする様子|От смущения щёки вдруг порозовели.|Her cheeks flushed with embarrassment.

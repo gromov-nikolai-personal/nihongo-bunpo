@@ -1,0 +1,42 @@
+# Смех, плач, речь
+4|ニコニコ|[うれしそうに]、[赤ちゃんが]＿[笑っている]。|улыбаться, сиять улыбкой|smiling, beaming|うれしそうに笑う様子|Малыш радостно улыбается.|The baby is smiling happily.
+3|にっこり|[写真を撮るとき]、＿[と笑った]。|широко и приветливо улыбнуться|with a sweet smile|うれしそうに一度笑う様子|Она приветливо улыбнулась для фото.|She smiled sweetly for the photo.
+2|ニヤニヤ|[スマホを見ながら]一人で＿[笑っていて]、気味が悪い。|ухмыляться|smirking, grinning|一人で意味ありげに笑う様子|Он ухмыляется, глядя в телефон, даже жутковато.|He is grinning to himself at his phone, which is creepy.
+2|にやりと|[作戦が成功して]、彼は＿[笑った]。|усмехнуться|with a smirk|一瞬意味ありげに笑う様子|План удался, и он усмехнулся.|His plan succeeded and he smirked.
+3|ゲラゲラ|[漫才を見て]、[大声で]＿[笑った]。|хохотать|laughing loudly, guffawing|大声で笑う様子|Я смотрел комиков и хохотал во весь голос.|I laughed out loud at the comedy duo.
+2|クスクス|授業中に、[誰かが][小さな声で]＿[笑った]。|хихикать|giggling|声を抑えて笑う様子|На уроке кто-то тихонько захихикал.|Someone giggled quietly during class.
+2|くすっと|[面白い看板を見て]、[思わず]＿[笑った]。|прыснуть, усмехнуться|with a little chuckle|思わず小さく笑う様子|Я увидел смешную вывеску и невольно прыснул.|I saw a funny sign and could not help a little chuckle.
+2|ケラケラ|[少女たちが][高い声で]＿[と笑っている]。|звонко смеяться|laughing in a high, carefree voice|高い声で明るく笑う様子|Девочки звонко смеются.|The girls are laughing in high voices.
+2|ワハハ|父は[テレビを見て]＿[と大きく笑った]。|ха-ха-ха|a hearty ha-ha-ha|口を開けて大きく笑う声|Папа смотрел телевизор и громко рассмеялся: ха-ха-ха!|My father gave a hearty laugh at the TV.
+2|ウフフ|祖母は[口に手を当てて]、＿[と笑った]。|хи-хи, мягкий смешок|a soft tee-hee|静かに笑う声|Бабушка прикрыла рот рукой и тихо засмеялась.|My grandmother covered her mouth and laughed softly.
+2|エヘヘ|[褒められて]、[子供は]＿[と照れて笑った]。|хе-хе, смущённый смешок|a bashful heh-heh|照れて笑う声|Ребёнка похвалили, и он смущённо захихикал.|The child, praised, gave a bashful laugh.
+3|ワーワー|[大きな声で]＿[泣いている]子供がいる。|громко плакать, вопить|bawling, crying loudly|大声で泣いたり騒いだりする様子|Там ребёнок громко ревёт.|There is a child bawling loudly.
+2|オギャー|[生まれたばかりの][赤ちゃんが]＿[と泣いた]。|уа, крик новорождённого|the cry of a newborn|赤ちゃんの泣き声|Новорождённый закричал: уа!|The newborn baby cried.
+2|メソメソ|[失恋して]、[いつまでも]＿[泣いている]。|хныкать, распускать нюни|whimpering, weepy|弱々しく泣く様子|После разрыва он всё хнычет.|He is still weepy after being dumped.
+2|ポロポロ|[悲しい映画を見て]、[涙が]＿[こぼれた]。|капать, сыпаться (о слезах, крошках)|falling in drops, of tears or crumbs|涙や粒が次々に落ちる様子|От грустного фильма закапали слёзы.|Tears rolled down as I watched the sad film.
+2|ぽろりと|[友人の話を聞いて]、[涙が]＿[こぼれた]。|скатиться (о слезе); проговориться|falling, of a single tear; letting slip|涙などが一つ落ちる様子|Слушая друга, я уронил слезу.|A tear fell as I listened to my friend.
+3|ペラペラ|彼女は[三か国語が]＿[だ]。|свободно говорить; болтать; тонкий (о бумаге)|fluent; chattering; flimsy|外国語を上手に話す様子。よくしゃべる様子。薄い様子|Она свободно говорит на трёх языках.|She is fluent in three languages.
+2|スラスラ|[難しい漢字を]＿[と読んだ]。|бегло, без запинки|smoothly, without a hitch|止まらずに読んだり書いたりする様子|Он бегло прочёл сложные иероглифы.|He read the difficult kanji without a hitch.
+2|ベラベラ|[人の秘密を]＿[と][しゃべってはいけない]。|трепаться|blabbing|よく考えずにたくさん話す様子|Нельзя трепаться о чужих секретах.|You must not blab other people's secrets.
+2|ペチャクチャ|[授業中に]＿[おしゃべりする]な。|трещать без умолку|chattering away|うるさくしゃべり続ける様子|Не болтайте на уроке!|Stop chattering during class.
+2|ヒソヒソ|[人に聞こえないように]、＿[と話している]。|шептаться|whispering|小さい声で内緒の話をする様子|Они шепчутся, чтобы никто не слышал.|They are whispering so nobody can hear.
+2|ボソボソ|彼は[小さい声で]＿[話す]ので、[聞き取れない]。|бубнить; суховатый (о еде)|mumbling; dry, of food|低く小さい声で話す様子。水分が少ない様子|Он бубнит себе под нос, не разобрать.|He mumbles in a small voice, so I cannot catch it.
+2|ぼそっと|[彼は][下を向いて]＿[つぶやいた]。|буркнуть|in a mutter|小さい声で短く言う様子|Он опустил голову и что-то буркнул.|He looked down and muttered something.
+2|ブツブツ|父は[文句を]＿[言っている]。|ворчать; прыщики, пупырышки|grumbling, muttering; bumps, a rash|小声で文句などを言う様子。小さい粒の様子|Папа ворчит.|My father is grumbling.
+2|ムニャムニャ|[眠っている子が]＿[と寝言を言った]。|бормотать невнятно|mumbling sleepily|はっきりしない言葉を言う様子|Спящий ребёнок что-то пробормотал.|The sleeping child mumbled something.
+2|ガミガミ|[母は]＿[と][うるさくしかる]。|пилить, бранить|nagging, scolding|うるさくしかる様子|Мама громко бранится и пилит.|My mother nags and scolds noisily.
+2|ズケズケ|[彼は][遠慮なく]＿[と物を言う]。|говорить в лоб, бесцеремонно|bluntly, without holding back|遠慮しないで言う様子|Он говорит всё в лоб, без стеснения.|He speaks bluntly, without holding back.
+2|ずばり|[占い師に][悩みを]＿[と言い当てられた]。|точно, прямо в цель|to the point, right on the mark|正確に中心を言う様子|Гадалка точно угадала, что меня беспокоит.|The fortune teller named my worry right on the mark.
+2|ハキハキ|[面接では]、[大きな声で]＿[と答えましょう]。|чётко и бодро (отвечать)|clearly and briskly|話し方などが明るくはっきりした様子|На собеседовании отвечайте громко и чётко.|At the interview, answer clearly in a loud voice.
+3|はっきり!|[聞こえないので]、[もっと]＿[話してください]。|ясно, отчётливо|clearly, distinctly|よく分かる様子|Не слышно, говорите, пожалуйста, чётче.|I cannot hear you, so please speak more clearly.
+2|ザワザワ|[先生が来るまで]、[教室は]＿[していた]。|гул голосов, гомон|buzzing with noise, a murmur|大勢の声などで落ち着かない様子|Пока не пришёл учитель, класс гудел.|The classroom was buzzing until the teacher came.
+2|ガヤガヤ|[駅前の居酒屋は]＿[と][にぎやかだ]。|шумно (о толпе)|noisy with voices|大勢が騒がしく話す様子|В пивной у станции шумно и людно.|The pub by the station is noisy with voices.
+2|ワイワイ|[友達と]＿[騒ぎながら]鍋を食べた。|весело шуметь компанией|having noisy fun together|大勢で楽しく騒ぐ様子|Мы с друзьями весело шумели и ели набэ.|I had a hot pot with friends, all of us noisy and merry.
+2|キャーキャー|[歌手が出てくると]、[ファンが]＿[叫んだ]。|визжать|screaming, squealing|高い声で騒ぐ様子|Вышел певец, и фанаты завизжали.|When the singer came out, fans screamed.
+2|キャッキャッ|[公園で][子供たちが]＿[と遊んでいる]。|весело взвизгивать|squealing with laughter|子供が楽しく騒ぐ声|В парке дети играют и весело визжат.|Children are squealing with laughter as they play in the park.
+2|シーン|[質問をすると]、[会場は]＿[と静かになった]。|мёртвая тишина|dead silence|とても静かな様子|Я задал вопрос, и в зале стало совсем тихо.|When I asked a question, the hall fell dead silent.
+2|ひっそり|[夜の学校は]＿[と][静まり返っている]。|тихо и безлюдно|quiet and deserted|人がいなくて静かな様子|Ночью в школе тихо и безлюдно.|The school is quiet and deserted at night.
+2|ウーン|[難しい問題に]、彼は＿[とうなった]。|м-м, мычать в раздумье|hmm, a groan|苦しいときや考えるときの声|Над трудной задачей он протянул: м-м-м.|He groaned over the difficult problem.
+2|チェッ|[信号が赤になって]、彼は＿[と舌打ちした]。|тц! (с досады)|tsk|舌打ちの音|Загорелся красный, и он цокнул с досады.|The light turned red and he clicked his tongue.
+2|フンフン|[彼女は][料理をしながら]＿[と鼻歌を歌う]。|мурлыкать под нос; кивать, поддакивая|humming; nodding along|鼻歌や相づちの声|Готовя, она мурлычет под нос.|She hums a tune while cooking.
+2|ヤイヤイ|[周りの人が]＿[言う]ので、[仕方なく引き受けた]。|наседать, приставать хором|pestering, badgering|周りがうるさく言う様子|Все вокруг наседали, и пришлось согласиться.|Everyone kept badgering me, so I had no choice but to accept.

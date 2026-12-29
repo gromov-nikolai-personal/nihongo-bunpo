@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>練習問題</title>
-<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
+<meta name="claude:search" content="Japanese grammar quiz with selectable topics: passive, causative and causative-passive (受身形, 使役形, 使役受身形) and keigo (尊敬語, 謙譲語), and conditionals (と, ば, たら, なら), transitivity pairs (自動詞, 他動詞), giving and receiving (あげる, くれる, もらう), appearance and hearsay (そう, よう, らしい, みたい), expectation and duty (わけ, はず, べき, もの, こと), particles (で, に, を, へ, と), and 500 onomatopoeic and mimetic words (オノマトペ). Each card shows a sentence with a gap and four big coloured buttons with forms of one verb, then explains the answer in Russian, Japanese or English, with machine translations into Chinese, Korean, Spanish, Portuguese, French, Nepali, Sinhala, Vietnamese, Bengali and Burmese. Keeps a tally of right and wrong answers. Also: JLPT N5–N1 verb drill, flashcard trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="練習問題">
@@ -38,7 +38,7 @@ h1{font:800 clamp(30px,8vw,44px)/1.1 var(--jp);margin:0 0 8px}
 .go.two{background:var(--panel);color:var(--ink);font-size:17px;min-height:50px}#review{margin-bottom:18px}
 h2{font-size:17px;margin:20px 0 6px}
 #topics{display:grid;gap:8px}#topics h3{margin:0;font-size:inherit}#topics section>div{padding:0 0 10px}#topics .head{align-items:center}.order{margin:10px 0;color:var(--soft);font-size:14px;line-height:1.4}#topics .all{flex:none;max-width:50%}
-.sec{display:grid;grid-template-columns:1fr auto 22px;gap:0 12px;align-items:center;width:100%;min-height:60px;padding:9px 14px;border-radius:10px;border:2px solid var(--line);text-align:left}.sec b{font:800 20px/1.4 var(--jp)}.sec span{color:var(--soft);font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
+.sec{display:grid;grid-template-columns:1fr auto 22px;gap:0 12px;align-items:center;width:100%;min-height:60px;padding:9px 14px;border-radius:10px;border:2px solid var(--line);text-align:left}.sec b{font:800 20px/1.4 var(--jp)}.sec small{font-size:15px;font-weight:400;color:var(--soft);overflow-wrap:anywhere}.sec .nm+span{color:var(--soft);font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
 .sec svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:rotate .15s}.sec[aria-expanded=true] svg{rotate:180deg}
 .cards{display:grid;gap:8px}
 .cards button{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;align-items:center;text-align:left;min-height:62px;padding:9px 14px;border-radius:10px;background:var(--panel);border:2px solid transparent}
@@ -138,7 +138,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=27"></script><script src="keigo.js?v=27"></script><script src="texts.js?v=27"></script><script src="keigo-texts.js?v=27"></script><script src="cond.js?v=27"></script><script src="cond-texts.js?v=27"></script><script src="jita.js?v=27"></script><script src="jita-texts.js?v=27"></script><script src="yari.js?v=27"></script><script src="yari-texts.js?v=27"></script><script src="sou.js?v=27"></script><script src="sou-texts.js?v=27"></script><script src="hazu.js?v=27"></script><script src="hazu-texts.js?v=27"></script><script src="joshi.js?v=27"></script><script src="joshi-texts.js?v=27"></script><script src="backup.js?v=27"></script><script src="voice.js?v=27"></script><script src="events.js?v=27"></script>
+<script src="data.js?v=28"></script><script src="keigo.js?v=28"></script><script src="texts.js?v=28"></script><script src="keigo-texts.js?v=28"></script><script src="cond.js?v=28"></script><script src="cond-texts.js?v=28"></script><script src="jita.js?v=28"></script><script src="jita-texts.js?v=28"></script><script src="yari.js?v=28"></script><script src="yari-texts.js?v=28"></script><script src="sou.js?v=28"></script><script src="sou-texts.js?v=28"></script><script src="hazu.js?v=28"></script><script src="hazu-texts.js?v=28"></script><script src="joshi.js?v=28"></script><script src="joshi-texts.js?v=28"></script><script src="giongo.js?v=28"></script><script src="backup.js?v=28"></script><script src="voice.js?v=28"></script><script src="events.js?v=28"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -154,7 +154,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=27`),TRS[v]||script(`tr/${v}.js?v=27`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=28`),TRS[v]||script(`tr/${v}.js?v=28`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в SECT и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
@@ -165,10 +165,13 @@ const TOPICS={
  yari:{lv:'N4',data:YARI,form:YFORM,forms:[0,1,2,3,4,5],ja:'あげる・くれる・もらう',sub:['кто кому дал или помог, а также 差し上げる, くださる, いただく','who gave or helped whom, plus 差し上げる, くださる, いただく','「差し上げる」「くださる」「いただく」も練習します']},
  sou:{lv:'N4',data:SOU,form:SFORM,forms:[0,1,2,3,4],ja:'そう・よう・らしい・みたい',sub:['на вид, по слухам, похоже на','appearance, hearsay, comparison','様子・伝聞・推量・たとえの使い分け']},
  hazu:{lv:'N3–N2',data:HAZU,form:HFORM,forms:[0,1,2,3,4],of:hGrp,names:['はず','わけ','べき','もの','こと'],ja:'わけ・はず・べき・もの・こと',sub:['ожидание, вывод, долг, совет, правило','expectation, conclusion, duty, advice, rules','予想・結論・義務・忠告などの使い分け']},
- joshi:{lv:'N5',data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']}};
-const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3]):d[3]; // по какой форме считать точность
+ joshi:{lv:'N5',data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']},
+ // слова: схема строки это группа по смыслу, последним полем идёт значение [ru, en, ja]; неверные варианты тоже слова из списка
+ giongo:{lv:'N4–N1',data:GIONGO,form:{ja:[]},forms:[...'awhsmqebltkopz'].map((_,i)=>i),of:(_,d)=>'awhsmqebltkopz'.indexOf(d[2]),names:['動物の声','水・天気','光・熱','物音','動き','速さ・変化','気持ち','体・痛み','笑う・話す','手ざわり','食べ物','形・量','態度','眠り'],ja:'オノマトペ',sub:['звукоподражания и образные слова: ペラペラ, モフモフ','sound and mimetic words: ペラペラ, モフモフ','「ペラペラ」「モフモフ」など']}};
+const MEAN=Object.fromEntries(GIONGO.map(d=>[d[4],d[12]]));
+const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3],d):d[3]; // по какой форме считать точность
 // Разделы на главном экране, у каждого свой раскрываемый список тем
-const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:[]}];
+const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo']}];
 const IDS=SECT.flatMap(s=>s.ids),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0,open:[]}; // open: раскрытые разделы
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
@@ -231,7 +234,7 @@ function ask(d){
   $('after').hidden=true;$('mid').scrollTop=0}
 function answer(f){
   if(answered)return;answered=true;
-  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
+  const topic=topicOf[cur[0]],kg=topic==='keigo',cd=topic==='cond',jt=topic==='jita',yr=topic==='yari',so=topic==='sou',hz=topic==='hazu',jo=topic==='joshi',gi=topic==='giongo',F=TOPICS[topic].form,a=cur[3],good=f===a,t=T(),step=schedule(cur,good);
   good?ok++:no++;save();score();
   track('QUESTION_ANSWERED',{TOPIC:topic,QUESTION:bare(cur[6]).replace(/[\[\]]/g,''),ANSWER:bare(cur[7][f]),IS_CORRECT:good?1:0});
   const lang=S.lang,x=s=>s==='-'?null:s;
@@ -241,21 +244,21 @@ function answer(f){
   const fixed=cd?cur[5][1]:{},lab=i=>fixed[i]?4:i; // замещённые формы подписаны как ошибочные
   $('quiz').className='done';
   for(const b of $('ans').children){const g=+b.dataset.f;b.disabled=true;
-    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span><small>${F.ja[lab(g)]}</small>`;
+    b.innerHTML=(g===a?`<i class="mk">${CHECK}</i>`:g===f?`<i class="mk">${CROSS}</i>`:'')+`<span>${ruby(cur[7][g])}</span>${gi?'':`<small>${F.ja[lab(g)]}</small>`}`;
     if(g!==a&&g!==f)b.classList.add('dim')}
   $('sent').innerHTML=sentence(`<span class="fill">${ruby(cur[7][a])}</span>`);
   $('exp0').innerHTML=`<p class="verdict ${good?'ok':'no'}">${good?CHECK+t.ok:CROSS+t.no}</p>`+(step===null?'':`<p class="task back">${t.back[step]}</p>`);
   const clues=[...cur[6].matchAll(/\[([^\]]*)\]/g)].flatMap(m=>m[1].split('＿')).map(m=>bare(m).replace(/^[、。]+|[、。]+$/g,'')).filter(Boolean).map(c=>{const y=x(cur[9]);return y&&/^(に|によって)(?![ぁ-ん])/.test(c)&&bare(cur[6]).replace(/[\[\]]/g,'').includes(y+c)?y+c:c});
   const cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase());
-  const g=cur[5],not=jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
+  const g=cur[5],not=gi?[]:jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=gi?null:jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
   const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang]?F[lang][lab(i)]:tr(F.en[lab(i)])}`;
   const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
-  $('exp').lang=TAG[lang]||lang;
+  $('exp').lang=TAG[lang]||lang;const en3=MORE[lang]?' lang="en"':''; // значения слов есть на ru, en, ja; для остальных языков по-английски
   $('exp').innerHTML=(lang==='ja'?'':(x=>`<p class="tr"${x||!MORE[lang]?'':' lang="en"'}>${x||cur[lang==='ru'?10:11]}</p>`)(TRS[lang]?.[cur[0]]))+
-   `<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`+
+   (gi?`<h3 lang="ja">${cur[7][a]}</h3><p${en3}>${cap(pick(MEAN[cur[7][a]]))}</p>`:`<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`)+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
-   `<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
-   `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`;
+   (gi?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b lang="ja">${cur[7][i]}</b>${i===f?` <small>${t.your}</small>`:''}<br><span${en3}>${cap(pick(MEAN[cur[7][i]]))}</span></li>`).join('')}</ul>`:`<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
+   `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`);
   $('next').textContent=t.next;$('later').textContent=t.later;$('after').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
   if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}
 
@@ -294,7 +297,7 @@ function home(msg){
   const V='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>',picked=a=>t.picked.replace('{A}',a.filter(k=>S.topics.includes(k)).length).replace('{B}',a.length);
   $('topics').innerHTML=SECT.map(({id,ja,ids})=>{const open=S.open.includes(id),top=top3[id]??=topThree(ids),all3=open3.includes(id),rest=ids.filter(k=>!top.includes(k));
     const card=k=>{const o=TOPICS[k],d=o.data.filter(d=>S.levels.includes(d[1]));return`<button data-v="${k}" aria-pressed="${S.topics.includes(k)}"${all3||top.includes(k)?'':' hidden'}><i>${CHECK}</i><span><b lang="ja">${o.ja}</b><small>${pick(o.sub)}</small></span><span><em>${o.lv}</em>${d.filter(x=>S.stat[x[0]]).length} / ${d.length}</span></button>`};
-    return`<section data-s="${id}"><h3><button class="sec" aria-expanded="${open}" aria-controls="sec-${id}"><b lang="ja">${ja}</b><span>${ids.length?picked(ids):''}</span>${V}</button></h3><div id="sec-${id}"${open?'':' hidden'}>`+(ids.length?
+    return`<section data-s="${id}"><h3><button class="sec" aria-expanded="${open}" aria-controls="sec-${id}"><span class="nm"><b lang="ja">${ja}</b>${t.sect[id]?` <small>${t.sect[id]}</small>`:''}</span><span>${ids.length?picked(ids):''}</span>${V}</button></h3><div id="sec-${id}"${open?'':' hidden'}>`+(ids.length?
      `<div class="head"><p class="order">${t.order}</p><button class="quiet all">${ids.some(k=>S.topics.includes(k))?t.none3:t.all3}</button></div><div class="cards" role="group" aria-label="${ja}">`+top.map(card).join('')+(rest.length?`<button class="more3" aria-expanded="${all3}"><b>${t.others3}</b><span>${picked(rest)}</span>${V}</button>`:'')+rest.map(card).join('')+'</div>'
      :`<p class="order">${t.soon}</p>`)+'</div></section>'}).join('');
   const p=pool(),seen=p.filter(d=>S.stat[d[0]]).length,right=seen-m; // верно: последний ответ на вопрос правильный

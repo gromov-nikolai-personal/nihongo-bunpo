@@ -1,0 +1,53 @@
+# Звуки предметов
+3|ドンと|[車が][壁に]＿[ぶつかった]。|бух, с глухим ударом|with a thud|重い物が強くぶつかる音|Машина с глухим ударом врезалась в стену.|The car hit the wall with a thud.
+3|トントン|先生の部屋の[ドアを]＿[と軽くたたいた]。|тук-тук, лёгкий стук; гладко, без задержек|a light knock; smoothly|軽くたたく音。物事が順調に進む様子|Я легонько постучал в дверь кабинета учителя.|I knocked lightly on the teacher's door.
+3|コンコン|部屋に入る前に、＿[とノックした]。|тук-тук; кхе-кхе|knock-knock; a light cough|固い物を軽くたたく音。せきの音|Прежде чем войти, я постучал.|I knocked before entering the room.
+2|ガチャン|手が滑って、[皿が]＿[と割れた]。|дзынь, звон бьющейся посуды|crash, of breaking dishes|ガラスや皿などが割れる音|Рука соскользнула, и тарелка со звоном разбилась.|My hand slipped and the plate broke with a crash.
+2|ガチャガチャ|[鍵を]＿[と回す]が、[ドアが開かない]。|лязг, звяканье|rattling, clattering|金属などが触れ合う音|Я гремлю ключом в замке, но дверь не открывается.|I rattle the key in the lock, but the door will not open.
+2|バタン|風で[ドアが]＿[と閉まった]。|хлоп, бах (о двери)|slam, bang|ドアなどが強く閉まる音|Дверь захлопнулась от ветра.|The wind slammed the door shut.
+2|バタバタ|子供たちが[廊下を]＿[と走り回っている]。|топот, хлопанье; суетиться|clattering, flapping; rushing about|足音や、物が当たる音。忙しい様子|Дети с топотом бегают по коридору.|The children are clattering up and down the corridor.
+2|ガタガタ|[古い窓が][風で]＿[と音を立てる]。|дребезжать, трястись|rattling, shaking|固い物が揺れてぶつかる音|Старое окно дребезжит от ветра.|The old window rattles in the wind.
+1|ガタン|[電車が]＿[と揺れて]、[立っていた人が倒れた]。|резкий толчок, грохот|a clunk, a sudden jolt|重い物が急に動いたり落ちたりする音|Поезд дёрнулся, и стоявший человек упал.|The train jolted and a standing passenger fell.
+2|ゴトン|自動販売機から[缶が]＿[と落ちてきた]。|глухой стук тяжёлого предмета|clunk, of something heavy|重い物が落ちる鈍い音|Из автомата с глухим стуком выпала банка.|A can dropped out of the vending machine with a clunk.
+1|ゴトゴト|[古いバスが]＿[と][山道を走っていく]。|погромыхивать на ходу|rumbling along|重い物が揺れて鳴る低い音|Старый автобус, погромыхивая, едет по горной дороге.|The old bus rumbles along the mountain road.
+2|カタカタ|隣の人が[キーボードを]＿[打っている]。|лёгкий стук, щёлканье клавиш|clicking, light rattling|固い物が軽く触れ合う音|Сосед щёлкает по клавиатуре.|The person next to me is clicking away on a keyboard.
+2|カチカチ|静かな部屋で、[時計が]＿[と鳴っている]。|тик-так; твёрдый как камень|ticking; rock-hard|時計などの音。とても固い様子|В тихой комнате тикают часы.|A clock is ticking in the quiet room.
+2|カチッと|[シートベルトを]＿[音がするまで]差し込んでください。|со щелчком|with a click|固い物がはまる小さい音|Вставьте ремень безопасности до щелчка.|Push the seat belt in until it clicks.
+2|チクタク|夜中に[時計の]＿[という音]が気になる。|тик-так|tick-tock|時計が動く音|Ночью мне мешает тиканье часов.|The tick-tock of the clock bothers me at night.
+2|ジリリリ|朝六時に[目覚まし時計が]＿[と鳴った]。|дзы-ы-нь, резкий звонок|loud ringing of a bell|ベルが大きく鳴る音|В шесть утра зазвенел будильник.|The alarm clock rang loudly at six in the morning.
+2|ピンポン|[玄関の]＿[が鳴った]ので、ドアを開けた。|дин-дон; «правильно!»|ding-dong; "correct!"|呼び鈴の音。正解の音|В прихожей раздался звонок, и я открыл дверь.|The doorbell rang, so I opened the door.
+2|チリンチリン|[自転車の][ベルを]＿[と鳴らす]。|дзинь-дзинь, велосипедный звонок|ting-a-ling, of a small bell|小さいベルや鈴の音|Звонить в велосипедный звонок.|I ring the bicycle bell.
+2|カランカラン|店のドアを開けると、[ベルが]＿[と鳴った]。|звяканье колокольчика|clang-a-lang, of a door bell|金属のベルなどが鳴る明るい音|Я открыл дверь магазина, и звякнул колокольчик.|A bell jingled when I opened the shop door.
+2|ゴーン|大みそかの夜、[お寺の鐘が]＿[と響く]。|бом-м, гул большого колокола|bong, of a large temple bell|大きな鐘の音|В новогоднюю ночь гулко звонит храмовый колокол.|On New Year's Eve the temple bell resounds.
+2|キンコンカンコン|＿[とチャイムが鳴って]、[授業が終わった]。|перезвон школьного звонка|the chime of a school bell|学校のチャイムの音|Прозвенел школьный звонок, и урок закончился.|The school chime rang and the lesson ended.
+2|ブーッと|[携帯電話が]＿[震えた]。|гудеть, вибрировать|with a buzz|低く震える音|Телефон завибрировал.|My phone buzzed.
+2|プルルル|[電話が]＿[と鳴っている]のに、誰も出ない。|звонок телефона|ring-ring, of a phone|電話が鳴る音|Телефон звонит, но никто не берёт трубку.|The phone is ringing but nobody answers.
+2|ピーポーピーポー|＿[と][救急車が走っていった]。|сирена скорой помощи|the siren of an ambulance|救急車のサイレンの音|С сиреной промчалась скорая помощь.|An ambulance went by with its siren wailing.
+2|パトパト|[小雨が][傘に当たって]＿[と鳴る]。|лёгкая дробь капель|light pattering|小さい物が続けて軽く当たる音|Мелкий дождь барабанит по зонту.|Light rain patters on my umbrella.
+2|ガタンゴトン|[電車が]＿[と線路を走っていく]。|стук колёс поезда|clickety-clack of a train|電車が走る音|Поезд стучит колёсами по рельсам.|The train goes clickety-clack down the track.
+2|シュッシュッ|花に[霧吹きで]＿[と][水をかけた]。|пш-пш, звук распыления|the sound of a spray|霧や蒸気などが勢いよく出る音|Я попрыскал цветы водой из распылителя.|I sprayed water on the flowers with a mister.
+2|ブルンブルン|[バイクの][エンジンが]＿[とうなった]。|рёв мотора|vroom, of an engine|エンジンの音|Взревел мотор мотоцикла.|The motorcycle engine roared.
+2|ドカン|[ガスが]＿[と爆発した]。|ба-бах, взрыв|boom, of an explosion|大きく爆発する音|Газ взорвался с грохотом.|The gas exploded with a boom.
+1|ドーン|[花火が]＿[と大きな音で上がった]。|глухой раскатистый удар|boom, of fireworks or a cannon|花火や大砲などの大きな音|С громким раскатом взлетел фейерверк.|The firework went off with a loud boom.
+2|バン|怒った父は[机を]＿[とたたいた]。|бах! бац!|bang|強くたたいたり爆発したりする音|Рассерженный отец грохнул рукой по столу.|My angry father banged the desk.
+2|パン|[風船が]＿[と割れた]。|хлоп! пых!|pop|物が破裂する音|Шарик лопнул с хлопком.|The balloon burst with a pop.
+2|ポン|友達が私の[肩を]＿[とたたいた]。|лёгкий хлопок|a light pat or pop|軽くたたく音|Друг хлопнул меня по плечу.|A friend patted me on the shoulder.
+2|ポキッと|細い[枝が]＿[折れた]。|хрустнуть и сломаться|with a snap|細くて固い物が折れる音|Тонкая ветка с хрустом сломалась.|The thin branch snapped.
+1|ポキポキ|[指の骨を]＿[鳴らす]のは癖です。|хруст суставов|cracking, of joints|関節などが鳴る音|У меня привычка хрустеть пальцами.|I have a habit of cracking my knuckles.
+2|バキッと|[太い板が]＿[割れた]。|с громким треском|with a loud crack|固い物が割れたり折れたりする大きな音|Толстая доска с треском раскололась.|The thick board split with a loud crack.
+2|ビリビリ|怒って、[手紙を]＿[に破った]。|рвать в клочья; бить током|tearing to shreds; an electric tingle|紙や布を破る音。電気を感じる様子|В гневе я разорвал письмо в клочья.|In anger I tore the letter to shreds.
+2|びりっと|かばんが引っかかって、[シャツが]＿[破れた]。|с треском порваться; удар тока|with a rip; a jolt|紙や布が破れる音。電気などの刺激|Сумка зацепилась, и рубашка с треском порвалась.|My bag caught on it and my shirt ripped.
+2|チョキチョキ|[はさみで][紙を]＿[切る]。|чик-чик ножницами|snip-snip|はさみで切る音|Резать бумагу ножницами: чик-чик.|I snip the paper with scissors.
+2|ザクザク|[雪の上を]＿[と踏んで歩く]。|хруст под ногами; крупно резать|crunching; chopping coarsely|雪や砂利を踏む音。大きく切る様子|Я иду, хрустя снегом.|I walk crunching over the snow.
+2|ミシミシ|古い家なので、[歩くと][床が]＿[と鳴る]。|скрипеть, потрескивать (о полах)|creaking|床や柱がきしむ音|Дом старый, и пол скрипит, когда ходишь.|It is an old house, so the floor creaks when you walk.
+2|ギシギシ|[古いベッドは][動くたびに]＿[と音がする]。|скрип-скрип|creaking, squeaking|固い物がきしむ音|Старая кровать скрипит при каждом движении.|The old bed creaks every time I move.
+2|キーッと|[車が]＿[急ブレーキをかけた]。|визг тормозов|with a screech|ブレーキなどの高くて嫌な音|Машина затормозила с визгом.|The car braked with a screech.
+1|キュッキュッ|[窓ガラスを]＿[と磨く]。|скрип чистого стекла|squeaky, of rubbing glass|物をこする高い音|Протирать оконное стекло до скрипа.|I polish the window until it squeaks.
+2|ゴシゴシ|汚れた[床を][ブラシで]＿[こする]。|тереть с силой|scrubbing hard|力を入れてこする様子|Я с силой тру грязный пол щёткой.|I scrub the dirty floor with a brush.
+2|パタン|読み終えて、[本を]＿[と閉じた]。|лёгкий хлопок (закрыть книгу, крышку)|a light clap, of closing a book|本やふたなどが軽く閉まる音|Дочитав, я захлопнул книгу.|I finished reading and shut the book.
+1|ジャラジャラ|ポケットの中で[小銭が]＿[と鳴る]。|звяканье монет|jingling, of coins|小銭や鎖などが触れ合う音|В кармане звенит мелочь.|Coins are jingling in my pocket.
+1|チャリン|[百円玉が]床に＿[と落ちた]。|дзинь, звон монеты|clink, of a coin|硬貨などが落ちる音|На пол со звоном упала монета в сто иен.|A 100-yen coin fell on the floor with a clink.
+2|ピコピコ|弟が[ゲーム機を]＿[と鳴らして]遊んでいる。|пиканье электронных игр|beeping of video games|電子音が続けて鳴る音|Братишка играет, приставка так и пикает.|My little brother is playing with his beeping game console.
+2|ピーッと|[審判が][笛を]＿[吹いた]。|пронзительный свист|with a shrill whistle|笛などの高く長い音|Судья пронзительно свистнул.|The referee blew the whistle.
+1|ガラガラ|[重い戸を]＿[と開ける]。|грохот; почти пустой (о зале, поезде)|rattling; almost empty|戸などが動く音。人が少ない様子|Я с грохотом отодвигаю тяжёлую дверь.|I slide the heavy door open with a rattle.
+1|ガシャン|自転車が倒れて、＿[と][大きな音がした]。|грохот металла и стекла|crash, of metal and glass|金属やガラスが激しくぶつかる音|Велосипед упал с громким грохотом.|The bicycle fell over with a loud crash.

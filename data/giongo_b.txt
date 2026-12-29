@@ -1,0 +1,38 @@
+# Тело и самочувствие
+3|ズキズキ|[虫歯が]＿[痛んで]眠れない。|пульсирующая боль|throbbing pain|脈に合わせて痛む様子|Больной зуб так и дёргает, не уснуть.|My bad tooth is throbbing and I cannot sleep.
+3|ガンガン|[二日酔いで][頭が]＿[する]。|раскалываться (о голове); очень громко|pounding, of a headache; very loudly|頭がひどく痛む様子。大きな音の様子|От похмелья раскалывается голова.|My head is pounding from a hangover.
+2|キリキリ|[ストレスで][胃が]＿[と痛む]。|режущая, сверлящая боль|sharp, piercing pain, of the stomach|鋭く締め付けられるように痛む様子|От стресса режет желудок.|My stomach has a sharp pain from stress.
+2|シクシク!|[朝から][お腹が]＿[痛む]。|ноющая боль; тихо плакать|a dull persistent pain; sobbing|弱い痛みが続く様子。静かに泣く様子|С утра ноет живот.|My stomach has been aching dully since morning.
+2|チクチク|[このセーターは][肌に触れると]＿[する]。|колоться|prickly, scratchy|細い物で刺されるような様子|Этот свитер колется.|This sweater is prickly against my skin.
+2|ちくりと|[注射の針が]＿[した]。|кольнуть|with a quick prick|針などで一度刺される様子|Игла кольнула.|I felt the prick of the injection needle.
+2|ヒリヒリ|[日焼けした][肩が]＿[する]。|жечь, саднить (о коже)|smarting, stinging|皮膚が焼けるように痛む様子|Обгоревшие плечи саднят.|My sunburnt shoulders are stinging.
+2|ピリピリ|[傷口に消毒液をつけると]、＿[した]。|щипать; нервная обстановка|tingling, stinging; tense|細かく刺すような刺激がある様子。緊張した様子|Я обработал ранку, и её защипало.|It stung when I put antiseptic on the cut.
+2|ムズムズ|[花粉のせいで][鼻が]＿[する]。|щекотать, свербеть|itchy, ticklish|かゆいような感じがする様子|Из-за пыльцы свербит в носу.|My nose is itchy because of the pollen.
+3|ペコペコ|[朝から何も食べていない]ので、[お腹が]＿[だ]。|умирать с голоду; заискивающе кланяться|starving; bowing humbly|とてもお腹がすいた様子。何度も頭を下げる様子|Я с утра ничего не ел и умираю с голоду.|I have not eaten since morning and I am starving.
+2|グーグー|昼前になると、[お腹が]＿[鳴る]。|урчание в животе; храп|rumbling, of the stomach; snoring|お腹が鳴る音。いびきの音|К обеду у меня урчит в животе.|My stomach rumbles before noon.
+3|クタクタ|[一日中歩いて]、もう＿[だ]。|вымотаться|worn out, exhausted|とても疲れた様子|Я ходил весь день и вымотался.|I walked all day and I am worn out.
+2|ヘトヘト|[マラソンの後]、＿[で動けなかった]。|без сил, выжатый как лимон|dead tired|疲れて力がない様子|После марафона я был совсем без сил.|After the marathon I was so exhausted I could not move.
+2|ぐったり|[暑さで][犬が]＿[と][横になっている]。|обессиленно, как тряпка|limp with exhaustion|疲れや病気で力が抜けた様子|Собака обессиленно лежит из-за жары.|The dog is lying limp in the heat.
+2|げっそり|[長い入院で]、彼は＿[と][やせてしまった]。|осунуться, исхудать|gaunt, haggard|急にひどくやせる様子|После долгой больницы он сильно исхудал.|After a long stay in hospital he looked gaunt.
+2|ゾクゾク|[風邪をひいたのか]、[背中が]＿[する]。|знобит; мурашки от восторга|having chills; thrilled|寒さや興奮で体が震える様子|Видимо, простудился: знобит.|I may have caught a cold. I feel chills down my back.
+2|ゼーゼー|[階段を上がると]、[息が]＿[する]。|хрипло дышать|wheezing|苦しそうに息をする音|Поднимусь по лестнице и хриплю.|I wheeze when I climb the stairs.
+2|ハーハー|[全力で走って]、＿[と息をしている]。|тяжело дышать, запыхаться|panting|激しく息をする様子|Он бежал изо всех сил и тяжело дышит.|He ran at full speed and is panting.
+2|ゴホゴホ|[風邪で]＿[と][せきをしている]。|кашлять: кхе-кхе|coughing hard|せきをする音|Он простужен и сильно кашляет.|He has a cold and is coughing hard.
+2|ハクション|[鼻がむずむずして]、＿[と][くしゃみをした]。|апчхи|achoo|くしゃみの音|В носу защекотало, и я чихнул: апчхи!|My nose tickled and I sneezed: achoo!
+2|チンと|[ティッシュで]＿[鼻をかんだ]。|высморкаться; дзинь микроволновки|blowing one's nose; ding of a microwave|鼻をかむ音。小さいベルの音|Он высморкался в салфетку.|He blew his nose into a tissue.
+2|ドクドク|[深い傷から][血が]＿[と流れた]。|хлестать, литься толчками (о крови)|gushing, pulsing, of blood|血などが勢いよく流れる様子|Из глубокой раны хлестала кровь.|Blood pulsed out of the deep wound.
+2|クラクラ|[急に立ち上がったら]、[頭が]＿[した]。|голова кружится|dizzy, giddy|めまいがする様子|Я резко встал, и закружилась голова.|I stood up suddenly and felt dizzy.
+2|くらっと|[強い日差しの中で]、[一瞬]＿[した]。|на миг закружилась голова|feeling faint for a moment|一瞬めまいがする様子|На сильном солнце на миг закружилась голова.|I felt faint for a moment in the strong sun.
+2|ふらっと|[立ったとたん]、[めまいで]＿[した]。|пошатнуться; зайти мимоходом|swaying; dropping in casually|一瞬よろける様子。目的なく立ち寄る様子|Едва встав, я пошатнулся от головокружения.|The moment I stood up, I swayed with dizziness.
+2|ジンジン|[寒さで][指先が]＿[する]。|покалывать, гудеть|tingling, throbbing numbly|しびれるように痛む様子|От холода ломит кончики пальцев.|My fingertips are tingling with cold.
+2|パンパン|[たくさん歩いて]、[足が]＿[に張っている]。|раздутый, тугой|swollen, stuffed full|中がいっぱいで膨らんでいる様子|Я много ходил, и ноги отекли.|I walked a lot and my legs are swollen.
+2|コリコリ|[肩が]＿[に固まっている]ので、もんでもらった。|затвёрдевший (о мышцах); хрустящий|stiff and knotted; crunchy|筋肉などが固い様子。歯ごたえがある様子|Плечи совсем закаменели, и мне их размяли.|My shoulders were all knotted, so I had them massaged.
+2|ショボショボ|[寝不足で][目が]＿[する]。|слипаться, слезиться (о глазах)|bleary, of tired eyes|目が疲れてよく開かない様子|Я не выспался, и глаза слипаются.|I did not sleep enough and my eyes are bleary.
+2|ゴロッと|[目にごみが入って]、＿[する]。|что-то мешает (в глазу); перевернуться|feeling something rough in the eye; rolling over|異物がある感じ。転がる様子|В глаз попала соринка и мешает.|Something got in my eye and it feels gritty.
+2|イガイガ|[空気が乾いて]、[のどが]＿[する]。|першить|scratchy, of the throat|のどなどが刺激される様子|Воздух сухой, и першит в горле.|The air is dry and my throat feels scratchy.
+2|ギックリ|[重い物を持ち上げて]、＿[腰になった]。|(с こし) прострел в пояснице|(with こし) throwing one's back out|急に腰が痛くなること|Я поднял тяжёлое, и стрельнуло в поясницу.|I lifted something heavy and threw my back out.
+2|ピンピン|祖父は[九十歳]だが、[病気もせず]＿[している]。|бодрый, полный здоровья|alive and kicking|とても元気な様子|Дедушке девяносто, но он здоров и бодр.|My grandfather is ninety but healthy and full of life.
+2|ムキムキ|[毎日ジムで鍛えて]、[体が]＿[になった]。|мускулистый|muscular, ripped|筋肉がついている様子|Он каждый день тренируется в зале и накачался.|He works out at the gym every day and got muscular.
+2|がっしり|[兄は][肩幅が広くて]、＿[した体だ]。|крепкого сложения|sturdily built|体などが大きくて強そうな様子|У брата широкие плечи и крепкое сложение.|My older brother is broad-shouldered and sturdily built.
+2|ほっそり|[彼女は][背が高く]、＿[としている]。|стройный, тонкий|slender|細くてきれいな様子|Она высокая и стройная.|She is tall and slender.
+2|ぽっちゃり|[最近太って]、[顔が]＿[してきた]。|пухленький|plump, chubby|少し太っていてかわいらしい様子|В последнее время я поправилась, и лицо округлилось.|I have put on weight lately and my face has become plump.

@@ -1,0 +1,31 @@
+# Животные. уровень|слово (! = не брать в неверные варианты)|предложение|значение ru|en|ja|перевод ru|en
+4|ワンワン|知らない人が来ると、うちの[犬が]＿[ほえます]。|гав-гав, лай собаки|woof, a dog's bark|犬がほえる声|Когда приходит незнакомый человек, наша собака лает.|When a stranger comes, our dog barks.
+4|ニャーニャー|おなかがすいたのか、[猫が]＿[鳴いている]。|мяу-мяу, мяуканье|meow, a cat's cry|猫が鳴く声|Кошка мяукает, наверное, проголодалась.|The cat is meowing, maybe because it is hungry.
+3|モーモー|牧場に行くと、[牛が]＿[鳴いていた]。|му-му, мычание коровы|moo, a cow's cry|牛が鳴く声|На ферме мычали коровы.|At the farm, the cows were mooing.
+3|メーメー|白い[ヤギが]＿[鳴きながら]草を食べている。|ме-ме, блеяние козы или овцы|baa, the bleating of a goat or sheep|ヤギや羊が鳴く声|Белая коза блеет и ест траву.|A white goat is bleating and eating grass.
+3|ブーブー|えさの時間になると、[豚が]＿[鳴き始める]。|хрю-хрю, хрюканье|oink, a pig's grunt|豚が鳴く声|Когда приходит время кормёжки, свиньи начинают хрюкать.|At feeding time the pigs start to oink.
+3|コケコッコー|毎朝、[にわとりが]＿[と鳴いて]朝を知らせる。|кукареку|cock-a-doodle-doo|おんどりが朝に鳴く声|Каждое утро петух кукарекает, возвещая рассвет.|Every morning the rooster crows to announce the day.
+3|ピヨピヨ|小さい[ひよこが]＿[鳴きながら]親の後を歩いている。|пи-пи, писк цыплят|cheep, the peeping of chicks|ひよこが鳴く声|Маленькие цыплята пищат и идут за мамой.|Little chicks are cheeping and following their mother.
+3|チュンチュン|朝、窓の外で[すずめが]＿[鳴いていた]。|чик-чирик, чириканье воробьёв|chirp, the sound of sparrows|すずめが鳴く声|Утром за окном чирикали воробьи.|In the morning, sparrows were chirping outside the window.
+3|カーカー|夕方になると、[からすが]＿[鳴きながら]山へ帰っていく。|кар-кар, карканье|caw, a crow's cry|からすが鳴く声|Вечером вороны с карканьем возвращаются в горы.|In the evening the crows fly back to the mountains, cawing.
+3|ゲロゲロ|雨の夜は、田んぼで[かえるが]＿[鳴く]。|ква-ква, кваканье|ribbit, a frog's croak|かえるが鳴く声|Дождливыми ночами на рисовом поле квакают лягушки.|On rainy nights, frogs croak in the rice field.
+3|ガーガー|池の[あひるが]＿[鳴いて]うるさい。|кря-кря, кряканье; громкий скрип или храп|quack; also a loud rasping noise|あひるが鳴く声。うるさい音|Утки на пруду громко крякают.|The ducks on the pond are quacking noisily.
+2|ヒヒーン|[馬が]前足を上げて＿[と鳴いた]。|иго-го, ржание|neigh, a horse's cry|馬が鳴く声|Лошадь встала на дыбы и заржала.|The horse reared up and neighed.
+2|ミンミン|[夏の]公園では、一日中[せみが]＿[鳴いている]。|стрекот цикад|the shrill sound of cicadas|せみが鳴く声|В летнем парке весь день стрекочут цикады.|In the summer park, cicadas buzz all day long.
+2|リンリン|[秋の夜]、草の中で[鈴虫が]＿[鳴いている]。|звон колокольчика; пение сверчка судзумуси|ringing of a small bell; the song of a bell cricket|鈴や鈴虫の高い音|Осенней ночью в траве звенят сверчки.|On an autumn night, bell crickets are chirping in the grass.
+1|ホーホケキョ|[春になると]、山から[うぐいすの]＿[という声]が聞こえてくる。|пение японской камышовки|the song of the Japanese bush warbler|うぐいすが鳴く声|Весной с гор доносится пение камышовки.|In spring, the song of the bush warbler comes from the mountains.
+2|キャンキャン|しっぽを踏まれた[子犬が]＿[鳴いた]。|визг или тявканье маленькой собаки|yelping of a small dog|小さい犬が高い声で鳴く声|Щенок, которому наступили на хвост, завизжал.|The puppy whose tail was stepped on yelped.
+2|チューチュー|天井裏で[ねずみが]＿[鳴いている]。|пи-пи, писк мыши; звук всасывания|squeak of a mouse; sucking sound|ねずみが鳴く声。吸う音|На чердаке пищат мыши.|Mice are squeaking above the ceiling.
+2|ポッポ|[はとが]屋根の上で＿[と鳴いている]。|гули-гули, воркование голубя|coo, a pigeon's cry|はとが鳴く声|На крыше воркует голубь.|A pigeon is cooing on the roof.
+2|ガオー|動物園の[ライオンが]＿[とほえた]ので、子供が泣き出した。|рёв льва или чудовища|roar of a lion or monster|ライオンなどがほえる声|Лев в зоопарке зарычал, и ребёнок расплакался.|The lion at the zoo roared, and the child burst into tears.
+2|ブンブン|花の周りを[はちが]＿[飛んでいる]。|жужжание; рассекать воздух, размахивая чем-то|buzzing; swinging something through the air|虫が飛ぶ音。振り回す音|Вокруг цветов жужжат пчёлы.|Bees are buzzing around the flowers.
+2|パカパカ|石の道を[馬が]＿[と歩いていく]。|цок-цок, стук копыт|clip-clop of hooves|馬が歩く足音|Лошадь цокает по каменной дороге.|A horse goes clip-clopping along the stone road.
+2|ワオーン|月の夜、遠くで[おおかみが]＿[とほえていた]。|у-у-у, волчий вой|howl of a wolf|おおかみなどの遠ぼえ|Лунной ночью вдалеке выл волк.|On a moonlit night, a wolf was howling in the distance.
+2|ホーホー|夜の森で[ふくろうが]＿[鳴いている]。|ух-ух, уханье совы|hoot of an owl|ふくろうが鳴く声|В ночном лесу ухает сова.|An owl is hooting in the forest at night.
+1|カナカナ|夏の夕方、[ひぐらしが]＿[と]寂しそうに[鳴く]。|грустный стрекот вечерней цикады|the plaintive call of the evening cicada|ひぐらしが鳴く声|Летним вечером грустно стрекочет цикада хигураси.|On a summer evening, the evening cicada calls sadly.
+2|バサバサ|大きな[鳥が]＿[と羽を動かして]飛び立った。|хлопанье больших крыльев; сухие растрёпанные волосы|flapping of big wings; dry, messy hair|大きな羽や紙が動く音。乾いて乱れた様子|Большая птица захлопала крыльями и взлетела.|A big bird flapped its wings and took off.
+2|ピチピチ|釣ったばかりの[魚が]かごの中で＿[はねている]。|биться (о живой рыбе); быть свежим и полным сил|flapping like a live fish; fresh and lively|魚が元気にはねる様子。若くて元気な様子|Только что пойманная рыба бьётся в корзине.|The freshly caught fish is flapping in the basket.
+2|ニョロニョロ|草の中から[蛇が]＿[出てきた]。|извиваясь, как змея|slithering, wriggling|蛇などが体をくねらせて進む様子|Из травы, извиваясь, выползла змея.|A snake slithered out of the grass.
+1|ウジャウジャ|石をどけると、下に[虫が]＿[いて]気持ち悪かった。|кишеть, быть в огромном количестве|swarming, crawling with|小さい生き物などがたくさん集まっている様子|Я отодвинул камень, а под ним кишели насекомые, было противно.|When I moved the stone, there were insects swarming underneath. It was disgusting.
+3|ピョンピョン|[うさぎが]庭を＿[はねている]。|прыг-скок, прыжками|hopping|軽く何度もはねる様子|По саду прыгает кролик.|A rabbit is hopping around the garden.
+2|クンクン|犬が私のかばんの[においを]＿[かいでいる]。|принюхиваться|sniffing|においをかぐ様子|Собака обнюхивает мою сумку.|The dog is sniffing my bag.

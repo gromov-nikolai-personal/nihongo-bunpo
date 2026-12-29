@@ -1,0 +1,44 @@
+# Ходьба и движение
+2|テクテク|バスがないので、[駅まで]＿[と][歩いた]。|идти пешком ровным шагом|walking steadily, at a trudge|遠い道を同じ調子で歩く様子|Автобусов не было, и я шагал пешком до станции.|There was no bus, so I plodded all the way to the station.
+2|トボトボ|試合に負けて、一人で＿[と][帰った]。|плестись понуро|trudging dejectedly|元気なく歩く様子|Проиграв матч, я понуро побрёл домой.|After losing the match, I trudged home alone.
+2|スタスタ|彼は私を待たずに、＿[と][早足で行ってしまった]。|быстро и не оглядываясь (идти)|walking briskly|速く軽く歩く様子|Он не стал меня ждать и быстрым шагом ушёл.|He walked briskly off without waiting for me.
+2|ヨチヨチ|一歳になった[赤ちゃんが]＿[歩いている]。|неуверенно, как малыш (ходить)|toddling|小さい子が不安定に歩く様子|Годовалый малыш неуверенно ковыляет.|The one-year-old baby is toddling along.
+2|ヨロヨロ|[けがをした足で]＿[と立ち上がった]。|пошатываясь|staggering, unsteadily|足に力がなく、倒れそうな様子|Он поднялся, пошатываясь на раненой ноге.|He rose unsteadily on his injured leg.
+3|フラフラ|[熱があって]、[立つと]＿[する]。|шататься от слабости; бесцельно бродить|dizzy, wobbly; wandering aimlessly|力がなくて体が揺れる様子。目的なく歩く様子|У меня температура, и, когда встаю, шатает.|I have a fever and feel wobbly when I stand up.
+3|ブラブラ!|休みの日は、[目的もなく][町を]＿[歩く]のが好きだ。|бродить без цели; болтаться|strolling aimlessly; dangling|目的なく歩く様子。ぶら下がって揺れる様子|В выходной я люблю бродить по городу без цели.|On days off I like strolling around town with no aim.
+3|ウロウロ|[知らない男が]家の前を＿[していて]怖い。|слоняться туда-сюда|loitering, wandering back and forth|同じ所を行ったり来たりする様子|Перед домом слоняется незнакомец, страшно.|A stranger is loitering in front of my house and it scares me.
+2|ノロノロ|[渋滞で]、車が＿[としか進まない]。|еле-еле, черепашьим шагом|at a crawl, sluggishly|とても遅く動く様子|Из-за пробки машины еле ползут.|Because of the traffic jam, the cars only move at a crawl.
+2|ドタドタ|二階で子供が＿[と走って]、[天井に響く]。|тяжело топать|stomping, with heavy steps|重い足音を立てる様子|Наверху топают дети, и отдаётся в потолке.|Children are stomping around upstairs and it echoes through the ceiling.
+2|ドシンドシン|[象が]＿[と歩く]と、地面が揺れた。|тяжёлая поступь: бум, бум|thump, thump, of heavy steps|とても重い物が歩く音|Слон тяжело ступал, и земля дрожала.|The ground shook as the elephant thumped along.
+2|ズルズル!|[重い荷物を]＿[と引きずった]。|волочить; шумно втягивать; затягивать дело|dragging; slurping; dragging on|引きずる様子。すする音。終わらない様子|Я волок по земле тяжёлый груз.|I dragged the heavy luggage along the ground.
+2|コソコソ|弟は[親に隠れて]＿[と何かしている]。|украдкой, тайком|sneakily, on the sly|人に知られないようにする様子|Брат тайком от родителей что-то делает.|My brother is doing something on the sly, hidden from our parents.
+2|そっと!|[赤ちゃんを起こさないように]、＿[ドアを閉めた]。|тихонько, осторожно|softly, quietly|音を立てずに静かにする様子|Я тихонько закрыл дверь, чтобы не разбудить малыша.|I closed the door softly so as not to wake the baby.
+2|スイスイ|[魚が][水の中を]＿[と泳いでいる]。|легко и плавно скользить|gliding smoothly|水や空の中を軽く進む様子|Рыбы легко скользят в воде.|Fish are gliding through the water.
+3|グルグル|犬が[木の周りを]＿[回っている]。|кругами, по кругу|round and round|何度も回る様子|Собака бегает кругами вокруг дерева.|The dog is running round and round the tree.
+2|くるりと|呼ばれて、彼女は＿[後ろを振り向いた]。|разом повернуться|turning around in one motion|軽く一度回る様子|Её окликнули, и она обернулась.|Hearing her name, she turned right around.
+2|クルクル|[風車が][風で]＿[と回る]。|легко вертеться|spinning lightly|軽く何度も回る様子|Вертушка крутится на ветру.|The pinwheel spins in the wind.
+2|コロコロ|どんぐりが[坂道を]＿[転がっていく]。|катиться (о маленьком); часто меняться|rolling, of something small; changing often|小さい物が転がる様子。よく変わる様子|Жёлудь катится по склону.|An acorn rolls down the slope.
+2|ピョンと|子供が[水たまりを]＿[飛び越えた]。|легко прыгнуть один раз|with a light hop|軽く一度跳ぶ様子|Ребёнок легко перепрыгнул лужу.|The child hopped over the puddle.
+2|ひょいと|母は[重そうな箱を]＿[持ち上げた]。|с лёгкостью, играючи|lightly, with ease|軽く簡単にする様子|Мама с лёгкостью подняла тяжёлую на вид коробку.|My mother lifted the heavy-looking box with ease.
+2|さっと!|人が来ると、猫は＿[逃げてしまった]。|быстро, одним движением|quickly, in one swift motion|動作がとても速い様子|Когда подошёл человек, кошка мигом убежала.|When someone came, the cat darted away.
+2|ぱたりと|[風が]＿[やんで]、[急に静かになった]。|вдруг прекратиться|stopping abruptly|続いていたことが急に止まる様子|Ветер вдруг стих, и стало тихо.|The wind stopped all of a sudden and it became quiet.
+2|ブルブル|[寒くて][体が]＿[震える]。|дрожать всем телом|shivering, trembling|寒さや怖さで震える様子|От холода меня всего трясёт.|I am shivering with cold.
+2|ガクガク|山を下りたら、[膝が]＿[して]歩けない。|дрожать, подкашиваться (о коленях)|wobbly, shaking, of the knees|関節に力が入らず震える様子|После спуска с горы колени дрожат, не могу идти.|After coming down the mountain my knees are shaking and I cannot walk.
+2|グラグラ|[地震で][家が]＿[と揺れた]。|шататься, сильно качаться; бурно кипеть|shaking, wobbling; boiling hard|大きく揺れて安定しない様子|Во время землетрясения дом сильно качало.|The house shook in the earthquake.
+2|ぐらりと|[船が]＿[傾いた]ので、手すりにつかまった。|резко накрениться|with a sudden lurch|急に大きく揺れたり傾いたりする様子|Корабль резко накренился, и я схватился за поручень.|The ship lurched, so I grabbed the handrail.
+2|パタパタ|[うちわで]＿[と][あおぐ]。|хлопать, махать чем-то лёгким|flapping lightly|薄い物が軽く動く音や様子|Обмахиваться веером.|I fan myself with a paper fan, flap flap.
+2|ニョキニョキ|雨の後、[たけのこが]＿[と出てきた]。|расти один за другим, как грибы|sprouting up one after another|細長い物が次々に伸びる様子|После дождя один за другим вылезли побеги бамбука.|After the rain, bamboo shoots sprang up one after another.
+2|ゾロゾロ|映画が終わって、[大勢の人が]＿[と出てきた]。|вереницей, толпой|streaming out in a crowd|大勢が続いて動く様子|Фильм закончился, и толпа вереницей потянулась к выходу.|The movie ended and crowds of people came streaming out.
+2|どっと!|[電車のドアが開くと]、[人が]＿[降りてきた]。|хлынуть разом|in a rush, all at once|多くの物や人が一度に出る様子|Двери поезда открылись, и люди хлынули наружу.|When the train doors opened, people poured out.
+1|わらわら|休み時間になると、[子供たちが][校庭に]＿[と出てきた]。|высыпать врассыпную|swarming out in all directions|大勢がばらばらに出てくる様子|На перемене дети высыпали во двор.|At recess the children came swarming out into the schoolyard.
+2|ジタバタ|[捕まった魚が]＿[と暴れている]。|биться, барахтаться; напрасно суетиться|struggling, flailing|手足を動かして暴れる様子|Пойманная рыба бьётся изо всех сил.|The caught fish is thrashing about.
+2|モゾモゾ|[布団の中で]＿[と][体を動かしている]。|копошиться, ворочаться|squirming|小さくゆっくり動く様子|Он копошится под одеялом.|He is squirming around under the futon.
+2|モジモジ|[恥ずかしくて]、＿[して]話しかけられない。|мяться от смущения|fidgeting shyly|恥ずかしくて、はっきり行動できない様子|От смущения мнусь и не решаюсь заговорить.|I am so shy that I fidget and cannot speak to them.
+2|フワフワ|空に[白い雲が]＿[と浮かんでいる]。|пушистый, мягкий; парить|fluffy; floating lightly|軽くて柔らかい様子。軽く浮かぶ様子|В небе парят пушистые белые облака.|Fluffy white clouds are floating in the sky.
+2|ふわりと|[風船が]＿[空に上がった]。|мягко и легко взлететь|floating up softly|軽く浮かぶ様子|Шарик мягко поднялся в небо.|The balloon floated softly up into the sky.
+2|するりと|[ひもが]＿[ほどけた]。|легко соскользнуть|slipping smoothly|滑るように動く様子|Шнурок легко развязался.|The string slipped undone.
+2|すごすご|頼みを[断られて]、＿[と][引き返した]。|уйти ни с чем, понурив голову|crestfallen, with one's tail between one's legs|がっかりして元気なく去る様子|Мне отказали, и я ушёл ни с чем.|My request was turned down and I went back crestfallen.
+2|チョコチョコ|小さい子が[お母さんの後を]＿[とついていく]。|мелкими шажками; время от времени|with little quick steps; every now and then|小さい歩幅で動く様子。時々する様子|Малыш семенит за мамой.|The small child scurries along behind their mother.
+1|しずしず|花嫁が＿[と][上品に歩いてきた]。|чинно, плавно (идти)|gracefully, in a stately way|静かに上品に歩く様子|Невеста чинно и изящно вышла вперёд.|The bride walked in gracefully.
+2|ツカツカ|社長は[怒った顔で]＿[と][部屋に入ってきた]。|решительным шагом|striding boldly|遠慮なく進み出る様子|Директор с сердитым лицом решительно вошёл в комнату.|The president strode into the room with an angry face.
+2|ギクシャク|緊張して、[ロボットのように]＿[と歩いた]。|скованно, дёргано; натянуто|jerkily, stiffly; strained|動きや関係が滑らかでない様子|От волнения я шёл скованно, как робот.|I was so tense that I walked stiffly like a robot.

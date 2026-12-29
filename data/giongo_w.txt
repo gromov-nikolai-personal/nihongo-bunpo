@@ -1,0 +1,43 @@
+# Вода и погода
+4|ザーザー|外は[雨が]＿[降っている]から、傘だけでは足りない。|лить как из ведра|pouring rain; the sound of heavy rain|雨が強く降る音|На улице льёт как из ведра, одним зонтом не обойтись.|It is pouring outside, so an umbrella will not be enough.
+2|シトシト|朝から[細かい雨が][静かに]＿[降り続いている]。|тихо моросить|raining softly and steadily|細かい雨が静かに降る様子|С утра тихо моросит мелкий дождь.|A fine rain has been falling quietly since morning.
+3|ポツポツ|空が暗くなって、[雨が]＿[降り始めた]。|редкими каплями; понемногу, то тут, то там|in scattered drops; here and there|雨が少し降り始める様子。少しずつある様子|Небо потемнело, и начали падать редкие капли.|The sky darkened and drops of rain began to fall.
+3|パラパラ!|小雨が＿[降っているが]、[傘はいらない]くらいだ。|слегка накрапывать; рассыпаться; листать страницы|sprinkling; scattering; flipping through pages|雨が少し降る様子。ばらばらに落ちる様子|Слегка накрапывает, но зонт не нужен.|It is sprinkling a little, but not enough to need an umbrella.
+3|ゴロゴロ!|空が光って、[雷が]＿[鳴り出した]。|раскаты грома; катиться; валяться без дела|rumbling of thunder; rolling; lounging around|雷の音。転がる様子。何もしないで寝ている様子|Сверкнула молния, и загремел гром.|The sky flashed and thunder began to rumble.
+3|ビュービュー|[台風が]近づいて、[強い風が]＿[吹いている]。|сильный свист ветра|howling of a strong wind|風がとても強く吹く音|Приближается тайфун, и ветер так и воет.|A typhoon is approaching and a strong wind is howling.
+2|ヒューヒュー|古い家なので、[すき間から][冷たい風が]＿[入ってくる]。|свист ветра в щелях|whistling of wind through gaps|風がすき間などを通る高い音|Дом старый, и в щели со свистом задувает холодный ветер.|The house is old, so cold wind comes whistling in through the gaps.
+2|ソヨソヨ|[春の風が]＿[吹いて]気持ちがいい。|лёгкое дуновение ветерка|blowing gently, of a breeze|風が静かにやさしく吹く様子|Приятно веет весенний ветерок.|A spring breeze is blowing gently and it feels nice.
+1|シンシン|音もなく、[雪が]＿[と降り積もる]。|тихо и непрерывно (о снеге); пробирающий холод|falling silently and steadily, of snow|雪が静かに降り続く様子|Беззвучно падает и ложится снег.|Snow falls silently and piles up.
+3|ポカポカ|今日は[春のように暖かくて]、[体が]＿[する]。|приятное тепло|pleasantly warm|気持ちよく暖かい様子|Сегодня тепло, как весной, и телу приятно.|Today is as warm as spring and my body feels pleasantly warm.
+2|ジメジメ|[梅雨の時期は]部屋が＿[して]、[かびが]生えやすい。|сыро и неприятно; унылый|damp and unpleasant; gloomy|湿気が多くて不快な様子|В сезон дождей в комнате сыро, и легко появляется плесень.|In the rainy season the room is damp and mould grows easily.
+2|ムシムシ|風がなく、今夜は＿[して][暑くて]眠れない。|душно и влажно|hot and humid, muggy|湿気が多くて暑い様子|Ветра нет, сегодня ночью душно и жарко, не уснуть.|There is no wind and tonight is so muggy and hot that I cannot sleep.
+3|カラカラ|[水を飲んでいない]ので、[のどが]＿[だ]。|пересохший, совсем сухой|parched, completely dry|水分がなく、乾いている様子|Я не пил воды, и в горле пересохло.|I have not had any water, so my throat is parched.
+2|ひんやり|洞窟の中は＿[としていて]、[夏でも涼しい]。|прохладно на ощупь или по ощущению|pleasantly cool, chilly|冷たく感じる様子|В пещере прохладно даже летом.|It is cool inside the cave even in summer.
+2|ジャージャー|[水道の水を]＿[出したまま]にしないでください。|литься сильной струёй|gushing, of water from a tap|水が勢いよく流れる音|Не оставляйте воду из крана литься сильной струёй.|Please do not leave the tap gushing.
+3|ポタポタ|蛇口から[水が]＿[落ちている]。|кап-кап|dripping|水が少しずつ落ちる音や様子|Из крана капает вода.|Water is dripping from the tap.
+2|チョロチョロ|岩の間から、[水が][少しだけ]＿[流れている]。|тонкой струйкой; сновать туда-сюда|trickling; scurrying about|水が少し流れる様子。小さいものが動き回る様子|Между камнями тонкой струйкой течёт вода.|A little water is trickling between the rocks.
+2|ザブザブ|川の中を＿[と][水の音を立てて]歩いた。|плеск воды, когда идут вброд или стирают|splashing, as when wading or washing|水を大きく動かす音|Я шёл по реке, громко плеская водой.|I waded through the river, splashing.
+2|ザブーン|大きな[波が]＿[と岩に当たった]。|плеск большой волны|the crash of a big wave|大きな波や水の音|Большая волна с плеском ударилась о скалу.|A big wave crashed against the rock.
+2|プカプカ|海に[ボールが]＿[浮いている]。|легко покачиваться на воде; пускать дым|bobbing on water; puffing smoke|軽い物が水に浮いている様子|В море покачивается мяч.|A ball is bobbing on the sea.
+2|ブクブク|水の中で息をはくと、＿[と][泡が出る]。|пускать пузыри, бурлить; толстеть|bubbling; bloated|泡が出る音や様子。太っている様子|Если выдохнуть под водой, пойдут пузыри.|If you breathe out under water, bubbles come up.
+2|ドボン|足が滑って、[池に]＿[と落ちてしまった]。|бултых, тяжёлый всплеск|splash, plop, of something heavy|重い物が水に落ちる音|Я поскользнулся и бултыхнулся в пруд.|I slipped and fell into the pond with a splash.
+2|ポチャン|小石を投げると、＿[と][池に落ちた]。|плюх, лёгкий всплеск|plop, of something small|小さい物が水に落ちる音|Я бросил камешек, и он плюхнулся в пруд.|I threw a pebble and it plopped into the pond.
+2|ピチャピチャ|子供が[水たまりを]＿[歩いている]。|шлёпать по воде; лакать|splashing in shallow water; lapping|浅い水がはねる音|Ребёнок шлёпает по лужам.|A child is splashing through the puddles.
+2|ビシャビシャ|コップを倒して、テーブルが[水で]＿[になった]。|залитый водой|drenched, flooded with water|水がたくさんかかってぬれた様子|Я опрокинул стакан, и весь стол залило водой.|I knocked over a glass and the table was flooded with water.
+3|びっしょり|暑い中を走ったので、[汗]＿[になった]。|насквозь мокрый|soaked through|全体がひどくぬれた様子|Я бегал по жаре и весь взмок.|I ran in the heat and got soaked with sweat.
+3|ビショビショ|[傘がなくて]、[服が]＿[にぬれた]。|мокрый до нитки|soaking wet|ひどくぬれた様子|Зонта не было, и одежда промокла до нитки.|I had no umbrella and my clothes got soaking wet.
+1|グショグショ|[雨で][靴の中まで]＿[になった]。|промокший и раскисший|sopping wet, soggy|水を含んで、ひどくぬれた様子|Из-за дождя даже внутри ботинок всё промокло.|The rain left even the insides of my shoes soggy.
+2|ベチャベチャ|水を入れすぎて、[ご飯が]＿[になった]。|размокший, превратившийся в кашу|mushy, soggy|水分が多くて、べたつく様子|Я налил слишком много воды, и рис превратился в кашу.|I added too much water and the rice turned mushy.
+2|タラタラ|[額から][汗が]＿[流れてくる]。|стекать струйками; тянуть, делать вяло|trickling down; dragging on|汗や血が少しずつ流れ続ける様子|Со лба струйками стекает пот.|Sweat is trickling down my forehead.
+1|ゴボゴボ|詰まった[排水口から]＿[という音]がする。|бульканье воды в трубе|gurgling, of water in a pipe|水が泡と一緒に出たり流れたりする音|Из засорившегося слива доносится бульканье.|A gurgling sound comes from the clogged drain.
+1|コポコポ|[コーヒーメーカーが]＿[と][静かな音を立てている]。|тихое бульканье|gentle bubbling sound|液体が静かに泡立つ音|Кофеварка тихонько булькает.|The coffee maker is bubbling quietly.
+2|どんより|朝から[空が]＿[と][曇っている]。|хмурый, свинцовый (о небе)|overcast, leaden|空が暗く曇っている様子|С утра небо хмурое и затянуто тучами.|The sky has been grey and overcast since morning.
+2|からっと|湿気がなくて、＿[した][いい天気だ]。|сухо и ясно; хрустящий (о жареном)|dry and clear; crisp, of fried food|空気が乾いて気持ちよい様子。揚げ物がおいしくできた様子|Влажности нет, сухая и ясная погода.|There is no humidity. It is a nice, crisp day.
+2|ゴーゴー|[嵐の夜]、[風が]＿[と音を立てていた]。|рёв ветра или пламени|roaring, of wind or flames|風や火などの強く大きい音|В штормовую ночь ревел ветер.|On the stormy night, the wind was roaring.
+2|チラチラ|窓の外を見ると、[雪が]＿[舞っている]。|порхать (о снежинках); украдкой поглядывать|fluttering, of snowflakes; glancing repeatedly|小さい物が舞う様子。何度も少し見る様子|За окном порхают снежинки.|Outside the window, snowflakes are fluttering.
+2|うっすら|今朝、庭に[雪が]＿[と][積もっていた]。|тонким слоем, едва заметно|thinly, faintly|薄く、かすかな様子|Сегодня утром сад был припорошён снегом.|This morning there was a thin layer of snow in the garden.
+1|じっとり|緊張して、[手のひらに]＿[と][汗をかいた]。|влажный и липкий от пота|clammy, damp|湿り気を多く含んでいる様子|От волнения ладони стали влажными.|I was so nervous that my palms became clammy.
+1|なみなみ|父は[コップに]＿[とお酒を注いだ]。|до краёв (о жидкости)|filled to the brim|液体があふれそうなほどいっぱいの様子|Отец налил стакан сакэ до самых краёв.|My father poured the glass full to the brim with sake.
+2|ユラユラ|池の[水面に]月が＿[揺れて]いる。|плавно покачиваться|swaying, wavering|ゆっくり揺れる様子|На поверхности пруда колышется отражение луны.|The moon is wavering on the surface of the pond.
+3|ヒラヒラ|[桜の花びらが]＿[と散っている]。|порхая, кружась (о лепестках, листьях)|fluttering, of petals or leaves|薄くて軽い物が舞う様子|Кружась, падают лепестки сакуры.|Cherry blossom petals are fluttering down.
+1|ヒタヒタ|鍋に、[野菜が]＿[になるくらい]の[水を入れます]。|вровень, чуть покрывая (о воде); плеск у берега|just covering, of liquid; lapping|水が物をちょうど覆うくらいの様子。水が静かに寄せる様子|Налейте в кастрюлю столько воды, чтобы она едва покрывала овощи.|Pour enough water into the pot to just cover the vegetables.

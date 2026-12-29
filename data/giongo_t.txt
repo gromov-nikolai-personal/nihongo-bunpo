@@ -1,0 +1,42 @@
+# На ощупь, поверхность
+3|フカフカ|[干したばかりの][布団が]＿[で気持ちいい]。|мягкий и пышный|soft and fluffy, of bedding or bread|柔らかく膨らんでいる様子|Только что просушенный футон мягкий и пышный.|The freshly aired futon is soft and fluffy.
+3|モフモフ|[長い毛の猫を][抱くと]＿[している]。|пушистый, мягкий от густой шерсти|fluffy, furry|毛がたくさんあって柔らかい様子|Возьмёшь на руки длинношёрстную кошку, а она такая пушистая.|A long-haired cat is so fluffy when you hold it.
+3|ツルツル|[氷の道が]＿[で][滑りやすい]。|гладкий, скользкий|smooth and slippery|表面が滑らかで滑る様子|Обледенелая дорога скользкая.|The icy road is slippery.
+2|つるりと|[凍った道で]＿[滑って転んだ]。|поскользнуться|with a slip|滑る様子|Я поскользнулся на обледеневшей дороге и упал.|I slipped on the frozen road and fell.
+2|スベスベ|[クリームを塗ったら]、[肌が]＿[になった]。|гладкий, нежный (о коже)|silky smooth, of skin|触ると滑らかな様子|От крема кожа стала гладкой.|The cream made my skin silky smooth.
+3|ザラザラ|[猫の舌は][触ると]＿[している]。|шершавый|rough, gritty|表面が滑らかでない様子|Язык у кошки шершавый.|A cat's tongue feels rough.
+2|ガサガサ|[冬は][手が乾いて]＿[になる]。|огрубевший, сухой; шуршание|rough and dry; rustling|乾いて荒れた様子。物が触れ合う音|Зимой руки сохнут и грубеют.|In winter my hands get dry and rough.
+2|カサカサ|[乾燥して][唇が]＿[になった]。|сухой, шелушащийся; шелест|dry, chapped; rustling lightly|水分がない様子。軽く触れ合う音|От сухости губы потрескались.|My lips got dry and chapped.
+3|ベタベタ|[ジュースをこぼして]、[机が]＿[する]。|липкий; ласкаться напоказ|sticky; clingy|物がくっつく様子|Я пролил сок, и стол липнет.|I spilled juice and the desk is sticky.
+2|べたっと|[ガムが][靴の裏に]＿[くっついた]。|плотно прилипнуть|sticking flat|くっつく様子|К подошве прилипла жвачка.|Gum stuck flat to the sole of my shoe.
+2|ネバネバ|[納豆は]＿[して][糸を引く]。|тягучий, клейкий|sticky, slimy, stringy|粘りがある様子|Натто клейкое и тянется нитями.|Natto is sticky and stringy.
+2|ヌルヌル|[うなぎは]＿[して][つかみにくい]。|скользкий, слизистый|slimy, slippery|ぬれて滑る様子|Угорь скользкий, его трудно удержать.|Eels are slimy and hard to grab.
+1|ぬるりと|[石けんが][手から]＿[滑り落ちた]。|скользко, выскользнув|slithering, slipping|ぬれて滑る様子|Мыло выскользнуло из рук.|The soap slipped out of my hand.
+2|プニプニ|[赤ちゃんの][ほおを触ると]、＿[している]。|мягкий и пухлый на ощупь|squishy, pudgy|柔らかくて弾力がある様子|Щёчки у малыша мягкие и упругие.|The baby's cheeks are soft and squishy.
+2|プルプル|[スプーンで触ると]、[ゼリーが]＿[揺れた]。|дрожать, как желе|jiggly, wobbling|柔らかい物が小さく揺れる様子|Я тронул желе ложкой, и оно задрожало.|The jelly jiggled when I touched it with a spoon.
+2|ブヨブヨ|[古いみかんが][腐って]＿[になった]。|дряблый, размякший|flabby, mushy|柔らかく膨らんで締まりがない様子|Старый мандарин сгнил и размяк.|The old mandarin rotted and went mushy.
+2|グニャグニャ|[熱で][プラスチックが]＿[に曲がった]。|мягкий и перекрученный|limp, twisted out of shape|柔らかくて形が崩れる様子|От жара пластик размяк и искривился.|The plastic bent out of shape in the heat.
+2|ぐにゃりと|[ろうそくが][熱で]＿[曲がった]。|размякнув, согнуться|bending limply|力なく曲がる様子|Свеча размякла от жары и согнулась.|The candle softened and bent in the heat.
+2|ゴツゴツ|[岩だらけの][道は]＿[していて]歩きにくい。|неровный, каменистый, угловатый|rugged, craggy|固くてでこぼこしている様子|Каменистая дорога неровная, идти трудно.|The rocky path is rugged and hard to walk on.
+2|デコボコ|[道が]＿[なので]、[車がよく揺れる]。|в ямах и буграх|bumpy, uneven|高い所と低い所がある様子|Дорога в ямах, машину трясёт.|The road is bumpy, so the car shakes a lot.
+2|ギザギザ|[のこぎりの刃は]＿[している]。|зубчатый, зазубренный|jagged, serrated|のこぎりの歯のような形の様子|Лезвие пилы зубчатое.|The blade of a saw is jagged.
+2|トゲトゲ|[サボテンは]＿[なので]、[触らないでください]。|колючий|spiky, thorny|とげがたくさんある様子|Кактус колючий, не трогайте.|The cactus is spiky, so please do not touch it.
+2|サラサラ!|[髪を洗ったら]、[絡まらずに]＿[になった]。|гладкий и рассыпчатый; журчание|silky, free-flowing; murmuring of a stream|乾いて滑らかな様子。軽く流れる様子|После мытья волосы стали гладкими и не путаются.|After washing, my hair was silky and free of tangles.
+2|しっとり|[このケーキは][パサパサしないで]、＿[している]。|нежно-влажный|moist, pleasantly soft|ほどよく水分がある様子|Этот кекс не сухой, а нежный и влажный.|This cake is not dry. It is nice and moist.
+2|パリパリ|[新しい][シーツは][のりが利いて]＿[している]。|хрустящий, накрахмаленный|crisp, starchy|薄くて張りがある様子。軽い歯ごたえの様子|Новая простыня накрахмалена и хрустит.|The new sheets are starched and crisp.
+2|ゴワゴワ|[洗いすぎた][タオルが]＿[で痛い]。|жёсткий, задубевший|stiff and scratchy, of cloth|布などが固い様子|Застиранное полотенце жёсткое и царапает.|The over-washed towel is stiff and scratchy.
+2|ピタピタ|[ズボンが小さくて]、[足に]＿[だ]。|в обтяжку; лёгкое шлёпанье|skin-tight; light slapping|体にぴったりつく様子。軽く当たる音|Брюки малы и в обтяжку.|The trousers are too small and skin-tight.
+2|ぴったり!|[この靴は][サイズが]＿[だ]。|точь-в-точь, впору|perfectly, exactly right|ちょうど合う様子|Эти туфли как раз впору.|These shoes fit perfectly.
+2|フサフサ|[犬の][しっぽの毛が]＿[している]。|густой, пышный (о волосах)|bushy, thick, of hair|毛がたくさんある様子|У собаки пышный хвост.|The dog has a bushy tail.
+2|モコモコ|[羊の毛の][セーターは]＿[して][温かい]。|пышный, ворсистый|fuzzy, puffy, fleecy|柔らかく厚く膨らむ様子|Свитер из овечьей шерсти пышный и тёплый.|The woolly jumper is fleecy and warm.
+2|チリチリ|[火に近づきすぎて]、[髪の先が]＿[になった]。|мелко скрученный, опалённый|frizzled, crinkly|細かく縮れた様子|Я слишком близко подошёл к огню, и кончики волос скрутились.|I got too close to the fire and the ends of my hair frizzled.
+2|クシャクシャ|[紙を][手で丸めて]＿[にした]。|скомканный, мятый|crumpled, creased|紙や布にしわができた様子|Я скомкал бумагу.|I crumpled the paper into a ball.
+2|しわくちゃ|[アイロンをかけていない]ので、[シャツが]＿[だ]。|весь мятый, в складках|wrinkled all over|しわが多い様子|Рубашка не глажена и вся мятая.|The shirt has not been ironed and is all wrinkled.
+2|シャリシャリ|[凍った][果物を食べると]、＿[する]。|хрустеть, как ледок|crunchy like ice, slushy|氷などを軽くかむ音や感じ|Замороженные фрукты хрустят, как ледок.|Frozen fruit has an icy crunch.
+2|ポコポコ|[壁に][小さな穴が]＿[と空いている]。|во вмятинах, дырочках тут и там|dotted with holes or bumps|小さい穴や膨らみがたくさんある様子|В стене тут и там дырочки.|The wall is dotted with little holes.
+2|ふんわり|[焼きたての][パンは]＿[している]。|воздушный, лёгкий|light and airy|軽く柔らかく膨らんでいる様子|Свежеиспечённый хлеб воздушный.|Freshly baked bread is light and airy.
+2|ぶかぶか|[兄の服は][大きすぎて]＿[だ]。|слишком велик, болтается|baggy, too big|服や靴が大きすぎる様子|Одежда брата мне велика, болтается.|My brother's clothes are too big and baggy on me.
+2|ユルユル|[やせたので]、[ズボンが]＿[になった]。|свободный, спадающий|loose|きつくなくて緩い様子|Я похудел, и брюки стали спадать.|I lost weight and my trousers became loose.
+2|きつきつ|[荷物を入れすぎて]、[かばんの中が]＿[だ]。|впритык, битком|crammed tight|余裕がなくて詰まっている様子|Я положил слишком много вещей, сумка набита битком.|I packed too much and my bag is crammed tight.
+2|ベトベト|[油で][手が]＿[になった]。|липкий, сальный|greasy and sticky|油や汗などでくっつく様子|Руки стали липкими от масла.|My hands got greasy and sticky with oil.
+2|シワシワ|[長くお風呂に入って]、[指が]＿[になった]。|сморщенный|wrinkly, shrivelled|しわがたくさんある様子|Я долго сидел в ванне, и пальцы сморщились.|After a long bath my fingers went wrinkly.
