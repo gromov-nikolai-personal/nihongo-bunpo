@@ -1,6 +1,7 @@
 // Машинный перевод, сингальский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.si={"Add to your phone’s home screen so you don’t lose it":"නැති නොවන ලෙස දුරකථනයේ මුල් තිරයට එක් කරන්න",
 "Add to your phone’s home screen":"දුරකථනයේ මුල් තිරයට එක් කරන්න",
+"Topics will appear here soon.":"මාතෘකා ඉක්මනින් මෙහි එක් වේ.",
 "Other topics":"වෙනත් මාතෘකා",
 "{A} of {B} selected":"{B} න් {A} ක් තෝරා ඇත",
 "Select all":"සියල්ල තෝරන්න",

@@ -1,6 +1,7 @@
 // Машинный перевод, китайский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.zh={"Add to your phone’s home screen so you don’t lose it":"添加到手机主屏幕，以免找不到",
 "Add to your phone’s home screen":"添加到手机主屏幕",
+"Topics will appear here soon.":"主题即将推出。",
 "Other topics":"其他主题",
 "{A} of {B} selected":"已选 {A} / {B}",
 "Select all":"全选",

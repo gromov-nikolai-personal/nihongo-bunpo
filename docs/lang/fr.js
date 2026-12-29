@@ -1,6 +1,7 @@
 // Машинный перевод, французский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.fr={"Add to your phone’s home screen so you don’t lose it":"Ajouter à l’écran d’accueil du téléphone pour ne pas la perdre",
 "Add to your phone’s home screen":"Ajouter à l’écran d’accueil du téléphone",
+"Topics will appear here soon.":"Des thèmes arriveront bientôt ici.",
 "Other topics":"Autres thèmes",
 "{A} of {B} selected":"{A} sur {B} choisis",
 "Select all":"Tout choisir",

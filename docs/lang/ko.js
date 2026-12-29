@@ -1,6 +1,7 @@
 // Машинный перевод, корейский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.ko={"Add to your phone’s home screen so you don’t lose it":"잃어버리지 않도록 휴대폰 홈 화면에 추가",
 "Add to your phone’s home screen":"휴대폰 홈 화면에 추가",
+"Topics will appear here soon.":"곧 주제가 추가됩니다.",
 "Other topics":"다른 주제",
 "{A} of {B} selected":"{B}개 중 {A}개 선택",
 "Select all":"모두 선택",

@@ -1,6 +1,7 @@
 // Машинный перевод, португальский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.pt={"Add to your phone’s home screen so you don’t lose it":"Adicionar à tela inicial do celular para não perder",
 "Add to your phone’s home screen":"Adicionar à tela inicial do celular",
+"Topics will appear here soon.":"Em breve haverá temas aqui.",
 "Other topics":"Outros temas",
 "{A} of {B} selected":"{A} de {B} escolhidos",
 "Select all":"Escolher todos",

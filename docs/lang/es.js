@@ -1,6 +1,7 @@
 // Машинный перевод, испанский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.es={"Add to your phone’s home screen so you don’t lose it":"Añadir a la pantalla de inicio del móvil para no perderla",
 "Add to your phone’s home screen":"Añadir a la pantalla de inicio del móvil",
+"Topics will appear here soon.":"Pronto habrá temas aquí.",
 "Other topics":"Otros temas",
 "{A} of {B} selected":"{A} de {B} elegidos",
 "Select all":"Elegir todos",

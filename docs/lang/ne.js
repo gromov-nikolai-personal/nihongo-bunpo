@@ -1,6 +1,7 @@
 // Машинный перевод, непальский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.ne={"Add to your phone’s home screen so you don’t lose it":"नहराओस् भन्नका लागि फोनको होम स्क्रिनमा थप्नुहोस्",
 "Add to your phone’s home screen":"फोनको होम स्क्रिनमा थप्नुहोस्",
+"Topics will appear here soon.":"यहाँ चाँडै विषयहरू थपिनेछन्।",
 "Other topics":"अन्य विषय",
 "{A} of {B} selected":"{B} मध्ये {A} छानिएको",
 "Select all":"सबै छान्नुहोस्",

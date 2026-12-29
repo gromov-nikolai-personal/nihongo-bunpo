@@ -1,6 +1,7 @@
 // Машинный перевод, вьетнамский. Носитель языка не проверял. Слева английская строка, справа перевод
 LANG.vi={"Add to your phone’s home screen so you don’t lose it":"Thêm vào màn hình chính điện thoại để không bị thất lạc",
 "Add to your phone’s home screen":"Thêm vào màn hình chính điện thoại",
+"Topics will appear here soon.":"Các chủ đề sẽ sớm có ở đây.",
 "Other topics":"Chủ đề khác",
 "{A} of {B} selected":"đã chọn {A}/{B}",
 "Select all":"Chọn tất cả",
