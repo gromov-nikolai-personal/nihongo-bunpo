@@ -129,7 +129,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 </main>
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=23"></script><script src="keigo.js?v=23"></script><script src="texts.js?v=23"></script><script src="keigo-texts.js?v=23"></script><script src="cond.js?v=23"></script><script src="cond-texts.js?v=23"></script><script src="jita.js?v=23"></script><script src="jita-texts.js?v=23"></script><script src="yari.js?v=23"></script><script src="yari-texts.js?v=23"></script><script src="sou.js?v=23"></script><script src="sou-texts.js?v=23"></script><script src="hazu.js?v=23"></script><script src="hazu-texts.js?v=23"></script><script src="joshi.js?v=23"></script><script src="joshi-texts.js?v=23"></script><script src="backup.js?v=23"></script><script src="voice.js?v=23"></script><script src="events.js?v=23"></script>
+<script src="data.js?v=24"></script><script src="keigo.js?v=24"></script><script src="texts.js?v=24"></script><script src="keigo-texts.js?v=24"></script><script src="cond.js?v=24"></script><script src="cond-texts.js?v=24"></script><script src="jita.js?v=24"></script><script src="jita-texts.js?v=24"></script><script src="yari.js?v=24"></script><script src="yari-texts.js?v=24"></script><script src="sou.js?v=24"></script><script src="sou-texts.js?v=24"></script><script src="hazu.js?v=24"></script><script src="hazu-texts.js?v=24"></script><script src="joshi.js?v=24"></script><script src="joshi-texts.js?v=24"></script><script src="backup.js?v=24"></script><script src="voice.js?v=24"></script><script src="events.js?v=24"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -145,7 +145,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=23`),TRS[v]||script(`tr/${v}.js?v=23`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=24`),TRS[v]||script(`tr/${v}.js?v=24`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Новая тема: файл с данными, запись здесь, место в IDS и строка task в UI (texts.js). lv: примерный уровень JLPT, на котором эту грамматику проходят
 const TOPICS={
