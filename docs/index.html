@@ -149,7 +149,7 @@ self.LANG={};self.TRS={}; // TRS: переводы предложений на �
 
 // Статистика (events.js), словарь событий в ANALYTICS.md. Без модуля вызовы ничего не делают
 const track=(name,params)=>self.EVENTS?.track(name,params);
-const setLang=v=>{if(v!==S.lang)track('LANGUAGE_CHANGED',{VALUE:v});S.lang=v;save()};
+const setLang=v=>{if(v!==S.lang)track('LANGUAGE_CHANGED',{VALUE:v});S.lang=v;S.langSet=1;save()};
 
 const tr=s=>LANG[S.lang]?.[s]??s;
 const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map(([k,r])=>tr(k).replace('{R}',()=>r&&tr(r))).join(S.lang==='zh'?'':' '):tr(a[1])};
@@ -186,8 +186,10 @@ const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,voice:'btn',stat
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
-// язык по умолчанию: первый из языков системы, который у нас есть, иначе английский
-if(!isLang(old.lang))S.lang=(navigator.languages||[]).map(l=>l.toLowerCase().split('-')[0]).find(isLang)||'en';
+// язык по умолчанию: первый из языков браузера, который у нас есть, иначе английский. Японский часто стоит первым у тех, кто его учит или живёт в Японии,
+// поэтому уступает другому языку из списка, кроме английского: он бывает в списке и у японцев. Кто выбрал язык сам (langSet) или уже отвечал, у того он не меняется
+{const l=(navigator.languages||[navigator.language||'']).map(l=>l.toLowerCase().split('-')[0]).filter(isLang),auto=l[0]==='ja'&&l.find(x=>x!=='ja'&&x!=='en')||l[0]||'en';
+ if(!isLang(old.lang)||old.lang==='ja'&&l[0]==='ja'&&!old.langSet&&!Object.keys(old.stat||{}).length)S.lang=auto}
 S.topics=[...new Set([...S.topics,...IDS.filter(k=>S.known&&!S.known.includes(k))])];S.known=[...IDS];
 S.topics=S.topics.filter(k=>TOPICS[k]);if(!Array.isArray(S.open))S.open=[];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -348,7 +350,7 @@ async function pickFile(){
 function mergeFile(){
   const d=incoming;if(!d)return;const old={...S},m=BACKUP.merge(S,d);
   if(!Object.keys(S.stat).length){ // на пустом устройстве берём из файла и настройки
-    if(isLang(d.lang))S.lang=d.lang;
+    if(isLang(d.lang)){S.lang=d.lang;S.langSet=1}
     if(typeof d.furi==='boolean')S.furi=d.furi;
     if(Array.isArray(d.levels)){const l=[5,4,3,2,1].filter(x=>d.levels.includes(x));if(l.length)S.levels=l}
     if(Array.isArray(d.topics)&&Array.isArray(d.known)){const k=IDS.filter(x=>d.topics.includes(x)||!d.known.includes(x));S.topics=k}
