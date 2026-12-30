@@ -53,7 +53,7 @@ kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw
   src.forEach(([topic,f,place,code])=>fs.readFileSync(path.join(root,'data',f+'.txt'),'utf8').split(/\r?\n/).forEach((l,n)=>{
     if(!l||l[0]==='#')return; const at=f+':'+(n+1);let F=l.split(/\|(?![^{]*\})/);
     const gi=topic==='giongo'&&giongo.all.find(o=>o.at===at);if(gi){if(gi.bad)errs.push(at+' поля');F=[gi.lv,gi.g,gi.word,'-',gi.s,'-','-',gi.ru,gi.en]}
-    const ka=topic==='kanji'&&kanji.all.find(o=>o.at===at);if(ka)F=[ka.lv,'k',ka.word,'-',ka.s,'-','-',ka.ru,ka.en];
+    const ka=topic==='kanji'&&kanji.all.find(o=>o.at===at&&o.s);if(ka)F=[ka.lv,'k',ka.word,'-',ka.s,'-','-',ka.ru,ka.en];
     if(topic==='cond'||topic==='jita'||topic==='sou')F.splice(5,0,'-','-');if(topic==='yari')F.splice(2,0,'-');
     if(topic==='joshi'){F.splice(2,0,'-','-');F.splice(5,0,'-','-')}
     if(topic==='hazu'){F.splice(2,0,'-');F.splice(5,0,'-','-')}
@@ -101,7 +101,7 @@ w=c.w;
     if(g==='k'){const pre=kana.slice(0,-2);k=forms(pre+'こる','1',t);k[0]=t[0]==='る'?kana+t.slice(1):forms(pre+'きる','1',t)[0]}
     opts=w.map((x,i)=>{const a=align(x,k[i]);if(!a){errs.push(at+' align '+x+k[i]);return x}return enc(a)});
     }}
-    if(new Set(w.filter(Boolean)).size<4)errs.push(at+' одинаковые варианты');
+    if(new Set(w.filter(Boolean)).size<(ka&&kanji.SAME.includes(ka.t)?Math.max(2,w.length):4))errs.push(at+' одинаковые варианты');
     // предложение
     let clue=false,chars=[];for(const c of s){if(c==='[')clue=true;else if(c===']')clue=false;else chars.push([c,clue])}
     if(clue)errs.push(at+' скобки');
@@ -130,7 +130,9 @@ w=c.w;
   }));
   if(lvWarn.length)console.log('ВНИМАНИЕ: предложение легче своих слов (уровень или data/jlpt_extra.txt):\n  '+lvWarn.join('\n  '));
   const all=Object.values(out).flat();
-  const more=kanji.write(out.kanji,path.join(root,'docs','kanji.js'));
+  // слова без предложения (первые в парах 反対語): уровень и фуригана
+  for(const o of kanji.all)if(!o.s){const l=jlpt.level(o.word,o.read);if(!l&&![1,2,3,4,5].includes(+o.lv)||l&&l!==+o.lv)errs.push(`${o.at} уровень ${o.word}: N${o.lv}, в списке N${l}`);if(!align(o.word,o.read))errs.push(o.at+' чтение не по слову '+o.word)}
+  const more=kanji.write(out.kanji,path.join(root,'docs','kanji.js'),o=>enc(align(o.word,o.read)||[]));
   if(new Set([...all.map(o=>o[0]),...more]).size!==all.length+more.length)errs.push('повтор id');
   const write=(file,name,opts,rows)=>fs.writeFileSync(path.join(root,'docs',file),`// Файл создан tools/build.js. Правьте data/*.txt\n// [id, уровень, схема, верная форма, глагол, ${opts}, X, Y, ru, en]\nconst ${name}=[\n`+rows.map(o=>JSON.stringify(o)).join(',\n')+'\n];\n');
   write('data.js','DATA','группа, предложение, [простая,受身,使役,使役受身]',out.voice);

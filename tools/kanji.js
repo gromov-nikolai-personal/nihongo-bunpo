@@ -1,10 +1,20 @@
 // Слова по темам (漢字・語彙): data/kanji_<тема>.txt и общий разбор data/kanji_parts.txt -> docs/kanji.js
 // Из каждой строки приложение делает до пяти вопросов: 0 чтение, 1 значение, 2 значение -> слово, 3 чтение -> слово, 4 предложение -> слово. У слов каной нет 0 и 3
+// Особые темы (KINDS): 慣用句 без вопросов о чтении; 同音異義語 и 同訓異字: варианты это слова с тем же чтением; 反対語: строка это пара, вопрос 5 «слово -> противоположное» для обоих слов, предложение только для второго
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),D=path.join(__dirname,'..','data');
-const TOPICS=['shigoto','machi','ryouri','ie','kazoku','byouin','jikan','kaimono','tenki','shizen','gakkou','kimochi','tetsuzuki','keizai','seiji','saigai','ryokou','bunka','shumi','jouhou'];
+const TOPICS=['shigoto','machi','ryouri','ie','kazoku','byouin','jikan','kaimono','tenki','shizen','gakkou','kimochi','tetsuzuki','keizai','seiji','saigai','ryokou','bunka','shumi','jouhou','fukushi','yoji','kanyouku','hantai','douon','doukun'],
+ KINDS={kanyouku:[1,2,4],hantai:[4,5],douon:[2,4],doukun:[2,4]},SAME=['douon','doukun'];
 const md=s=>crypto.createHash('md5').update(s).digest('hex'),lines=f=>fs.readFileSync(path.join(D,f),'utf8').split(/\r?\n/).map((l,n)=>({l,n:n+1})).filter(x=>x.l&&x.l[0]!=='#');
 // близкие по смыслу слова: не предлагаем вместе там, где выбирают по значению
 const NEAR=[
+ // 副詞
+ 'とても 非常に ずいぶん かなり 極めて 大いに よほど 最も 大幅に','もっと さらに 一層 ますます はるかに','だんだん 徐々に 次第に ますます 着々と','少し わずか たった 多少 若干 せいぜい','多分 おそらく きっと どうやら やはり','必ず きっと ぜひ 常に','全部 ほとんど ほぼ 大体 一切 まったく','大体 およそ ほぼ ざっと ほとんど','あまり さほど 全然 少しも まったく 一切 決して 一向に 到底 ろくに めったに 別に','すぐに さっそく 至急 直ちに たちまち とっさに まもなく 急に','急に ふと たちまち とっさに','また 再び 改めて','とうとう ついに ようやく いよいよ 結局 なかなか やがて','もう 既に まだ いまだに 今さら','特に とりわけ 最も 主に','しばらく 当分 一旦 とりあえず','まず とりあえず 一旦 そもそも','いつか いずれ そのうち やがて まもなく 今にも','以前 かつて もともと 既に','常に 絶えず しょっちゅう しばしば たびたび 相変わらず','しばしば たびたび しょっちゅう 次々と','ふと 思わず つい とっさに なんとなく','わざと わざわざ あえて せっかく','偶然 たまたま ふと 思わず','一斉に 同時に 一気に','別に 特に','果たして 本当に 実際','まもなく いよいよ','以前 前もって 事前に あらかじめ','案外 急に 偶然','何とか なんとなく','とても 大いに 本当に','一斉に 全部','もし 仮に 万一 たとえ','例えば いわば いわゆる つまり 要するに まるで','いわば まるで つまり','実は 実際 本当に 確かに まさに','やはり 案の定 さすが 当然','せめて 少なくとも','案外 まさか','割と 比較的 かなり 案外 なかなか ずいぶん','どうしても 何とか ぜひ なかなか 必ず','なんとなく なぜか','むしろ かえって 逆に いっそ','それぞれ いちいち 互いに','一人で 自ら 直接 自然に 勝手に','勝手に 無理に こっそり','あらかじめ 前もって 事前に','もちろん 当然 確かに 必ず','ひたすら 黙々と','一概に 必ずしも','到底 なかなか どうしても','どうか ぜひ','もともと そもそも','一気に たちまち すぐに','なるべく ぜひ','とにかく どうせ とりあえず いずれ','いくら たとえ','結局 要するに どうせ',
+ // 四字熟語
+ '一石二鳥 一挙両得','自業自得 因果応報','一生懸命 一心不乱 無我夢中 不眠不休 悪戦苦闘 四苦八苦 試行錯誤 七転八起','春夏秋冬 四季折々 花鳥風月 山紫水明','半信半疑 疑心暗鬼','異口同音 以心伝心 意気投合 一致団結 付和雷同','意気消沈 自暴自棄','絶体絶命 危機一髪 起死回生 前途多難','一喜一憂 一進一退 一長一短 波乱万丈 喜怒哀楽','一部始終 徹頭徹尾 起承転結','一刻千金 一朝一夕 一期一会 千載一遇','一朝一夕 電光石火 日進月歩','十人十色 千差万別 適材適所','前代未聞 空前絶後 千載一遇 言語道断','公明正大 正々堂々 誠心誠意','臨機応変 用意周到','支離滅裂 理路整然','針小棒大 美辞麗句 自画自賛 我田引水','優柔不断 付和雷同 八方美人','晴耕雨読 自給自足','単刀直入 一目瞭然','温故知新 心機一転 日進月歩','自業自得 責任転嫁','天真爛漫 完全無欠','油断大敵 弱肉強食',
+ // 慣用句
+ '口が軽い 口が滑る 口を割る','開いた口が塞がらない 耳を疑う','耳が痛い 耳にたこができる','耳に入る 耳を傾ける 耳が遠い','目がない 気に入る 口に合う 喉から手が出る 気になる','目が回る 手が離せない 猫の手も借りたい 手が足りない 気が遠くなる','手がかかる 骨が折れる 手も足も出ない 手に負えない さじを投げる','目に入れても痛くない 気に入る','目の敵にする 白い目で見る','鼻が高い 鼻にかける 胸を張る','顔から火が出る 顔に泥を塗る','頭に来る 腹が立つ 腹を立てる 気が短い','頭を下げる 頭が上がらない','首を突っ込む 口を出す 足を引っ張る','肩を持つ 手を貸す','肩を落とす 肩の荷が下りる','腕が上がる 腕を磨く 目が高い','手を貸す 手を借りる','手を抜く 油を売る','腹を割る 水に流す 口が滑る 口を割る','気が合う 馬が合う 気が置けない','気が長い 気が弱い 気が強い','気がつく 目が覚める','気にする 気になる','水の泡 さじを投げる','目と鼻の先 猫の額','雲の上の人 赤の他人','目を盗む 猫をかぶる','足を運ぶ 顔を出す','首をかしげる 二の足を踏む','ごまをする 猫をかぶる','棚に上げる 揚げ足を取る','首を長くする 喉から手が出る 気になる','気に入る 馬が合う 気が合う','頭を冷やす 水に流す','目を引く 目を通す',
+ // 反対語
+ '大きい 太い 長い 広い 高い 多い 厚い 深い 重い 強い','小さい 細い 短い 狭い 低い 少ない 薄い 浅い 軽い 弱い','硬い 強い 重い','柔らかい 弱い 軽い','明るい 新しい','暗い 古い','早い 近い','遅い 遠い 古い','増える 太る 集まる 生まれる','減る 痩せる 散る 死ぬ','開ける 始まる 入る 乗る 起きる 生まれる','閉める 終わる 出る 降りる 寝る 死ぬ','拾う 買う 借りる 習う 覚える','捨てる 売る 貸す 教える 忘れる','押す 入る','引く 出る','賛成 許可','反対 禁止 差別','安全 平和 無罪 正常','危険 戦争 有罪 異常','便利 有利 得意 上手','不便 不利 苦手 下手','原因 開始','結果 終了','入学 出発 開始 入院 結婚 建設','卒業 到着 終了 退院 離婚 破壊','成功 合格 満足 最高 楽観的','失敗 不合格 不満 最低 悲観的','輸出 支出 供給 出発','輸入 収入 需要 到着','増加 拡大 上昇 延長','減少 縮小 下降 短縮','収入 貯金 黒字','支出 借金 赤字 消費','生産 供給 建設 輸出','消費 需要 破壊','出席 入学','欠席 卒業','権利 理想','義務 現実','全体 多数 以上','部分 少数 以下','自然 人工','平等 差別 平和','長所 得意 味方','短所 苦手 敵','先輩 上司 父親','後輩 部下 母親','積極的 楽観的','消極的 悲観的','具体的 客観的 絶対的 単純','抽象的 主観的 相対的 複雑','加害者 生産者 有罪','被害者 消費者 無罪','前半 過去','後半 未来','得意 上手','苦手 下手','悪化する 痩せる','治る 太る','無料 有料','単純 便利','複雑 不便',
  // 経済
  '経済 景気 産業 商業','景気 好況','不況 デフレ 景気','円安 円高 為替','為替 通貨 外貨 紙幣','株 株価 株主','株主 投資家 経営者','投資 融資 資金 資本','貿易 輸出 輸入','貿易 取引 売買 商業','輸出 進出','関税 増税 減税','需要 消費','供給 生産者 製造 補助','消費 消費者','生産者 製造業 製造','労働者 銀行員 労働','産業 工業 製造業 商業 農業','製造 製造業 工業','大企業 中小企業','労働 雇用','賃金 人件費 コスト','人手不足 失業率','増加 上昇 拡大 値上がり 上がる 伸びる 発展','減少 低下 下落 縮小 値下がり 下がる 落ち込む','変動 上昇 下落','割合 統計 平均','競争 独占','合併 買収','損失 損害 負債 損する','得する 儲かる 儲ける','負債 ローン 融資 国債','破産 貧困','利息 金利','資金 資産 財産 資本','不動産 財産 資産 地価','財政 家計 経済','原料 原油 燃料','輸送 物流','小売 商業 売買','格差 貧困','国際 海外 グローバル','国内 海外','負担 損失','補助 補償 供給','値上がり インフレ 株価','値下がり デフレ','売れる 儲かる 伸びる','予測 統計',
  // 政治・法律
@@ -51,31 +61,36 @@ const NOUN=['匂い','好き嫌い','お祝い','片思い','お見合い','知�
 const pos=w=>NOUN.includes(w)?'n':NA.includes(w)?'na':!K.test(w)?'n':/[ぁ-ん]/.test(w)&&/[うくぐすつぬぶむる]$/.test(w)?'v':/[一-龯々](し|ずかし|まし|もし|な|た|か|る|っぱ|らか|かし|ただし|き|さ)?い$/.test(w)?'adj':'n';
 const errs=[],parts={},usedP=new Set();
 for(const{l,n}of lines('kanji_parts.txt')){const[k,...m]=l.split('|');if(m.length!==3||!m.every(Boolean)||parts[k])errs.push('kanji_parts:'+n+' '+l);parts[k]=m}
-const all=TOPICS.flatMap(t=>lines(`kanji_${t}.txt`).map(({l,n})=>{
-  const f=l.split('|'),[lv,word,read,pt,mr,me,mj,bad,s,sb,ru,en]=f,at=`kanji_${t}:${n}`,kana=!K.test(word);
-  if(f.length!==12)errs.push(at+' поля '+f.length);
-  const o={t,at,lv,word,read,kana,mean:[mr,me,mj],bad:bad?bad.split(','):null,s,sb:sb.split(','),ru,en,parts:pt==='-'?[]:pt.split('+')};
-  if(kana!==!bad||bad&&new Set([...o.bad,read]).size!==4)errs.push(at+' неверные чтения');
+// строка файла -> поля обычной темы; у 反対語 из строки выходят два слова
+const split=(t,f)=>SAME.includes(t)?f.length===9&&[[...f.slice(0,3),'*',...f.slice(3,6),'',f[6],'',...f.slice(7)]]:f.length===12&&(t==='hantai'?[[...f.slice(0,3),'*',...f[3].split('~'),'','','','','',f[5]],[...f.slice(4,7),'*',...f[7].split('~'),'',f[8],f[9],f[10],f[11],f[1]]]:[f]);
+const all=TOPICS.flatMap(t=>lines(`kanji_${t}.txt`).flatMap(({l,n})=>{const L=split(t,l.split('|'));if(!L){errs.push(`kanji_${t}:${n} поля`);return[]}return L.map(f=>{
+  const[lv,word,read,pt,mr,me,mj,bad,s,sb,ru,en,opp]=f,at=`kanji_${t}:${n}`,kana=!K.test(word),kinds=KINDS[t];
+  const o={t,at,lv,word,read,kana,mean:[mr,me,mj],bad:bad?bad.split(','):null,s,sb:sb?sb.split(','):null,ru,en,opp,parts:pt==='-'?[]:pt==='*'?word.length>1?[...new Set(word)].filter(c=>/[一-龯]/.test(c)):[]:pt.split('+')};
+  if(!o.mean.every(Boolean)||o.mean.length!==3)errs.push(at+' значение');
+  if(!kinds&&kana!==!bad||bad&&new Set([...o.bad,read]).size!==4)errs.push(at+' неверные чтения');
   for(const p of o.parts)usedP.add(p);for(const p of o.parts)if(!parts[p])errs.push(at+' нет части '+p);else if(![...p].some(c=>word.includes(c)))errs.push(at+' часть не из слова '+p);
-  return o}));
+  return o})}));
 for(const p in parts)if(!usedP.has(p))errs.push('kanji_parts: лишняя часть '+p);
 for(const t of TOPICS){const T=all.filter(o=>o.t===t),by=Object.fromEntries(T.map(o=>[o.word,o])),used=[{},{},{}];
   if(new Set(T.map(o=>o.word)).size!==T.length)errs.push(t+' повтор слова');
+  // слова с тем же чтением: сами себе варианты
+  if(SAME.includes(t)){for(const o of T){const r=T.filter(c=>c!==o&&c.read===o.read).map(c=>c.word);if(!r.length||r.length>3)errs.push(o.at+' слов с тем же чтением '+(r.length+1));o.o1=o.o3=null;o.o2=o.sb=r}continue}
   for(const o of T){
-    if(o.sb.length!==3||new Set([...o.sb,o.word]).size!==4)errs.push(o.at+' варианты предложения');for(const w of o.sb)if(!by[w])errs.push(o.at+' нет слова '+w);
-    const pick=(n,ok)=>{const u=used[n],cost=c=>-9*ks(c.word).filter(k=>o.word.includes(k)).length+(pos(c.word)===pos(o.word)?0:60)+(c.kana===o.kana?0:30)+2*Math.abs(c.word.length-o.word.length)+3*(u[c.word]||0)+parseInt(md(o.word+n+c.word).slice(0,4),16)/65536,r=[];
-      for(const c of T.filter(c=>c!==o&&ok(c)).sort((a,b)=>cost(a)-cost(b))){if(r.length<3&&!r.some(x=>near(x.word,c.word)&&n<2&&ks(x.word).every(k=>!o.word.includes(k)))){r.push(c);u[c.word]=(u[c.word]||0)+1}}
+    if(o.sb)if(o.sb.length!==3||new Set([...o.sb,o.word]).size!==4)errs.push(o.at+' варианты предложения');for(const w of o.sb||[])if(!by[w])errs.push(o.at+' нет слова '+w);
+    const pick=(n,ok,o)=>{const u=used[n],cost=c=>-9*ks(c.word).filter(k=>o.word.includes(k)).length+(pos(c.word)===pos(o.word)?0:60)+(c.kana===o.kana?0:30)+2*Math.abs(c.word.length-o.word.length)+3*(u[c.word]||0)+parseInt(md(o.word+n+c.word).slice(0,4),16)/65536,r=[];
+      for(const[c]of T.filter(c=>c!==o&&ok(c)).map(c=>[c,cost(c)]).sort((a,b)=>a[1]-b[1])){if(r.length<3&&!r.some(x=>near(x.word,c.word)&&n<2&&ks(x.word).every(k=>!o.word.includes(k)))){r.push(c);u[c.word]=(u[c.word]||0)+1}}
       if(r.length!==3)errs.push(o.at+' мало вариантов');return r.map(c=>c.word)};
     const far=c=>!near(o.word,c.word)&&c.mean.every((m,i)=>m!==o.mean[i]);
-    o.o1=pick(0,far);o.o2=pick(1,far);o.o3=o.kana?null:pick(2,c=>!c.kana&&c.read!==o.read)}}
+    if(t==='hantai'){const p=by[o.opp];if(p?.opp!==o.word)errs.push(o.at+' пара');o.o1=o.o2=o.o3=null;o.o5=[p.word,...pick(0,c=>c!==o&&!near(p.word,c.word),p)];continue}
+    o.o1=pick(0,far,o);o.o2=pick(1,far,o);o.o3=o.kana||KINDS[t]?null:pick(2,c=>!c.kana&&c.read!==o.read,o)}}
 const idOf=(o,i)=>md(`kanji:${o.t}:${o.word}:${i}`).slice(0,7);
-// rows: строки из сборки (id, предложение с фуриганой, слово с фуриганой)
-function write(rows,file){
+// rows: строки из сборки (id, предложение с фуриганой, слово с фуриганой); furi: фуригана слова без предложения
+function write(rows,file,furi){
   const ids=[],out={};
-  for(const o of all){const r=rows.find(r=>r[12]===o);if(!r)continue;
-    const id=[0,1,2,3,4].map(i=>idOf(o,i));ids.push(...id.slice(0,4));
-    (out[o.t]??=[]).push([id,+o.lv,o.word,r[7][0],o.read,o.parts.map(p=>[p,...parts[p]]),o.mean,r[6],o.ru,o.en,o.bad,o.o1,o.o2,o.o3,o.sb])}
-  fs.writeFileSync(file,`// Файл создан tools/build.js. Правьте data/kanji_*.txt\n// [id пяти вопросов, уровень, слово, слово с фуриганой, чтение, [часть, ru, en, ja], значение [ru, en, ja], предложение, ru, en, неверные чтения, неверные слова для вопросов 1, 2, 3, 4]\nconst KANJI={\n`+Object.entries(out).map(([t,a])=>t+':[\n'+a.map(x=>JSON.stringify(x)).join(',\n')+'\n]').join(',\n')+'\n};\n');
+  for(const o of all){const r=rows.find(r=>r[12]===o);if(!r&&o.s)continue;
+    const has=KINDS[o.t]||[0,1,2,3,4],id=(o.o5?[0,1,2,3,4,5]:[0,1,2,3,4]).map(i=>has.includes(i)&&(i!==4||r)?idOf(o,i):0);ids.push(...id.filter((x,i)=>x&&i!==4));
+    (out[o.t]??=[]).push([id,+o.lv,o.word,r?r[7][0]:furi(o),o.read,o.parts.map(p=>[p,...parts[p]]),o.mean,r?r[6]:'',o.ru,o.en,o.bad,o.o1,o.o2,o.o3,o.sb,...(o.o5?[o.o5]:[])])}
+  fs.writeFileSync(file,`// Файл создан tools/build.js. Правьте data/kanji_*.txt\n// [id пяти вопросов, уровень, слово, слово с фуриганой, чтение, [часть, ru, en, ja], значение [ru, en, ja], предложение, ru, en, неверные чтения, неверные слова для вопросов 1, 2, 3, 4, у 反対語 ещё варианты вопроса 5, первый верный]; 0 и null: такого вопроса нет\nconst KANJI={\n`+Object.entries(out).map(([t,a])=>t+':[\n'+a.map(x=>JSON.stringify(x)).join(',\n')+'\n]').join(',\n')+'\n};\n');
   return ids}
-module.exports={TOPICS,all,errs,idOf,write};
-if(require.main===module){console.log(errs.join('\n'));for(const o of all)console.log(o.word,'|',o.o1.join(' '),'|',o.o2.join(' '),'|',(o.o3||[]).join(' '))}
+module.exports={TOPICS,all,errs,idOf,write,SAME};
+if(require.main===module){console.log(errs.join('\n'));for(const o of all)console.log(o.word,'|',[o.o1,o.o2,o.o3,o.o5].map(x=>(x||[]).join(' ')).join(' | '))}

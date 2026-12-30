@@ -118,8 +118,14 @@
 | `bunka` | 文化・行事 |
 | `shumi` | 趣味・スポーツ |
 | `jouhou` | 情報・ニュース |
+| `fukushi` | 副詞 |
+| `yoji` | 四字熟語 |
+| `kanyouku` | 慣用句 |
+| `hantai` | 反対語 |
+| `douon` | 同音異義語 |
+| `doukun` | 同訓異字 |
 
-В темах со словами (`shigoto`, `machi`, `ryouri`, `ie`, `kazoku`, `byouin`, `jikan`, `kaimono`, `tenki`, `shizen`, `gakkou`, `kimochi`, `tetsuzuki`, `keizai`, `seiji`, `saigai`, `ryokou`, `bunka`, `shumi`, `jouhou`) вид задания виден в `PARAM_QUESTION`: `漢字→読み: 残業`, `漢字→意味: 残業`, `意味→漢字: 残業`, `読み→漢字: 残業`; для задания с предложением там само предложение. В задании на значение `PARAM_ANSWER` это слово, чьё значение выбрали, а не сам текст значения.
+В темах со словами (`shigoto`, `machi`, `ryouri`, `ie`, `kazoku`, `byouin`, `jikan`, `kaimono`, `tenki`, `shizen`, `gakkou`, `kimochi`, `tetsuzuki`, `keizai`, `seiji`, `saigai`, `ryokou`, `bunka`, `shumi`, `jouhou`, `fukushi`, `yoji`, `kanyouku`, `hantai`, `douon`, `doukun`) вид задания виден в `PARAM_QUESTION`: `漢字→読み: 残業`, `漢字→意味: 残業`, `意味→漢字: 残業`, `読み→漢字: 残業`, в теме `hantai` ещё `反対語: 増加` (выбирали слово с противоположным значением); для задания с предложением там само предложение. В задании на значение `PARAM_ANSWER` это слово, чьё значение выбрали, а не сам текст значения.
 
 ### Ответы
 

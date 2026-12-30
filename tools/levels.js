@@ -2,7 +2,8 @@
 // Уровни слов: data/jlpt_extra.txt, затем data/kanji_*.txt, затем data/jlpt.txt с поправками
 const fs=require('fs'),path=require('path'),J=require('./jlpt.js'),kanji=require('./kanji.js');
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const own={};for(const o of kanji.all)own[o.word]=+o.lv;
+// выражения (慣用句) не считаем: в грамматике их слова встречаются и в прямом смысле
+const own={};for(const o of kanji.all)if(o.t!=='kanyouku')own[o.word]=+o.lv;
 for(const l of fs.readFileSync(path.join(__dirname,'..','data','jlpt_extra.txt'),'utf8').split(/\r?\n/))if(l&&l[0]!=='#'){const[n,w]=l.split('|');own[w]=+n}
 const U={え:'う',け:'く',げ:'ぐ',せ:'す',て:'つ',ね:'ぬ',べ:'ぶ',め:'む',れ:'る'},I={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',び:'ぶ',み:'む',り:'る'};
 module.exports=tk=>{
