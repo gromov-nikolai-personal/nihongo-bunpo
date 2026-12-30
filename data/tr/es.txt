@@ -2252,3 +2252,634 @@ f03e421|Es pura provocación; no hace falta que le sigas el juego.
 564c88e|Tras mucho meditar, decidí hacerme cargo del negocio familiar.
 797c338|¡Qué amargo debió de ser para él caer a mitad de camino!
 aac8750|¡Qué profundo debe de ser el dolor de quienes fueron expulsados de su tierra!
+e87e1db|Cuando viene un desconocido, nuestro perro ladra.
+a9324ec|El gato está maullando, quizá porque tiene hambre.
+e7533a0|En la granja, las vacas mugían.
+46500ca|Una cabra blanca bala mientras come hierba.
+6b0e210|A la hora de comer, los cerdos empiezan a gruñir.
+cbfae8a|Todas las mañanas el gallo canta para anunciar el día.
+e5a8eac|Los pollitos caminan piando detrás de su madre.
+7054e13|Por la mañana, los gorriones piaban junto a la ventana.
+d9cb8f2|Al atardecer, los cuervos vuelven graznando a la montaña.
+eeb13d1|En las noches de lluvia, las ranas croan en el arrozal.
+01e54e7|Los patos del estanque graznan ruidosamente.
+cd9b452|El caballo se encabritó y relinchó.
+de43581|En el parque, en verano, las cigarras cantan todo el día.
+e5d422b|En una noche de otoño, los grillos campana cantan entre la hierba.
+21dba43|En primavera, desde las montañas llega el canto del ruiseñor japonés.
+f3a4915|El cachorro al que le pisaron la cola soltó un gañido.
+c92c870|Los ratones chillan encima del techo.
+495f9ca|Una paloma arrulla en el tejado.
+6ecd9ab|El león del zoo rugió y el niño rompió a llorar.
+622db8e|Las abejas zumban alrededor de las flores.
+395f35f|Un caballo avanza haciendo sonar los cascos por el camino de piedra.
+9b62190|En una noche de luna, un lobo aullaba a lo lejos.
+a91f76f|Un búho ulula en el bosque de noche.
+efde566|En las tardes de verano, la cigarra del atardecer canta con tristeza.
+a78d20f|Un pájaro grande batió las alas y levantó el vuelo.
+beefa73|El pez recién pescado colea en la cesta.
+ee70e10|De entre la hierba salió una serpiente deslizándose.
+dc0e549|Al mover la piedra, debajo pululaban los bichos. Qué asco.
+bb8e15a|Un conejo da saltitos por el jardín.
+3eb9bed|El perro olfatea mi bolso.
+42d52d5|Fuera llueve a cántaros; con un paraguas no bastará.
+949f1f9|Desde la mañana cae en silencio una lluvia fina.
+299eac7|El cielo se oscureció y empezaron a caer gotas.
+902f43e|Chispea un poco, pero no hace falta paraguas.
+b862d42|El cielo relampagueó y empezó a tronar.
+26c59f3|Se acerca un tifón y el viento sopla rugiendo.
+7c8494a|La casa es vieja y el viento frío entra silbando por las rendijas.
+37ff34f|La brisa de primavera sopla suavemente y da gusto.
+9077e24|La nieve cae en silencio y se va acumulando.
+807a815|Hoy hace calor de primavera y siento el cuerpo agradablemente templado.
+cc991ef|En la época de lluvias la habitación está húmeda y sale moho.
+d809e80|No corre el aire y esta noche hace tanto bochorno que no puedo dormir.
+64e0e6d|No he bebido agua y tengo la garganta reseca.
+234ac24|Dentro de la cueva se está fresco incluso en verano.
+18183de|Por favor, no deje el grifo abierto a chorro.
+b53ea3b|Cae agua gota a gota del grifo.
+98b5553|Entre las rocas corre un hilillo de agua.
+bc7925a|Crucé el río chapoteando.
+8d365a0|Una gran ola rompió contra la roca.
+4a61b7c|Una pelota flota en el mar.
+f12fd93|Si sueltas el aire bajo el agua, salen burbujas.
+f4b9b3a|Resbalé y caí al estanque con gran chapuzón.
+19d22eb|Tiré una piedrecita y cayó al estanque: ¡plof!
+a3ae4af|El niño chapotea en los charcos.
+86ca61b|Volqué el vaso y la mesa quedó encharcada.
+e015596|Corrí con calor y acabé empapado de sudor.
+8ee394d|No llevaba paraguas y la ropa se me quedó empapada.
+cb48438|Con la lluvia se me empaparon hasta los zapatos por dentro.
+f1611ee|Puse demasiada agua y el arroz quedó pastoso.
+4c286ff|El sudor me chorrea por la frente.
+b8b0e77|Del desagüe atascado sale un gorgoteo.
+ea66e8f|La cafetera borbotea suavemente.
+b264e3d|Desde la mañana el cielo está gris y plomizo.
+d5bc3ef|No hay humedad: hace un día seco y agradable.
+eb7c15c|En la noche de tormenta el viento bramaba.
+616a616|Al otro lado de la ventana revolotean copos de nieve.
+7772f5c|Esta mañana había una fina capa de nieve en el jardín.
+764f35a|Estaba tan nervioso que me sudaban las palmas.
+ce48c2c|Mi padre se sirvió el sake hasta el borde del vaso.
+f350db4|La luna se mece en la superficie del estanque.
+265e9e4|Los pétalos de cerezo caen revoloteando.
+504077a|Ponga en la olla agua hasta cubrir justo las verduras.
+7e80a9d|Las estrellas centellean en el cielo nocturno.
+896486e|El sol de pleno verano brilla cegador.
+4207300|Lustré los zapatos hasta dejarlos relucientes.
+c3cdf1e|El cielo oscuro destelló y enseguida sonó un trueno.
+9935024|El fluorescente es viejo y parpadea, y me cansa la vista.
+fddb8b9|La cara me brilla de grasa.
+40c046b|Con un buen champú el pelo me quedó lustroso.
+4872f13|El papel prendió y ardió en llamas.
+6ad88e4|La vieja cabaña arde con furia.
+05a722c|En el campamento crepita la hoguera.
+08096ae|De la chimenea de la fábrica sale humo a bocanadas.
+864f403|Bajo el sol fuerte se me abrasa la piel.
+4a7f91a|El sol cae a plomo y hace mucho calor.
+1ef6646|Con un sorbo de alcohol se le sonrosaron levemente las mejillas.
+fdc49fd|Pulsé el interruptor y la habitación se iluminó de golpe.
+5ef25aa|Una lágrima le brilló en los ojos.
+6430349|Un cuchillo brilló amenazador en la oscuridad.
+2120afd|El fuego debería estar apagado, pero sigue humeando.
+2f8a597|El recinto, lleno de gente, estaba sofocante.
+58b094d|La luz del sol cae radiante.
+5c3728f|Sin darme cuenta, ya había anochecido del todo.
+db24aac|Tengo fiebre y el cuerpo me arde.
+eace8c8|A lo lejos parpadeó un instante una lucecita.
+a0636b3|Se le encendieron las mejillas de vergüenza.
+7c5ccb9|El coche chocó contra la pared con un golpe sordo.
+9473dd7|Di unos golpecitos en la puerta del profesor.
+6f92fb0|Llamé a la puerta antes de entrar en la habitación.
+f914201|Se me resbaló la mano y el plato se rompió con estrépito.
+7e009d8|Muevo la llave con ruido, pero la puerta no se abre.
+acb1490|El viento cerró la puerta de un portazo.
+a1e7625|Los niños corren con estrépito por el pasillo.
+26bafce|La ventana vieja vibra con el viento.
+be3835a|El tren dio una sacudida y un pasajero que iba de pie se cayó.
+c64f3e6|De la máquina expendedora cayó una lata con un golpe.
+a25b946|El viejo autobús avanza traqueteando por la carretera de montaña.
+b896c9f|La persona de al lado teclea en el ordenador.
+ffd6d11|En la habitación silenciosa suena el tictac del reloj.
+afec8d6|Meta el cinturón de seguridad hasta que haga clic.
+239ea65|Por la noche me molesta el tictac del reloj.
+1cf0be5|El despertador sonó con estruendo a las seis de la mañana.
+b41669a|Sonó el timbre y abrí la puerta.
+b9bb292|Hago sonar el timbre de la bicicleta.
+b348e0f|Al abrir la puerta de la tienda sonó la campanilla.
+ef5774e|En Nochevieja resuena la campana del templo.
+aaa285b|Sonó el timbre de la escuela y terminó la clase.
+ffc95f3|El móvil vibró con un zumbido.
+fa282bd|El teléfono suena, pero nadie contesta.
+57cf773|Pasó una ambulancia con la sirena puesta.
+070ef59|La lluvia fina repiquetea en el paraguas.
+4ab31a1|El tren avanza por la vía con su chacachá.
+b4eaa85|Rocié las flores con el pulverizador.
+fbdca74|El motor de la moto rugió.
+8495700|El gas explotó con un ¡bum!
+54ceebc|Los fuegos artificiales estallaron con un gran estampido.
+fc93927|Mi padre, enfadado, dio un golpe en la mesa.
+1773cce|El globo reventó: ¡pop!
+f82c848|Un amigo me dio una palmadita en el hombro.
+ff7f48e|La rama fina se partió con un chasquido.
+0e4b0b3|Tengo la costumbre de hacer crujir los dedos.
+99cab9f|La tabla gruesa se partió con un fuerte crujido.
+f770844|Enfadado, rompí la carta en pedazos.
+be13c86|Se me enganchó el bolso y se me rasgó la camisa.
+972ff4a|Corto el papel con las tijeras: chas, chas.
+5d90b4f|Camino haciendo crujir la nieve.
+fc488ce|La casa es vieja y el suelo cruje al andar.
+896b5a2|La cama vieja chirría cada vez que me muevo.
+6d764fb|El coche frenó con un chirrido.
+29ded14|Limpio la ventana hasta que rechina.
+afa90a1|Froto el suelo sucio con un cepillo.
+47556ab|Terminé de leer y cerré el libro.
+8a53ef9|Las monedas tintinean en mi bolsillo.
+ba6458b|Una moneda de 100 yenes cayó al suelo con un tintineo.
+dce6f06|Mi hermano pequeño juega con su consola, que no para de pitar.
+8ecfb82|El árbitro tocó el silbato.
+e1093a3|Abro la pesada puerta corredera con estruendo.
+0365e94|La bicicleta cayó con gran estrépito.
+8b55580|No había autobús y fui a pie hasta la estación.
+1da7d10|Perdí el partido y volví a casa solo y abatido.
+fd39f95|Se fue a paso ligero sin esperarme.
+2086353|El bebé de un año camina con pasitos inseguros.
+dded5a9|Se levantó tambaleándose sobre la pierna herida.
+21ce301|Tengo fiebre y al levantarme me tambaleo.
+75d7141|En los días libres me gusta pasear sin rumbo por la ciudad.
+3326e59|Un desconocido merodea delante de casa y me da miedo.
+689937c|Por el atasco, los coches solo avanzan a paso de tortuga.
+11911a2|Los niños corren pisando fuerte arriba y retumba el techo.
+1d4c6fb|El suelo tembló con los pasos del elefante.
+98eeae1|Llevé el pesado equipaje arrastrándolo por el suelo.
+0c403f0|Mi hermano hace algo a escondidas de nuestros padres.
+d6ee549|Cerré la puerta con cuidado para no despertar al bebé.
+262c9ee|Los peces se deslizan por el agua.
+0a3d59a|El perro da vueltas alrededor del árbol.
+11e1b77|Al oír que la llamaban, se dio la vuelta.
+dd25fe7|El molinillo gira con el viento.
+6d781df|Una bellota rueda cuesta abajo.
+225f2f4|El niño cruzó el charco de un saltito.
+a492535|Mi madre levantó sin esfuerzo una caja que parecía pesada.
+de9346e|Cuando vino alguien, el gato se escondió en un santiamén.
+c7a8f8f|El viento cesó de golpe y quedó todo en silencio.
+9d29adc|Estoy tiritando de frío.
+109d80a|Tras bajar la montaña me tiemblan las rodillas y no puedo andar.
+76f07e0|La casa tembló con el terremoto.
+5a4fa10|El barco dio un bandazo y me agarré al pasamanos.
+33753a8|Me abanico con un paipay.
+d555e7d|Después de la lluvia brotaron los bambúes uno tras otro.
+ad525a3|Terminó la película y la gente salió en tropel.
+0d6f6a1|Al abrirse las puertas del tren, bajó la gente en masa.
+306a7bd|En el recreo los niños salieron al patio en desbandada.
+6c7373d|El pez capturado se debate.
+1347fcd|Se remueve dentro del futón.
+20bae83|Le da vergüenza y vacila sin poder hablarle.
+6782e17|En el cielo flotan nubes blancas y esponjosas.
+587d2ce|El globo se elevó suavemente hacia el cielo.
+d254324|El cordón se desató solo.
+6f1fe13|Me rechazaron la petición y volví con el rabo entre las piernas.
+fb4e97c|El niño pequeño sigue a su madre con pasitos rápidos.
+26212bc|La novia entró con paso solemne.
+1b8b54a|El director entró a zancadas con cara de enfado.
+2cac9b8|De los nervios caminé rígido como un robot.
+ad3fd10|Tenemos tiempo, así que vayamos despacio, sin prisas.
+21d71a2|Llegó la primavera y la hierba crece rápidamente.
+c94a820|En secundaria pegó un gran estirón.
+1fc9f9c|Practicó a diario y mejoró notablemente al piano.
+1ed7e99|La medicina fue haciendo efecto poco a poco.
+b8420b3|Es tarde, así que acuéstate ya.
+1c7f30b|No hay tiempo: recojamos rápido y a casa.
+709203f|Hace su trabajo con eficiencia y nunca se queda horas extra.
+503805c|Los jugadores se mueven con agilidad.
+0917942|Si te entretienes, perderemos el tren.
+6457afb|Deja de darle vueltas y decídete ya.
+a16827d|La reunión se alargó tres horas.
+6c55c3a|El cielo se oscureció a ojos vistas y empezó a llover.
+aabe072|Ya son las diez. Va siendo hora de irse.
+cf1c1d9|Todo fue viento en popa y la tienda abrió en medio año.
+77a340b|Al cortarse el pelo cambió por completo de aspecto.
+6cf7a26|El ambiente cambió radicalmente, como si fuera otra tienda.
+a5d0606|Cambió de repente la opinión que tenía ayer.
+a92c15b|Las ventas subieron notablemente respecto al año pasado.
+529af17|Con las vacaciones de verano mis notas cayeron en picado.
+b2b630f|Como no tengo dinero, me bebo a sorbitos el sake caro.
+549f0bc|Antes de una presentación el corazón me late con fuerza.
+d6ac6e0|Mañana salgo de viaje y estoy ilusionado.
+c8d1cae|El día de su cita, mi hermana salió de casa muy animada.
+995784c|El tren no viene y me estoy irritando.
+ee605c0|Miré al equilibrista con el alma en vilo.
+09e308b|El día de los resultados mi hermano estuvo inquieto desde la mañana.
+fba6cb9|Tengo miedo de que me regañen.
+1949443|Me sobresalté cuando de pronto dijeron mi nombre.
+fa1bc46|Se canceló el partido y me llevé una decepción.
+d76e850|Terminó el examen y sentí alivio.
+0c901e5|Me molestó aquel comentario grosero.
+5de08e8|Me insultaron y estallé de ira sin querer.
+47c211c|La hice esperar y está enfurruñada.
+f0e0005|El plazo se acerca y el jefe está con los nervios de punta; no hay quien le hable.
+49b8ca5|Cuando recuerdo su actitud, hiervo de rabia.
+be5b15d|Deja de darle vueltas al pasado.
+d99f200|El profesor regañó al niño, que quedó cabizbajo.
+fa622c5|Mirando fotos viejas recordé con emoción el pasado.
+f75b935|Aquella historia tan emotiva me conmovió.
+bdf8bd4|Escuché embelesado la hermosa música.
+b377bc4|Casi me atropella un coche y me quedé helado.
+92a7c47|Estuve todo el rato con el corazón en un puño por si se descubría mi mentira.
+8bb0c07|Me sobresalté al ver una silueta en la calle oscura.
+ed01a93|El corazón me dio un vuelco cuando me preguntaron por mi secreto.
+64dbeab|El culpable dio un respingo al oír su nombre.
+417e3a9|Esa historia de miedo me estremece.
+8990b13|El nuevo está apocado y no tiene confianza.
+2a94e46|El niño se desplomó de pronto y la madre no sabía qué hacer.
+3b85e5f|Con la visita inesperada, ordené la habitación atropelladamente.
+662aa61|Me azoré cuando me habló la persona que me gusta.
+c9999a9|No entendió la pregunta y puso cara de perplejidad.
+b337650|Conté todas mis preocupaciones y me quedé aliviado.
+7248f81|Me bañé y me quedé como nuevo.
+455c50a|Su respuesta vaga me dejó inquieto.
+caf921e|Oigo lo mismo todos los días y estoy harto.
+28b07d9|Me vine abajo al saber que había horas extra otra vez.
+aa85ba4|Leí una cálida historia familiar y me enterneció.
+0a73674|Es día de paga y mi hermana pequeña canta feliz.
+e246922|Con la película romántica se me encogió dulcemente el corazón.
+37d56e6|Tras la pelea, el ambiente en el trabajo está tenso.
+710f58c|Me duele tanto la caries que no puedo dormir.
+4bf3bc1|Tengo resaca y me martillea la cabeza.
+c57c827|El estrés me da un dolor agudo de estómago.
+b318d72|Desde la mañana tengo un dolor sordo en la tripa.
+cc15117|Este jersey me pica en la piel.
+cff0c8a|Sentí el pinchazo de la aguja de la inyección.
+a2d9cd5|Me escuecen los hombros quemados por el sol.
+f60dfc1|Al poner desinfectante en la herida, escoció.
+cd032af|El polen me hace picar la nariz.
+1e83c80|No he comido desde la mañana y me muero de hambre.
+6ae5602|Antes del mediodía me rugen las tripas.
+8ad6a81|He caminado todo el día y estoy rendido.
+30c3c48|Después del maratón estaba tan agotado que no podía moverme.
+fa7df22|El perro está tumbado sin fuerzas por el calor.
+11e2f44|Tras la larga hospitalización tenía la cara demacrada.
+ec8621e|Quizá me he resfriado: siento escalofríos en la espalda.
+d324248|Al subir escaleras me falta el aliento.
+31c4de6|Corrió a toda velocidad y está jadeando.
+788d8ab|Está resfriado y tose mucho.
+b2424f4|Me picó la nariz y estornudé: ¡achís!
+1463014|Se sonó la nariz con un pañuelo.
+8f4eca7|De la herida profunda salió sangre a borbotones.
+dd8be89|Me levanté de golpe y me mareé.
+7c22b30|El sol fuerte me mareó un instante.
+c8d2683|En cuanto me levanté, me tambaleé del mareo.
+07d3bf6|El frío me hace hormiguear las yemas de los dedos.
+515da9f|He andado mucho y tengo las piernas hinchadas.
+e2f8003|Tenía los hombros agarrotados y me dieron un masaje.
+6f027d8|He dormido poco y se me cierran los ojos.
+3fdefbf|Se me ha metido algo en el ojo y lo noto áspero.
+312e598|El aire está seco y me raspa la garganta.
+50c29eb|Levanté algo pesado y me dio un lumbago.
+8115f25|Mi abuelo tiene noventa años, pero no enferma y está lleno de vida.
+c983411|Se entrena a diario en el gimnasio y se ha puesto musculoso.
+68ceb1c|Mi hermano mayor es ancho de hombros y fornido.
+ed5978b|Ella es alta y esbelta.
+3aa4328|Últimamente he engordado y tengo la cara rellenita.
+2b0362d|El bebé sonríe contento.
+30cb6da|Al hacerle la foto, sonrió dulcemente.
+021cfce|Se ríe solo mirando el móvil y da repelús.
+86bed1e|El plan salió bien y sonrió con malicia.
+3e7dced|Me reí a carcajadas con el dúo cómico.
+0744ccc|Durante la clase alguien se rio por lo bajo.
+3a98bba|Vi un cartel gracioso y se me escapó una risita.
+bf204bc|Las chicas ríen con voces agudas.
+548dc82|Mi padre soltó una risotada viendo la tele.
+ead1693|Mi abuela se tapó la boca y rio suavemente.
+2ec59e3|El niño, al ser elogiado, rio con timidez.
+a7b8e1d|Hay un niño llorando a gritos.
+d82d45f|El bebé recién nacido lloró.
+9e15fd6|Lo dejaron y sigue lloriqueando.
+fd49bbd|Vi la película triste y se me cayeron las lágrimas.
+2e51b19|Escuchando a mi amigo se me cayó una lágrima.
+7819542|Habla tres idiomas con fluidez.
+34636dc|Leyó los kanji difíciles sin trabarse.
+ac04437|No se deben ir contando los secretos ajenos.
+f110ac3|Deja de parlotear durante la clase.
+2031ef4|Cuchichean para que nadie los oiga.
+1ef95e7|Masculla en voz baja y no se le entiende.
+dc53425|Bajó la vista y murmuró algo.
+f44d210|Mi padre está refunfuñando.
+1de2d56|El niño dormido farfulló algo.
+54ab626|Mi madre no para de regañar.
+639aaf2|Habla sin pelos en la lengua.
+204e33e|La adivina dio en el clavo con mi preocupación.
+bb0e45c|En la entrevista responda en voz alta y clara.
+78f75f6|No le oigo; hable más claro, por favor.
+c70c0dd|El aula estaba revuelta hasta que llegó el profesor.
+48e67cc|El bar de la estación está lleno de voces.
+3081e33|Comí un guiso con mis amigos entre risas y bullicio.
+e5d6f96|Al salir el cantante, los fans chillaron.
+595015d|Los niños juegan en el parque riendo a gritos.
+6165a53|Cuando pregunté, la sala quedó en silencio total.
+a9d6c7a|De noche la escuela está silenciosa y desierta.
+c141f0d|Gimió ante el problema difícil.
+4576bf3|El semáforo se puso en rojo y chasqueó la lengua.
+6297dc0|Cocina tarareando una canción.
+21cfee8|Todos me atosigaron y no tuve más remedio que aceptar.
+cb23e88|El futón recién aireado está mullido.
+958417e|Al abrazar un gato de pelo largo, notas lo suave y peludo que es.
+137f729|El camino helado está resbaladizo.
+c3ebaa3|Resbalé en la calle helada y me caí.
+d0879de|La crema me dejó la piel tersa.
+922947f|La lengua del gato es áspera.
+d01c5b2|En invierno se me resecan las manos.
+5fff2b3|Se me secaron y agrietaron los labios.
+433d09d|Derramé zumo y la mesa está pegajosa.
+04c5948|Se me pegó un chicle en la suela del zapato.
+df222db|El natto es pegajoso y hace hilos.
+2fff292|La anguila es escurridiza y difícil de agarrar.
+3d033b7|El jabón se me escurrió de las manos.
+da98591|Las mejillas del bebé son blanditas.
+79be2f9|La gelatina tembló al tocarla con la cuchara.
+b450a53|La mandarina vieja se pudrió y quedó fofa.
+0ac49af|El plástico se retorció con el calor.
+e917ec9|La vela se ablandó con el calor y se dobló.
+e17ed48|El camino de rocas es escabroso y cuesta andar.
+81f28aa|El camino está lleno de baches y el coche se mueve mucho.
+a851ac3|La hoja de la sierra es dentada.
+1947612|El cactus tiene muchas espinas; no lo toque.
+eb068ea|Al lavarlo, el pelo quedó sedoso y sin enredos.
+b48930f|Este pastel no está seco: está jugoso.
+95697d3|Las sábanas nuevas están tiesas de almidón.
+7f5beb4|La toalla, de tanto lavarla, está tiesa y áspera.
+e008431|El pantalón me queda pequeño y muy ceñido.
+2300a13|Estos zapatos me quedan perfectos.
+6d5610e|El perro tiene la cola peluda.
+fe165f5|El jersey de lana es esponjoso y abriga.
+4fb89f0|Me acerqué demasiado al fuego y se me chamuscaron las puntas del pelo.
+4cab6a2|Arrugué el papel hasta hacerlo una bola.
+f3f789e|La camisa está sin planchar y toda arrugada.
+8938071|La fruta congelada cruje como el hielo.
+4a7eabc|La pared está llena de agujeritos.
+1c3fb67|El pan recién hecho es ligero y esponjoso.
+c157a15|La ropa de mi hermano me queda enorme.
+8d8a23b|He adelgazado y el pantalón me queda flojo.
+837f5a9|Metí demasiadas cosas y la bolsa está a reventar.
+5d51486|Tengo las manos pringosas de aceite.
+6cc745e|Estuve mucho rato en el baño y se me arrugaron los dedos.
+abfcf0f|Mastica con la boca llena de pan.
+6dfac8b|El niño hambriento se comió el arroz con ganas.
+e6550bb|El pez grande se tragó el cebo de un bocado.
+7ed92d6|Devoró su primera comida en tres días.
+95a81e1|La oveja come hierba ruidosamente.
+fe251e6|Tenía sed y bebí agua a grandes tragos.
+9d2ece9|Al ver aquella comida tan rica, tragué saliva.
+4f2cbc1|Mi padre bebe cerveza a tragos largos.
+de3c8b5|Se bebió una copa tras otra.
+056b17e|Bebió un sorbito de sake caliente.
+f9e8b14|El niño sorbe los fideos udon.
+65a96cf|Se zampó un plato enorme de curry.
+3e6ee63|El niño lame una piruleta.
+64d0b20|La tempura recién frita está crujiente y rica.
+d74c615|La lechuga fresca está crujiente.
+f2087ad|Mastico una galleta de arroz dura haciendo ruido.
+c63a5d4|Mordisqueo encurtidos.
+b7ec8b8|Se oye a alguien masticar galletas.
+d7cbdf2|Las huevas de salmón revientan en la boca.
+7c8fdf1|Este pan tiene una textura elástica.
+69458fc|Las gambas frescas son carnosas y ricas.
+c7afcc2|La carne, cocida durante horas, quedó tiernísima.
+7967c3b|El queso caliente se derritió, espeso.
+9d6a4ee|El boniato recién asado es tierno y dulce.
+6f8990e|El ramen está ardiendo y no se puede comer enseguida.
+64f9696|El arroz recién hecho está calentito.
+065a094|La olla hierve a borbotones.
+ff7586a|Cueza la sopa a fuego lento.
+5b2b355|La carne chisporrotea en la plancha.
+456c81d|Cayó agua en la sartén caliente y siseó.
+8cd6b5b|El pan se tostó hasta quedar dorado.
+67764b5|El refresco burbujea en la boca.
+b9db4ce|Bebo una cerveza helada de la nevera.
+0262d45|El pan viejo está tan seco que cuesta tragarlo.
+b558570|Este ramen tiene mucha grasa y es contundente.
+039e16b|En verano apetecen platos ligeros con poca grasa.
+144dac3|Este plato tiene un toque picante de guindilla.
+cc6eac5|El wasabi me picó en la nariz.
+62e01b2|Desmonté el juguete y quedó en piezas.
+25632b1|Hay tantas cosas en la mesa que está todo revuelto.
+c529d2b|El tifón dejó el campo destrozado.
+0932591|El pastel que se me cayó quedó hecho papilla.
+a511344|El bolso que usé diez años está hecho polvo.
+a71e8fb|La camiseta que llevo hace años está raída.
+8bcd0b4|Llegué por los pelos, un minuto antes de que saliera el tren.
+24174da|El tren de la mañana va abarrotado.
+d4d89e1|La estantería está repleta de libros.
+3896955|Tengo la agenda llena de compromisos.
+b9dc117|Hay tiempo de sobra, no hace falta correr.
+665a5dc|Mi madre me mandó un montón de verduras del pueblo.
+29e3dba|Esta mesa es pesada y maciza.
+8783b9b|Al coger el saco de arroz se nota lo que pesa.
+02f0c57|Probé un poquitín del postre.
+c633e43|En el campo hay una sola casa, solitaria.
+0c53773|Delante de la tienda los clientes hacen una larga fila.
+c53b85d|Tras la mudanza la habitación quedó vacía.
+5b236e8|La caja es grande, pero está medio vacía.
+afef3f2|La nieve cubrió el coche por completo.
+908741b|En los días claros el monte Fuji se ve nítido.
+2b783f9|Entre la niebla la montaña se ve borrosa.
+bae2c4a|Recién levantado tengo el pelo revuelto.
+afc9d1a|La carretera de montaña es muy sinuosa.
+94395bb|Subimos el camino de montaña en zigzag.
+eab6f7c|Tire de la cuerda hasta que quede tensa.
+606d627|Coloque bien los zapatos al quitárselos.
+859f63b|Lávese bien las manos antes de comer.
+92fd07f|Lleva el traje impecable.
+b49c6ce|Sujétese con firmeza al pasamanos.
+31313b4|Los dos se dieron un firme apretón de manos.
+6bb57d2|La madre abrazó fuerte a su hijo.
+fd8b754|Llevo los calcetines desparejados.
+fcab1f3|Las personas reunidas son de edades muy variadas.
+2a2161a|El río fluye serpenteando.
+2cacaf6|Mi hermana es idéntica a nuestra madre.
+420af7e|Se me había olvidado por completo la cita.
+7d84a83|La predicción se cumplió con exactitud.
+e53f1a2|Los cerezos han empezado a florecer aquí y allá.
+386cb76|Entreví un rostro por la abertura de la cortina.
+4f9a2ea|Es una tienda pequeña y acogedora.
+bd92aaa|Esta ropa es grande y holgada.
+edf799d|El asiento estaba hecho jirones a cuchilladas.
+d9c5f37|El cristal de la ventana quedó hecho añicos.
+f35cbf6|Pisé la caja y quedó aplastada.
+edddf06|Es alto y larguirucho.
+589e3ec|Siguió estudiando con constancia un poco cada día.
+ca6bc0b|Las hormigas acarrean comida afanosamente.
+5671037|Me afano trabajando por dinero.
+74da82a|En mi día libre quiero relajarme en unas termas.
+03988c5|Rechacé rotundamente la invitación.
+ee48465|Quiero pensarlo con calma y a fondo.
+3d7b4a3|Voy a hacer la foto: quédese quieto.
+b5227a3|Es de mala educación mirar fijamente a la gente.
+2a4654d|Llegué tarde y el profesor me fulminó con la mirada.
+25d4e26|Me perdí y miré a todos lados.
+799c24b|Era tan raro que me quedé mirándolo atentamente.
+7ffa9cc|Por despiste me dejé el paraguas en el tren.
+52dbb8d|Mi hermano es un espabilado y siempre coge el mejor sitio.
+9fb9e82|Es una persona apacible que nunca se enfada.
+300c497|Ella no le da vueltas a nada y olvida pronto lo malo.
+2cbb870|El jefe repite con pesadez siempre lo mismo.
+d703052|Está de mal humor y muy arisca.
+c31b24f|Mi padre se queda embobado con su nieto.
+08c2ccb|La pareja se hace arrumacos en el parque.
+afb9e1c|Aunque le advierten, se ríe tontamente y no se arrepiente.
+84956b7|El niño saludó con una pequeña reverencia.
+cfc685e|No tires basura a la calle.
+a5a1efa|Se le ocurren ideas una tras otra.
+2b2ddcb|Un amigo al que no veía hacía diez años apareció de improviso.
+5735366|Me encontré por casualidad en la estación con un antiguo profesor.
+250fbfc|Hablémoslo a fondo hasta quedar convencidos.
+d8fc1ce|Mi madre me lo mandó y ordené el cuarto a regañadientes.
+ea550ee|No quería, pero fui al dentista de mala gana.
+d38fffa|El joven y lanzado director abrió una tienda tras otra.
+c0971d6|En el concierto el público estaba entregado.
+2b75f54|Está cansado y repantigado en el sofá.
+16fec0c|Dormí poco y estuve en las nubes durante la clase.
+8c13575|Evita los grandes trabajos y se entretiene en pequeñeces.
+e76c46a|Terminó los deberes en un periquete y salió a jugar.
+8fa560c|El nuevo empleado levantó la mano con timidez.
+e76ccf1|Anoche estaba cansado y dormí profundamente hasta la mañana.
+e68597b|El bebé duerme plácidamente.
+70373aa|Me adormilé en el tren y me pasé de parada.
+555ba5f|Mi abuelo dormita en la habitación caliente.
+f8869b9|Di una cabezada mientras leía.
+f484559|Todos trabajan y él ronca a pierna suelta.
+5a018e5|A las seis de la mañana abrí los ojos de par en par.
+266aa20|Tiene sueño y los ojos se le cierran.
+9cbc99c|Me tumbé en el tatami.
+a1a94cf|El perro dormido se incorporó despacio.
+3ba095b|Mi padre trabaja en una empresa que fabrica coches.
+0c8d7c1|Hoy tengo mucho trabajo y volveré tarde.
+5a2d9ef|El presidente que fundó esta empresa sigue dirigiéndola.
+e3df953|Lo ascendieron a director del departamento de ventas.
+2993fba|Consulté al jefe, que es el responsable de nuestra sección.
+5369daf|Asumió el cargo inmediatamente inferior al de jefe de sección.
+fc7e7da|La persona responsable de esta tienda es un joven encargado de veinticinco años.
+6106cca|Esta empresa tiene cien empleados.
+376ff24|Mi hermano mayor es empleado. Trabaja en un banco.
+a288892|Le pregunté a un dependiente dónde estaba el baño.
+b6ffa58|Quiero ser funcionario y trabajar en el ayuntamiento.
+54b2d5e|Velamos por la seguridad del personal de la fábrica.
+f8a8ee8|Quería un día libre y le pedí permiso a mi jefe.
+49ee6c4|El jefe de sección valora a los subordinados que trabajan con él.
+9491cfb|Almorcé con un compañero del mismo lugar de trabajo.
+2951701|Un compañero que entró tres años antes me enseñó el trabajo.
+f66b243|Le enseño el trabajo a un compañero que entró después que yo.
+f506fac|El nuevo, que entró la semana pasada, aún no está acostumbrado al trabajo.
+a19502f|Tanaka se encarga de las ventas en esta zona.
+0d44722|El presidente dimitió asumiendo la responsabilidad del fracaso.
+143ed2d|En la reunión de la tarde hablaremos del nuevo producto.
+f28e99f|Me reuní de antemano con el encargado para preparar el viaje de trabajo de la próxima semana.
+6c18819|Mi padre está en Osaka de viaje de trabajo.
+ef56c8a|No terminé el trabajo e hice horas extra hasta las diez de la noche.
+7eae4ca|Trabajo en ventas: visito empresas para vender productos.
+d358bf6|En la fábrica me dedico a montar piezas.
+fa5d6f9|En la casilla de profesión del documento escribí «profesor».
+7090b7e|Una de las principales empresas de Japón construyó una fábrica en el extranjero.
+0f01652|Pedí dinero al banco para empezar un nuevo negocio.
+aa06828|La empresa quebró, me quedé sin trabajo y ahora busco otro.
+ea1aca2|Cada mañana tengo que estar en el trabajo antes de las nueve.
+c8d18df|Voy de casa al trabajo en tren todos los días.
+d9f8cbb|Tengo mucha fiebre y hoy faltaré al trabajo.
+ad06417|El mes que viene me trasladan a la sucursal de Osaka, así que me mudo.
+54e4029|El horario de este trabajo es de nueve a cinco.
+56d1f86|Mi hermana es enfermera; hoy tiene turno de noche y no vuelve hasta la mañana.
+4ad973e|Cobro el sueldo el día 25 de cada mes.
+2eda8dd|En este trabajo pagan 1200 yenes por hora, es decir, la paga por hora es de 1200 yenes.
+b5b0d2b|El sueldo mensual es de 250 000 yenes.
+2ed835a|Este año hubo aumento y gano 10 000 yenes más.
+7026b67|Reconocieron mi trabajo y me ascendieron a jefe de sección.
+5063af6|En verano tomé una semana de vacaciones y viajé al extranjero.
+5179537|Con vacaciones pagadas, no te descuentan sueldo por descansar.
+8db9127|Estamos cansados; hagamos un descanso de quince minutos.
+c0dac7b|Me sentí mal y salí de la empresa a mediodía.
+569a00e|Me quedé dormido y llegué media hora tarde al trabajo.
+8f02ffa|Hoy no hay horas extra y puedo irme a mi hora.
+f478c40|Mi padre llegó a la edad de jubilación a los sesenta y cinco y dejó la empresa.
+34a8cb7|Al terminar la universidad entré a trabajar en un banco.
+f8337de|Dejé mi empresa y me cambié a otra con mejor sueldo.
+b532517|Mi madre dejó el trabajo y ahora hace en casa lo que le gusta.
+f19a15b|Mi lugar de trabajo está cerca de la estación y todos los compañeros son amables.
+a8d9b47|Les presento al nuevo empleado, que entró en abril.
+e9b2082|La sede central de Tokio da instrucciones a las sucursales de todo el país.
+630a0f8|La sede está en Tokio, pero también hay una sucursal en Osaka.
+287b99b|Una empresa que emite acciones para reunir dinero se llama sociedad anónima.
+33ee400|Fui al despacho del abogado a consultarle.
+22530db|En esta fábrica se hacen mil coches al día.
+b6368ef|Intercambié tarjetas con alguien a quien veía por primera vez.
+c11ac73|Escriba su nombre y dirección en este documento.
+69def84|Hice diez copias del material para repartir en la reunión.
+cd84873|Antes de la entrevista escribí mis estudios en el currículum y pegué una foto.
+51a611f|Informo a mi jefe del resultado del trabajo.
+b180a13|Si cambia la hora de la reunión, avíseme por teléfono.
+d74aed2|Si tiene algún problema, no se preocupe a solas: consúltenos.
+ba54447|En la entrevista de la empresa me preguntaron por qué quería entrar.
+936c38c|Falta gente y estamos buscando nuevos dependientes.
+1a1f9d1|Vi un anuncio de empleo y me presenté para el trabajo.
+20b7f62|Tras las entrevistas contratamos a cinco personas de entre cien.
+208e008|La empresa empezó a ir mal y despidieron a muchos empleados.
+eccdd06|Los nuevos empleados aprenden lo básico en la formación del primer mes.
+025f49e|Para alquilar el piso firmé un contrato con el casero.
+afcc6f8|Voy a saludar a una empresa con la que comerciamos desde hace años.
+119921f|Mejoramos el servicio escuchando a los clientes que compraron nuestros productos.
+3b36398|Negociamos con la otra empresa para que bajara el precio.
+73a882c|Hicimos un plan para llegar a diez tiendas en cinco años.
+8ac6725|Planificamos un evento de verano y pensamos el contenido.
+43e4bdd|En la reunión propuse una nueva forma de trabajar.
+ed9f4c7|Anoto en la agenda los planes de la próxima semana.
+cebd02e|La fecha límite del informe es mañana a las cinco. Hay que darse prisa.
+8b8128f|La fábrica funciona también de noche para cumplir el plazo de entrega del pedido.
+b914ef6|Este mes los productos se vendieron bien y las ventas se duplicaron.
+55f09f2|El beneficio, restando los gastos de las ventas, fue de un millón de yenes.
+61c7f4d|Sale más dinero del que entra; este año estamos en números rojos.
+07884df|Al reducir gastos, la empresa por fin tuvo ganancias.
+213a276|El tren de los viajes de trabajo lo paga la empresa como gasto.
+6b3c31e|El dinero para la fiesta, es decir, el presupuesto, es de 100 000 yenes.
+2867b24|Mi padre lleva un pequeño restaurante.
+4bbcdda|La empresa no pudo devolver las deudas y quebró.
+85dd7e0|Coloco la mercancía en los estantes de la tienda.
+0c08a90|Los productos hechos en esta fábrica son resistentes y no se rompen fácilmente.
+4e00a34|Tras mucha investigación, desarrollaron un nuevo medicamento.
+ea618a2|En esta región se produce mucho arroz.
+4e543dd|Esos zapatos están agotados y no quedan existencias en la tienda.
+3a24dde|Pedí tres libros por internet.
+323665a|Envío una factura a la otra empresa para que pague.
+a9c42d6|Hago trabajo administrativo: preparo documentos en un escritorio.
+37be0c0|Las operaciones del banco terminan a las tres de la tarde.
+244e15d|Decidí trabajar en una fábrica para ganarme la vida.
+6e32343|Mi hermana va a trabajar en un banco.
+a43044a|Perdí la salud y decidí dejar la empresa.
+6890dff|La tienda tiene mucho trabajo y decidí contratar a dos empleados por horas.
+3bb80b3|Pienso trabajar en las vacaciones de verano y ganar dinero para los estudios.
+86e84d8|Confiemos este trabajo a Tanaka, que tiene experiencia.
+f9a51e9|Estoy ocupado y decidí pedir ayuda a un compañero.
+011565b|El equipaje de mi compañero parecía pesado y decidí ayudarlo a llevarlo.
+a6033c7|No tengo tiempo; por desgracia no me queda más que rechazar la invitación.
+ce0ea23|Me lo pidió el director y acabé haciéndome cargo de un trabajo difícil.
+f2107f7|Esta semana tengo tanto trabajo que no me queda tiempo ni para dormir.
+14c5f69|Esta empresa tiene muchas normas y es tan estricta que no perdona ni un pequeño retraso.
+f66e29c|Dé una explicación más detallada, por favor, para entender hasta los pormenores.
+45af2de|He comprobado el cálculo tres veces: esta cifra es correcta sin duda.
+3f86546|Cada mañana a las nueve todos se reúnen para repasar los planes del día.
+33e65de|De estudiante trabajaba por horas en una cafetería después de clase.
+68b896f|Mi madre trabaja a tiempo parcial en un supermercado mientras los niños están en la escuela.
+5b90524|Además del sueldo, en verano y en invierno dan una paga extra.
+b5bd381|El tren de la mañana va lleno de oficinistas con traje.
+138a276|Mi hermano no buscó empleo fijo y vive solo de trabajos por horas.
+3bac3ea|La agenda de la próxima semana está llena de reuniones de lunes a viernes.
+2b38c55|Encontraron un error en los cálculos y rehíce el documento.
+b45520e|Un cliente se quejó de que lo que compró se rompió enseguida.
+87545d8|Para reducir pérdidas, la empresa recortó la plantilla a la mitad.
+9ad0231|Llegaba tarde a diario y al final me echaron de la empresa.
+85255b2|Hoy no voy a la empresa: teletrabajo con el ordenador de casa.
+0751bb7|En el proyecto de la nueva estación participan cien personas.
+55e9d9d|Pagan poco, pero es un trabajo gratificante que la gente agradece.
+9cbc6c8|Es una persona seria que nunca ha faltado a sus tareas.
+4a96b4d|Es un egoísta que solo piensa en sí mismo, y sus compañeros lo sufren.
+9e32afa|Las cifras del informe eran inventadas, escritas sin comprobar nada.
+bb8d0ed|De quien tiene un cargo alto, como un presidente o un ministro, se dice que es 偉い.
+83c9e5b|Limpiamos entre todos y la oficina quedó limpia.

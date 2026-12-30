@@ -2252,3 +2252,634 @@ f03e421|É só provocação; não precisa levar a sério.
 564c88e|Depois de muita reflexão, decidi assumir o negócio da família.
 797c338|Que amargura deve ter sido para ele cair no meio do caminho!
 aac8750|Quão profunda deve ser a dor dos que foram expulsos de sua terra!
+e87e1db|Quando chega um desconhecido, nosso cachorro late.
+a9324ec|O gato está miando, talvez porque esteja com fome.
+e7533a0|Na fazenda, as vacas estavam mugindo.
+46500ca|Uma cabra branca bale enquanto come capim.
+6b0e210|Na hora da comida, os porcos começam a grunhir.
+cbfae8a|Toda manhã o galo canta para anunciar o dia.
+e5a8eac|Os pintinhos andam piando atrás da mãe.
+7054e13|De manhã, os pardais piavam do lado de fora da janela.
+d9cb8f2|Ao entardecer, os corvos voltam grasnando para a montanha.
+eeb13d1|Nas noites de chuva, os sapos coaxam no arrozal.
+01e54e7|Os patos do lago estão grasnando alto.
+cd9b452|O cavalo empinou e relinchou.
+de43581|No parque, no verão, as cigarras cantam o dia inteiro.
+e5d422b|Numa noite de outono, os grilos-sino cantam no mato.
+21dba43|Na primavera, vem das montanhas o canto do rouxinol japonês.
+f3a4915|O filhote que teve o rabo pisado ganiu.
+c92c870|Os ratos estão guinchando em cima do forro.
+495f9ca|Um pombo está arrulhando no telhado.
+6ecd9ab|O leão do zoológico rugiu e a criança começou a chorar.
+622db8e|As abelhas zumbem em volta das flores.
+395f35f|O cavalo vai batendo os cascos pela rua de pedra.
+9b62190|Numa noite de luar, um lobo uivava ao longe.
+a91f76f|Uma coruja está piando na floresta à noite.
+efde566|Nas tardes de verão, a cigarra do entardecer canta com tristeza.
+a78d20f|Um pássaro grande bateu as asas e levantou voo.
+beefa73|O peixe recém-pescado está se debatendo no cesto.
+ee70e10|Uma cobra saiu rastejando do mato.
+dc0e549|Quando tirei a pedra, estava cheio de insetos embaixo. Que nojo.
+bb8e15a|Um coelho está pulando pelo jardim.
+3eb9bed|O cachorro está farejando minha bolsa.
+42d52d5|Lá fora chove a cântaros, e um guarda-chuva não vai bastar.
+949f1f9|Desde a manhã cai uma chuva fina e silenciosa.
+299eac7|O céu escureceu e começaram a cair pingos de chuva.
+902f43e|Está chuviscando um pouco, mas não precisa de guarda-chuva.
+b862d42|O céu relampejou e o trovão começou a ribombar.
+26c59f3|Um tufão se aproxima e o vento forte está uivando.
+7c8494a|A casa é velha, e o vento frio entra assobiando pelas frestas.
+37ff34f|A brisa da primavera sopra suave e é gostosa.
+9077e24|A neve cai em silêncio e vai se acumulando.
+807a815|Hoje está quente como na primavera e sinto um calorzinho gostoso no corpo.
+cc991ef|Na estação das chuvas o quarto fica úmido e mofa com facilidade.
+d809e80|Não há vento, e a noite está tão abafada que não consigo dormir.
+64e0e6d|Não bebi água nenhuma e estou com a garganta seca.
+234ac24|Dentro da caverna é fresco até no verão.
+18183de|Não deixe a torneira jorrando, por favor.
+b53ea3b|A água está pingando da torneira.
+98b5553|Um fio de água corre entre as pedras.
+bc7925a|Atravessei o rio a pé, chapinhando.
+8d365a0|Uma onda enorme bateu com estrondo na rocha.
+4a61b7c|Uma bola está boiando no mar.
+f12fd93|Se você soltar o ar debaixo d’água, sobem bolhas.
+f4b9b3a|Escorreguei e caí no lago com um tchibum.
+19d22eb|Joguei uma pedrinha no lago e ela fez ploft.
+a3ae4af|A criança anda patinhando nas poças.
+86ca61b|Derrubei o copo e a mesa ficou alagada.
+e015596|Corri no calor e fiquei ensopado de suor.
+8ee394d|Estava sem guarda-chuva e minha roupa ficou toda molhada.
+cb48438|Com a chuva, até o interior dos sapatos ficou encharcado.
+f1611ee|Pus água demais e o arroz ficou empapado.
+4c286ff|O suor escorre pela minha testa.
+b8b0e77|Do ralo entupido vem um gorgolejo.
+ea66e8f|A cafeteira borbulha baixinho.
+b264e3d|Desde a manhã o céu está cinzento e carregado.
+d5bc3ef|Não há umidade. É um dia limpo e agradável.
+eb7c15c|Na noite de tempestade, o vento rugia.
+616a616|Do lado de fora da janela, flocos de neve flutuam.
+7772f5c|Hoje de manhã havia uma camada fina de neve no jardim.
+764f35a|Fiquei tão nervoso que as palmas das mãos ficaram úmidas.
+ce48c2c|Meu pai encheu o copo de saquê até a borda.
+f350db4|A lua ondula na superfície do lago.
+265e9e4|As pétalas de cerejeira caem esvoaçando.
+504077a|Ponha na panela água suficiente para apenas cobrir os legumes.
+7e80a9d|As estrelas cintilam no céu da noite.
+896486e|O sol do auge do verão brilha com força ofuscante.
+4207300|Engraxei os sapatos até ficarem reluzentes.
+c3cdf1e|O céu escuro clareou de repente e logo veio o trovão.
+9935024|A lâmpada fluorescente é velha, fica piscando e cansa a vista.
+fddb8b9|Meu rosto está brilhando de oleosidade.
+40c046b|Com um bom xampu, meu cabelo ficou cheio de brilho.
+4872f13|O papel pegou fogo e ardeu em labaredas.
+6ad88e4|A velha cabana está ardendo com força.
+05a722c|No acampamento, a fogueira está crepitando.
+08096ae|Sai fumaça em rolos da chaminé da fábrica.
+864f403|Minha pele está queimando sob o sol forte.
+4a7f91a|O sol está a pino e faz muito calor.
+1ef6646|Com um gole de bebida, as bochechas dela ficaram levemente rosadas.
+fdc49fd|Apertei o interruptor e o quarto se iluminou num instante.
+5ef25aa|Uma lágrima brilhou nos olhos dela.
+6430349|Uma faca reluziu ameaçadora no escuro.
+2120afd|O fogo devia estar apagado, mas ainda arde sem chama.
+2f8a597|O salão lotado estava abafado com o calor das pessoas.
+58b094d|A luz do sol cai radiante.
+5c3728f|Quando percebi, já era noite fechada.
+db24aac|Estou com febre e meu corpo está ardendo.
+eace8c8|Uma luzinha piscou por um instante ao longe.
+a0636b3|De vergonha, as bochechas dela coraram.
+7c5ccb9|O carro bateu no muro com um baque.
+9473dd7|Bati de leve na porta do professor.
+6f92fb0|Bati na porta antes de entrar no quarto.
+f914201|Minha mão escorregou e o prato se espatifou.
+7e009d8|Giro a chave fazendo barulho, mas a porta não abre.
+acb1490|A porta bateu com o vento.
+a1e7625|As crianças correm fazendo barulho pelo corredor.
+26bafce|A janela velha trepida com o vento.
+be3835a|O trem deu um solavanco e um passageiro que estava de pé caiu.
+c64f3e6|A lata caiu da máquina automática com um baque.
+a25b946|O ônibus velho vai sacolejando pela estrada da montanha.
+b896c9f|A pessoa ao lado está digitando no teclado, tec-tec.
+ffd6d11|No quarto silencioso, ouve-se o tique-taque do relógio.
+afec8d6|Encaixe o cinto de segurança até ouvir o clique.
+239ea65|À noite o tique-taque do relógio me incomoda.
+1cf0be5|O despertador tocou alto às seis da manhã.
+b41669a|A campainha tocou e abri a porta.
+b9bb292|Toco a campainha da bicicleta.
+b348e0f|Quando abri a porta da loja, o sino tocou.
+ef5774e|Na noite de Ano-Novo ressoa o sino do templo.
+aaa285b|O sinal da escola tocou e a aula acabou.
+ffc95f3|Meu celular vibrou com um zumbido.
+fa282bd|O telefone está tocando, mas ninguém atende.
+57cf773|Uma ambulância passou com a sirene ligada.
+070ef59|A chuva fina tamborila no guarda-chuva.
+4ab31a1|O trem corre pelos trilhos com seu som ritmado.
+b4eaa85|Borrifei água nas flores com o borrifador.
+fbdca74|O motor da moto roncou.
+8495700|O gás explodiu com um bum.
+54ceebc|Os fogos de artifício estouraram com um grande estrondo.
+fc93927|Meu pai, furioso, deu um murro na mesa.
+1773cce|O balão estourou.
+f82c848|Um amigo me deu um tapinha no ombro.
+ff7f48e|O galho fino se quebrou com um estalo.
+0e4b0b3|Tenho mania de estalar os dedos.
+99cab9f|A tábua grossa rachou com um estalo forte.
+f770844|Com raiva, rasguei a carta em pedacinhos.
+be13c86|A camisa enganchou na bolsa e rasgou.
+972ff4a|Corto o papel com a tesoura, tic-tic.
+5d90b4f|Ando sobre a neve, que range sob os pés.
+fc488ce|É uma casa velha, e o assoalho range quando se anda.
+896b5a2|A cama velha range a cada movimento.
+6d764fb|O carro freou com um guincho.
+29ded14|Esfrego a janela até ela chiar de limpa.
+afa90a1|Esfrego o chão sujo com a escova.
+47556ab|Terminei de ler e fechei o livro.
+8a53ef9|As moedas tilintam no meu bolso.
+ba6458b|Uma moeda de cem ienes caiu no chão, tlim.
+dce6f06|Meu irmão mais novo está jogando no console, que não para de apitar.
+8ecfb82|O juiz apitou.
+e1093a3|Abro a porta pesada, que corre fazendo barulho.
+0365e94|A bicicleta caiu com um grande estrondo.
+8b55580|Não havia ônibus, então fui a pé até a estação, passo a passo.
+1da7d10|Perdi o jogo e voltei sozinho para casa, desanimado.
+fd39f95|Ele foi embora em passo rápido, sem me esperar.
+2086353|O bebê de um ano está dando seus passinhos.
+dded5a9|Ele se levantou cambaleando com a perna machucada.
+21ce301|Estou com febre e fico tonto quando me levanto.
+75d7141|Nos dias de folga gosto de passear pela cidade sem rumo.
+3326e59|Um desconhecido está rondando minha casa e isso me dá medo.
+689937c|Por causa do engarrafamento, os carros só andam a passo de tartaruga.
+11911a2|As crianças correm pisando forte no andar de cima e o teto ressoa.
+1d4c6fb|O chão tremeu com os passos pesados do elefante.
+98eeae1|Levei a bagagem pesada arrastando pelo chão.
+0c403f0|Meu irmão está fazendo alguma coisa às escondidas dos nossos pais.
+d6ee549|Fechei a porta de mansinho para não acordar o bebê.
+262c9ee|Os peixes deslizam pela água.
+0a3d59a|O cachorro está correndo em círculos em volta da árvore.
+11e1b77|Ao ouvir seu nome, ela se virou.
+dd25fe7|O cata-vento gira com o vento.
+6d781df|Uma bolota rola ladeira abaixo.
+225f2f4|A criança pulou a poça.
+a492535|Minha mãe ergueu sem esforço a caixa que parecia pesada.
+de9346e|Quando chegou gente, o gato fugiu num instante.
+c7a8f8f|O vento parou de repente e tudo ficou quieto.
+9d29adc|Estou tremendo de frio.
+109d80a|Depois de descer a montanha, meus joelhos tremem e não consigo andar.
+76f07e0|A casa balançou com o terremoto.
+5a4fa10|O navio deu uma guinada e me agarrei ao corrimão.
+33753a8|Abano o rosto com um leque.
+d555e7d|Depois da chuva, os brotos de bambu surgiram um atrás do outro.
+ad525a3|O filme acabou e as pessoas foram saindo em multidão.
+0d6f6a1|As portas do trem se abriram e as pessoas saíram todas de uma vez.
+306a7bd|No recreio as crianças saíram em bando para o pátio.
+6c7373d|O peixe pescado está se debatendo.
+1347fcd|Ele está se remexendo debaixo do edredom.
+20bae83|Tenho tanta vergonha que fico sem jeito e não consigo puxar conversa.
+6782e17|Nuvens brancas e fofas flutuam no céu.
+587d2ce|O balão subiu suavemente para o céu.
+d254324|O cordão se desamarrou deslizando.
+6f1fe13|Meu pedido foi recusado e voltei cabisbaixo.
+fb4e97c|A criança pequena segue a mãe com passinhos rápidos.
+26212bc|A noiva entrou com passos graciosos.
+1b8b54a|O presidente entrou na sala a passos largos, com cara de raiva.
+2cac9b8|Fiquei tão nervoso que andei travado como um robô.
+ad3fd10|Temos tempo, então vamos andar com calma, sem pressa.
+21d71a2|Chegou a primavera e o mato cresce rapidamente.
+c94a820|No ginásio, ele cresceu muito em altura.
+1fc9f9c|Ela treinou todos os dias e melhorou muito no piano.
+1ed7e99|O remédio começou a fazer efeito pouco a pouco.
+b8420b3|Já é tarde, vá logo dormir.
+1c7f30b|Não temos tempo, vamos arrumar tudo rapidinho e ir embora.
+709203f|Ela dá conta do trabalho com eficiência e não faz hora extra.
+503805c|Os jogadores se movem com agilidade.
+0917942|Se você ficar enrolando, vamos perder o trem.
+6457afb|Pare de hesitar e decida logo.
+a16827d|A reunião se arrastou por três horas.
+6c55c3a|O céu escureceu num piscar de olhos e logo começou a chover.
+aabe072|Já são dez horas. Está na hora de ir embora.
+cf1c1d9|Tudo correu de vento em popa e a loja abriu em meio ano.
+77a340b|Cortei o cabelo e minha aparência mudou por completo.
+6cf7a26|O ambiente mudou drasticamente, como se fosse outra loja.
+a5d0606|Ele mudou de opinião de um dia para o outro.
+a92c15b|As vendas aumentaram consideravelmente em relação ao ano passado.
+529af17|Minhas notas despencaram nas férias de verão.
+b2b630f|Estou sem dinheiro, então bebo o saquê caro aos golinhos.
+549f0bc|Antes de uma apresentação, meu coração dispara de nervoso.
+d6ac6e0|Amanhã saio de viagem e estou empolgado.
+c8d1cae|No dia do encontro, minha irmã saiu toda alegre.
+995784c|O trem não chega e estou ficando irritado.
+ee605c0|Assisti ao equilibrista com o coração na mão.
+09e308b|No dia do resultado, meu irmão estava inquieto desde a manhã.
+fba6cb9|Estou morrendo de medo de levar bronca.
+1949443|Chamaram meu nome de repente e levei um susto.
+fa1bc46|O jogo foi cancelado e fiquei decepcionado.
+d76e850|A prova acabou e fiquei aliviado.
+0c901e5|Fiquei ofendido com o comentário grosseiro.
+5de08e8|Fui insultado e explodi de raiva sem perceber.
+47c211c|Eu a fiz esperar e ela está bufando de raiva.
+f0e0005|O prazo está perto e o chefe de seção está tão nervoso que é difícil falar com ele.
+49b8ca5|Quando me lembro da atitude dele, fervo de raiva.
+be5b15d|Não fique remoendo o que já passou.
+d99f200|Repreendida pelo professor, a criança ficou tristonha.
+fa622c5|Vendo fotos antigas, recordei o passado com emoção.
+f75b935|A história comovente me tocou fundo.
+bdf8bd4|Ouvi a bela música enlevado.
+b377bc4|Quase fui atropelado e senti um frio na espinha.
+92a7c47|Fiquei aflito o tempo todo, com medo de que descobrissem a mentira.
+8bb0c07|Levei um sobressalto ao ver um vulto na rua escura.
+ed01a93|Perguntaram do meu segredo e meu coração deu um pulo.
+64dbeab|O culpado estremeceu quando chamaram seu nome.
+417e3a9|Aquela história de terror me dá arrepios.
+8990b13|O novato está intimidado e sem confiança.
+2a94e46|A criança desmaiou de repente e a mãe ficou desnorteada.
+3b85e5f|Com a visita repentina, arrumei a sala às pressas, todo atrapalhado.
+662aa61|A pessoa de quem gosto falou comigo e fiquei todo atrapalhado.
+c9999a9|Ele não entendeu a pergunta e está com cara de perdido.
+b337650|Contei todas as minhas preocupações e me senti leve.
+7248f81|Tomei banho e me senti revigorado.
+455c50a|A resposta vaga dele me deixou com uma sensação incômoda.
+caf921e|Ouço a mesma história todo dia e estou farto.
+28b07d9|Fiquei desanimado ao saber que teria hora extra de novo.
+aa85ba4|Li uma história de família carinhosa que aqueceu meu coração.
+0a73674|É dia de pagamento e minha irmã está cantarolando, toda contente.
+e246922|O filme romântico me deu um aperto doce no coração.
+37d56e6|Depois da briga, o clima no trabalho está hostil.
+710f58c|Meu dente cariado lateja e não consigo dormir.
+4bf3bc1|Minha cabeça está estourando de ressaca.
+c57c827|O estresse me dá uma dor aguda no estômago.
+b318d72|Desde a manhã sinto uma dorzinha surda na barriga.
+cc15117|Este suéter pinica a pele.
+cff0c8a|Senti a picadinha da agulha da injeção.
+a2d9cd5|Meus ombros queimados de sol estão ardendo.
+f60dfc1|Passei antisséptico no corte e ardeu.
+cd032af|Meu nariz está coçando por causa do pólen.
+1e83c80|Não como nada desde cedo e estou morto de fome.
+6ae5602|Antes do almoço minha barriga ronca.
+8ad6a81|Andei o dia inteiro e estou esgotado.
+30c3c48|Depois da maratona eu estava tão exausto que não conseguia me mexer.
+fa7df22|O cachorro está prostrado com o calor.
+11e2f44|Depois de uma longa internação, ele estava abatido.
+ec8621e|Acho que peguei um resfriado. Sinto calafrios nas costas.
+d324248|Quando subo a escada, fico com chiado no peito.
+31c4de6|Ele correu a toda velocidade e está ofegante.
+788d8ab|Ele está gripado e tosse muito.
+b2424f4|Meu nariz coçou e espirrei: atchim!
+1463014|Ele assoou o nariz num lenço de papel.
+8f4eca7|O sangue jorrou da ferida profunda.
+dd8be89|Levantei de repente e fiquei tonto.
+7c22b30|O sol forte me deixou tonto por um instante.
+c8d2683|No momento em que me levantei, tive uma tontura e cambaleei.
+07d3bf6|As pontas dos dedos estão formigando de frio.
+515da9f|Andei muito e minhas pernas estão inchadas.
+e2f8003|Meus ombros estavam duros, cheios de nós, e pedi uma massagem.
+6f027d8|Dormi pouco e meus olhos estão turvos.
+3fdefbf|Entrou alguma coisa no meu olho e sinto como se fosse areia.
+312e598|O ar está seco e minha garganta está arranhando.
+50c29eb|Levantei uma coisa pesada e dei um mau jeito nas costas.
+8115f25|Meu avô tem noventa anos, mas está cheio de vida.
+c983411|Ele treina na academia todo dia e ficou musculoso.
+68ceb1c|Meu irmão mais velho tem ombros largos e é robusto.
+ed5978b|Ela é alta e esbelta.
+3aa4328|Engordei ultimamente e meu rosto ficou cheinho.
+2b0362d|O bebê está sorrindo, todo feliz.
+30cb6da|Na hora da foto, ela abriu um doce sorriso.
+021cfce|Ele fica sorrindo sozinho para o celular, e isso é estranho.
+86bed1e|O plano deu certo e ele deu um sorrisinho.
+3e7dced|Dei gargalhadas com a dupla de comediantes.
+0744ccc|Alguém deu risadinhas durante a aula.
+3a98bba|Vi uma placa engraçada e soltei um risinho.
+bf204bc|As meninas estão rindo com vozes agudas.
+548dc82|Meu pai deu uma risada sonora vendo TV.
+ead1693|Minha avó cobriu a boca e riu baixinho.
+2ec59e3|A criança elogiada riu, encabulada.
+a7b8e1d|Há uma criança chorando aos berros.
+d82d45f|O bebê recém-nascido chorou.
+9e15fd6|Levou um fora e ainda está choramingando.
+fd49bbd|Vi o filme triste e as lágrimas rolaram.
+2e51b19|Uma lágrima caiu enquanto eu ouvia minha amiga.
+7819542|Ela fala três línguas fluentemente.
+34636dc|Ele leu os kanjis difíceis sem tropeçar.
+ac04437|Não se deve sair contando os segredos dos outros.
+f110ac3|Pare de tagarelar durante a aula.
+2031ef4|Estão cochichando para ninguém ouvir.
+1ef95e7|Ele fala para dentro, em voz baixa, e não consigo entender.
+dc53425|Ele baixou a cabeça e murmurou alguma coisa.
+f44d210|Meu pai está resmungando.
+1de2d56|A criança que dormia balbuciou alguma coisa.
+54ab626|Minha mãe ralha sem parar.
+639aaf2|Ele fala sem papas na língua, sem cerimônia.
+204e33e|A vidente acertou em cheio a minha preocupação.
+bb0e45c|Na entrevista, responda com voz alta e clara.
+78f75f6|Não estou ouvindo, fale mais claramente, por favor.
+c70c0dd|A sala estava em burburinho até o professor chegar.
+48e67cc|O bar em frente à estação está barulhento, cheio de vozes.
+3081e33|Comi um cozido com amigos, todos em animada algazarra.
+e5d6f96|Quando o cantor apareceu, os fãs gritaram.
+595015d|As crianças brincam no parque dando gritinhos de alegria.
+6165a53|Fiz uma pergunta e a sala ficou em silêncio total.
+a9d6c7a|À noite a escola fica quieta e deserta.
+c141f0d|Ele gemeu diante do problema difícil.
+4576bf3|O sinal ficou vermelho e ele estalou a língua.
+6297dc0|Ela cozinha cantarolando.
+21cfee8|Todos insistiram tanto que não tive escolha senão aceitar.
+cb23e88|O futon arejado ao sol está macio e fofo.
+958417e|Um gato de pelo longo é muito fofinho de abraçar.
+137f729|A rua congelada está escorregadia.
+c3ebaa3|Escorreguei na rua congelada e caí.
+d0879de|Com o creme, minha pele ficou sedosa.
+922947f|A língua do gato é áspera.
+d01c5b2|No inverno minhas mãos ficam secas e ásperas.
+5fff2b3|Meus lábios estão secos e rachados.
+433d09d|Derramei suco e a mesa está grudenta.
+04c5948|Um chiclete grudou na sola do meu sapato.
+df222db|O natto é viscoso e faz fios.
+2fff292|A enguia é escorregadia e difícil de segurar.
+3d033b7|O sabonete escapuliu da minha mão.
+da98591|As bochechas do bebê são macias de apertar.
+79be2f9|A gelatina tremelicou quando a toquei com a colher.
+b450a53|A tangerina velha apodreceu e ficou mole.
+0ac49af|O plástico se retorceu com o calor.
+e917ec9|A vela amoleceu com o calor e se vergou.
+e17ed48|O caminho de pedras é irregular e difícil de andar.
+81f28aa|A rua é esburacada e o carro balança muito.
+a851ac3|A lâmina do serrote é dentada.
+1947612|O cacto é cheio de espinhos, não toque nele.
+eb068ea|Depois de lavar, meu cabelo ficou sedoso e solto.
+b48930f|Este bolo não é seco. É úmido e gostoso.
+95697d3|O lençol novo está engomado e durinho.
+7f5beb4|A toalha lavada demais ficou dura e áspera.
+e008431|A calça é pequena e fica colada no corpo.
+2300a13|Estes sapatos servem perfeitamente.
+6d5610e|Aquele cachorro tem a cauda peluda.
+fe165f5|O suéter de lã é felpudo e quentinho.
+4fb89f0|Cheguei perto demais do fogo e as pontas do meu cabelo se chamuscaram.
+4cab6a2|Amassei o papel numa bolinha.
+f3f789e|A camisa não foi passada e está toda amarrotada.
+8938071|A fruta congelada tem uma textura crocante de gelo.
+4a7eabc|A parede está cheia de furinhos.
+1c3fb67|O pão recém-assado é leve e fofo.
+c157a15|A roupa do meu irmão é grande e fica larga em mim.
+8d8a23b|Emagreci e minha calça ficou frouxa.
+837f5a9|Pus coisas demais e a mala está abarrotada.
+5d51486|Minhas mãos ficaram grudentas de óleo.
+6cc745e|Fiquei muito tempo no banho e meus dedos ficaram enrugados.
+abfcf0f|Ele está mastigando com a boca cheia de pão.
+6dfac8b|A criança faminta comeu o arroz com gosto.
+e6550bb|O peixe grande abocanhou a isca de uma vez.
+7ed92d6|Ele devorou a primeira refeição em três dias.
+95a81e1|A ovelha está mastigando capim.
+fe251e6|Estava com sede e bebi a água em grandes goles.
+9d2ece9|Engoli em seco ao ver a comida apetitosa.
+4f2cbc1|Meu pai entorna a cerveja.
+de3c8b5|Ele virou um copo de bebida atrás do outro.
+056b17e|Ele bebericou um pouco do saquê quente.
+f9e8b14|A criança está sorvendo o udon.
+65a96cf|Ele acabou num instante com um pratão de curry.
+3e6ee63|A criança está lambendo uma bala.
+64d0b20|O tempurá recém-frito é crocante e gostoso.
+d74c615|A alface fresca é crocante.
+f2087ad|Mastigo o biscoito de arroz duro com barulho.
+c63a5d4|Como picles crocantes.
+b7ec8b8|Ouço alguém roendo biscoitos.
+d7cbdf2|As ovas de salmão estouram na boca.
+7c8fdf1|Este pão tem uma textura elástica.
+69458fc|Camarão fresco é firme e delicioso.
+c7afcc2|A carne, cozida por horas, ficou derretendo de macia.
+7967c3b|O queijo aquecido derreteu, cremoso.
+9d6a4ee|A batata-doce recém-assada é macia e doce.
+6f8990e|O lámen está pelando, não dá para comer logo.
+64f9696|O arroz recém-cozido está fumegando.
+065a094|A panela está fervendo.
+ff7586a|Cozinho a sopa devagar em fogo baixo.
+5b2b355|A carne está chiando na chapa.
+456c81d|A água pingou na frigideira quente e chiou.
+8cd6b5b|O pão ficou bem douradinho.
+67764b5|O refrigerante borbulha na boca.
+b9db4ce|Bebo uma cerveja geladíssima da geladeira.
+0262d45|O pão velho está tão seco que é difícil de engolir.
+b558570|Este lámen é gorduroso e encorpado.
+039e16b|No verão, o melhor são pratos leves e com pouca gordura.
+144dac3|Este prato leva pimenta e é picante.
+cc6eac5|O wasabi ardeu no meu nariz.
+62e01b2|Desmontei o brinquedo e ficou tudo em pedaços.
+25632b1|Há tanta coisa na minha mesa que está uma bagunça.
+c529d2b|O tufão deixou a plantação destruída.
+0932591|O bolo que deixei cair ficou todo esmagado.
+a511344|A bolsa que usei por dez anos está em frangalhos.
+a71e8fb|A camiseta que uso há anos está surrada.
+8bcd0b4|Peguei o trem em cima da hora, um minuto antes da partida.
+24174da|O trem da manhã é superlotado.
+d4d89e1|A estante está abarrotada de livros.
+3896955|Minha agenda está toda tomada de compromissos.
+b9dc117|Temos tempo de sobra, não é preciso ter pressa.
+665a5dc|Chegou um montão de verduras que minha mãe mandou do interior.
+29e3dba|Esta mesa é pesada e sólida.
+8783b9b|O saco de arroz pesa nas minhas mãos.
+02f0c57|Provei só um pouquinho da sobremesa.
+c633e43|Uma casa se ergue sozinha no campo.
+0c53773|Os clientes formam uma longa fila em frente à loja.
+c53b85d|Depois da mudança, o quarto ficou vazio.
+5b236e8|A caixa é grande, mas está meio vazia.
+afef3f2|A neve cobriu o carro por inteiro.
+908741b|Nos dias claros vê-se nitidamente o monte Fuji.
+2b783f9|Com a neblina, a montanha só se vê vagamente.
+bae2c4a|Acordei com o cabelo desgrenhado.
+afc9d1a|A estrada da montanha é sinuosa.
+94395bb|Subimos a trilha da montanha em zigue-zague.
+eab6f7c|Puxe a corda até ficar bem esticada.
+606d627|Deixe os sapatos bem alinhados depois de tirá-los.
+859f63b|Lave bem as mãos antes de comer.
+92fd07f|Ele veste o terno de forma impecável.
+b49c6ce|Segure-se firme no corrimão, por favor.
+31313b4|Os dois apertaram as mãos com firmeza.
+6bb57d2|A mãe abraçou o filho bem apertado.
+fd8b754|Minhas meias são de pares diferentes.
+fcab1f3|As pessoas reunidas são de idades variadas.
+2a2161a|O rio corre serpenteando.
+2cacaf6|Minha irmã é igualzinha à nossa mãe.
+420af7e|Esqueci completamente do compromisso.
+7d84a83|A previsão se cumpriu exatamente.
+e53f1a2|As cerejeiras começaram a florir aqui e ali.
+386cb76|Vi um rosto de relance por entre as cortinas.
+4f9a2ea|É uma loja pequena e aconchegante.
+bd92aaa|Esta roupa é grande e folgada.
+edf799d|O assento tinha sido retalhado a faca.
+d9c5f37|O vidro da janela ficou em caquinhos.
+f35cbf6|Pisei na caixa e ela ficou achatada.
+edddf06|Ele é alto e magricela.
+589e3ec|Ele estudou com constância, um pouco por dia.
+ca6bc0b|As formigas carregam comida com afinco.
+5671037|Eu me mato de trabalhar por dinheiro.
+74da82a|Na folga, quero relaxar numa fonte termal.
+03988c5|Recusei o convite categoricamente.
+ee48465|Quero pensar no assunto com calma.
+3d7b4a3|Vou tirar a foto, fique parado.
+b5227a3|É falta de educação ficar encarando as pessoas.
+2a4654d|Cheguei atrasado e o professor me lançou um olhar severo.
+25d4e26|Eu me perdi e fiquei olhando para todos os lados.
+799c24b|Era tão raro que fiquei olhando atentamente.
+7ffa9cc|Por distração, esqueci o guarda-chuva no trem.
+52dbb8d|Meu irmão é espertinho e sempre pega o melhor lugar.
+9fb9e82|Ela é uma pessoa calma, que nunca se irrita.
+300c497|Ela é desencanada e logo esquece as coisas ruins.
+2cbb870|O gerente fica batendo sempre na mesma tecla.
+d703052|Ela está de mau humor e anda arisca.
+c31b24f|Meu pai fica todo derretido diante do neto.
+08c2ccb|O casal está de chamego no parque.
+afb9e1c|Mesmo repreendido, ele só fica sorrindo e não se arrepende.
+84956b7|A criança cumprimentou com uma pequena reverência.
+cfc685e|Não jogue lixo na rua.
+a5a1efa|Ele tem ideias, uma atrás da outra.
+2b2ddcb|Um amigo que eu não via há dez anos apareceu de surpresa.
+5735366|Topei com um antigo professor na estação.
+250fbfc|Vamos conversar até o fim, até chegarmos a um acordo.
+d8fc1ce|Minha mãe mandou e, a contragosto, arrumei o quarto.
+ea550ee|Eu não queria ir, mas fui ao dentista contra a vontade.
+d38fffa|O jovem e arrojado presidente abriu uma loja atrás da outra.
+c0971d6|No show, o público estava no maior embalo.
+2b75f54|Ele está cansado e largado no sofá.
+16fec0c|Dormi pouco e fiquei aéreo durante a aula.
+8c13575|Ele evita os trabalhos grandes e só faz coisinhas miúdas.
+e76c46a|Ele fez a lição num vapt-vupt e saiu para brincar.
+8fa560c|O novo funcionário levantou a mão timidamente.
+e76ccf1|Ontem à noite estava cansado e dormi profundamente até de manhã.
+e68597b|O bebê dorme em paz.
+70373aa|Cochilei no trem e passei da minha estação.
+555ba5f|Meu avô está cochilando no quarto quentinho.
+f8869b9|Cabeceei de sono enquanto lia.
+f484559|Todos trabalham enquanto ele dorme roncando.
+5a018e5|Às seis da manhã meus olhos se abriram de vez.
+266aa20|Ele está com sono, de olhos caídos.
+9cbc99c|Eu me esparramei no tatame.
+a1a94cf|O cachorro que dormia se ergueu devagar.
+3ba095b|Meu pai trabalha numa empresa que fabrica carros.
+0c8d7c1|Hoje tenho muito trabalho e vou voltar tarde.
+5a2d9ef|O presidente que fundou esta empresa ainda a comanda.
+e3df953|Ele foi promovido a diretor do departamento de vendas.
+2993fba|Consultei o chefe, que é o responsável pela nossa seção.
+5369daf|Ele assumiu o cargo logo abaixo do de chefe de seção.
+fc7e7da|O responsável por esta loja é um jovem gerente de vinte e cinco anos.
+6106cca|Esta empresa tem cem funcionários.
+376ff24|Meu irmão mais velho é empregado de empresa. Trabalha num banco.
+a288892|Perguntei a um atendente onde ficava o banheiro.
+b6ffa58|Quero ser funcionário público e trabalhar na prefeitura.
+54b2d5e|Zelamos pela segurança do pessoal que trabalha na fábrica.
+f8a8ee8|Eu queria uma folga e obtive a permissão do meu superior.
+49ee6c4|O chefe de seção valoriza os subordinados que trabalham com ele.
+9491cfb|Almocei com um colega do mesmo local de trabalho.
+2951701|Um colega que entrou três anos antes de mim me ensinou o trabalho.
+f66b243|Estou ensinando o trabalho a um colega que entrou depois de mim.
+f506fac|O novato, que entrou só na semana passada, ainda não se acostumou ao trabalho.
+a19502f|O encarregado das vendas nesta região é o Tanaka.
+0d44722|O presidente assumiu a responsabilidade pelo fracasso e renunciou.
+143ed2d|Na reunião da tarde vamos discutir o novo produto.
+f28e99f|Acertei antes com o encarregado os detalhes da viagem da semana que vem.
+6c18819|Meu pai está em Osaka, em viagem a trabalho.
+ef56c8a|Não terminei o trabalho e fiz hora extra até as dez da noite.
+7eae4ca|Trabalho com vendas, visitando empresas para oferecer produtos.
+d358bf6|Na fábrica faço a tarefa de montar peças.
+fa5d6f9|No campo "profissão" do formulário escrevi "professor".
+7090b7e|Uma das principais corporações do Japão construiu uma fábrica no exterior.
+0f01652|Peguei dinheiro emprestado no banco para começar um novo negócio.
+aa06828|A empresa faliu, fiquei desempregado e estou procurando trabalho.
+ea1aca2|Tenho que chegar ao trabalho até as nove toda manhã.
+c8d18df|Todo dia vou de casa ao trabalho de trem.
+d9f8cbb|Estou com febre alta e hoje vou faltar ao trabalho.
+ad06417|No mês que vem serei transferido para a filial de Osaka, por isso vou me mudar.
+54e4029|O expediente deste trabalho é das nove às cinco.
+56d1f86|Minha irmã é enfermeira e está no turno da noite, então só volta de manhã.
+4ad973e|Recebo o salário todo dia 25.
+2eda8dd|Este bico paga 1.200 ienes por hora, ou seja, o valor da hora é 1.200 ienes.
+b5b0d2b|O salário mensal é de 250 mil ienes.
+2ed835a|Este ano tive aumento e passei a ganhar 10 mil ienes a mais.
+7026b67|Meu trabalho foi reconhecido e fui promovido a chefe de seção.
+5063af6|No verão tirei uma semana de férias e viajei para o exterior.
+5179537|Com as férias remuneradas, o salário não diminui quando você folga.
+8db9127|Estamos cansados, vamos fazer uma pausa de quinze minutos.
+c0dac7b|Passei mal e saí do trabalho mais cedo, ao meio-dia.
+569a00e|Dormi demais e cheguei meia hora atrasado ao trabalho.
+8f02ffa|Hoje não há hora extra, então posso sair no horário normal.
+f478c40|Meu pai chegou à idade de aposentadoria aos 65 anos e deixou a empresa.
+34a8cb7|Depois de me formar na universidade, consegui emprego num banco.
+f8337de|Saí da empresa e mudei para outra que paga melhor.
+b532517|Minha mãe deixou o emprego e agora faz o que gosta em casa.
+f19a15b|Meu local de trabalho fica perto da estação e os colegas são todos gentis.
+a8d9b47|Apresento o novo funcionário, que entrou na empresa em abril.
+e9b2082|A matriz em Tóquio dá instruções às lojas de todo o país.
+630a0f8|A matriz fica em Tóquio, mas também há uma filial em Osaka.
+287b99b|Uma empresa que emite ações para captar dinheiro se chama sociedade anônima.
+33ee400|Fui ao escritório do advogado para uma consulta.
+22530db|Nesta fábrica fazem mil carros por dia.
+b6368ef|Troquei cartões de visita com uma pessoa que conheci hoje.
+c11ac73|Escreva seu nome e endereço neste documento, por favor.
+69def84|Tirei dez cópias do material para distribuir na reunião.
+cd84873|Antes da entrevista, escrevi minha formação no currículo e colei uma foto.
+51a611f|Informo ao meu superior o resultado do trabalho.
+b180a13|Se o horário da reunião mudar, me avise por telefone.
+d74aed2|Se algo preocupa você, não sofra sozinho. Venha conversar conosco.
+ba54447|Na entrevista da empresa me perguntaram por que eu queria entrar.
+936c38c|Falta gente, e estamos recrutando novos atendentes.
+1a1f9d1|Vi um anúncio de emprego e me candidatei à vaga de meio período.
+20b7f62|Depois das entrevistas, contratamos cinco pessoas entre cem.
+208e008|A situação da empresa piorou e muitos funcionários foram dispensados.
+eccdd06|No primeiro mês, os novos funcionários aprendem o básico no treinamento.
+025f49e|Assinei um contrato com o proprietário para alugar um apartamento.
+afcc6f8|Vou visitar um parceiro comercial com quem negociamos há anos.
+119921f|Ouvimos os clientes que compraram os produtos e melhoramos o serviço.
+3b36398|Negociamos com a outra empresa para baixar o preço.
+73a882c|Fizemos um plano para chegar a dez lojas em cinco anos.
+8ac6725|Planejamos um evento de verão e pensamos no conteúdo.
+43e4bdd|Na reunião propus um novo método.
+ed9f4c7|Anoto na agenda os compromissos da semana que vem.
+cebd02e|O prazo do relatório é amanhã às cinco. Preciso correr.
+8b8128f|A fábrica funciona também à noite para cumprir o prazo de entrega.
+b914ef6|Este mês os produtos venderam bem e o faturamento dobrou.
+55f09f2|O lucro, descontadas as despesas das vendas, foi de um milhão de ienes.
+61c7f4d|Sai mais dinheiro do que entra, então este ano estamos no vermelho.
+07884df|Cortando despesas, a empresa finalmente saiu do vermelho.
+213a276|A empresa paga as passagens de trem das viagens como despesa.
+6b3c31e|O dinheiro que podemos gastar na festa, ou seja, o orçamento, é de 100 mil ienes.
+2867b24|Meu pai administra um pequeno restaurante.
+4bbcdda|A empresa não conseguiu pagar as dívidas e faliu.
+85dd7e0|Coloco as mercadorias nas prateleiras da loja.
+0c08a90|Os produtos feitos nesta fábrica são resistentes e difíceis de quebrar.
+4e00a34|Depois de muita pesquisa, desenvolveram um novo remédio.
+ea618a2|Esta região produz muito arroz.
+4e543dd|Aqueles sapatos esgotaram e não temos em estoque.
+3a24dde|Encomendei três livros pela internet.
+323665a|Envio uma fatura para que a outra empresa pague.
+a9c42d6|Faço serviço de escritório, preparando documentos à mesa.
+37be0c0|As operações do banco terminam às três da tarde.
+244e15d|Decidi trabalhar numa fábrica para me sustentar.
+6e32343|Minha irmã vai trabalhar num banco.
+a43044a|Fiquei mal de saúde e decidi sair da empresa.
+6890dff|A loja está movimentada, e resolvi contratar duas pessoas de meio período.
+3bb80b3|Pretendo trabalhar nas férias de verão e ganhar dinheiro para a faculdade.
+86e84d8|Vamos confiar este trabalho ao Tanaka, que tem experiência.
+f9a51e9|Estou ocupado e resolvi pedir ajuda a um colega.
+011565b|A bagagem do colega parecia pesada, e resolvi ajudá-lo a carregar.
+a6033c7|Não tenho tempo, então infelizmente só me resta recusar o convite.
+ce0ea23|O gerente me pediu e acabei assumindo um trabalho difícil.
+f2107f7|Esta semana há tanto trabalho que estou ocupado demais até para dormir.
+14c5f69|Esta empresa tem muitas regras e é tão rigorosa que não perdoa nem um pequeno atraso.
+f66e29c|Dê uma explicação mais detalhada, com todos os pormenores, por favor.
+45af2de|Conferi a conta três vezes, então este número está certo, sem dúvida.
+3f86546|Toda manhã, às nove, todos se reúnem para conferir a programação do dia.
+33e65de|Quando estudante, eu trabalhava num café depois das aulas.
+68b896f|Minha mãe trabalha meio período num supermercado enquanto as crianças estão na escola.
+5b90524|Além do salário, recebemos bônus no verão e no inverno.
+b5bd381|O trem da manhã vai cheio de assalariados de terno.
+138a276|Meu irmão não tem emprego fixo e vive só de trabalhos temporários.
+3bac3ea|A agenda da semana que vem está cheia de reuniões de segunda a sexta.
+2b38c55|Acharam um erro nos cálculos e refiz o documento.
+b45520e|Um cliente reclamou que o que comprou quebrou logo.
+87545d8|Para reduzir o prejuízo, a empresa fez um corte e ficou com metade do pessoal.
+9ad0231|Eu me atrasava todo dia e acabei no olho da rua.
+85255b2|Hoje não vou à empresa. Trabalho remotamente no computador de casa.
+0751bb7|Cem pessoas participam do projeto de construção da nova estação.
+55e9d9d|O salário é baixo, mas é um trabalho gratificante, que as pessoas agradecem.
+9cbc6c8|Ele é uma pessoa séria, que nunca descuidou do trabalho.
+4a96b4d|Ele é egoísta, só pensa em si, e os colegas sofrem com isso.
+9e32afa|Os números do relatório eram inventados, escritos sem nenhuma conferência.
+bb8d0ed|De quem tem um cargo alto, como um presidente ou um ministro, diz-se que é 偉い.
+83c9e5b|Fizemos a limpeza juntos e o escritório ficou limpo.

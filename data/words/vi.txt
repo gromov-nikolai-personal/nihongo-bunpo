@@ -1,0 +1,769 @@
+giongo:ワンワン|gâu gâu, tiếng chó sủa
+giongo:ニャーニャー|meo meo, tiếng mèo kêu
+giongo:モーモー|ụm bò, tiếng bò kêu
+giongo:メーメー|be be, tiếng dê hoặc cừu kêu
+giongo:ブーブー|ụt ịt, tiếng lợn kêu
+giongo:コケコッコー|ò ó o, tiếng gà trống gáy
+giongo:ピヨピヨ|chiếp chiếp, tiếng gà con kêu
+giongo:チュンチュン|chíp chíp, tiếng chim sẻ
+giongo:カーカー|quạ quạ, tiếng quạ kêu
+giongo:ゲロゲロ|ộp ộp, tiếng ếch kêu
+giongo:ガーガー|cạc cạc; cũng chỉ tiếng ồn khàn, chói tai
+giongo:ヒヒーン|hí hí, tiếng ngựa hí
+giongo:ミンミン|tiếng ve kêu râm ran
+giongo:リンリン|leng keng, tiếng chuông nhỏ; tiếng dế chuông
+giongo:ホーホケキョ|tiếng hót của chim oanh Nhật Bản
+giongo:キャンキャン|ăng ẳng, tiếng chó nhỏ kêu
+giongo:チューチュー|chít chít, tiếng chuột kêu; tiếng mút chùn chụt
+giongo:ポッポ|gù gù, tiếng bồ câu
+giongo:ガオー|tiếng gầm của sư tử hoặc quái vật
+giongo:ブンブン|vo ve; vung vật gì đó vù vù
+giongo:パカパカ|lộp cộp, tiếng vó ngựa
+giongo:ワオーン|tiếng sói tru
+giongo:ホーホー|hu hu, tiếng cú kêu
+giongo:カナカナ|tiếng kêu buồn của ve sầu chiều
+giongo:バサバサ|phành phạch, tiếng vỗ cánh lớn; tóc khô xơ
+giongo:ピチピチ|quẫy đành đạch như cá sống; tươi trẻ
+giongo:ニョロニョロ|trườn ngoằn ngoèo
+giongo:ウジャウジャ|lúc nhúc
+giongo:ピョンピョン|nhảy tung tăng
+giongo:クンクン|khịt khịt, đánh hơi
+giongo:ザーザー|ào ào, tiếng mưa to
+giongo:シトシト|mưa rả rích
+giongo:ポツポツ|lộp độp từng giọt; lác đác đây đó
+giongo:パラパラ|lất phất; rải rác; lật trang sách loạt soạt
+giongo:ゴロゴロ|ầm ầm, tiếng sấm; lăn lông lốc; nằm ườn
+giongo:ビュービュー|vù vù, tiếng gió mạnh
+giongo:ヒューヒュー|vi vu, tiếng gió lùa qua khe
+giongo:ソヨソヨ|hiu hiu, gió nhẹ
+giongo:シンシン|lặng lẽ rơi, nói về tuyết
+giongo:ポカポカ|ấm áp dễ chịu
+giongo:ジメジメ|ẩm thấp khó chịu; u ám
+giongo:ムシムシ|oi bức, ngột ngạt
+giongo:カラカラ|khô khốc, khô cạn
+giongo:ひんやり|mát lạnh
+giongo:ジャージャー|xối xả, nước chảy từ vòi
+giongo:ポタポタ|tí tách nhỏ giọt
+giongo:チョロチョロ|róc rách; chạy lăng xăng
+giongo:ザブザブ|lội bì bõm
+giongo:ザブーン|ầm, tiếng sóng lớn vỗ
+giongo:プカプカ|bập bềnh; phì phèo hút thuốc
+giongo:ブクブク|sủi bong bóng; béo phị
+giongo:ドボン|tùm, vật nặng rơi xuống nước
+giongo:ポチャン|tõm, vật nhỏ rơi xuống nước
+giongo:ピチャピチャ|lõm bõm; tóp tép liếm nước
+giongo:ビシャビシャ|ướt lênh láng
+giongo:びっしょり|ướt đẫm
+giongo:ビショビショ|ướt sũng
+giongo:グショグショ|ướt nhẹp
+giongo:ベチャベチャ|nhão nhoét
+giongo:タラタラ|chảy ròng ròng; lê thê
+giongo:ゴボゴボ|ùng ục, tiếng nước trong ống
+giongo:コポコポ|tiếng sôi lục bục khe khẽ
+giongo:どんより|u ám, đầy mây
+giongo:からっと|khô ráo, quang đãng; giòn rụm, nói về đồ rán
+giongo:ゴーゴー|gầm rú, tiếng gió hoặc lửa
+giongo:チラチラ|bay lất phất, nói về tuyết; liếc nhìn liên tục
+giongo:うっすら|mỏng, nhàn nhạt
+giongo:じっとり|rịn ướt, nhơm nhớp
+giongo:なみなみ|đầy ắp đến miệng
+giongo:ユラユラ|đung đưa, lay động
+giongo:ヒラヒラ|rơi lả tả, nói về cánh hoa, lá
+giongo:ヒタヒタ|xâm xấp, nói về nước; vỗ nhẹ
+giongo:キラキラ|lấp lánh
+giongo:ギラギラ|chói chang
+giongo:ピカピカ|sáng bóng; mới tinh
+giongo:ぴかっと|lóe sáng
+giongo:チカチカ|nhấp nháy; chói mắt
+giongo:テカテカ|bóng nhẫy
+giongo:ツヤツヤ|bóng mượt
+giongo:メラメラ|cháy bùng bùng
+giongo:ボーボー|cháy rừng rực; mọc um tùm
+giongo:パチパチ|lách tách, tiếng lửa; tiếng vỗ tay
+giongo:モクモク|cuồn cuộn, nói về khói, mây
+giongo:ジリジリ|nắng cháy da; nhích lại từng chút
+giongo:カンカン|nắng chang chang; nổi giận đùng đùng; tiếng leng keng
+giongo:ほんのり|phơn phớt, thoang thoảng
+giongo:ぱっと|phụt một cái, bỗng chốc
+giongo:きらり|ánh lên một cái
+giongo:ぎらり|lóe lên sắc lạnh
+giongo:ブスブス|cháy âm ỉ; đâm phập phập
+giongo:ムンムン|hầm hập hơi người
+giongo:サンサン|nắng rực rỡ
+giongo:とっぷり|tối hẳn, nói về trời đêm
+giongo:カッカ|nóng bừng; tức sôi máu
+giongo:ちかっと|chớp lên một cái
+giongo:ぽっと|ửng lên, sáng dịu lên
+giongo:ドンと|rầm, va đập mạnh
+giongo:トントン|gõ nhẹ; suôn sẻ
+giongo:コンコン|cốc cốc; ho khan nhẹ
+giongo:ガチャン|xoảng, tiếng bát đĩa vỡ
+giongo:ガチャガチャ|lách cách, lạch cạch
+giongo:バタン|sầm, tiếng cửa đóng
+giongo:バタバタ|chạy rầm rập; tất bật
+giongo:ガタガタ|rung lạch cạch
+giongo:ガタン|giật mạnh một cái
+giongo:ゴトン|cộp, tiếng vật nặng rơi
+giongo:ゴトゴト|lọc cọc, xóc nảy
+giongo:カタカタ|lách cách nhẹ, tiếng gõ phím
+giongo:カチカチ|tích tắc; cứng như đá
+giongo:カチッと|cạch một tiếng
+giongo:チクタク|tích tắc, tiếng đồng hồ
+giongo:ジリリリ|reng reng, chuông reo to
+giongo:ピンポン|kính coong; "đúng rồi!"
+giongo:チリンチリン|kính coong, chuông nhỏ
+giongo:カランカラン|leng keng, chuông cửa hàng
+giongo:ゴーン|boong, chuông chùa lớn
+giongo:キンコンカンコン|tiếng chuông trường học
+giongo:ブーッと|rung è è
+giongo:プルルル|tiếng chuông điện thoại reo
+giongo:ピーポーピーポー|tiếng còi xe cứu thương
+giongo:パトパト|lộp bộp nhẹ
+giongo:ガタンゴトン|xình xịch, tiếng tàu chạy
+giongo:シュッシュッ|xịt xịt, tiếng bình xịt
+giongo:ブルンブルン|bừm bừm, tiếng động cơ
+giongo:ドカン|đoàng, tiếng nổ
+giongo:ドーン|đùng, tiếng pháo hoa hoặc đại bác
+giongo:バン|rầm, tiếng đập mạnh
+giongo:パン|bốp, tiếng nổ bóng
+giongo:ポン|vỗ nhẹ một cái
+giongo:ポキッと|rắc, gãy gọn
+giongo:ポキポキ|bẻ khớp răng rắc
+giongo:バキッと|rắc, tiếng nứt lớn
+giongo:ビリビリ|xé toạc từng mảnh; tê như điện giật
+giongo:びりっと|roạc, tiếng rách; giật tê
+giongo:チョキチョキ|xoèn xoẹt, tiếng kéo cắt
+giongo:ザクザク|lạo xạo; thái miếng to
+giongo:ミシミシ|kẽo kẹt, tiếng sàn nhà
+giongo:ギシギシ|cọt kẹt, tiếng giường tủ
+giongo:キーッと|két, tiếng phanh
+giongo:キュッキュッ|kin kít, tiếng lau kính
+giongo:ゴシゴシ|kỳ cọ mạnh
+giongo:パタン|gấp lại đánh phập nhẹ
+giongo:ジャラジャラ|xủng xoảng, tiếng tiền xu
+giongo:チャリン|keng, tiếng đồng xu rơi
+giongo:ピコピコ|bíp bíp, tiếng trò chơi điện tử
+giongo:ピーッと|tuýt, tiếng còi
+giongo:ガラガラ|loạt xoạt, tiếng cửa kéo; vắng tanh
+giongo:ガシャン|loảng xoảng, tiếng kim loại, kính đổ
+giongo:テクテク|đi bộ đều bước
+giongo:トボトボ|lủi thủi
+giongo:スタスタ|đi thoăn thoắt
+giongo:ヨチヨチ|đi lẫm chẫm
+giongo:ヨロヨロ|loạng choạng
+giongo:フラフラ|lảo đảo, choáng váng; đi vẩn vơ
+giongo:ブラブラ|đi dạo loanh quanh; đung đưa
+giongo:ウロウロ|lảng vảng, đi qua đi lại
+giongo:ノロノロ|chậm như rùa
+giongo:ドタドタ|chạy huỳnh huỵch
+giongo:ドシンドシン|thình thịch, bước chân nặng nề
+giongo:ズルズル|kéo lê; húp sùm sụp; dây dưa
+giongo:コソコソ|lén lút
+giongo:そっと|khẽ khàng
+giongo:スイスイ|lướt đi nhẹ nhàng
+giongo:グルグル|vòng vòng
+giongo:くるりと|quay phắt lại
+giongo:クルクル|quay tít
+giongo:コロコロ|lăn lông lốc, vật nhỏ; thay đổi xoành xoạch
+giongo:ピョンと|nhảy phóc
+giongo:ひょいと|nhẹ nhàng, không tốn sức
+giongo:さっと|vụt một cái
+giongo:ぱたりと|bặt hẳn, ngừng đột ngột
+giongo:ブルブル|run cầm cập
+giongo:ガクガク|run lẩy bẩy, nói về đầu gối
+giongo:グラグラ|rung lắc, lung lay; sôi sùng sục
+giongo:ぐらりと|chao mạnh một cái
+giongo:パタパタ|phe phẩy
+giongo:ニョキニョキ|mọc lên tua tủa
+giongo:ゾロゾロ|lũ lượt
+giongo:どっと|ùa ra, dồn dập
+giongo:わらわら|túa ra tứ phía
+giongo:ジタバタ|giãy giụa
+giongo:モゾモゾ|cựa quậy
+giongo:モジモジ|ngượng nghịu, bẽn lẽn
+giongo:フワフワ|mềm xốp; bồng bềnh
+giongo:ふわりと|nhẹ nhàng bay lên
+giongo:するりと|tuột ra trơn tru
+giongo:すごすご|tiu nghỉu
+giongo:チョコチョコ|lon ton; thỉnh thoảng
+giongo:しずしず|khoan thai, trang trọng
+giongo:ツカツカ|xăm xăm bước tới
+giongo:ギクシャク|cứng đờ, gượng gạo; căng thẳng
+giongo:ゆっくり|chậm rãi, thong thả
+giongo:どんどん|vùn vụt, ngày càng nhiều
+giongo:グングン|vượt bậc, lớn nhanh
+giongo:メキメキ|tiến bộ trông thấy
+giongo:じわじわ|từ từ, dần dần
+giongo:さっさと|mau lên, nhanh chóng
+giongo:チャッチャと|nhanh gọn
+giongo:テキパキ|nhanh nhẹn, tháo vát
+giongo:キビキビ|lanh lẹ, dứt khoát
+giongo:モタモタ|lề mề
+giongo:グズグズ|chần chừ; cằn nhằn
+giongo:ダラダラ|lê thê; chảy ròng ròng
+giongo:みるみる|thoáng chốc, trông thấy
+giongo:そろそろ|đã đến lúc; chậm rãi, cẩn thận
+giongo:トントン拍子|thuận buồm xuôi gió
+giongo:がらりと|thay đổi hoàn toàn
+giongo:ガラッと|thay đổi rõ rệt
+giongo:ころりと|đột ngột và dễ dàng
+giongo:ぐっと|hẳn lên, rõ rệt; gắng sức
+giongo:ガクンと|tụt mạnh
+giongo:ちびちび|nhấm nháp từng chút
+giongo:ドキドキ|tim đập thình thịch
+giongo:ワクワク|háo hức
+giongo:ウキウキ|phơi phới, hớn hở
+giongo:イライラ|sốt ruột, bực bội
+giongo:ハラハラ|thót tim, nín thở lo lắng
+giongo:ソワソワ|bồn chồn
+giongo:ビクビク|nơm nớp lo sợ
+giongo:びっくり|giật mình, ngạc nhiên
+giongo:がっかり|thất vọng
+giongo:ほっと|thở phào nhẹ nhõm
+giongo:むっと|phật ý, sưng sỉa
+giongo:かっと|nổi nóng tức thì
+giongo:プンプン|giận dỗi; mùi nồng nặc
+giongo:カリカリ|căng thẳng, dễ cáu; giòn
+giongo:ムカムカ|sôi máu; buồn nôn
+giongo:クヨクヨ|day dứt, nghĩ ngợi mãi
+giongo:しょんぼり|buồn thiu, ủ rũ
+giongo:しみじみ|thấm thía, bồi hồi
+giongo:じーんと|xúc động sâu sắc
+giongo:うっとり|say sưa, mê mẩn
+giongo:ひやっと|lạnh người vì sợ
+giongo:ヒヤヒヤ|thấp thỏm lo sợ
+giongo:ぎょっと|giật thót vì sợ
+giongo:どきっと|tim nảy lên một cái
+giongo:ぎくりと|chột dạ
+giongo:ぞっと|rùng mình, sởn gai ốc
+giongo:オドオド|rụt rè, sợ sệt
+giongo:オロオロ|cuống lên, không biết làm sao
+giongo:あたふた|cuống cuồng
+giongo:ドギマギ|lúng túng, bối rối
+giongo:キョトンと|ngơ ngác
+giongo:すっきり|nhẹ nhõm, sảng khoái; gọn gàng
+giongo:さっぱり|sảng khoái; hoàn toàn không
+giongo:モヤモヤ|lấn cấn, mơ hồ
+giongo:うんざり|chán ngấy
+giongo:げんなり|ngán ngẩm, mất hết hứng
+giongo:ほのぼの|ấm lòng
+giongo:ルンルン|vui phơi phới
+giongo:キュンと|nhói lên ngọt ngào trong tim
+giongo:ギスギス|căng thẳng, lạnh nhạt; gầy trơ xương
+giongo:ズキズキ|đau nhức nhối
+giongo:ガンガン|đầu đau như búa bổ; rất ồn
+giongo:キリキリ|đau quặn, nói về dạ dày
+giongo:シクシク|đau âm ỉ; khóc thút thít
+giongo:チクチク|ngưa ngứa, châm chích
+giongo:ちくりと|nhói một cái
+giongo:ヒリヒリ|bỏng rát
+giongo:ピリピリ|xót, rát; căng thẳng
+giongo:ムズムズ|ngứa ngáy
+giongo:ペコペコ|đói meo; khúm núm cúi đầu
+giongo:グーグー|bụng réo ùng ục; ngáy khò khò
+giongo:クタクタ|mệt rã rời
+giongo:ヘトヘト|mệt lử
+giongo:ぐったり|rũ người, lả đi
+giongo:げっそり|hốc hác
+giongo:ゾクゾク|ớn lạnh; rạo rực
+giongo:ゼーゼー|thở khò khè
+giongo:ハーハー|thở hổn hển
+giongo:ゴホゴホ|ho sù sụ
+giongo:ハクション|hắt xì
+giongo:チンと|xì mũi; tiếng ting của lò vi sóng
+giongo:ドクドク|máu tuôn ồng ộc
+giongo:クラクラ|choáng váng, chóng mặt
+giongo:くらっと|hoa mắt trong chốc lát
+giongo:ふらっと|lảo đảo; tạt vào bất chợt
+giongo:ジンジン|tê buốt
+giongo:パンパン|sưng phồng, căng đầy
+giongo:コリコリ|cứng đơ, nổi cục; giòn sần sật
+giongo:ショボショボ|mắt kèm nhèm, mỏi
+giongo:ゴロッと|cộm mắt; lăn một vòng
+giongo:イガイガ|rát cổ, ngứa cổ
+giongo:ギックリ|(đi với こし) trẹo lưng
+giongo:ピンピン|khỏe mạnh, tráng kiện
+giongo:ムキムキ|cơ bắp cuồn cuộn
+giongo:がっしり|vạm vỡ
+giongo:ほっそり|thon thả
+giongo:ぽっちゃり|mũm mĩm
+giongo:ニコニコ|tươi cười
+giongo:にっこり|mỉm cười ngọt ngào
+giongo:ニヤニヤ|cười tủm tỉm, cười nhăn nhở
+giongo:にやりと|nhếch mép cười
+giongo:ゲラゲラ|cười ha hả
+giongo:クスクス|cười khúc khích
+giongo:くすっと|phì cười
+giongo:ケラケラ|cười giòn tan
+giongo:ワハハ|ha ha ha, cười sảng khoái
+giongo:ウフフ|hi hi, cười khẽ
+giongo:エヘヘ|hì hì, cười bẽn lẽn
+giongo:ワーワー|khóc òa, gào khóc
+giongo:オギャー|oe oe, tiếng khóc của trẻ sơ sinh
+giongo:メソメソ|sụt sùi
+giongo:ポロポロ|rơi lã chã, nói về nước mắt, vụn
+giongo:ぽろりと|lăn xuống, một giọt nước mắt; lỡ lời
+giongo:ペラペラ|lưu loát; liến thoắng; mỏng dính
+giongo:スラスラ|trôi chảy
+giongo:ベラベラ|bép xép
+giongo:ペチャクチャ|tán gẫu ríu rít
+giongo:ヒソヒソ|thì thầm
+giongo:ボソボソ|lí nhí; khô xác, nói về đồ ăn
+giongo:ぼそっと|lẩm bẩm một câu
+giongo:ブツブツ|càu nhàu; nổi mẩn
+giongo:ムニャムニャ|nói mớ lảm nhảm
+giongo:ガミガミ|mắng xa xả
+giongo:ズケズケ|nói thẳng thừng, không nể nang
+giongo:ずばり|trúng phóc, đi thẳng vào vấn đề
+giongo:ハキハキ|rành mạch, dõng dạc
+giongo:はっきり|rõ ràng
+giongo:ザワザワ|xôn xao
+giongo:ガヤガヤ|ồn ào tiếng người
+giongo:ワイワイ|rôm rả
+giongo:キャーキャー|la hét, ré lên
+giongo:キャッキャッ|cười đùa ré lên thích thú
+giongo:シーン|im phăng phắc
+giongo:ひっそり|vắng lặng
+giongo:ウーン|ừm, rên lên suy nghĩ
+giongo:チェッ|chậc
+giongo:フンフン|ngâm nga; gật gù ừ hử
+giongo:ヤイヤイ|giục giã, nài ép
+giongo:フカフカ|mềm xốp, nói về chăn, bánh mì
+giongo:モフモフ|lông xù mềm mại
+giongo:ツルツル|trơn nhẵn, trơn trượt
+giongo:つるりと|trượt một cái
+giongo:スベスベ|mịn màng, nói về da
+giongo:ザラザラ|ram ráp
+giongo:ガサガサ|thô ráp, nứt nẻ; sột soạt
+giongo:カサカサ|khô nẻ; xào xạc nhẹ
+giongo:ベタベタ|dính nhớp; bám dính lấy
+giongo:べたっと|dính bẹp vào
+giongo:ネバネバ|nhớt, kéo sợi
+giongo:ヌルヌル|trơn nhớt
+giongo:ぬるりと|tuột trơn
+giongo:プニプニ|mềm mũm mĩm
+giongo:プルプル|rung rinh như thạch
+giongo:ブヨブヨ|nhũn, mềm nhão
+giongo:グニャグニャ|cong queo, mềm oặt
+giongo:ぐにゃりと|cong oặt xuống
+giongo:ゴツゴツ|lởm chởm đá
+giongo:デコボコ|gồ ghề, ổ gà
+giongo:ギザギザ|răng cưa
+giongo:トゲトゲ|tua tủa gai
+giongo:サラサラ|suôn mượt; róc rách
+giongo:しっとり|mềm ẩm dễ chịu
+giongo:パリパリ|phẳng cứng, hồ bột; giòn
+giongo:ゴワゴワ|cứng và ráp, nói về vải
+giongo:ピタピタ|bó sát; vỗ nhẹ bèm bẹp
+giongo:ぴったり|vừa khít, vừa vặn
+giongo:フサフサ|rậm lông
+giongo:モコモコ|bông xù, phồng ấm
+giongo:チリチリ|xoăn tít, cháy sém
+giongo:クシャクシャ|nhàu nát
+giongo:しわくちゃ|nhăn nhúm
+giongo:シャリシャリ|giòn lạo xạo như đá bào
+giongo:ポコポコ|lỗ chỗ, lồi lõm
+giongo:ふんわり|bông xốp nhẹ
+giongo:ぶかぶか|rộng thùng thình
+giongo:ユルユル|lỏng lẻo
+giongo:きつきつ|chật cứng
+giongo:ベトベト|nhờn dính
+giongo:シワシワ|nhăn nheo
+giongo:モグモグ|nhai nhồm nhoàm
+giongo:パクパク|ăn ngon lành từng miếng to
+giongo:ぱくりと|đớp một miếng
+giongo:ガツガツ|ăn ngấu nghiến
+giongo:ムシャムシャ|nhai rau ráu
+giongo:ゴクゴク|uống ừng ực
+giongo:ごくりと|nuốt ực một cái
+giongo:グビグビ|nốc ừng ực, nói về rượu bia
+giongo:グイグイ|uống cạn liên tục; kéo mạnh
+giongo:チビリと|nhấp một chút xíu
+giongo:チュルチュル|húp mì sột soạt
+giongo:ペロリと|ăn hết veo; thè lưỡi
+giongo:ペロペロ|liếm láp
+giongo:サクサク|giòn rụm; nhanh gọn
+giongo:シャキシャキ|giòn tươi, nói về rau
+giongo:バリバリ|nhai rào rạo; làm việc hăng say
+giongo:ポリポリ|nhai giòn sần sật; gãi sồn sột
+giongo:ボリボリ|nhai rôm rốp; gãi mạnh
+giongo:プチプチ|nổ lách tách trong miệng
+giongo:モチモチ|dai mềm
+giongo:プリプリ|săn chắc, căng mọng; hờn dỗi
+giongo:トロトロ|mềm nhừ; lơ mơ ngủ
+giongo:とろりと|chảy sánh
+giongo:ホクホク|bở tơi nóng hổi, nói về khoai; hớn hở
+giongo:アツアツ|nóng bỏng, nói về đồ ăn
+giongo:ホカホカ|nóng hổi bốc khói
+giongo:グツグツ|sôi sùng sục
+giongo:コトコト|ninh liu riu
+giongo:ジュージュー|xèo xèo
+giongo:ジュッと|xèo một tiếng
+giongo:こんがり|vàng ruộm
+giongo:シュワシュワ|sủi ga lăn tăn
+giongo:キンキン|lạnh buốt; the thé
+giongo:パサパサ|khô khốc, bở vụn
+giongo:こってり|đậm đà, béo ngậy
+giongo:あっさり|thanh đạm; dễ dàng
+giongo:ピリッと|cay tê nhẹ
+giongo:ツンと|cay xộc lên mũi; kiêu kỳ
+giongo:バラバラ|rời từng mảnh, tung tóe
+giongo:ゴチャゴチャ|bừa bộn, lộn xộn
+giongo:メチャクチャ|tan hoang, rối tung
+giongo:グチャグチャ|nát bét
+giongo:ボロボロ|rách nát, tơi tả
+giongo:ヨレヨレ|nhàu cũ, giãn dáng
+giongo:ギリギリ|sát nút, suýt soát
+giongo:ギュウギュウ|chật như nêm
+giongo:ぎっしり|kín đặc, xếp chặt
+giongo:びっしり|chi chít, kín mít
+giongo:たっぷり|dư dả, đầy đủ
+giongo:どっさり|hàng đống
+giongo:どっしり|đồ sộ, vững chãi
+giongo:ずっしり|nặng trĩu tay
+giongo:ちょっぴり|một chút xíu
+giongo:ポツンと|trơ trọi
+giongo:ズラリと|xếp hàng dài
+giongo:ガラン|trống trơn
+giongo:スカスカ|trống huếch, thưa thớt
+giongo:すっぽり|trùm kín
+giongo:くっきり|rõ nét
+giongo:ぼんやり|lờ mờ; đãng trí
+giongo:ボサボサ|rối bù
+giongo:クネクネ|ngoằn ngoèo
+giongo:ジグザグ|chữ chi, dích dắc
+giongo:ピンと|căng thẳng, kéo căng
+giongo:きちんと|ngay ngắn, gọn gàng
+giongo:ちゃんと|đàng hoàng, cẩn thận
+giongo:ピシッと|chỉnh tề, thẳng thớm
+giongo:しっかり|chắc chắn, vững
+giongo:がっちり|siết chặt, vững chắc
+giongo:ぎゅっと|ôm ghì, thật chặt
+giongo:ちぐはぐ|cọc cạch
+giongo:まちまち|mỗi người một khác
+giongo:うねうね|uốn khúc
+giongo:そっくり|giống hệt; trọn cả
+giongo:すっかり|hoàn toàn
+giongo:ぴたりと|đúng y; dừng phắt
+giongo:チラホラ|lác đác
+giongo:ちらりと|thoáng thấy
+giongo:こぢんまり|nhỏ nhắn, ấm cúng
+giongo:ゆったり|rộng rãi, thoải mái
+giongo:ズタズタ|rách tan nát
+giongo:こなごな|vỡ vụn
+giongo:ペシャンコ|bẹp dí
+giongo:ひょろりと|gầy cao lêu nghêu
+giongo:コツコツ|cần mẫn từng chút; lộc cộc
+giongo:せっせと|chăm chỉ, miệt mài
+giongo:あくせく|vất vả bươn chải
+giongo:のんびり|thư thả
+giongo:きっぱり|dứt khoát
+giongo:じっくり|kỹ càng, thong thả
+giongo:じっと|đứng yên; nhìn chằm chằm
+giongo:ジロジロ|nhìn chòng chọc
+giongo:じろりと|lườm một cái
+giongo:キョロキョロ|ngó nghiêng, nhìn quanh
+giongo:まじまじ|nhìn chăm chú
+giongo:うっかり|lơ đãng, lỡ
+giongo:ちゃっかり|khôn lỏi, biết lo cho mình
+giongo:おっとり|điềm đạm, hiền hòa
+giongo:サバサバ|thoải mái, không để bụng
+giongo:ネチネチ|cằn nhằn dai dẳng
+giongo:ツンツン|lạnh lùng, khó gần; chọc chọc
+giongo:デレデレ|cưng chiều ra mặt
+giongo:イチャイチャ|âu yếm, tình tứ
+giongo:ヘラヘラ|cười nhăn nhở, thiếu nghiêm túc
+giongo:ペコリと|cúi đầu nhanh một cái
+giongo:ポイと|vứt toẹt
+giongo:ポンポン|liên tiếp; vỗ nhẹ
+giongo:ひょっこり|bất ngờ xuất hiện
+giongo:ばったり|tình cờ gặp; ngã vật ra
+giongo:とことん|đến cùng
+giongo:しぶしぶ|miễn cưỡng
+giongo:いやいや|bất đắc dĩ, không muốn mà vẫn làm
+giongo:イケイケ|máu lửa, táo bạo
+giongo:ノリノリ|cực kỳ phấn khích
+giongo:ダラリと|ườn ra, thõng xuống
+giongo:ぼーっと|thẫn thờ, lơ mơ
+giongo:チマチマ|vụn vặt, tủn mủn
+giongo:パッパと|loáng một cái
+giongo:おずおず|rụt rè, ngần ngại
+giongo:ぐっすり|ngủ say
+giongo:スヤスヤ|ngủ ngon lành
+giongo:ウトウト|ngủ gật, thiu thiu
+giongo:ウツラウツラ|chập chờn nửa tỉnh nửa mê
+giongo:こっくり|gật gù buồn ngủ
+giongo:グースカ|ngủ khò khò
+giongo:ぱっちり|mở to mắt, tỉnh hẳn
+giongo:とろんと|mắt lờ đờ buồn ngủ
+giongo:ごろりと|nằm lăn ra
+giongo:むっくり|chậm rãi ngồi dậy
+shigoto:会社|công ty
+shigoto:仕事|công việc
+shigoto:社長|giám đốc công ty
+shigoto:部長|trưởng ban, đứng đầu bộ phận
+shigoto:課長|trưởng phòng
+shigoto:係長|tổ trưởng (dưới 課長)
+shigoto:店長|cửa hàng trưởng
+shigoto:社員|nhân viên công ty
+shigoto:会社員|người làm công ty (nghề nghiệp)
+shigoto:店員|nhân viên bán hàng
+shigoto:公務員|công chức
+shigoto:従業員|người lao động, công nhân viên
+shigoto:上司|cấp trên
+shigoto:部下|cấp dưới
+shigoto:同僚|đồng nghiệp
+shigoto:先輩|đàn anh, người vào trước
+shigoto:後輩|đàn em, người vào sau
+shigoto:新人|người mới
+shigoto:担当|phụ trách, người phụ trách
+shigoto:責任|trách nhiệm
+shigoto:会議|cuộc họp
+shigoto:打ち合わせ|buổi trao đổi chuẩn bị
+shigoto:出張|đi công tác
+shigoto:残業|làm thêm giờ
+shigoto:営業|kinh doanh, bán hàng; mở cửa buôn bán
+shigoto:作業|thao tác, công việc cụ thể
+shigoto:職業|nghề nghiệp
+shigoto:企業|doanh nghiệp
+shigoto:事業|dự án kinh doanh, sự nghiệp
+shigoto:失業|thất nghiệp
+shigoto:出勤|đi làm, có mặt ở chỗ làm
+shigoto:通勤|đi lại giữa nhà và chỗ làm
+shigoto:欠勤|nghỉ làm, vắng mặt
+shigoto:転勤|chuyển công tác sang nơi khác
+shigoto:勤務|làm việc, thời gian phục vụ
+shigoto:夜勤|ca đêm
+shigoto:給料|tiền lương
+shigoto:時給|lương theo giờ
+shigoto:月給|lương tháng
+shigoto:昇給|tăng lương
+shigoto:昇進|thăng chức
+shigoto:休暇|kỳ nghỉ, nghỉ phép
+shigoto:有給休暇|nghỉ phép có lương
+shigoto:休憩|nghỉ giải lao
+shigoto:早退|về sớm
+shigoto:遅刻|đi muộn
+shigoto:定時|đúng giờ quy định tan làm
+shigoto:定年|tuổi nghỉ hưu
+shigoto:就職|có việc làm, vào làm
+shigoto:転職|chuyển việc
+shigoto:退職|thôi việc, nghỉ hưu
+shigoto:職場|nơi làm việc
+shigoto:入社|vào công ty
+shigoto:本社|trụ sở chính
+shigoto:支社|chi nhánh công ty
+shigoto:株式会社|công ty cổ phần
+shigoto:事務所|văn phòng
+shigoto:工場|nhà máy
+shigoto:名刺|danh thiếp
+shigoto:書類|giấy tờ
+shigoto:資料|tài liệu
+shigoto:履歴書|sơ yếu lý lịch
+shigoto:報告|báo cáo
+shigoto:連絡|liên lạc
+shigoto:相談|bàn bạc, xin lời khuyên
+shigoto:面接|phỏng vấn
+shigoto:募集|tuyển mộ, chiêu mộ
+shigoto:応募|ứng tuyển, đăng ký
+shigoto:採用|tuyển dụng, nhận vào
+shigoto:解雇|sa thải
+shigoto:研修|đào tạo, tập huấn
+shigoto:契約|hợp đồng
+shigoto:取引先|đối tác làm ăn
+shigoto:顧客|khách hàng
+shigoto:交渉|đàm phán, thương lượng
+shigoto:計画|kế hoạch
+shigoto:企画|lên ý tưởng, hoạch định dự án
+shigoto:提案|đề xuất
+shigoto:予定|dự định, lịch hẹn
+shigoto:締め切り|hạn chót
+shigoto:納期|hạn giao hàng
+shigoto:売り上げ|doanh thu
+shigoto:利益|lợi nhuận
+shigoto:赤字|thâm hụt, lỗ
+shigoto:黒字|thặng dư, có lãi
+shigoto:経費|chi phí công tác, kinh phí
+shigoto:予算|ngân sách
+shigoto:経営|điều hành kinh doanh
+shigoto:倒産|phá sản
+shigoto:商品|hàng hóa
+shigoto:製品|sản phẩm chế tạo
+shigoto:開発|phát triển, nghiên cứu ra
+shigoto:生産|sản xuất
+shigoto:在庫|hàng tồn kho
+shigoto:注文|đặt hàng
+shigoto:請求書|hóa đơn yêu cầu thanh toán
+shigoto:事務|công việc văn phòng
+shigoto:業務|nghiệp vụ, hoạt động
+shigoto:働く|làm việc
+shigoto:勤める|công tác tại, làm cho
+shigoto:辞める|bỏ (việc), nghỉ (việc)
+shigoto:雇う|thuê (người)
+shigoto:稼ぐ|kiếm tiền
+shigoto:任せる|giao phó
+shigoto:頼む|nhờ, yêu cầu
+shigoto:手伝う|giúp đỡ
+shigoto:断る|từ chối
+shigoto:引き受ける|nhận làm, đảm nhận
+shigoto:忙しい|bận rộn
+shigoto:厳しい|nghiêm khắc
+shigoto:詳しい|chi tiết; am hiểu
+shigoto:正しい|đúng, chính xác
+shigoto:朝礼|họp đầu buổi sáng
+shigoto:アルバイト|việc làm thêm (thường của sinh viên)
+shigoto:パート|việc bán thời gian (thường không phải sinh viên)
+shigoto:ボーナス|tiền thưởng
+shigoto:サラリーマン|người làm công ăn lương
+shigoto:フリーター|người sống bằng việc làm thêm
+shigoto:スケジュール|lịch trình
+shigoto:ミス|lỗi, sai sót
+shigoto:クレーム|khiếu nại của khách
+shigoto:リストラ|cắt giảm nhân sự
+shigoto:クビ|(khẩu ngữ) bị đuổi việc
+shigoto:テレワーク|làm việc từ xa
+shigoto:プロジェクト|dự án
+shigoto:やりがい|cảm giác đáng công, ý nghĩa
+shigoto:まじめ|chăm chỉ, nghiêm túc
+shigoto:わがまま|ích kỷ, ngang bướng
+shigoto:でたらめ|bừa bãi, bịa đặt
+shigoto:偉い|có địa vị cao, đáng nể
+shigoto:きれい|sạch sẽ; đẹp
+p:会|gặp, tụ họp
+p:社|công ty
+p:仕|phục vụ
+p:事|việc, sự việc
+p:長|người đứng đầu
+p:部|ban, bộ phận
+p:課|phòng, ban
+p:係|người phụ trách, tổ
+p:店|cửa hàng
+p:員|thành viên
+p:会社|công ty
+p:公|công, công cộng
+p:務|nhiệm vụ
+p:従業|làm việc cho
+p:上|trên
+p:司|quản lý, cai quản
+p:下|dưới
+p:同|giống nhau
+p:僚|đồng liêu
+p:先|trước
+p:輩|bạn cùng lứa
+p:後|sau
+p:新|mới
+p:人|người
+p:担|gánh vác
+p:当|trúng, đảm nhận
+p:責|trách, trách nhiệm
+p:任|giao phó
+p:議|bàn luận
+p:打|đánh, tiền tố
+p:合|hợp, khớp
+p:出|ra
+p:張|căng, mở rộng
+p:残|còn lại
+p:業|nghề, việc
+p:営|kinh doanh, điều hành
+p:作|làm, tạo
+p:職|chức, nghề
+p:企|mưu tính
+p:失|mất
+p:勤|làm việc
+p:通|qua lại, đi qua
+p:欠|thiếu
+p:転|chuyển, xoay
+p:夜|đêm
+p:給|cấp, trả lương
+p:料|phí
+p:時|giờ, thời gian
+p:月|tháng
+p:昇|lên cao
+p:進|tiến lên
+p:休|nghỉ
+p:暇|rảnh rỗi
+p:有給|có lương
+p:休暇|kỳ nghỉ
+p:憩|nghỉ lấy sức
+p:早|sớm
+p:退|rút lui
+p:遅|muộn
+p:刻|thời khắc
+p:定|cố định
+p:年|năm, tuổi
+p:就|nhậm chức
+p:場|nơi chốn
+p:入|vào
+p:本|chính, gốc
+p:支|nhánh
+p:株式|cổ phần
+p:事務|công việc văn phòng
+p:所|chỗ
+p:工|chế tạo, công nghiệp
+p:名|tên
+p:刺|danh thiếp, đâm
+p:書|viết, văn bản
+p:類|loại
+p:資|nguồn lực
+p:履歴|lý lịch
+p:報|báo tin
+p:告|thông báo
+p:連|nối liền
+p:絡|quấn, kết nối
+p:相|lẫn nhau
+p:談|nói chuyện
+p:面|mặt
+p:接|tiếp xúc, tiếp nhận
+p:募|chiêu mộ
+p:集|tập hợp
+p:応|đáp lại
+p:採|hái, chọn
+p:用|dùng
+p:解|cởi, giải
+p:雇|thuê người
+p:研|mài giũa
+p:修|tu dưỡng, học
+p:契|giao ước
+p:約|hứa hẹn
+p:取引|giao dịch
+p:顧|ngoảnh lại, quan tâm
+p:客|khách
+p:交|trao đổi, giao
+p:渉|liên quan, băng qua
+p:計|đo, tính
+p:画|tranh, kế hoạch
+p:提|đưa ra
+p:案|ý tưởng, phương án
+p:予|trước
+p:締|thắt, đóng
+p:切|cắt
+p:納|nộp, giao
+p:期|thời hạn
+p:売|bán
+p:利|lợi, lãi
+p:益|lợi ích
+p:赤|đỏ
+p:字|chữ, số
+p:黒|đen
+p:経|trải qua, quản lý
+p:費|chi tiêu
+p:算|tính toán
+p:倒|sụp đổ
+p:産|sản sinh, tài sản
+p:商|buôn bán
+p:品|hàng, vật phẩm
+p:製|chế tạo
+p:開|mở
+p:発|bắt đầu, phát ra
+p:生|sinh ra
+p:在|tồn tại
+p:庫|kho
+p:注|rót, hướng vào
+p:文|câu văn
+p:請求|yêu cầu, đòi
+p:手|tay
+p:伝|truyền đạt
+p:引|kéo
+p:受|nhận
+p:朝|buổi sáng
+p:礼|cúi chào, lễ

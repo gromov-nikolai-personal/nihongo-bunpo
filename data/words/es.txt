@@ -1,0 +1,769 @@
+giongo:ワンワン|guau, ladrido del perro
+giongo:ニャーニャー|miau, maullido del gato
+giongo:モーモー|mu, mugido de la vaca
+giongo:メーメー|bee, balido de cabra u oveja
+giongo:ブーブー|oinc, gruñido del cerdo
+giongo:コケコッコー|quiquiriquí
+giongo:ピヨピヨ|pío, piar de los pollitos
+giongo:チュンチュン|piar de los gorriones
+giongo:カーカー|graznido del cuervo
+giongo:ゲロゲロ|croac, croar de la rana
+giongo:ガーガー|cuac; también ruido áspero y fuerte
+giongo:ヒヒーン|relincho del caballo
+giongo:ミンミン|canto estridente de las cigarras
+giongo:リンリン|tintineo de campanilla; canto del grillo campana
+giongo:ホーホケキョ|canto del ruiseñor japonés
+giongo:キャンキャン|gañido de un perro pequeño
+giongo:チューチュー|chillido del ratón; ruido de sorber
+giongo:ポッポ|arrullo de la paloma
+giongo:ガオー|rugido de león o de monstruo
+giongo:ブンブン|zumbido; agitar algo en el aire
+giongo:パカパカ|ruido de cascos de caballo
+giongo:ワオーン|aullido del lobo
+giongo:ホーホー|ulular del búho
+giongo:カナカナ|canto melancólico de la cigarra del atardecer
+giongo:バサバサ|aleteo de alas grandes; pelo seco y revuelto
+giongo:ピチピチ|coleteo de un pez vivo; lozano y lleno de vida
+giongo:ニョロニョロ|deslizarse serpenteando
+giongo:ウジャウジャ|pulular, estar plagado
+giongo:ピョンピョン|a saltitos
+giongo:クンクン|olfatear
+giongo:ザーザー|a cántaros; ruido de lluvia fuerte
+giongo:シトシト|llover fina y continuamente
+giongo:ポツポツ|gota a gota; aquí y allá
+giongo:パラパラ|chispear; esparcir; hojear
+giongo:ゴロゴロ|retumbar del trueno; rodar; holgazanear
+giongo:ビュービュー|rugido de un viento fuerte
+giongo:ヒューヒュー|silbido del viento por las rendijas
+giongo:ソヨソヨ|soplar suavemente (la brisa)
+giongo:シンシン|caer en silencio (la nieve)
+giongo:ポカポカ|agradablemente cálido
+giongo:ジメジメ|húmedo y desagradable; sombrío
+giongo:ムシムシ|bochornoso
+giongo:カラカラ|reseco, completamente seco
+giongo:ひんやり|fresco al tacto
+giongo:ジャージャー|a chorro (el agua)
+giongo:ポタポタ|goteando
+giongo:チョロチョロ|hilillo de agua; corretear
+giongo:ザブザブ|chapotear al vadear o lavar
+giongo:ザブーン|estruendo de una gran ola
+giongo:プカプカ|flotar en el agua; echar humo
+giongo:ブクブク|burbujear; hinchado
+giongo:ドボン|¡plaf!, algo pesado al caer al agua
+giongo:ポチャン|¡plof!, algo pequeño al caer al agua
+giongo:ピチャピチャ|chapotear en agua poco profunda; dar lengüetazos
+giongo:ビシャビシャ|encharcado, empapado
+giongo:びっしょり|calado, empapado
+giongo:ビショビショ|calado hasta los huesos
+giongo:グショグショ|chorreando, empapado y blando
+giongo:ベチャベチャ|pastoso, aguado
+giongo:タラタラ|chorrear; alargarse
+giongo:ゴボゴボ|gorgoteo de agua en una tubería
+giongo:コポコポ|borboteo suave
+giongo:どんより|nublado, plomizo
+giongo:からっと|seco y despejado; crujiente (fritura)
+giongo:ゴーゴー|bramido del viento o las llamas
+giongo:チラチラ|caer revoloteando (copos); mirar de reojo
+giongo:うっすら|ligeramente, en capa fina
+giongo:じっとり|húmedo, sudoroso
+giongo:なみなみ|lleno hasta el borde
+giongo:ユラユラ|mecerse, oscilar
+giongo:ヒラヒラ|caer revoloteando (pétalos, hojas)
+giongo:ヒタヒタ|que apenas cubre (líquido); lamer la orilla
+giongo:キラキラ|centellear, brillar
+giongo:ギラギラ|brillar con fuerza cegadora
+giongo:ピカピカ|reluciente; nuevecito
+giongo:ぴかっと|con un destello
+giongo:チカチカ|parpadear; deslumbrar
+giongo:テカテカ|brillante, grasiento
+giongo:ツヤツヤ|lustroso
+giongo:メラメラ|en llamas vivas
+giongo:ボーボー|arder con furia; cubierto de maleza
+giongo:パチパチ|crepitar del fuego; aplaudir
+giongo:モクモク|a bocanadas (humo, nubes)
+giongo:ジリジリ|abrasador; acercarse poco a poco
+giongo:カンカン|sol de justicia; furioso; ruido metálico
+giongo:ほんのり|levemente, apenas
+giongo:ぱっと|en un instante, de golpe
+giongo:きらり|con un destello
+giongo:ぎらり|con un brillo amenazador
+giongo:ブスブス|arder sin llama; pinchar repetidamente
+giongo:ムンムン|cargado de calor, sofocante
+giongo:サンサン|radiante (la luz del sol)
+giongo:とっぷり|por completo (anochecer)
+giongo:カッカ|ardiendo; furioso
+giongo:ちかっと|con un breve parpadeo
+giongo:ぽっと|con un suave resplandor o rubor repentino
+giongo:ドンと|con un golpe sordo
+giongo:トントン|golpecitos; sin tropiezos
+giongo:コンコン|toc, toc; tos ligera
+giongo:ガチャン|estrépito de vajilla rota
+giongo:ガチャガチャ|traqueteo metálico
+giongo:バタン|portazo
+giongo:バタバタ|ruido de carreras; ajetreo
+giongo:ガタガタ|vibrar, traquetear
+giongo:ガタン|sacudida brusca y ruidosa
+giongo:ゴトン|golpe de algo pesado al caer
+giongo:ゴトゴト|traquetear pesadamente
+giongo:カタカタ|tecleo, ruidillo repetido
+giongo:カチカチ|tictac; durísimo
+giongo:カチッと|con un clic
+giongo:チクタク|tictac
+giongo:ジリリリ|timbrazo
+giongo:ピンポン|ding-dong; «¡correcto!»
+giongo:チリンチリン|tilín, de un timbre pequeño
+giongo:カランカラン|tolón, de la campanilla de una puerta
+giongo:ゴーン|tañido de una gran campana de templo
+giongo:キンコンカンコン|carillón de la escuela
+giongo:ブーッと|con un zumbido
+giongo:プルルル|ring, ring del teléfono
+giongo:ピーポーピーポー|sirena de ambulancia
+giongo:パトパト|repiqueteo suave
+giongo:ガタンゴトン|chacachá del tren
+giongo:シュッシュッ|ruido de un pulverizador
+giongo:ブルンブルン|rugido de un motor
+giongo:ドカン|¡bum!, explosión
+giongo:ドーン|estampido de fuegos artificiales o cañón
+giongo:バン|¡pam!
+giongo:パン|¡pop!
+giongo:ポン|palmadita; pequeño estallido
+giongo:ポキッと|con un chasquido (al partirse)
+giongo:ポキポキ|crujir de articulaciones
+giongo:バキッと|con un fuerte crujido
+giongo:ビリビリ|rasgar en pedazos; calambre
+giongo:びりっと|con un rasgón; sacudida eléctrica
+giongo:チョキチョキ|chas, chas, de tijeras
+giongo:ザクザク|crujir al pisar; cortar en trozos gruesos
+giongo:ミシミシ|crujir (la madera)
+giongo:ギシギシ|chirriar, crujir
+giongo:キーッと|con un chirrido
+giongo:キュッキュッ|chirrido al frotar cristal
+giongo:ゴシゴシ|frotar con fuerza
+giongo:パタン|golpecito al cerrar un libro
+giongo:ジャラジャラ|tintineo de monedas
+giongo:チャリン|clin, de una moneda
+giongo:ピコピコ|pitidos de videojuego
+giongo:ピーッと|con un pitido agudo
+giongo:ガラガラ|ruido al deslizar algo; casi vacío
+giongo:ガシャン|estrépito de metal y cristal
+giongo:テクテク|andar a paso constante
+giongo:トボトボ|andar abatido
+giongo:スタスタ|andar a paso ligero
+giongo:ヨチヨチ|dar los primeros pasos tambaleándose
+giongo:ヨロヨロ|tambalearse
+giongo:フラフラ|mareado; vagar
+giongo:ブラブラ|pasear sin rumbo; colgar
+giongo:ウロウロ|merodear
+giongo:ノロノロ|a paso de tortuga
+giongo:ドタドタ|pisotear ruidosamente
+giongo:ドシンドシン|pasos pesados que retumban
+giongo:ズルズル|arrastrar; sorber; alargarse
+giongo:コソコソ|a escondidas
+giongo:そっと|con cuidado, sin ruido
+giongo:スイスイ|deslizarse con soltura
+giongo:グルグル|dando vueltas
+giongo:くるりと|darse la vuelta de golpe
+giongo:クルクル|girar ligeramente
+giongo:コロコロ|rodar (algo pequeño); cambiar a menudo
+giongo:ピョンと|de un saltito
+giongo:ひょいと|con facilidad, sin esfuerzo
+giongo:さっと|en un movimiento rápido
+giongo:ぱたりと|cesar de golpe
+giongo:ブルブル|tiritar, temblar
+giongo:ガクガク|temblar (las rodillas)
+giongo:グラグラ|tambalearse; hervir a borbotones
+giongo:ぐらりと|con un bandazo repentino
+giongo:パタパタ|agitar con ligereza
+giongo:ニョキニョキ|brotar uno tras otro
+giongo:ゾロゾロ|salir en tropel
+giongo:どっと|de golpe, en masa
+giongo:わらわら|salir por todas partes
+giongo:ジタバタ|patalear, debatirse
+giongo:モゾモゾ|removerse
+giongo:モジモジ|vacilar por timidez
+giongo:フワフワ|esponjoso; flotar suavemente
+giongo:ふわりと|elevarse suavemente
+giongo:するりと|soltarse con suavidad
+giongo:すごすご|con el rabo entre las piernas
+giongo:チョコチョコ|con pasitos rápidos; de vez en cuando
+giongo:しずしず|con paso solemne y elegante
+giongo:ツカツカ|a grandes zancadas, con decisión
+giongo:ギクシャク|torpe y rígido; tenso
+giongo:ゆっくり|despacio, con calma
+giongo:どんどん|rápidamente, cada vez más
+giongo:グングン|a pasos agigantados
+giongo:メキメキ|progresar notablemente
+giongo:じわじわ|poco a poco
+giongo:さっさと|rápido, sin demora
+giongo:チャッチャと|en un momento, con brío
+giongo:テキパキ|con eficiencia
+giongo:キビキビ|con energía y agilidad
+giongo:モタモタ|entretenerse, ser lento
+giongo:グズグズ|dudar, demorarse; refunfuñar
+giongo:ダラダラ|alargarse sin fin; chorrear
+giongo:みるみる|a ojos vistas
+giongo:そろそろ|ya va siendo hora; con cuidado
+giongo:トントン拍子|viento en popa
+giongo:がらりと|por completo (cambiar)
+giongo:ガラッと|radicalmente (cambiar)
+giongo:ころりと|de repente y sin más
+giongo:ぐっと|notablemente; con esfuerzo
+giongo:ガクンと|caer en picado
+giongo:ちびちび|a sorbitos, poco a poco
+giongo:ドキドキ|latir con fuerza (el corazón)
+giongo:ワクワク|ilusionado
+giongo:ウキウキ|contento, animado
+giongo:イライラ|irritado
+giongo:ハラハラ|en vilo
+giongo:ソワソワ|inquieto
+giongo:ビクビク|asustado, temeroso
+giongo:びっくり|sorprendido, sobresaltado
+giongo:がっかり|decepcionado
+giongo:ほっと|aliviado
+giongo:むっと|ofendido, molesto
+giongo:かっと|estallar de ira
+giongo:プンプン|enfurruñado; oler mucho
+giongo:カリカリ|con los nervios de punta; crujiente
+giongo:ムカムカ|hervir de rabia; tener náuseas
+giongo:クヨクヨ|darle vueltas a algo, amargarse
+giongo:しょんぼり|cabizbajo
+giongo:しみじみ|hondamente, con emoción
+giongo:じーんと|conmovido
+giongo:うっとり|embelesado
+giongo:ひやっと|sentir un escalofrío de susto
+giongo:ヒヤヒヤ|con el corazón en un puño
+giongo:ぎょっと|sobresaltarse de miedo
+giongo:どきっと|dar un vuelco el corazón
+giongo:ぎくりと|sobresaltarse por sentirse culpable
+giongo:ぞっと|horrorizarse, estremecerse
+giongo:オドオド|apocado, inseguro
+giongo:オロオロ|no saber qué hacer, aturdido
+giongo:あたふた|atropelladamente
+giongo:ドギマギ|turbarse, azorarse
+giongo:キョトンと|con cara de no entender
+giongo:すっきり|aliviado, despejado; ordenado
+giongo:さっぱり|como nuevo, fresco; en absoluto
+giongo:モヤモヤ|con una sensación confusa, inquieto
+giongo:うんざり|harto
+giongo:げんなり|desanimado, sin fuerzas
+giongo:ほのぼの|enternecedor
+giongo:ルンルン|feliz, canturreando
+giongo:キュンと|sentir un dulce pellizco en el corazón
+giongo:ギスギス|tenso, hostil; huesudo
+giongo:ズキズキ|dolor punzante
+giongo:ガンガン|dolor martilleante; a todo volumen
+giongo:キリキリ|dolor agudo (de estómago)
+giongo:シクシク|dolor sordo y continuo; sollozar
+giongo:チクチク|que pica o pincha
+giongo:ちくりと|con un pinchacito
+giongo:ヒリヒリ|escozor
+giongo:ピリピリ|escozor; ambiente tenso
+giongo:ムズムズ|picor, cosquilleo
+giongo:ペコペコ|muerto de hambre; hacer reverencias
+giongo:グーグー|rugir (el estómago); roncar
+giongo:クタクタ|rendido
+giongo:ヘトヘト|agotado
+giongo:ぐったり|exánime
+giongo:げっそり|demacrado
+giongo:ゾクゾク|escalofríos; estremecerse de emoción
+giongo:ゼーゼー|resollar
+giongo:ハーハー|jadear
+giongo:ゴホゴホ|toser fuerte
+giongo:ハクション|¡achís!
+giongo:チンと|sonarse; ¡clin! del microondas
+giongo:ドクドク|a borbotones (la sangre)
+giongo:クラクラ|mareado
+giongo:くらっと|sentir un mareo momentáneo
+giongo:ふらっと|tambalearse; pasarse sin avisar
+giongo:ジンジン|hormigueo doloroso
+giongo:パンパン|hinchado, a reventar
+giongo:コリコリ|agarrotado; que cruje al morder
+giongo:ショボショボ|(ojos) cansados, legañosos
+giongo:ゴロッと|notar algo en el ojo; darse la vuelta tumbado
+giongo:イガイガ|irritada (la garganta)
+giongo:ギックリ|(con こし) lumbago repentino
+giongo:ピンピン|sano y lleno de vida
+giongo:ムキムキ|musculoso
+giongo:がっしり|fornido
+giongo:ほっそり|esbelto
+giongo:ぽっちゃり|rellenito
+giongo:ニコニコ|sonriente
+giongo:にっこり|con una dulce sonrisa
+giongo:ニヤニヤ|sonrisita burlona
+giongo:にやりと|con una sonrisa maliciosa
+giongo:ゲラゲラ|a carcajadas
+giongo:クスクス|risita contenida
+giongo:くすっと|soltar una risita
+giongo:ケラケラ|reír con voz aguda y despreocupada
+giongo:ワハハ|¡ja, ja, ja! (risa campechana)
+giongo:ウフフ|ji, ji (risa suave)
+giongo:エヘヘ|je, je (risa tímida)
+giongo:ワーワー|llorar a gritos
+giongo:オギャー|llanto del recién nacido
+giongo:メソメソ|lloriquear
+giongo:ポロポロ|a goterones (lágrimas, migas)
+giongo:ぽろりと|caer una lágrima; escaparse algo
+giongo:ペラペラ|con fluidez; parlotear; endeble
+giongo:スラスラ|sin trabarse
+giongo:ベラベラ|hablar de más
+giongo:ペチャクチャ|charlar sin parar
+giongo:ヒソヒソ|cuchichear
+giongo:ボソボソ|mascullar; seco (comida)
+giongo:ぼそっと|en un murmullo
+giongo:ブツブツ|refunfuñar; granitos
+giongo:ムニャムニャ|farfullar medio dormido
+giongo:ガミガミ|regañar sin parar
+giongo:ズケズケ|sin pelos en la lengua
+giongo:ずばり|dar en el clavo
+giongo:ハキハキ|con voz clara y decidida
+giongo:はっきり|claramente
+giongo:ザワザワ|murmullo, bullicio
+giongo:ガヤガヤ|ruidoso de voces
+giongo:ワイワイ|divertirse en grupo con bullicio
+giongo:キャーキャー|gritos, chillidos
+giongo:キャッキャッ|chillidos de alegría
+giongo:シーン|silencio total
+giongo:ひっそり|silencioso y desierto
+giongo:ウーン|mmm, gemido
+giongo:チェッ|¡tch!
+giongo:フンフン|tararear; asentir
+giongo:ヤイヤイ|atosigar
+giongo:フカフカ|mullido
+giongo:モフモフ|peludito y suave
+giongo:ツルツル|liso y resbaladizo
+giongo:つるりと|con un resbalón
+giongo:スベスベ|terso, sedoso
+giongo:ザラザラ|áspero, rasposo
+giongo:ガサガサ|áspero y reseco; crujir
+giongo:カサカサ|seco, agrietado; susurrar (hojas)
+giongo:ベタベタ|pegajoso; empalagoso
+giongo:べたっと|pegarse de plano
+giongo:ネバネバ|pegajoso, viscoso
+giongo:ヌルヌル|viscoso, escurridizo
+giongo:ぬるりと|escurrirse
+giongo:プニプニ|blandito, mofletudo
+giongo:プルプル|temblón (como gelatina)
+giongo:ブヨブヨ|fofo, pasado
+giongo:グニャグニャ|retorcido, deformado
+giongo:ぐにゃりと|doblarse blandamente
+giongo:ゴツゴツ|escabroso, rugoso
+giongo:デコボコ|lleno de baches
+giongo:ギザギザ|dentado
+giongo:トゲトゲ|espinoso
+giongo:サラサラ|sedoso, suelto; murmullo del arroyo
+giongo:しっとり|jugoso, tierno
+giongo:パリパリ|crujiente; almidonado
+giongo:ゴワゴワ|tieso y áspero (tela)
+giongo:ピタピタ|ceñido; palmaditas
+giongo:ぴったり|justo, a la medida
+giongo:フサフサ|tupido, peludo
+giongo:モコモコ|esponjoso, abultado
+giongo:チリチリ|chamuscado y rizado
+giongo:クシャクシャ|arrugado, estrujado
+giongo:しわくちゃ|todo arrugado
+giongo:シャリシャリ|crujiente como el hielo
+giongo:ポコポコ|lleno de agujeritos o bultitos
+giongo:ふんわり|ligero y esponjoso
+giongo:ぶかぶか|holgado, demasiado grande
+giongo:ユルユル|flojo
+giongo:きつきつ|muy apretado
+giongo:ベトベト|pringoso
+giongo:シワシワ|arrugado
+giongo:モグモグ|masticar a carrillos llenos
+giongo:パクパク|comer con ganas
+giongo:ぱくりと|de un bocado
+giongo:ガツガツ|devorar
+giongo:ムシャムシャ|masticar ruidosamente
+giongo:ゴクゴク|a grandes tragos
+giongo:ごくりと|tragar saliva
+giongo:グビグビ|empinar el codo
+giongo:グイグイ|beber copa tras copa; tirar con fuerza
+giongo:チビリと|dar un sorbito
+giongo:チュルチュル|sorber fideos
+giongo:ペロリと|zampárselo todo; sacar la lengua
+giongo:ペロペロ|lamer
+giongo:サクサク|crujiente y ligero; con rapidez
+giongo:シャキシャキ|fresco y crujiente (verdura)
+giongo:バリバリ|masticar algo duro; trabajar con energía
+giongo:ポリポリ|crujido leve; rascarse
+giongo:ボリボリ|masticar con ruido; rascarse
+giongo:プチプチ|reventar en la boca
+giongo:モチモチ|elástico, gomosito
+giongo:プリプリ|carnoso y firme; enfadado
+giongo:トロトロ|muy tierno, derretido; adormilado
+giongo:とろりと|derretirse espesamente
+giongo:ホクホク|harinoso y caliente; satisfecho
+giongo:アツアツ|muy caliente
+giongo:ホカホカ|humeante, calentito
+giongo:グツグツ|hervir a borbotones
+giongo:コトコト|a fuego lento
+giongo:ジュージュー|chisporrotear
+giongo:ジュッと|con un siseo
+giongo:こんがり|dorado, tostado
+giongo:シュワシュワ|burbujeante
+giongo:キンキン|helado; agudo
+giongo:パサパサ|seco, que se desmiga
+giongo:こってり|contundente, graso
+giongo:あっさり|ligero, suave; fácilmente
+giongo:ピリッと|con un toque picante
+giongo:ツンと|picor en la nariz; altivo
+giongo:バラバラ|en pedazos, disperso
+giongo:ゴチャゴチャ|desordenado
+giongo:メチャクチャ|destrozado, caótico
+giongo:グチャグチャ|hecho papilla
+giongo:ボロボロ|gastado, hecho polvo
+giongo:ヨレヨレ|dado de sí, raído
+giongo:ギリギリ|por los pelos
+giongo:ギュウギュウ|abarrotado
+giongo:ぎっしり|repleto
+giongo:びっしり|completamente cubierto o lleno
+giongo:たっぷり|de sobra
+giongo:どっさり|un montón
+giongo:どっしり|macizo, imponente
+giongo:ずっしり|pesado en las manos
+giongo:ちょっぴり|un poquitín
+giongo:ポツンと|solitario
+giongo:ズラリと|en larga fila
+giongo:ガラン|vacío, desierto
+giongo:スカスカ|medio vacío
+giongo:すっぽり|cubierto del todo
+giongo:くっきり|nítidamente
+giongo:ぼんやり|vagamente; distraído
+giongo:ボサボサ|despeinado
+giongo:クネクネ|sinuoso
+giongo:ジグザグ|zigzag
+giongo:ピンと|tenso, tirante
+giongo:きちんと|en orden, como es debido
+giongo:ちゃんと|bien, como es debido
+giongo:ピシッと|impecable, con elegancia
+giongo:しっかり|con firmeza
+giongo:がっちり|firme, sólidamente
+giongo:ぎゅっと|con fuerza (abrazar, apretar)
+giongo:ちぐはぐ|desparejado
+giongo:まちまち|variado
+giongo:うねうね|serpenteante
+giongo:そっくり|idéntico; por entero
+giongo:すっかり|por completo
+giongo:ぴたりと|exactamente; (parar) en seco
+giongo:チラホラ|aquí y allá
+giongo:ちらりと|de refilón, un instante
+giongo:こぢんまり|pequeño y acogedor
+giongo:ゆったり|amplio, holgado; relajado
+giongo:ズタズタ|hecho jirones
+giongo:こなごな|hecho añicos
+giongo:ペシャンコ|aplastado
+giongo:ひょろりと|larguirucho
+giongo:コツコツ|con constancia; golpecitos
+giongo:せっせと|afanosamente
+giongo:あくせく|afanarse, bregar
+giongo:のんびり|con calma, relajado
+giongo:きっぱり|rotundamente
+giongo:じっくり|a fondo, con calma
+giongo:じっと|quieto; fijamente
+giongo:ジロジロ|mirar con descaro
+giongo:じろりと|con una mirada severa
+giongo:キョロキョロ|mirar a todos lados
+giongo:まじまじ|mirar con atención
+giongo:うっかり|sin querer, por despiste
+giongo:ちゃっかり|aprovechado, espabilado
+giongo:おっとり|tranquilo, apacible
+giongo:サバサバ|que no guarda rencor
+giongo:ネチネチ|insistir con pesadez
+giongo:ツンツン|arisco; pinchar
+giongo:デレデレ|embobado
+giongo:イチャイチャ|hacerse arrumacos
+giongo:ヘラヘラ|con una sonrisita poco seria
+giongo:ペコリと|con una reverencia rápida
+giongo:ポイと|tirar sin más
+giongo:ポンポン|uno tras otro; palmaditas
+giongo:ひょっこり|aparecer de improviso
+giongo:ばったり|encontrarse por casualidad; desplomarse
+giongo:とことん|hasta el final, a fondo
+giongo:しぶしぶ|a regañadientes
+giongo:いやいや|de mala gana
+giongo:イケイケ|lanzado, agresivo
+giongo:ノリノリ|entregado, animadísimo
+giongo:ダラリと|colgando sin fuerza, repantigado
+giongo:ぼーっと|embobado, en las nubes
+giongo:チマチマ|en pequeñeces
+giongo:パッパと|en un periquete
+giongo:おずおず|con timidez, vacilante
+giongo:ぐっすり|profundamente (dormir)
+giongo:スヤスヤ|dormir plácidamente
+giongo:ウトウト|dar cabezadas
+giongo:ウツラウツラ|estar entre dormido y despierto
+giongo:こっくり|cabecear de sueño
+giongo:グースカ|dormir roncando a pierna suelta
+giongo:ぱっちり|con los ojos bien abiertos
+giongo:とろんと|con ojos somnolientos
+giongo:ごろりと|tumbarse
+giongo:むっくり|incorporarse despacio
+shigoto:会社|empresa
+shigoto:仕事|trabajo
+shigoto:社長|presidente de la empresa
+shigoto:部長|director de departamento
+shigoto:課長|jefe de sección
+shigoto:係長|jefe de grupo (por debajo de 課長)
+shigoto:店長|encargado de tienda
+shigoto:社員|empleado de una empresa
+shigoto:会社員|oficinista (como profesión)
+shigoto:店員|dependiente
+shigoto:公務員|funcionario
+shigoto:従業員|trabajador, personal
+shigoto:上司|superior, jefe
+shigoto:部下|subordinado
+shigoto:同僚|colega, compañero de trabajo
+shigoto:先輩|compañero más veterano
+shigoto:後輩|compañero más nuevo
+shigoto:新人|novato, nuevo empleado
+shigoto:担当|responsable, encargo asignado
+shigoto:責任|responsabilidad
+shigoto:会議|reunión
+shigoto:打ち合わせ|reunión previa para concretar detalles
+shigoto:出張|viaje de trabajo
+shigoto:残業|horas extra
+shigoto:営業|ventas; estar abierto (un negocio)
+shigoto:作業|tarea, operación
+shigoto:職業|profesión
+shigoto:企業|gran empresa, corporación
+shigoto:事業|negocio, proyecto empresarial
+shigoto:失業|desempleo, quedarse sin trabajo
+shigoto:出勤|ir a trabajar
+shigoto:通勤|trayecto al trabajo
+shigoto:欠勤|ausencia del trabajo
+shigoto:転勤|traslado a otra oficina
+shigoto:勤務|servicio, jornada
+shigoto:夜勤|turno de noche
+shigoto:給料|sueldo
+shigoto:時給|paga por hora
+shigoto:月給|sueldo mensual
+shigoto:昇給|aumento de sueldo
+shigoto:昇進|ascenso
+shigoto:休暇|vacaciones, permiso
+shigoto:有給休暇|vacaciones pagadas
+shigoto:休憩|descanso
+shigoto:早退|salir antes de hora
+shigoto:遅刻|llegar tarde
+shigoto:定時|hora fijada de salida
+shigoto:定年|edad de jubilación
+shigoto:就職|conseguir empleo
+shigoto:転職|cambiar de trabajo
+shigoto:退職|dejar el empleo, jubilarse
+shigoto:職場|lugar de trabajo
+shigoto:入社|entrar en una empresa
+shigoto:本社|sede central
+shigoto:支社|sucursal
+shigoto:株式会社|sociedad anónima
+shigoto:事務所|oficina, despacho
+shigoto:工場|fábrica
+shigoto:名刺|tarjeta de visita
+shigoto:書類|documentos
+shigoto:資料|material, documentación
+shigoto:履歴書|currículum
+shigoto:報告|informe
+shigoto:連絡|contacto, aviso
+shigoto:相談|consulta, pedir consejo
+shigoto:面接|entrevista
+shigoto:募集|convocatoria, búsqueda de personal
+shigoto:応募|presentar una solicitud
+shigoto:採用|contratación, selección
+shigoto:解雇|despido
+shigoto:研修|formación
+shigoto:契約|contrato
+shigoto:取引先|cliente o proveedor
+shigoto:顧客|cliente
+shigoto:交渉|negociación
+shigoto:計画|plan
+shigoto:企画|planificación, propuesta de proyecto
+shigoto:提案|propuesta
+shigoto:予定|planes, agenda
+shigoto:締め切り|fecha límite
+shigoto:納期|plazo de entrega
+shigoto:売り上げ|ventas, facturación
+shigoto:利益|beneficio
+shigoto:赤字|números rojos, déficit
+shigoto:黒字|superávit, números negros
+shigoto:経費|gastos de empresa
+shigoto:予算|presupuesto
+shigoto:経営|gestión de un negocio
+shigoto:倒産|quiebra
+shigoto:商品|mercancía, artículos
+shigoto:製品|producto manufacturado
+shigoto:開発|desarrollo
+shigoto:生産|producción
+shigoto:在庫|existencias
+shigoto:注文|pedido
+shigoto:請求書|factura
+shigoto:事務|trabajo administrativo
+shigoto:業務|operaciones, funciones
+shigoto:働く|trabajar
+shigoto:勤める|estar empleado en
+shigoto:辞める|dejar (un trabajo)
+shigoto:雇う|contratar
+shigoto:稼ぐ|ganar dinero
+shigoto:任せる|encomendar, confiar
+shigoto:頼む|pedir (un favor)
+shigoto:手伝う|ayudar
+shigoto:断る|rechazar
+shigoto:引き受ける|aceptar, hacerse cargo
+shigoto:忙しい|ocupado
+shigoto:厳しい|estricto
+shigoto:詳しい|detallado; buen conocedor
+shigoto:正しい|correcto
+shigoto:朝礼|reunión matinal
+shigoto:アルバイト|trabajo por horas (a menudo de estudiantes)
+shigoto:パート|trabajo a tiempo parcial (no de estudiantes)
+shigoto:ボーナス|paga extra
+shigoto:サラリーマン|empleado asalariado
+shigoto:フリーター|persona que vive de trabajos por horas
+shigoto:スケジュール|agenda, horario
+shigoto:ミス|error
+shigoto:クレーム|queja de un cliente
+shigoto:リストラ|reducción de plantilla
+shigoto:クビ|despido (coloquial)
+shigoto:テレワーク|teletrabajo
+shigoto:プロジェクト|proyecto
+shigoto:やりがい|sensación de que vale la pena
+shigoto:まじめ|serio, aplicado
+shigoto:わがまま|egoísta, caprichoso
+shigoto:でたらめ|sin fundamento, inventado
+shigoto:偉い|importante, de alto rango
+shigoto:きれい|limpio; bonito
+p:会|reunirse
+p:社|empresa
+p:仕|servir
+p:事|asunto
+p:長|jefe, el que encabeza
+p:部|departamento
+p:課|sección
+p:係|encargado, subsección
+p:店|tienda
+p:員|miembro
+p:会社|empresa
+p:公|público
+p:務|deber
+p:従業|trabajar en una empresa
+p:上|arriba
+p:司|administrar
+p:下|abajo
+p:同|mismo
+p:僚|compañero de oficio
+p:先|antes, delante
+p:輩|compañero
+p:後|después
+p:新|nuevo
+p:人|persona
+p:担|cargar, asumir
+p:当|acertar, corresponder
+p:責|culpa, responsabilidad
+p:任|encomendar
+p:議|deliberar
+p:打|golpear
+p:合|ajustar, unir
+p:出|salir
+p:張|extender
+p:残|quedar, sobrar
+p:業|trabajo, oficio
+p:営|llevar un negocio
+p:作|hacer
+p:職|cargo, oficio
+p:企|planear
+p:失|perder
+p:勤|estar empleado
+p:通|ir y venir, pasar
+p:欠|faltar
+p:転|trasladarse, girar
+p:夜|noche
+p:給|proveer, pagar
+p:料|tarifa
+p:時|hora, tiempo
+p:月|mes
+p:昇|subir
+p:進|avanzar
+p:休|descansar
+p:暇|tiempo libre
+p:有給|con sueldo
+p:休暇|vacaciones
+p:憩|reposar
+p:早|temprano
+p:退|retirarse
+p:遅|tarde
+p:刻|momento
+p:定|fijado
+p:年|año, edad
+p:就|ocupar un puesto
+p:場|lugar
+p:入|entrar
+p:本|principal
+p:支|rama
+p:株式|acciones
+p:事務|trabajo de oficina
+p:所|lugar
+p:工|manufactura
+p:名|nombre
+p:刺|tarjeta; clavar
+p:書|escribir, escrito
+p:類|clase, tipo
+p:資|recursos
+p:履歴|historial
+p:報|informar
+p:告|anunciar
+p:連|enlazar
+p:絡|enredar, conectar
+p:相|mutuo
+p:談|hablar
+p:面|cara
+p:接|contactar, recibir
+p:募|convocar
+p:集|reunir
+p:応|responder
+p:採|tomar, elegir
+p:用|usar
+p:解|soltar, desatar
+p:雇|contratar
+p:研|pulir
+p:修|perfeccionar, estudiar
+p:契|comprometerse
+p:約|promesa
+p:取引|trato comercial
+p:顧|mirar atrás, cuidar
+p:客|cliente, invitado
+p:交|intercambiar
+p:渉|tener trato, cruzar
+p:計|medir, calcular
+p:画|dibujo, plan
+p:提|presentar
+p:案|idea
+p:予|de antemano
+p:締|apretar, cerrar
+p:切|cortar
+p:納|entregar, pagar
+p:期|plazo
+p:売|vender
+p:利|ventaja, ganancia
+p:益|beneficio
+p:赤|rojo
+p:字|letra, cifra
+p:黒|negro
+p:経|pasar; gestionar
+p:費|gastar
+p:算|calcular
+p:倒|derrumbarse
+p:産|producir; bienes
+p:商|comercio
+p:品|artículo
+p:製|fabricar
+p:開|abrir
+p:発|iniciar, emitir
+p:生|nacer, crear
+p:在|existir
+p:庫|almacén
+p:注|verter, dirigir
+p:文|texto
+p:請求|solicitar, exigir
+p:手|mano
+p:伝|transmitir
+p:引|tirar
+p:受|recibir
+p:朝|mañana
+p:礼|saludo, ceremonia

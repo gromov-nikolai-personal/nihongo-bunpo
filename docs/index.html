@@ -101,7 +101,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 #ans small{font-size:13px;font-weight:500;line-height:1.3}
 .done #ans button{min-height:58px;font-size:clamp(15px,4.2vw,19px);line-height:1.35;padding:5px 30px;cursor:default}
 .done #ans rt{display:none}.done #ans .dim{opacity:.38}
-#sent .word{font-size:clamp(38px,11vw,60px);line-height:1.6;overflow-wrap:anywhere}.done #sent .word{font-size:clamp(28px,8vw,40px)}#sent .mean{font-family:-apple-system,"Segoe UI",Roboto,var(--jp);line-height:1.45;overflow-wrap:anywhere;hyphens:auto}.means #ans button{font:600 clamp(15px,4.2vw,19px)/1.3 -apple-system,"Segoe UI",Roboto,var(--jp);overflow-wrap:anywhere}.done.means #ans button{font-size:14px}
+#sent .word{font-size:clamp(38px,11vw,60px);line-height:1.6;overflow-wrap:anywhere}.done #sent .word{font-size:clamp(28px,8vw,40px)}#sent .mean{font-family:-apple-system,"Segoe UI",Roboto,var(--jp);line-height:1.45;overflow-wrap:anywhere;hyphens:auto}.means #ans button{font:600 clamp(15px,4.2vw,19px)/1.3 -apple-system,"Segoe UI",Roboto,var(--jp);overflow-wrap:anywhere}.done.means #ans button{font-size:14px;padding:5px 6px 5px 26px}
 .rd{font-weight:400;color:var(--soft)}#exp .parts li{padding:5px 0;border:0}#exp .parts b{display:inline-block;min-width:2.6em;font-size:18px}
 .mk{position:absolute;left:5px;top:50%;translate:0 -50%;line-height:0}
 #after{display:grid;grid-template-columns:1fr 1fr}#later,#next{min-height:calc(58px + env(safe-area-inset-bottom));padding:4px 10px calc(4px + env(safe-area-inset-bottom));font-size:17px;font-weight:600;line-height:1.25}#later{background:var(--panel)}#next{background:var(--ink);color:var(--bg);font-size:19px;font-weight:700}
@@ -140,7 +140,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=29"></script><script src="keigo.js?v=29"></script><script src="texts.js?v=29"></script><script src="keigo-texts.js?v=29"></script><script src="cond.js?v=29"></script><script src="cond-texts.js?v=29"></script><script src="jita.js?v=29"></script><script src="jita-texts.js?v=29"></script><script src="yari.js?v=29"></script><script src="yari-texts.js?v=29"></script><script src="sou.js?v=29"></script><script src="sou-texts.js?v=29"></script><script src="hazu.js?v=29"></script><script src="hazu-texts.js?v=29"></script><script src="joshi.js?v=29"></script><script src="joshi-texts.js?v=29"></script><script src="giongo.js?v=29"></script><script src="kanji.js?v=29"></script><script src="backup.js?v=29"></script><script src="voice.js?v=29"></script><script src="events.js?v=29"></script>
+<script src="data.js?v=30"></script><script src="keigo.js?v=30"></script><script src="texts.js?v=30"></script><script src="keigo-texts.js?v=30"></script><script src="cond.js?v=30"></script><script src="cond-texts.js?v=30"></script><script src="jita.js?v=30"></script><script src="jita-texts.js?v=30"></script><script src="yari.js?v=30"></script><script src="yari-texts.js?v=30"></script><script src="sou.js?v=30"></script><script src="sou-texts.js?v=30"></script><script src="hazu.js?v=30"></script><script src="hazu-texts.js?v=30"></script><script src="joshi.js?v=30"></script><script src="joshi-texts.js?v=30"></script><script src="giongo.js?v=30"></script><script src="kanji.js?v=30"></script><script src="backup.js?v=30"></script><script src="voice.js?v=30"></script><script src="events.js?v=30"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -156,7 +156,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=29`),TRS[v]||script(`tr/${v}.js?v=29`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=30`),TRS[v]||script(`tr/${v}.js?v=30`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Слова по темам (kanji.js). Каждое слово даёт до пяти вопросов: 0 чтение, 1 значение, 2 значение → слово, 3 чтение → слово, 4 предложение; верный вариант всегда первый
 const WORDS={};
@@ -187,8 +187,8 @@ let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign
 // новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
 if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
 // язык по умолчанию: первый из языков браузера, который у нас есть, иначе английский. Японский часто стоит первым у тех, кто его учит или живёт в Японии,
-// поэтому уступает другому языку из списка, кроме английского: он бывает в списке и у японцев. Кто выбрал язык сам (langSet) или уже отвечал, у того он не меняется
-{const l=(navigator.languages||[navigator.language||'']).map(l=>l.toLowerCase().split('-')[0]).filter(isLang),auto=l[0]==='ja'&&l.find(x=>x!=='ja'&&x!=='en')||l[0]||'en';
+// поэтому уступает любому другому языку из списка, английскому в последнюю очередь. Кто выбрал язык сам (langSet) или уже отвечал, у того он не меняется
+{const l=(navigator.languages||[navigator.language||'']).map(l=>l.toLowerCase().split('-')[0]).filter(isLang),auto=l[0]==='ja'&&(l.find(x=>x!=='ja'&&x!=='en')||l.find(x=>x==='en'))||l[0]||'en';
  if(!isLang(old.lang)||old.lang==='ja'&&l[0]==='ja'&&!old.langSet&&!Object.keys(old.stat||{}).length)S.lang=auto}
 S.topics=[...new Set([...S.topics,...IDS.filter(k=>S.known&&!S.known.includes(k))])];S.known=[...IDS];
 S.topics=S.topics.filter(k=>TOPICS[k]);if(!Array.isArray(S.open))S.open=[];
@@ -219,7 +219,10 @@ function sayState(s){const t=T();playing=s==='play';$('play').innerHTML=playing?
   if(s==='noVoice'){const a=document.createElement('a');a.href=README+encodeURIComponent({ru:'озвучка',ja:'読み上げ'}[S.lang]||'read-aloud');a.target='_blank';a.rel='noopener';a.textContent=t.voiceHow;$('sayMsg').append(a)}}
 const say3=()=>VOICE.speak(VOICE.plain(cur[6].replace('＿',()=>cur[7][cur[3]])),sayState);
 // слова: вариант ответа, вопрос и текст для статистики
-const wOf=(d,f)=>WORDS[d[12].k][d[7][f]],cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase()),mAttr=()=>` lang="${MORE[S.lang]?'en':S.lang}"`,meanOf=it=>`<span${mAttr()}>${cap(pick(it.mean))}</span>`;
+const wOf=(d,f)=>WORDS[d[12].k][d[7][f]],cap=s=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase()),
+ // значение слова или его части: перевод из TRS по ключу, а если его нет, по-английски
+ mSpan=(key,a,f=cap)=>{const x=MORE[S.lang]&&TRS[S.lang]?.[key];return`<span lang="${x?TAG[S.lang]||S.lang:MORE[S.lang]?'en':S.lang}">${f(x||pick(a))}</span>`},
+ meanOf=it=>mSpan(it.k+':'+it.w,it.mean),giOf=w=>mSpan('giongo:'+w,MEAN[w]);
 const wOpt=(d,f,done)=>d[2]===0?`<span>${d[7][f]}</span>`:d[2]===1?meanOf(wOf(d,f)):`<span>${d[2]===3&&!done?d[7][f]:ruby(wOf(d,f).rb)}</span>`;
 const wAsk=(d,done)=>d[2]===2?`<span class="mean">${meanOf(d[12])}</span>`:`<span class="word">${d[2]===3?d[12].rd:d[2]===0&&!done?d[12].w:ruby(d[12].rb)}</span>`;
 const isW=d=>!!d[12]?.rb,KIND=['漢字→読み','漢字→意味','意味→漢字','読み→漢字'],qText=d=>isW(d)&&d[2]<4?KIND[d[2]]+': '+d[4]:bare(d[6]).replace(/[\[\]]/g,''),keyOf=d=>isW(d)?d[4]:d[0]; // одно слово не спрашиваем дважды подряд
@@ -268,12 +271,12 @@ function answer(f){
   const g=cur[5],not=gi||ka?[]:jo?cur[7].map((x,i)=>x&&i!==a?zNot(cur,i):null):hz?cur[7].map((x,i)=>x&&i!==a?hNot(cur,i):null):so?cur[7].map((x,i)=>x&&i!==a?sNot(cur,i):null):yr?cur[7].map((x,i)=>x&&i!==a?yNot(cur,i):null):jt?JNOT[cur[2]]:cd?CNOT[cur[2]].map((x,i)=>fixed[i]?CBAD[i]:x):kg?[...KNOT[a],KBAD[g[1]]]:cur[2]==='n4'?NOT4:NOT[a],rule=gi||ka?null:jo?ZRULE[a]:hz?HRULE[hGrp(a)]:so?SRULE[a]:yr?YRULE[a]:jt?JPAIR[g]:cd?CRULE[['to',/n$/.test(g[0])?'n':g[0],'tara','nara'][a]]:kg?KRULE[g[0]]:g==='5'&&a===3&&/す$/.test(cur[4])?RULE.su:RULE[g][a];
   const name=i=>lang==='ja'?F.ja[lab(i)]:`<span lang="ja">${F.ja[lab(i)]}</span>, ${F[lang]?F[lang][lab(i)]:tr(F.en[lab(i)])}`;
   const wrong=uses(cur).filter(i=>i!==a).sort((p,r)=>(r===f)-(p===f));
-  $('exp').lang=TAG[lang]||lang;const en3=MORE[lang]?' lang="en"':''; // значения слов есть на ru, en, ja; для остальных языков по-английски
+  $('exp').lang=TAG[lang]||lang;
   const it=cur[12],head=w=>`<b lang="ja">${w.rb}</b>`.replace(/\{([^|]*)\|[^}]*\}/g,'$1')+(w.rb===w.w?'':` <span class="rd" lang="ja">${w.rd}</span>`);
   $('exp').innerHTML=(lang==='ja'||ka&&cur[2]<4?'':(x=>`<p class="tr"${x||!MORE[lang]?'':' lang="en"'}>${x||cur[lang==='ru'?10:11]}</p>`)(TRS[lang]?.[cur[0]]))+
-   (ka?`<h3>${head(it)}</h3><p>${meanOf(it)}</p>`+(it.parts.length?`<h3>${t.parts}</h3><ul class="parts">${it.parts.map(([p,...m])=>`<li><b lang="ja">${p}</b> <span${mAttr()}>${pick(m)}</span></li>`).join('')}</ul>`:''):gi?`<h3 lang="ja">${cur[7][a]}</h3><p${en3}>${cap(pick(MEAN[cur[7][a]]))}</p>`:`<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`)+
+   (ka?`<h3>${head(it)}</h3><p>${meanOf(it)}</p>`+(it.parts.length?`<h3>${t.parts}</h3><ul class="parts">${it.parts.map(([p,...m])=>`<li><b lang="ja">${p}</b> ${mSpan('p:'+p,m,s=>s)}</li>`).join('')}</ul>`:''):gi?`<h3 lang="ja">${cur[7][a]}</h3><p>${giOf(cur[7][a])}</p>`:`<h3>${name(a)}</h3><p>${sub(pick(yr?yWhy(cur):(jo?ZWHY:hz?HWHY:so?SWHY:jt?JWHY:cd?CWHY:kg?KWHY:WHY)[cur[2]]))}</p>`)+
    (clues.length?`<h3>${t.clue}</h3><p>${clues.map(c=>`<mark lang="ja">${c}</mark>`).join(' … ')}</p>`:'')+
-   (ka?cur[2]?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}>${head(wOf(cur,i))}${i===f?` <small>${t.your}</small>`:''}<br>${meanOf(wOf(cur,i))}</li>`).join('')}</ul>`:'':gi?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b lang="ja">${cur[7][i]}</b>${i===f?` <small>${t.your}</small>`:''}<br><span${en3}>${cap(pick(MEAN[cur[7][i]]))}</span></li>`).join('')}</ul>`:`<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
+   (ka?cur[2]?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}>${head(wOf(cur,i))}${i===f?` <small>${t.your}</small>`:''}<br>${meanOf(wOf(cur,i))}</li>`).join('')}</ul>`:'':gi?`<h3>${t.others2}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b lang="ja">${cur[7][i]}</b>${i===f?` <small>${t.your}</small>`:''}<br>${giOf(cur[7][i])}</li>`).join('')}</ul>`:`<h3>${jo?t.use:t.form}</h3><p><b class="ja">${cur[4]===bare(cur[7][a])?'':cur[4]+' → '}${bare(cur[7][a])}</b><br>${cap(pick(rule))}</p>`+
    `<h3>${t.others}</h3><ul>${wrong.map(i=>`<li${i===f?' class="me"':''}><b>${bare(cur[7][i])}</b> <small>${name(i)}${i===f?' · '+t.your:''}</small><br>${cap(sub(pick(not[i]),i))}</li>`).join('')}</ul>`);
   $('next').textContent=t.next;$('later').textContent=t.later;$('after').hidden=false;$('next').focus({preventScroll:true});$('mid').scrollTop=0;
   if(self.VOICE&&S.voice!=='off'){$('say').hidden=false;sayState('');if(S.voice==='auto')say3()}}

@@ -142,7 +142,9 @@ w=c.w;
   // номер версии из sw.js ставится в адреса скриптов
   const D=path.join(__dirname,'..','docs'),ver=fs.readFileSync(path.join(D,'sw.js'),'utf8').match(/drill-v(\d+)/)[1],page=path.join(D,'index.html');
   fs.writeFileSync(page,fs.readFileSync(page,'utf8').replace(/\.js\?v=\d+/g,'.js?v='+ver));
-  errs.push(...require('./lang.js').check(),...require('./tr.js')(all.map(o=>o[0])));
+  // ключи значений для data/words/<код>.txt
+  const wordKeys=[...new Set([...out.giongo.map(o=>'giongo:'+o[4]),...kanji.all.flatMap(k=>[k.t+':'+k.word,...k.parts.map(p=>'p:'+p)])])];
+  errs.push(...require('./lang.js').check(),...require('./tr.js')(all.map(o=>o[0]),wordKeys));
   console.log(errs.join('\n'));
   if(process.argv[3]){console.log(Object.entries(verbs).map(x=>x.join('=')).join('  '));console.log(Object.keys(reads).join(' '))}
   if(errs.length)process.exitCode=1});
