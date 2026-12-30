@@ -767,3 +767,68 @@
 巨|огромный|gigantic|とても大きい
 貴|ценный, благородный|precious, noble|とうとい
 険|крутой, опасный|steep, perilous|けわしい
+学|учиться, наука|learn, study|まなぶ
+校|школа|school|がっこう
+幼|маленький (о ребёнке)|very young|おさない
+稚|детский, незрелый|childish, immature|子供っぽい
+専|исключительный, особый|exclusive, special|もっぱら
+門|ворота; область|gate; field|もん
+教|учить|teach|おしえる
+究|доискиваться до конца|get to the bottom of|きわめる
+徒|ученик, последователь|pupil, follower|弟子、生徒
+授|давать, передавать|grant, impart|さずける
+級|класс, степень|grade, class|段階、クラス
+験|проверка, испытание|test, verification|ためすこと
+士|человек со званием, специалист|qualified person|資格のある人
+登|подниматься|climb|のぼる
+講|объяснять, читать лекцию|lecture|話して教える
+題|тема, вопрос|topic, question|テーマ、問い
+習|учиться, упражняться|learn, practice|ならう
+勉|усердствовать|exert oneself|つとめる
+導|вести, направлять|guide, lead|みちびく
+練|тренировать|train, polish|ねる
+記|записывать|write down|しるす
+唱|петь, произносить|chant, recite|となえる
+績|достижения|achievements|よい結果
+偏|отклоняться|lean, deviate|かたよる
+問|спрашивать|ask|とう
+答|ответ|answer|こたえ
+位|место, ранг|rank, position|くらい
+攻|нападать, углубляться|attack, pursue|せめる
+目|глаз; пункт|eye; item|め、項目
+必|обязательно|without fail|かならず
+足|нога|foot|あし
+旅|путешествие|travel|たび
+祭|праздник|festival|まつり
+活|жить, действовать|active, living|いきいきする
+奨|поощрять|encourage|すすめる
+則|правило|rule|きまり
+制|устанавливать порядок|system, regulate|きまりを作る
+参|участвовать; обращаться|take part; refer|くわわる
+考|думать|think|かんがえる
+辞|слово, речь|word|ことば
+鉛|свинец|lead|なまり
+筆|кисть для письма|writing brush|ふで
+規|мерка, норма|standard, rule|きまり
+箱|коробка|box|はこ
+国|страна|country|くに
+語|язык, слово|language, word|ことば
+英|Англия; превосходный|England; excellent|イギリス
+歴|ход времени, прошлое|passage of time|過ぎてきたこと
+史|летопись, история|chronicle, history|昔の記録
+楽|музыка; удовольствие|music; pleasure|音楽、たのしい
+哲|мудрость|wisdom|深い知恵
+漢|древний Китай|ancient China|昔の中国
+仮|временный, условный|temporary, provisional|かり
+法|закон, способ|law, method|きまり、方法
+例|пример|example|たとえ
+論|рассуждать|argue, discuss|意見を述べる
+章|глава, отрывок|chapter, passage|文のまとまり
+翻|переворачивать|turn over|ひるがえす
+訳|перевод, смысл|translation, meaning|やく、わけ
+優|превосходить|surpass, excel|すぐれる
+秀|выдающийся|excel|ひいでる
+基|основание|foundation|もと
+礎|камень фундамента|foundation stone|いしずえ
+複|двойной, многократный|double, multiple|重なる
+純|чистый, без примесей|pure|まじりけがない
