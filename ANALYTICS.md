@@ -111,8 +111,15 @@
 | `gakkou` | 学校・勉強 |
 | `kimochi` | 気持ち・性格 |
 | `tetsuzuki` | 手続き・役所 |
+| `keizai` | 経済 |
+| `seiji` | 政治・法律 |
+| `saigai` | 災害・安全 |
+| `ryokou` | 旅行・観光 |
+| `bunka` | 文化・行事 |
+| `shumi` | 趣味・スポーツ |
+| `jouhou` | 情報・ニュース |
 
-В темах со словами (`shigoto`, `machi`, `ryouri`, `ie`, `kazoku`, `byouin`, `jikan`, `kaimono`, `tenki`, `shizen`, `gakkou`, `kimochi`, `tetsuzuki`) вид задания виден в `PARAM_QUESTION`: `漢字→読み: 残業`, `漢字→意味: 残業`, `意味→漢字: 残業`, `読み→漢字: 残業`; для задания с предложением там само предложение. В задании на значение `PARAM_ANSWER` это слово, чьё значение выбрали, а не сам текст значения.
+В темах со словами (`shigoto`, `machi`, `ryouri`, `ie`, `kazoku`, `byouin`, `jikan`, `kaimono`, `tenki`, `shizen`, `gakkou`, `kimochi`, `tetsuzuki`, `keizai`, `seiji`, `saigai`, `ryokou`, `bunka`, `shumi`, `jouhou`) вид задания виден в `PARAM_QUESTION`: `漢字→読み: 残業`, `漢字→意味: 残業`, `意味→漢字: 残業`, `読み→漢字: 残業`; для задания с предложением там само предложение. В задании на значение `PARAM_ANSWER` это слово, чьё значение выбрали, а не сам текст значения.
 
 ### Ответы
 

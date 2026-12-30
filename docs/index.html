@@ -140,7 +140,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=43"></script><script src="keigo.js?v=43"></script><script src="texts.js?v=43"></script><script src="keigo-texts.js?v=43"></script><script src="cond.js?v=43"></script><script src="cond-texts.js?v=43"></script><script src="jita.js?v=43"></script><script src="jita-texts.js?v=43"></script><script src="yari.js?v=43"></script><script src="yari-texts.js?v=43"></script><script src="sou.js?v=43"></script><script src="sou-texts.js?v=43"></script><script src="hazu.js?v=43"></script><script src="hazu-texts.js?v=43"></script><script src="joshi.js?v=43"></script><script src="joshi-texts.js?v=43"></script><script src="giongo.js?v=43"></script><script src="kanji.js?v=43"></script><script src="backup.js?v=43"></script><script src="voice.js?v=43"></script><script src="events.js?v=43"></script>
+<script src="data.js?v=44"></script><script src="keigo.js?v=44"></script><script src="texts.js?v=44"></script><script src="keigo-texts.js?v=44"></script><script src="cond.js?v=44"></script><script src="cond-texts.js?v=44"></script><script src="jita.js?v=44"></script><script src="jita-texts.js?v=44"></script><script src="yari.js?v=44"></script><script src="yari-texts.js?v=44"></script><script src="sou.js?v=44"></script><script src="sou-texts.js?v=44"></script><script src="hazu.js?v=44"></script><script src="hazu-texts.js?v=44"></script><script src="joshi.js?v=44"></script><script src="joshi-texts.js?v=44"></script><script src="giongo.js?v=44"></script><script src="kanji.js?v=44"></script><script src="backup.js?v=44"></script><script src="voice.js?v=44"></script><script src="events.js?v=44"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -156,7 +156,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=43`),TRS[v]||script(`tr/${v}.js?v=43`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=44`),TRS[v]||script(`tr/${v}.js?v=44`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Слова по темам (kanji.js). Каждое слово даёт до пяти вопросов: 0 чтение, 1 значение, 2 значение → слово, 3 чтение → слово, 4 предложение; верный вариант всегда первый
 const WORDS={};
@@ -188,11 +188,18 @@ const TOPICS={
  shizen:{...wordTopic('shizen','N5–N1','自然・生き物'),sub:['слова о природе и живых существах: 森, 昆虫, 環境','words about nature and living things: 森, 昆虫, 環境','「森」「昆虫」「環境」など']},
  gakkou:{...wordTopic('gakkou','N5–N1','学校・勉強'),sub:['слова о школе и учёбе: 授業, 試験, 論文','words about school and studying: 授業, 試験, 論文','「授業」「試験」「論文」など']},
  kimochi:{...wordTopic('kimochi','N5–N1','気持ち・性格'),sub:['слова о чувствах и характере: 感動, 後悔, 頑固','words about feelings and character: 感動, 後悔, 頑固','「感動」「後悔」「頑固」など']},
- tetsuzuki:{...wordTopic('tetsuzuki','N5–N1','手続き・役所'),sub:['слова о документах и учреждениях: 申請, 窓口, 住民票','words about paperwork and public offices: 申請, 窓口, 住民票','「申請」「窓口」「住民票」など']}};
+ tetsuzuki:{...wordTopic('tetsuzuki','N5–N1','手続き・役所'),sub:['слова о документах и учреждениях: 申請, 窓口, 住民票','words about paperwork and public offices: 申請, 窓口, 住民票','「申請」「窓口」「住民票」など']},
+ keizai:{...wordTopic('keizai','N4–N1','経済'),sub:['слова об экономике: 景気, 貿易, 値上がり','words about the economy: 景気, 貿易, 値上がり','「景気」「貿易」「値上がり」など']},
+ seiji:{...wordTopic('seiji','N4–N1','政治・法律'),sub:['слова о политике и законах: 選挙, 法律, 裁判','words about politics and law: 選挙, 法律, 裁判','「選挙」「法律」「裁判」など']},
+ saigai:{...wordTopic('saigai','N5–N1','災害・安全'),sub:['слова о бедствиях и безопасности: 地震, 避難, 注意','words about disasters and safety: 地震, 避難, 注意','「地震」「避難」「注意」など']},
+ ryokou:{...wordTopic('ryokou','N5–N1','旅行・観光'),sub:['слова о путешествиях: 旅館, 空港, 景色','words about travel: 旅館, 空港, 景色','「旅館」「空港」「景色」など']},
+ bunka:{...wordTopic('bunka','N4–N1','文化・行事'),sub:['слова о культуре и праздниках: 祭り, 神社, 習慣','words about culture and events: 祭り, 神社, 習慣','「祭り」「神社」「習慣」など']},
+ shumi:{...wordTopic('shumi','N5–N1','趣味・スポーツ'),sub:['слова об увлечениях и спорте: 読書, 試合, 応援','words about hobbies and sports: 読書, 試合, 応援','「読書」「試合」「応援」など']},
+ jouhou:{...wordTopic('jouhou','N5–N1','情報・ニュース'),sub:['слова о новостях и технике: 放送, 検索, 故障','words about news and technology: 放送, 検索, 故障','「放送」「検索」「故障」など']}};
 const MEAN=Object.fromEntries(GIONGO.map(d=>[d[4],d[12]]));
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3],d):d[3]; // по какой форме считать точность
 // Разделы на главном экране, у каждого свой раскрываемый список тем
-const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo','shigoto','machi','ryouri','ie','kazoku','byouin','jikan','kaimono','tenki','shizen','gakkou','kimochi','tetsuzuki']}];
+const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo','shigoto','machi','ryouri','ie','kazoku','byouin','jikan','kaimono','tenki','shizen','gakkou','kimochi','tetsuzuki','keizai','seiji','saigai','ryokou','bunka','shumi','jouhou']}];
 const IDS=SECT.flatMap(s=>s.ids),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
 const S={lang:'en',topics:[],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0,open:SECT.map(s=>s.id)}; // темы человек выбирает сам, поэтому сначала ничего не выбрано; open: раскрытые разделы
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
