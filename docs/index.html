@@ -101,7 +101,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 #ans small{font-size:13px;font-weight:500;line-height:1.3}
 .done #ans button{min-height:58px;font-size:clamp(15px,4.2vw,19px);line-height:1.35;padding:5px 30px;cursor:default}
 .done #ans rt{display:none}.done #ans .dim{opacity:.38}
-#sent .word{font-size:clamp(38px,11vw,60px);line-height:1.6;overflow-wrap:anywhere}.done #sent .word{font-size:clamp(28px,8vw,40px)}#sent .mean{font-family:-apple-system,"Segoe UI",Roboto,var(--jp);line-height:1.45;overflow-wrap:anywhere;hyphens:auto}.means #ans button{font:600 clamp(15px,4.2vw,19px)/1.3 -apple-system,"Segoe UI",Roboto,var(--jp);overflow-wrap:anywhere}.done.means #ans button{font-size:14px;padding:5px 6px 5px 26px}
+#sent .word{font-size:clamp(38px,11vw,60px);line-height:1.6;overflow-wrap:anywhere}.done #sent .word{font-size:clamp(28px,8vw,40px)}#sent .mean{font-family:-apple-system,"Segoe UI",Roboto,var(--jp);line-height:1.45;overflow-wrap:anywhere;hyphens:auto}.means #ans button{font:600 clamp(15px,4.2vw,19px)/1.3 -apple-system,"Segoe UI",Roboto,var(--jp);overflow-wrap:anywhere}.done.means #ans button{font-size:14px;padding:5px 4px 5px 30px}
 .rd{font-weight:400;color:var(--soft)}#exp .parts li{padding:5px 0;border:0}#exp .parts b{display:inline-block;min-width:2.6em;font-size:18px}
 .mk{position:absolute;left:5px;top:50%;translate:0 -50%;line-height:0}
 #after{display:grid;grid-template-columns:1fr 1fr}#later,#next{min-height:calc(58px + env(safe-area-inset-bottom));padding:4px 10px calc(4px + env(safe-area-inset-bottom));font-size:17px;font-weight:600;line-height:1.25}#later{background:var(--panel)}#next{background:var(--ink);color:var(--bg);font-size:19px;font-weight:700}
@@ -140,7 +140,7 @@ header button{min-height:44px;min-width:44px;padding:0 10px;font-size:15px}
 <dialog id="langs" aria-labelledby="lMore"><h2 id="lMore"></h2><p id="mt"></p><div id="more"></div><p id="lmsg" role="status"></p><button class="go two" id="shut"></button></dialog>
 <dialog id="det" aria-labelledby="lForms"><h2 id="lForms"></h2><div id="bars"></div><button class="go two" id="detShut"></button></dialog>
 <dialog id="data" aria-labelledby="dataHead"><h2 id="dataHead"></h2><p id="dPolicy"></p><div class="row opt"><span id="lStat"></span><div class="seg" id="stat" role="group" aria-labelledby="lStat"></div><p id="statInfo"></p></div><button class="go two" id="dataShut"></button></dialog>
-<script src="data.js?v=30"></script><script src="keigo.js?v=30"></script><script src="texts.js?v=30"></script><script src="keigo-texts.js?v=30"></script><script src="cond.js?v=30"></script><script src="cond-texts.js?v=30"></script><script src="jita.js?v=30"></script><script src="jita-texts.js?v=30"></script><script src="yari.js?v=30"></script><script src="yari-texts.js?v=30"></script><script src="sou.js?v=30"></script><script src="sou-texts.js?v=30"></script><script src="hazu.js?v=30"></script><script src="hazu-texts.js?v=30"></script><script src="joshi.js?v=30"></script><script src="joshi-texts.js?v=30"></script><script src="giongo.js?v=30"></script><script src="kanji.js?v=30"></script><script src="backup.js?v=30"></script><script src="voice.js?v=30"></script><script src="events.js?v=30"></script>
+<script src="data.js?v=31"></script><script src="keigo.js?v=31"></script><script src="texts.js?v=31"></script><script src="keigo-texts.js?v=31"></script><script src="cond.js?v=31"></script><script src="cond-texts.js?v=31"></script><script src="jita.js?v=31"></script><script src="jita-texts.js?v=31"></script><script src="yari.js?v=31"></script><script src="yari-texts.js?v=31"></script><script src="sou.js?v=31"></script><script src="sou-texts.js?v=31"></script><script src="hazu.js?v=31"></script><script src="hazu-texts.js?v=31"></script><script src="joshi.js?v=31"></script><script src="joshi-texts.js?v=31"></script><script src="giongo.js?v=31"></script><script src="kanji.js?v=31"></script><script src="backup.js?v=31"></script><script src="voice.js?v=31"></script><script src="events.js?v=31"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='shieki-ukemi-v1',L3=['ru','en','ja'];
 // Языки с машинным переводом: docs/lang/<код>.js, словарь «английская строка: перевод». Чего в нём нет, показываем по-английски
@@ -156,7 +156,7 @@ const pick=a=>{const i=L3.indexOf(S.lang);return i>=0?a[i]:a.parts?a.parts.map((
 const trAll=o=>typeof o==='string'?tr(o):Array.isArray(o)?o.map(trAll):Object.fromEntries(Object.entries(o).map(([k,v])=>[k,trAll(v)]));
 const script=f=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(MORE[S.lang])fetch(`tr/${S.lang}.js`).catch(()=>{})}); // при первом запуске файл загружен до сервис-воркера: кладём его в кэш
-const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=30`),TRS[v]||script(`tr/${v}.js?v=30`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
+const loadLang=v=>L3.includes(v)||LANG[v]&&TRS[v]?Promise.resolve():Promise.all([LANG[v]||script(`lang/${v}.js?v=31`),TRS[v]||script(`tr/${v}.js?v=31`).catch(()=>{})]).then(()=>{if(!LANG[v])throw 0});
 const uiOf={};
 // Слова по темам (kanji.js). Каждое слово даёт до пяти вопросов: 0 чтение, 1 значение, 2 значение → слово, 3 чтение → слово, 4 предложение; верный вариант всегда первый
 const WORDS={};
@@ -176,21 +176,22 @@ const TOPICS={
  joshi:{lv:'N5',data:JOSHI,form:ZFORM,forms:[0,1,2,3,4],names:['で','に','を','へ','と'],ja:'で・に・を・へ・と',sub:['частицы: где, куда, чем, с кем','particles: where, which way, by what, with whom','助詞の使い分け']},
  // слова: схема строки это группа по смыслу, последним полем идёт значение [ru, en, ja]; неверные варианты тоже слова из списка
  giongo:{lv:'N4–N1',data:GIONGO,form:{ja:[]},forms:[...'awhsmqebltkopz'].map((_,i)=>i),of:(_,d)=>'awhsmqebltkopz'.indexOf(d[2]),names:['動物の声','水・天気','光・熱','物音','動き','速さ・変化','気持ち','体・痛み','笑う・話す','手ざわり','食べ物','形・量','態度','眠り'],ja:'オノマトペ',sub:['звукоподражания и образные слова: ペラペラ, モフモフ','sound and mimetic words: ペラペラ, モフモフ','「ペラペラ」「モフモフ」など']},
- shigoto:{...wordTopic('shigoto','N5–N1','仕事・会社'),sub:['слова о работе и компании: 残業, 名刺, 締め切り','words about work and companies: 残業, 名刺, 締め切り','「残業」「名刺」「締め切り」など']}};
+ shigoto:{...wordTopic('shigoto','N5–N1','仕事・会社'),sub:['слова о работе и компании: 残業, 名刺, 締め切り','words about work and companies: 残業, 名刺, 締め切り','「残業」「名刺」「締め切り」など']},
+ machi:{...wordTopic('machi','N5–N1','町・交通'),sub:['слова о городе и транспорте: 交差点, 改札, 乗り換え','words about towns and transport: 交差点, 改札, 乗り換え','「交差点」「改札」「乗り換え」など']}};
 const MEAN=Object.fromEntries(GIONGO.map(d=>[d[4],d[12]]));
 const formOf=(k,d)=>TOPICS[k].of?TOPICS[k].of(d[3],d):d[3]; // по какой форме считать точность
 // Разделы на главном экране, у каждого свой раскрываемый список тем
-const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo','shigoto']}];
+const SECT=[{id:'grammar',ja:'文法',ids:['joshi','jita','yari','cond','sou','voice','keigo','hazu']},{id:'vocab',ja:'漢字・語彙',ids:['giongo','shigoto','machi']}];
 const IDS=SECT.flatMap(s=>s.ids),topicOf={};for(const k of IDS)for(const d of TOPICS[k].data)topicOf[d[0]]=k;
-const S={lang:'en',topics:[...IDS],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0,open:[]}; // open: раскрытые разделы
+const S={lang:'en',topics:[],levels:[5,4,3,2,1],furi:true,voice:'btn',stat:{},at:{},saved:0,open:SECT.map(s=>s.id)}; // темы человек выбирает сам, поэтому сначала ничего не выбрано; open: раскрытые разделы
 let old={};try{old=JSON.parse(localStorage.getItem(KEY)||'{}')||{};Object.assign(S,old)}catch(e){}
-// новые темы включаются сами один раз; N5 и N1 добавляются тем, у кого были включены все прежние уровни
-if(old.stat&&!old.known){S.known=['voice','keigo','cond'];if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
+// новые темы сами не включаются; known: темы, которые человек уже видел. N5 и N1 добавляются тем, у кого были включены все прежние уровни
+if(old.stat&&!old.known){if([4,3,2].every(l=>S.levels.includes(l)))S.levels=[5,4,3,2,1]}
 // язык по умолчанию: первый из языков браузера, который у нас есть, иначе английский. Японский часто стоит первым у тех, кто его учит или живёт в Японии,
 // поэтому уступает любому другому языку из списка, английскому в последнюю очередь. Кто выбрал язык сам (langSet) или уже отвечал, у того он не меняется
 {const l=(navigator.languages||[navigator.language||'']).map(l=>l.toLowerCase().split('-')[0]).filter(isLang),auto=l[0]==='ja'&&(l.find(x=>x!=='ja'&&x!=='en')||l.find(x=>x==='en'))||l[0]||'en';
  if(!isLang(old.lang)||old.lang==='ja'&&l[0]==='ja'&&!old.langSet&&!Object.keys(old.stat||{}).length)S.lang=auto}
-S.topics=[...new Set([...S.topics,...IDS.filter(k=>S.known&&!S.known.includes(k))])];S.known=[...IDS];
+S.known=[...IDS];
 S.topics=S.topics.filter(k=>TOPICS[k]);if(!Array.isArray(S.open))S.open=[];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const firstRun=!Object.keys(old).length;save(); // первый запуск: в хранилище ещё ничего не было
@@ -356,7 +357,7 @@ function mergeFile(){
     if(isLang(d.lang)){S.lang=d.lang;S.langSet=1}
     if(typeof d.furi==='boolean')S.furi=d.furi;
     if(Array.isArray(d.levels)){const l=[5,4,3,2,1].filter(x=>d.levels.includes(x));if(l.length)S.levels=l}
-    if(Array.isArray(d.topics)&&Array.isArray(d.known)){const k=IDS.filter(x=>d.topics.includes(x)||!d.known.includes(x));S.topics=k}
+    if(Array.isArray(d.topics))S.topics=IDS.filter(x=>d.topics.includes(x))
     S.saved=Math.min(d.saved,Date.now())}
   S.stat=m.stat;S.at=m.at;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){Object.assign(S,old);home();say(T().noStore);return}
