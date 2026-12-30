@@ -2,23 +2,23 @@
 5|h1|明日、[京都]＿[行きます]。|Завтра я еду в Киото.|I am going to Kyoto tomorrow.
 5|h1|六時に[うち]＿[帰ります]。|Я возвращаюсь домой в шесть.|I go home at six.
 5|h1|来月、友達が[日本]＿[来ます]。|В следующем месяце в Японию приедет друг.|A friend is coming to Japan next month.
-5|h1|次の信号を[右]＿[曲がります]。|На следующем светофоре поверните направо.|Turn right at the next traffic light.
+4|h1|次の信号を[右]＿[曲がります]。|На следующем светофоре поверните направо.|Turn right at the next traffic light.
 5|h2|これは[母]＿[の手紙]です。|Это письмо маме.|This is a letter to my mother.
-5|h2|[友達]＿[のプレゼント]を買いました。|Я купил подарок для друга.|I bought a present for my friend.
-4|h1@で,と,が|鳥は[南]＿[飛んでいった]。|Птицы улетели на юг.|The birds flew off to the south.
+4|h2|[友達]＿[のプレゼント]を買いました。|Я купил подарок для друга.|I bought a present for my friend.
+5|h1@で,と,が|鳥は[南]＿[飛んでいった]。|Птицы улетели на юг.|The birds flew off to the south.
 4|h1@で,と,が|どうぞ、[こちら]＿[お進みください]。|Проходите, пожалуйста, сюда.|Please come this way.
-4|h1|父は出張で[大阪]＿[向かった]。|Папа отправился в командировку в Осаку.|My father set off for Osaka on business.
-4|h2|[先生]＿[のお礼]に花を贈った。|В благодарность учителю я подарил цветы.|I gave flowers as thanks to the teacher.
-4|h2@に,を,が|[海外]＿[の旅行]は初めてだ。|Я впервые еду за границу.|This is my first trip abroad.
-4|h2|[駅]＿[の道]を教えてください。|Подскажите, пожалуйста, дорогу к станции.|Please tell me the way to the station.
+3|h1|父は出張で[大阪]＿[向かった]。|Папа отправился в командировку в Осаку.|My father set off for Osaka on business.
+3|h2|[先生]＿[のお礼]に花を贈った。|В благодарность учителю я подарил цветы.|I gave flowers as thanks to the teacher.
+3|h2@に,を,が|[海外]＿[の旅行]は初めてだ。|Я впервые еду за границу.|This is my first trip abroad.
+5|h2|[駅]＿[の道]を教えてください。|Подскажите, пожалуйста, дорогу к станции.|Please tell me the way to the station.
 3|h2|[子供たち]＿[の影響]が心配だ。|Меня беспокоит, как это скажется на детях.|I am worried about the effect on children.
 3|h2|[大学]＿[の進学]を決めた。|Я решил поступать в университет.|I decided to go on to university.
-3|h2|[お客様]＿[のお知らせ]を入り口に貼った。|Мы повесили у входа объявление для посетителей.|We put up a notice to customers at the entrance.
+4|h2|[お客様]＿[のお知らせ]を入り口に貼った。|Мы повесили у входа объявление для посетителей.|We put up a notice to customers at the entrance.
 3|h1@で,と,が|船はゆっくりと[沖]＿[進んでいった]。|Корабль медленно уходил в открытое море.|The ship slowly headed out to sea.
 2|h2@に,を,が|[被災地]＿[の支援]を続けている。|Мы продолжаем помогать пострадавшим районам.|We are continuing support for the disaster area.
-2|h2|[環境問題]＿[の関心]が高まっている。|Растёт интерес к проблемам окружающей среды.|Interest in environmental issues is growing.
-2|h2@に,を,が|[政府]＿[の不満]が広がっている。|Растёт недовольство правительством.|Discontent with the government is spreading.
-2|h2|[成功]＿[の近道]はない。|Короткого пути к успеху нет.|There is no shortcut to success.
+3|h2|[環境問題]＿[の関心]が高まっている。|Растёт интерес к проблемам окружающей среды.|Interest in environmental issues is growing.
+3|h2@に,を,が|[政府]＿[の不満]が広がっている。|Растёт недовольство правительством.|Discontent with the government is spreading.
+3|h2|[成功]＿[の近道]はない。|Короткого пути к успеху нет.|There is no shortcut to success.
 1|h2|[故人]＿[の哀悼]の意を表する。|Выражаем скорбь по усопшему.|We express our condolences for the deceased.
 1|h2|[権力]＿[の執着]が彼を狂わせた。|Его погубила жажда власти.|His obsession with power drove him mad.
 1|h2|[恩師]＿[の畏敬]の念を抱く。|Я испытываю к своему учителю благоговение.|I hold my former teacher in reverence.

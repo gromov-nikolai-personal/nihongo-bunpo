@@ -3,24 +3,24 @@
 4|p1|褒める|た|テストで100点を取って、[母に]＿。|私|母|Я получил 100 баллов за тест, и мама меня похвалила.|I got 100 on the test and was praised by my mother.
 4|p1|呼ぶ|た|授業のあと、[先生に]名前を＿。何の話だろう。|私|先生|После урока меня вызвал учитель. Интересно, о чём разговор.|After class, my name was called by the teacher. I wonder what it's about.
 4|p1|頼む|た|隣の人[に]荷物を運ぶのを手伝ってほしいと＿。|私|隣の人|Сосед попросил меня помочь перенести вещи.|I was asked by my neighbor to help carry some luggage.
-4|p1|誘う|た|友達[に]映画に＿が、忙しくて断った。|私|友達|Друг позвал меня в кино, но я отказался, потому что был занят.|I was invited to a movie by a friend, but I was busy and said no.
+3|p1|誘う|た|友達[に]映画に＿が、忙しくて断った。|私|友達|Друг позвал меня в кино, но я отказался, потому что был занят.|I was invited to a movie by a friend, but I was busy and said no.
 4|p1|招待する|た|田中さん[に]結婚式に＿ので、新しい服を買った。|私|田中さん|Танака пригласили меня на свадьбу, поэтому я купил новую одежду.|I was invited to the Tanakas' wedding, so I bought new clothes.
 4|p1|笑う|た|会議で変なことを言って、みんな[に]＿。[恥ずかしかった]。|私|みんな|Я сказал на совещании глупость, и все надо мной засмеялись. Было стыдно.|I said something odd in the meeting and was laughed at by everyone. It was embarrassing.
 4|p1|起こす|た|今朝は5時に[赤ちゃんの声に]＿。まだ眠い。|私|赤ちゃんの声|Сегодня в пять утра меня разбудил плач ребёнка. Всё ещё хочется спать.|I was woken at five this morning by the baby's crying. I'm still sleepy.
 4|p1|聞く|た|駅前で外国人[に]道を＿が、うまく説明できなかった。|私|外国人|У станции иностранец спросил у меня дорогу, но я не смог толком объяснить.|A foreigner asked me for directions near the station, but I couldn't explain well.
 4|p1|注意する|た|電車の中で大きい声で話していたら、駅員[に]＿。|私|駅員|Я громко разговаривал в поезде, и сотрудник станции сделал мне замечание.|I was talking loudly on the train and was told off by a station attendant.
 4|p1|紹介する|た|パーティーで、山田さん[に]奥さんを＿。きれいな人だった。|私|山田さん|На вечеринке Ямада познакомил меня со своей женой. Она красивая.|At the party I was introduced by Yamada to his wife. She was lovely.
-3|p1|噛む|て|公園で知らない犬[に]＿、[病院へ行った]。|私|犬|В парке меня укусила чужая собака, и я пошёл в больницу.|I was bitten by a strange dog in the park and went to the hospital.
-4|p1|押す|て|満員電車で後ろの人[に]＿、[転びそうになった]。|私|後ろの人|В переполненном поезде меня толкнули сзади, и я чуть не упал.|I was pushed by the person behind me on a packed train and nearly fell.
+4|p1|噛む|て|公園で知らない犬[に]＿、[病院へ行った]。|私|犬|В парке меня укусила чужая собака, и я пошёл в больницу.|I was bitten by a strange dog in the park and went to the hospital.
+2|p1|押す|て|満員電車で後ろの人[に]＿、[転びそうになった]。|私|後ろの人|В переполненном поезде меня толкнули сзади, и я чуть не упал.|I was pushed by the person behind me on a packed train and nearly fell.
 3|p1|殴る|た|弟はけんかをして、相手[に]＿らしい。顔が赤くなっている。|弟|相手|Похоже, брат подрался, и противник его ударил. Лицо покраснело.|It seems my brother got into a fight and was hit by the other guy. His face is red.
 3|p1|追いかける|て|子供のころ、大きな犬[に]＿、[泣きながら逃げた]。|私|犬|В детстве за мной погналась большая собака, и я убегал в слезах.|As a child I was chased by a big dog and ran away crying.
 3|p1|騙す|た|うまい話だと思ったが、結局その男[に]＿。[悔しい]。|私|その男|Предложение казалось выгодным, но в итоге этот человек меня обманул. Обидно.|It sounded like a good deal, but in the end I was deceived by that man. How frustrating.
-3|p1|振る|て|兄は彼女[に]＿、[一週間も落ち込んでいる]。|兄|彼女|Брата бросила девушка, и он уже неделю подавлен.|My brother was dumped by his girlfriend and has been down for a week.
+2|p1|振る|て|兄は彼女[に]＿、[一週間も落ち込んでいる]。|兄|彼女|Брата бросила девушка, и он уже неделю подавлен.|My brother was dumped by his girlfriend and has been down for a week.
 3|p1|断る|て|彼女をデートに誘ったが、「忙しい」と＿[しまった]。|私|彼女|Я позвал её на свидание, но она отказала: «Я занята».|I asked her out, but I was turned down with "I'm busy."
 3|p1|疑う|て|何も盗んでいないのに、警察[に]＿[困っている]。|私|警察|Я ничего не крал, но полиция подозревает меня, и это проблема.|I haven't stolen anything, yet I'm suspected by the police and don't know what to do.
-3|p1|信頼する|て|林さんはまじめなので、部下[に]とても＿いる。|林さん|部下|Хаяси добросовестный человек, и подчинённые очень ему доверяют.|Hayashi is conscientious and is greatly trusted by the people under them.
+2|p1|信頼する|て|林さんはまじめなので、部下[に]とても＿いる。|林さん|部下|Хаяси добросовестный человек, и подчинённые очень ему доверяют.|Hayashi is conscientious and is greatly trusted by the people under them.
 3|p1|尊敬する|て|あの医者は多くの患者[に]＿いる。|あの医者|患者|Того врача уважают многие пациенты.|That doctor is respected by many patients.
-4|p1|愛する|て|この歌手は世界中のファン[に]＿いる。|この歌手|ファン|Этого певца любят поклонники по всему миру.|This singer is loved by fans all over the world.
+3|p1|愛する|て|この歌手は世界中のファン[に]＿いる。|この歌手|ファン|Этого певца любят поклонники по всему миру.|This singer is loved by fans all over the world.
 3|p1|嫌う|て|彼はいつも自慢ばかりしているので、クラスメート[に]＿いる。|彼|クラスメート|Он вечно хвастается, поэтому одноклассники его недолюбливают.|He is always bragging, so he is disliked by his classmates.
 3|p1|いじめる|て|転校したばかりのころ、クラスの子[に]＿、[学校へ行くのがつらかった]。|私|クラスの子|Когда я только перешёл в новую школу, меня травили одноклассники, и ходить туда было тяжело.|When I had just changed schools I was bullied by classmates, and going to school was painful.
 3|p1|助ける|た|川に落ちた子供は、近くにいた人[に]＿。|子供|近くにいた人|Упавшего в реку ребёнка спас человек, оказавшийся рядом.|The child who fell in the river was rescued by someone nearby.
@@ -31,97 +31,97 @@
 3|p1|責める|なかった|試合に負けたとき、[誰にも]＿[ので、かえってつらかった]。|私|誰も|Когда мы проиграли матч, никто меня не винил, и от этого было только тяжелее.|When we lost the game nobody blamed me, which actually made it harder.
 2|p1|批判する|た|大臣の発言は、多くの国民[に]＿。|大臣の発言|国民|Высказывание министра раскритиковали многие граждане.|The minister's remark was criticized by many citizens.
 2|p1|非難する|た|その会社は環境を汚したとして、住民[に]強く＿。|その会社|住民|Местные жители резко осудили эту компанию за загрязнение среды.|The company was strongly condemned by residents for polluting the environment.
-2|p1|裏切る|た|親友だと思っていた人[に]＿ときのショックは大きい。|私|親友だと思っていた人|Когда тебя предаёт человек, которого ты считал лучшим другом, это сильный удар.|It is a great shock when you are betrayed by someone you thought was your best friend.
-2|p1|評価する|た|彼女の研究は海外の専門家[に]高く＿。|彼女の研究|専門家|Её исследование высоко оценили зарубежные специалисты.|Her research was highly rated by experts overseas.
+3|p1|裏切る|た|親友だと思っていた人[に]＿ときのショックは大きい。|私|親友だと思っていた人|Когда тебя предаёт человек, которого ты считал лучшим другом, это сильный удар.|It is a great shock when you are betrayed by someone you thought was your best friend.
+3|p1|評価する|た|彼女の研究は海外の専門家[に]高く＿。|彼女の研究|専門家|Её исследование высоко оценили зарубежные специалисты.|Her research was highly rated by experts overseas.
 2|p1|採用する|て|兄は第一希望の会社[に]＿、[とても喜んでいる]。|兄|会社|Брата приняли в компанию, о которой он мечтал, и он очень рад.|My brother was hired by his first-choice company and is delighted.
-2|p1|誤解する|て|言葉が足りなくて、相手[に]＿しまった。|私|相手|Я недостаточно ясно выразился, и собеседник понял меня неправильно.|I didn't say enough and ended up being misunderstood by the other person.
+3|p1|誤解する|て|言葉が足りなくて、相手[に]＿しまった。|私|相手|Я недостаточно ясно выразился, и собеседник понял меня неправильно.|I didn't say enough and ended up being misunderstood by the other person.
 2|p1|指摘する|て|上司[に]資料の間違いを＿、[慌てて直した]。|私|上司|Начальник указал мне на ошибку в материалах, и я спешно её исправил.|A mistake in my document was pointed out by my boss, and I hurried to fix it.
-2|p1|囲む|て|その俳優は空港でファン[に]＿、[動けなくなった]。|その俳優|ファン|В аэропорту актёра окружили поклонники, и он не мог двинуться с места.|The actor was surrounded by fans at the airport and couldn't move.
-2|p1|囲む|た|私の故郷は[山に]＿小さな町です。|私の故郷|山|Мой родной город маленький, окружённый горами.|My hometown is a small town surrounded by mountains.
+3|p1|囲む|て|その俳優は空港でファン[に]＿、[動けなくなった]。|その俳優|ファン|В аэропорту актёра окружили поклонники, и он не мог двинуться с места.|The actor was surrounded by fans at the airport and couldn't move.
+3|p1|囲む|た|私の故郷は[山に]＿小さな町です。|私の故郷|山|Мой родной город маленький, окружённый горами.|My hometown is a small town surrounded by mountains.
 2|p1|襲う|た|山で熊[に]＿人が、病院に運ばれた。|人|熊|Человека, на которого в горах напал медведь, доставили в больницу.|A person who was attacked by a bear in the mountains was taken to the hospital.
 2|p1|励ます|て|落ち込んでいたとき、先輩の一言[に]＿、[また頑張ろうと思えた]。|私|先輩の一言|Когда я был подавлен, меня приободрили слова старшего товарища, и захотелось снова стараться.|When I was down, I was encouraged by a word from a senior and felt I could try again.
-3|p1|怒る|た|門限を破って、父[に]ひどく＿。|私|父|Я нарушил комендантский час, и отец сильно на меня рассердился.|I broke curfew and was badly told off by my father.
-2|p1|見つめる|て|彼女[に]じっと＿、[顔が赤くなってしまった]。|私|彼女|Она пристально смотрела на меня, и я покраснел.|I was stared at intently by her, and my face turned red.
-2|p1|支える|て|家族[に]＿、[ここまで来ることができました]。|私|家族|Меня поддерживала семья, и благодаря этому я смог дойти до этого момента.|Supported by my family, I was able to come this far.
+2|p1|怒る|た|門限を破って、父[に]ひどく＿。|私|父|Я нарушил комендантский час, и отец сильно на меня рассердился.|I broke curfew and was badly told off by my father.
+3|p1|見つめる|て|彼女[に]じっと＿、[顔が赤くなってしまった]。|私|彼女|Она пристально смотрела на меня, и я покраснел.|I was stared at intently by her, and my face turned red.
+3|p1|支える|て|家族[に]＿、[ここまで来ることができました]。|私|家族|Меня поддерживала семья, и благодаря этому я смог дойти до этого момента.|Supported by my family, I was able to come this far.
 2|p1|説得する|て|最初は反対だったが、娘[に]＿、[結婚を認めることにした]。|私|娘|Сначала я был против, но дочь меня убедила, и я согласился на её брак.|I was against it at first, but I was persuaded by my daughter and agreed to the marriage.
 4|p2|盗む|た|電車の中で誰か[に]財布を＿。|私|誰か|В поезде у меня кто-то украл кошелёк.|I had my wallet stolen by someone on the train.
 4|p2|踏む|た|バスの中で隣の人[に]足を＿。[痛かった]。|私|隣の人|В автобусе сосед наступил мне на ногу. Было больно.|I had my foot stepped on by the person next to me on the bus. It hurt.
 4|p2|壊す|て|弟[に]大切なカメラを＿、[悲しい]。|私|弟|Младший брат сломал мой любимый фотоаппарат, и мне грустно.|I'm sad because my precious camera was broken by my little brother.
 4|p2|食べる|て|冷蔵庫に入れておいたケーキを妹[に]＿、[けんかになった]。|私|妹|Сестра съела мой торт, который я убрал в холодильник, и мы поссорились.|My sister ate the cake I had put in the fridge, and we got into a fight.
-4|p2|捨てる|て|大事にしていた漫画を母[に]＿、[ショックだった]。|私|母|Мама выбросила мангу, которой я дорожил, и я был в шоке.|My mother threw out the manga I treasured, and I was shocked.
-3|p2|読む|て|妹[に]日記を＿、[本当に恥ずかしい]。|私|妹|Сестра прочитала мой дневник, и мне ужасно стыдно.|My sister read my diary, and I'm so embarrassed.
+3|p2|捨てる|て|大事にしていた漫画を母[に]＿、[ショックだった]。|私|母|Мама выбросила мангу, которой я дорожил, и я был в шоке.|My mother threw out the manga I treasured, and I was shocked.
+4|p2|読む|て|妹[に]日記を＿、[本当に恥ずかしい]。|私|妹|Сестра прочитала мой дневник, и мне ужасно стыдно.|My sister read my diary, and I'm so embarrassed.
 4|p2|撮る|て|知らない人[に]写真を＿、[嫌な気持ちになった]。|私|知らない人|Меня сфотографировал незнакомец, и мне стало неприятно.|A stranger took my picture, and it made me uncomfortable.
-4|p2|汚す|て|買ったばかりの服を犬[に]＿、[がっかりした]。|私|犬|Собака испачкала одежду, которую я только что купил, и я расстроился.|The dog got my brand-new clothes dirty, and I was disappointed.
-4|p2|間違える|て|受付の人[に]名前を＿、[ちょっと不愉快だった]。|私|受付の人|Сотрудник на ресепшене перепутал моё имя, было немного неприятно.|The receptionist got my name wrong, and it was a bit unpleasant.
+3|p2|汚す|て|買ったばかりの服を犬[に]＿、[がっかりした]。|私|犬|Собака испачкала одежду, которую я только что купил, и я расстроился.|The dog got my brand-new clothes dirty, and I was disappointed.
+3|p2|間違える|て|受付の人[に]名前を＿、[ちょっと不愉快だった]。|私|受付の人|Сотрудник на ресепшене перепутал моё имя, было немного неприятно.|The receptionist got my name wrong, and it was a bit unpleasant.
 3|p2|叩く|て|後ろから急に肩を＿、[びっくりした]。|私|誰か|Меня внезапно хлопнули сзади по плечу, и я вздрогнул.|I was suddenly tapped on the shoulder from behind and was startled.
 3|p2|刺す|て|寝ている間に蚊[に]足を＿、[かゆくてたまらない]。|私|蚊|Пока я спал, комар укусил меня в ногу, и она невыносимо чешется.|A mosquito bit my leg while I slept, and it itches terribly.
 3|p2|引っ張る|て|猫[に]カーテンを＿、[破れてしまった]。|私|猫|Кошка дёргала штору, и та порвалась.|The cat pulled at my curtains and they tore.
 3|p2|隠す|て|友達[に]靴を＿、[家に帰れなかった]。|私|友達|Приятель спрятал мои ботинки, и я не мог уйти домой.|A friend hid my shoes, and I couldn't go home.
 2|p2|奪う|て|暗い道で男[に]かばんを＿、[すぐ警察に通報した]。|私|男|На тёмной улице мужчина отобрал у меня сумку, и я сразу сообщил в полицию.|A man snatched my bag on a dark street, and I reported it to the police right away.
-2|p2|邪魔する|て|隣の部屋の騒音[に]睡眠を＿、[寝不足だ]。|私|騒音|Шум из соседней комнаты мешал мне спать, и я не выспался.|My sleep was disturbed by noise from the next room, and I'm short on sleep.
-2|p2|破る|て|信じていた友人[に]約束を＿、[腹が立った]。|私|友人|Друг, которому я верил, нарушил обещание, и я разозлился.|A friend I trusted broke a promise to me, and I was angry.
+3|p2|邪魔する|て|隣の部屋の騒音[に]睡眠を＿、[寝不足だ]。|私|騒音|Шум из соседней комнаты мешал мне спать, и я не выспался.|My sleep was disturbed by noise from the next room, and I'm short on sleep.
+3|p2|破る|て|信じていた友人[に]約束を＿、[腹が立った]。|私|友人|Друг, которому я верил, нарушил обещание, и я разозлился.|A friend I trusted broke a promise to me, and I was angry.
 3|p2|直す|た|先生[に]作文の間違いをたくさん＿。[まだまだ勉強が足りない]。|私|先生|Учитель исправил много ошибок в моём сочинении. Мне ещё учиться и учиться.|The teacher corrected many mistakes in my essay. I still have a lot to learn.
 3|p2|知る|て|秘密を彼[に]＿[しまった]。もう隠せない。|私|彼|Он узнал мой секрет. Скрывать больше не получится.|He has found out my secret. I can't hide it anymore.
-2|p2|断る|て|銀行[に]融資の申し込みを＿、[社長は困っている]。|社長|銀行|Банк отклонил заявку на кредит, и директор в затруднении.|The bank rejected the loan application, and the company president is in trouble.
-4|p2|開ける|て|私宛ての手紙を家族[に]勝手に＿、[腹が立った]。|私|家族|Родные без спроса вскрыли письмо, адресованное мне, и я разозлился.|My family opened a letter addressed to me without asking, and I was angry.
-3|p2|切る|て|話している途中で彼女[に]電話を＿、[困っている]。|私|彼女|Она бросила трубку посреди разговора, и я не знаю, что делать.|She hung up on me mid-conversation, and I don't know what to do.
+1|p2|断る|て|銀行[に]融資の申し込みを＿、[社長は困っている]。|社長|銀行|Банк отклонил заявку на кредит, и директор в затруднении.|The bank rejected the loan application, and the company president is in trouble.
+3|p2|開ける|て|私宛ての手紙を家族[に]勝手に＿、[腹が立った]。|私|家族|Родные без спроса вскрыли письмо, адресованное мне, и я разозлился.|My family opened a letter addressed to me without asking, and I was angry.
+4|p2|切る|て|話している途中で彼女[に]電話を＿、[困っている]。|私|彼女|Она бросила трубку посреди разговора, и я не знаю, что делать.|She hung up on me mid-conversation, and I don't know what to do.
 4|p3|降る|て|帰り道で急に雨[に]＿、[服がぬれてしまった]。|私|雨|По дороге домой меня застал внезапный дождь, и одежда промокла.|I got caught in sudden rain on the way home and my clothes got wet.
-4|p3|泣く|て|夜中に赤ちゃん[に]＿、[全然眠れなかった]。|私|赤ちゃん|Ночью плакал ребёнок, и я совсем не спал.|The baby cried on me in the middle of the night and I couldn't sleep at all.
+3|p3|泣く|て|夜中に赤ちゃん[に]＿、[全然眠れなかった]。|私|赤ちゃん|Ночью плакал ребёнок, и я совсем не спал.|The baby cried on me in the middle of the night and I couldn't sleep at all.
 3|p3|死ぬ|て|彼は若いころ親[に]＿、[苦労したそうだ]。|彼|親|Говорят, в молодости он потерял родителей и хлебнул горя.|I hear he lost his parents when he was young and had a hard time.
 5|p3|来る|て|忙しいときに友達[に]＿、[仕事が終わらなかった]。|私|友達|Друг пришёл, когда я был занят, и я не закончил работу.|A friend showed up when I was busy, and I couldn't finish my work.
 3|p3|逃げる|て|もう少しで捕まえられたのに、犯人[に]＿[しまった]。|警察|犯人|Ещё чуть-чуть, и преступника бы поймали, но он сбежал.|They almost had the culprit, but he got away from them.
 3|p3|辞める|て|アルバイトの学生[に]急に＿、[店長は困っている]。|店長|アルバイトの学生|Студент-подработчик внезапно уволился, и управляющий в затруднении.|A student part-timer suddenly quit on the store manager, who is now in a bind.
-4|p3|座る|て|前の席に背の高い人[に]＿、[舞台がよく見えなかった]。|私|背の高い人|Передо мной сел высокий человек, и сцену было плохо видно.|A tall person sat down in front of me, and I couldn't see the stage well.
+3|p3|座る|て|前の席に背の高い人[に]＿、[舞台がよく見えなかった]。|私|背の高い人|Передо мной сел высокий человек, и сцену было плохо видно.|A tall person sat down in front of me, and I couldn't see the stage well.
 3|p3|騒ぐ|て|夜遅くまで隣の人[に]＿、[本当に迷惑だった]。|私|隣の人|Соседи шумели до поздней ночи, это очень мешало.|The neighbors were noisy until late at night, and it was a real nuisance.
-3|p3|吸う|て|隣の席の人[に]たばこを＿、[気分が悪くなった]。|私|隣の席の人|Человек за соседним столиком курил, и мне стало плохо.|The person at the next seat smoked, and I felt sick.
+4|p3|吸う|て|隣の席の人[に]たばこを＿、[気分が悪くなった]。|私|隣の席の人|Человек за соседним столиком курил, и мне стало плохо.|The person at the next seat smoked, and I felt sick.
 2|p3|取る|て|狙っていた最後の一つを他の客[に]先に＿、[がっかりした]。|私|他の客|Последнюю штуку, на которую я нацелился, забрал другой покупатель, и я расстроился.|Another customer took the last one I had my eye on, and I was disappointed.
 3|p3|休む|て|今日はスタッフ二人[に]＿、[店が大変だった]。|店|スタッフ|Сегодня двое сотрудников не вышли, и магазину пришлось тяжело.|Two staff members took the day off on us, and the shop had a rough day.
-2|p3|倒れる|て|一番頼りにしていた部長[に]＿、[チームは混乱している]。|チーム|部長|Слёг начальник отдела, на которого все полагались, и команда в смятении.|The manager everyone relied on fell ill, and the team is in confusion.
-2|p3|居眠りする|て|発表の最中に社長[に]＿、[すっかり自信をなくした]。|私|社長|Во время моего доклада директор задремал, и я совсем потерял уверенность.|The president dozed off during my presentation, and I completely lost confidence.
+3|p3|倒れる|て|一番頼りにしていた部長[に]＿、[チームは混乱している]。|チーム|部長|Слёг начальник отдела, на которого все полагались, и команда в смятении.|The manager everyone relied on fell ill, and the team is in confusion.
+3|p3|居眠りする|て|発表の最中に社長[に]＿、[すっかり自信をなくした]。|私|社長|Во время моего доклада директор задремал, и я совсем потерял уверенность.|The president dozed off during my presentation, and I completely lost confidence.
 3|p3|帰る|て|話し合いの途中で彼[に]＿、[何も決められなかった]。|私たち|彼|Он ушёл посреди обсуждения, и мы ничего не смогли решить.|He went home in the middle of the discussion on us, and we couldn't decide anything.
 4|p4|話す|て|カナダでは[英語とフランス語が]＿いる。|英語とフランス語|-|В Канаде говорят на английском и французском.|English and French are spoken in Canada.
 4|p4|建てる|た|[この寺は]500年前に＿。|この寺|-|Этот храм построили 500 лет назад.|This temple was built 500 years ago.
 4|p4|使う|て|[この辞書は]多くの学校で＿いる。|この辞書|-|Этот словарь используют во многих школах.|This dictionary is used in many schools.
 4|p4|売る|て|[この薬は]コンビニでも＿いる。|この薬|-|Это лекарство продают даже в мини-маркетах.|This medicine is sold even at convenience stores.
-3|p4|行う|ます|来週の土曜日に[入学式が]＿。|入学式|-|В следующую субботу состоится церемония поступления.|The entrance ceremony will be held next Saturday.
-3|p4|輸出する|て|[日本の車は]世界中に＿いる。|日本の車|-|Японские машины экспортируют по всему миру.|Japanese cars are exported all over the world.
+4|p4|行う|ます|来週の土曜日に[入学式が]＿。|入学式|-|В следующую субботу состоится церемония поступления.|The entrance ceremony will be held next Saturday.
+4|p4|輸出する|て|[日本の車は]世界中に＿いる。|日本の車|-|Японские машины экспортируют по всему миру.|Japanese cars are exported all over the world.
 4|p4|作る|ます|[ビールは]麦から＿。|ビール|-|Пиво делают из ячменя.|Beer is made from barley.
-3|p4|発売する|た|昨日、[新しいゲームが]＿。|新しいゲーム|-|Вчера в продажу вышла новая игра.|A new game was released yesterday.
-3|p4|翻訳する|て|[この小説は]20か国語に＿いる。|この小説|-|Этот роман переведён на 20 языков.|This novel has been translated into 20 languages.
+2|p4|発売する|た|昨日、[新しいゲームが]＿。|新しいゲーム|-|Вчера в продажу вышла новая игра.|A new game was released yesterday.
+4|p4|翻訳する|て|[この小説は]20か国語に＿いる。|この小説|-|Этот роман переведён на 20 языков.|This novel has been translated into 20 languages.
 3|p4|中止する|た|台風のため、[花火大会は]＿。|花火大会|-|Из-за тайфуна фестиваль фейерверков отменили.|The fireworks festival was cancelled because of the typhoon.
 4|p4|書く|て|[この本は]やさしい日本語で＿いる。|この本|-|Эта книга написана простым японским языком.|This book is written in easy Japanese.
-3|p4|開催する|た|2021年に東京で[オリンピックが]＿。|オリンピック|-|В 2021 году в Токио прошли Олимпийские игры.|The Olympics were held in Tokyo in 2021.
-3|p4|禁止する|て|館内での[撮影は]＿いる。|撮影|-|Съёмка в здании запрещена.|Photography is prohibited inside the building.
-3|p4|植える|た|公園に[新しい桜の木が]＿。|桜の木|-|В парке посадили новые сакуры.|New cherry trees were planted in the park.
-3|p4|届ける|た|今朝、[大きな荷物が]家に＿。|荷物|-|Сегодня утром домой доставили большую посылку.|A large package was delivered to the house this morning.
+2|p4|開催する|た|2021年に東京で[オリンピックが]＿。|オリンピック|-|В 2021 году в Токио прошли Олимпийские игры.|The Olympics were held in Tokyo in 2021.
+2|p4|禁止する|て|館内での[撮影は]＿いる。|撮影|-|Съёмка в здании запрещена.|Photography is prohibited inside the building.
+4|p4|植える|た|公園に[新しい桜の木が]＿。|桜の木|-|В парке посадили новые сакуры.|New cherry trees were planted in the park.
+4|p4|届ける|た|今朝、[大きな荷物が]家に＿。|荷物|-|Сегодня утром домой доставили большую посылку.|A large package was delivered to the house this morning.
 3|p4|育てる|て|この地方では、[おいしい米が]＿いる。|米|-|В этом регионе выращивают вкусный рис.|Delicious rice is grown in this region.
 2|p4|公開する|る|話題の[映画が]来月＿ことになった。|映画|-|Нашумевший фильм выйдет на экраны в следующем месяце.|The much-discussed movie is going to be released next month.
 2|p4|発表する|た|入試の[結果が]ホームページで＿。|結果|-|Результаты вступительных экзаменов опубликовали на сайте.|The entrance exam results were announced on the website.
 2|p4|実施する|る|来年度から[新しい制度が]＿予定だ。|新しい制度|-|Новую систему планируют ввести со следующего года.|The new system is scheduled to be implemented from next fiscal year.
-2|p4|含む|て|この料金には[朝食が]＿いません。|朝食|-|Завтрак в эту стоимость не входит.|Breakfast is not included in this price.
-2|p4|求める|て|社会人には[責任ある行動が]＿いる。|責任ある行動|-|От взрослого работающего человека требуется ответственное поведение.|Responsible behavior is expected of working adults.
+3|p4|含む|て|この料金には[朝食が]＿いません。|朝食|-|Завтрак в эту стоимость не входит.|Breakfast is not included in this price.
+3|p4|求める|て|社会人には[責任ある行動が]＿いる。|責任ある行動|-|От взрослого работающего человека требуется ответственное поведение.|Responsible behavior is expected of working adults.
 2|p4|設置する|た|駅に[新しいエレベーターが]＿。|エレベーター|-|На станции установили новый лифт.|A new elevator was installed at the station.
 2|p4|削除する|て|気づいたら、[大事なデータが]＿いた。|データ|-|Я обнаружил, что важные данные удалены.|I noticed that important data had been deleted.
-2|p4|延期する|た|雨のため、[運動会は]来週に＿。|運動会|-|Из-за дождя спортивный праздник перенесли на следующую неделю.|The sports day was postponed to next week because of rain.
-2|p4|運ぶ|た|事故でけがをした[人が]救急車で病院に＿。|けがをした人|-|Пострадавшего в аварии увезли в больницу на скорой.|The person injured in the accident was taken to the hospital by ambulance.
-3|p4|飾る|て|玄関に[きれいな花が]＿いる。|花|-|Прихожая украшена красивыми цветами.|Pretty flowers are displayed in the entrance hall.
-2|p4|放送する|て|[この番組は]毎週月曜日に＿いる。|この番組|-|Эта передача выходит каждый понедельник.|This program is broadcast every Monday.
-3|p5|書く|た|『こころ』[は]夏目漱石[によって]＿。|『こころ』|夏目漱石|«Кокоро» написал Нацумэ Сосэки.|"Kokoro" was written by Natsume Soseki.
+3|p4|延期する|た|雨のため、[運動会は]来週に＿。|運動会|-|Из-за дождя спортивный праздник перенесли на следующую неделю.|The sports day was postponed to next week because of rain.
+3|p4|運ぶ|た|事故でけがをした[人が]救急車で病院に＿。|けがをした人|-|Пострадавшего в аварии увезли в больницу на скорой.|The person injured in the accident was taken to the hospital by ambulance.
+4|p4|飾る|て|玄関に[きれいな花が]＿いる。|花|-|Прихожая украшена красивыми цветами.|Pretty flowers are displayed in the entrance hall.
+4|p4|放送する|て|[この番組は]毎週月曜日に＿いる。|この番組|-|Эта передача выходит каждый понедельник.|This program is broadcast every Monday.
+4|p5|書く|た|『こころ』[は]夏目漱石[によって]＿。|『こころ』|夏目漱石|«Кокоро» написал Нацумэ Сосэки.|"Kokoro" was written by Natsume Soseki.
 3|p5|発明する|た|電話[は]ベル[によって]＿。|電話|ベル|Телефон изобрёл Белл.|The telephone was invented by Bell.
 3|p5|描く|た|この絵[は]有名な画家[によって]＿。|この絵|画家|Эту картину написал известный художник.|This picture was painted by a famous artist.
 2|p5|発見する|た|新しい星[が]アマチュアの天文家[によって]＿。|新しい星|天文家|Новую звезду открыл астроном-любитель.|A new star was discovered by an amateur astronomer.
-2|p5|設計する|た|この美術館[は]有名な建築家[によって]＿。|この美術館|建築家|Этот музей спроектировал известный архитектор.|This art museum was designed by a famous architect.
+3|p5|設計する|た|この美術館[は]有名な建築家[によって]＿。|この美術館|建築家|Этот музей спроектировал известный архитектор.|This art museum was designed by a famous architect.
 2|p5|破壊する|た|古い町並み[が]大地震[によって]＿。|町並み|大地震|Старые кварталы разрушило сильное землетрясение.|The old townscape was destroyed by a major earthquake.
-2|p5|建設する|た|この城[は]当時の王[によって]＿。|この城|王|Этот замок построил тогдашний король.|This castle was built by the king of the time.
+3|p5|建設する|た|この城[は]当時の王[によって]＿。|この城|王|Этот замок построил тогдашний король.|This castle was built by the king of the time.
 2|p5|守る|て|この森[は]地元の人々[によって]＿きた。|この森|地元の人々|Этот лес издавна оберегали местные жители.|This forest has been protected by the local people.
-2|p5|決定する|た|計画の変更[が]委員会[によって]＿。|計画の変更|委員会|Решение об изменении плана принял комитет.|The change of plan was decided by the committee.
+3|p5|決定する|た|計画の変更[が]委員会[によって]＿。|計画の変更|委員会|Решение об изменении плана принял комитет.|The change of plan was decided by the committee.
 3|p6|言う|て|[納豆は体にいいと]＿いる。|納豆|-|Говорят, что натто полезно для здоровья.|Natto is said to be good for you.
-3|p6|思う|て|[この試合は日本が勝つと]＿いる。|この試合|-|Считается, что в этом матче победит Япония.|Japan is expected to win this match.
-2|p6|考える|て|[この病気の原因はストレスだと]＿いる。|病気の原因|-|Считается, что причина этой болезни в стрессе.|The cause of this illness is thought to be stress.
-3|p6|呼ぶ|て|[京都は昔「平安京」と]＿いた。|京都|-|В старину Киото называли «Хэйан-кё».|Kyoto was once called "Heian-kyo."
+4|p6|思う|て|[この試合は日本が勝つと]＿いる。|この試合|-|Считается, что в этом матче победит Япония.|Japan is expected to win this match.
+3|p6|考える|て|[この病気の原因はストレスだと]＿いる。|病気の原因|-|Считается, что причина этой болезни в стрессе.|The cause of this illness is thought to be stress.
+4|p6|呼ぶ|て|[京都は昔「平安京」と]＿いた。|京都|-|В старину Киото называли «Хэйан-кё».|Kyoto was once called "Heian-kyo."
 2|p6|予想する|て|[今年の夏は例年より暑くなると]＿いる。|今年の夏|-|Прогнозируют, что это лето будет жарче обычного.|This summer is forecast to be hotter than usual.
-2|p6|見る|て|[事故の原因は運転手の不注意と]＿いる。|事故の原因|-|Причиной аварии считают невнимательность водителя.|The accident is believed to have been caused by the driver's carelessness.
-3|p6|知る|て|[青森はりんごの産地として]＿いる。|青森|-|Аомори известна как край яблок.|Aomori is known as an apple-growing region.
+3|p6|見る|て|[事故の原因は運転手の不注意と]＿いる。|事故の原因|-|Причиной аварии считают невнимательность водителя.|The accident is believed to have been caused by the driver's carelessness.
+2|p6|知る|て|[青森はりんごの産地として]＿いる。|青森|-|Аомори известна как край яблок.|Aomori is known as an apple-growing region.
 2|p6|期待する|て|[この新薬は多くの患者を救うと]＿いる。|この新薬|-|Ожидается, что новое лекарство спасёт многих больных.|This new drug is expected to save many patients.
 1|p1|罷免する|た|大臣は失言の責任を問われ、[首相に]＿。|大臣|首相|Министра отправил в отставку премьер из-за неосторожных слов.|The minister was dismissed by the prime minister over a gaffe.
 1|p1|咎める|た|無断で席を外したことを、[上司に]厳しく＿。|私|上司|Начальник строго упрекнул меня за то, что я отлучился без спроса.|I was sternly reproached by my boss for leaving my desk without permission.

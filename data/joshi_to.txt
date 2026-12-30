@@ -9,25 +9,25 @@
 5|t3|私は[リー]＿[言います]。|Меня зовут Ли.|My name is Lee.
 5|t6|[パン]＿[卵を]買いました。|Я купил хлеб и яйца.|I bought bread and eggs.
 5|t6|机の上に[本]＿[ノートが]あります。|На столе книга и тетрадь.|There is a book and a notebook on the desk.
-4|t1|[恋人]＿[二人で]旅行に行きたい。|Хочу поехать в путешествие вдвоём с любимым человеком.|I want to go on a trip, just the two of us, with my partner.
+3|t1|[恋人]＿[二人で]旅行に行きたい。|Хочу поехать в путешествие вдвоём с любимым человеком.|I want to go on a trip, just the two of us, with my partner.
 4|t2@を,で,へ|田中さん[＿約束した]時間に遅れた。|Я опоздал к времени, о котором договорился с Танакой.|I was late for the time I had agreed with Tanaka.
 4|t2@を,で,へ|[友達]＿[相談して]、旅行の日を決めた。|Я посоветовался с другом и выбрал день поездки.|I talked it over with a friend and set the date of the trip.
-4|t2|この絵は[本物]＿[違う]。|Эта картина отличается от подлинника.|This picture is different from the original.
+3|t2|この絵は[本物]＿[違う]。|Эта картина отличается от подлинника.|This picture is different from the original.
 4|t2@を,で,へ|東京を[大阪]＿[比べる]。|Я сравниваю Токио с Осакой.|I compare Tokyo with Osaka.
-4|t3|この花は日本語で[「さくら」]＿[いう]。|По-японски этот цветок называется «сакура».|This flower is called "sakura" in Japanese.
-4|t3|彼は来月[国へ帰る]＿[言っていた]。|Он говорил, что в следующем месяце вернётся на родину.|He said he was going back to his country next month.
+5|t3|この花は日本語で[「さくら」]＿[いう]。|По-японски этот цветок называется «сакура».|This flower is called "sakura" in Japanese.
+5|t3|彼は来月[国へ帰る]＿[言っていた]。|Он говорил, что в следующем месяце вернётся на родину.|He said he was going back to his country next month.
 4|t3|毎日[運動しよう]＿[思っている]。|Я собираюсь каждый день заниматься спортом.|I intend to exercise every day.
-4|t6|[肉]＿[魚と]、どちらが好きですか。|Что вы больше любите, мясо или рыбу?|Which do you like better, meat or fish?
-3|t2|彼は意見の違いで[社長]＿[対立した]。|Из-за разногласий он вступил в конфликт с директором.|He clashed with the president over a difference of opinion.
-3|t2|駅前で古い[友人]＿[待ち合わせた]。|Я договорился встретиться со старым другом у станции.|I arranged to meet an old friend by the station.
-3|t2@を,で,へ|この問題は私たちの[生活]＿[関係がある]。|Эта проблема связана с нашей жизнью.|This issue is connected with our lives.
-3|t3|入り口に[「立入禁止」]＿[書いてある]。|У входа написано «Вход воспрещён».|"No entry" is written at the entrance.
-3|t3|みんなは彼を[天才]＿[呼んでいる]。|Все зовут его гением.|Everyone calls him a genius.
-3|t3|医者は少し[休むように]＿[言った]。|Врач сказал немного отдохнуть.|The doctor told me to rest a little.
-3|t2|うちの会社は海外の[企業]＿[取引している]。|Наша компания ведёт дела с зарубежными фирмами.|Our company does business with firms overseas.
+5|t6|[肉]＿[魚と]、どちらが好きですか。|Что вы больше любите, мясо или рыбу?|Which do you like better, meat or fish?
+2|t2|彼は意見の違いで[社長]＿[対立した]。|Из-за разногласий он вступил в конфликт с директором.|He clashed with the president over a difference of opinion.
+2|t2|駅前で古い[友人]＿[待ち合わせた]。|Я договорился встретиться со старым другом у станции.|I arranged to meet an old friend by the station.
+4|t2@を,で,へ|この問題は私たちの[生活]＿[関係がある]。|Эта проблема связана с нашей жизнью.|This issue is connected with our lives.
+2|t3|入り口に[「立入禁止」]＿[書いてある]。|У входа написано «Вход воспрещён».|"No entry" is written at the entrance.
+2|t3|みんなは彼を[天才]＿[呼んでいる]。|Все зовут его гением.|Everyone calls him a genius.
+5|t3|医者は少し[休むように]＿[言った]。|Врач сказал немного отдохнуть.|The doctor told me to rest a little.
+2|t2|うちの会社は海外の[企業]＿[取引している]。|Наша компания ведёт дела с зарубежными фирмами.|Our company does business with firms overseas.
 2|t2|彼は世界の[強豪]＿互角に[戦った]。|Он на равных сражался с сильнейшими в мире.|He competed on equal terms with the world's best.
-2|t3|警察は事故の[原因は速度の出しすぎだ]＿[みている]。|Полиция считает причиной аварии превышение скорости.|Police believe the accident was caused by speeding.
-2|t2|理想は[現実]＿[異なる]。|Идеал отличается от действительности.|The ideal differs from reality.
+3|t3|警察は事故の[原因は速度の出しすぎだ]＿[みている]。|Полиция считает причиной аварии превышение скорости.|Police believe the accident was caused by speeding.
+3|t2|理想は[現実]＿[異なる]。|Идеал отличается от действительности.|The ideal differs from reality.
 2|t5|年を取る[＿ともに]、体力が落ちる。|С возрастом силы убывают.|Physical strength declines with age.
 2|t5@で,へ,が|専門家[＿して]意見を述べた。|Он высказал мнение как специалист.|He gave his opinion as an expert.
 1|t5|努力が才能[＿相まって]、見事な成果を生んだ。|Труд вместе с талантом дали блестящий результат.|Effort combined with talent produced splendid results.

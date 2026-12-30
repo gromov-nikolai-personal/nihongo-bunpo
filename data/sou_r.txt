@@ -2,35 +2,35 @@
 # слово: основа для そう/обычная форма (降り/降る), прилагательное:na, существительное:n. хвост@варианты: S D Y R M, x = с ошибкой
 5|r2|春:n|な|[四月になって、]暖かい＿[天気]になりました。|Наступил апрель, и установилась тёплая, по-настоящему весенняя погода.|April has come, and we have warm, truly spring-like weather.
 5|r2|夏:n|な|[八月の海で泳いで、]＿[一日]でした。|В августе я купался в море. Настоящий летний день!|I swam in the sea in August. It was a truly summery day.
-5|r1|結婚し/結婚した|だ|[友達の間のうわさでは、]山田さんは先月＿よ。|Среди друзей ходит слух, что Ямада в прошлом месяце женился.|Rumour among friends has it that Yamada got married last month.
+4|r1|結婚し/結婚した|だ|[友達の間のうわさでは、]山田さんは先月＿よ。|Среди друзей ходит слух, что Ямада в прошлом месяце женился.|Rumour among friends has it that Yamada got married last month.
 5|r1|有名:na|だ|[よく知らないけど、]あの人は外国で＿よ。|Точно не знаю, но, говорят, тот человек известен за границей.|I don't know much about it, but apparently that person is famous abroad.
 5|r1|学生:n|だ|[みんなの話を聞くと、]あの人はまだ＿ね。|Послушать всех, так он ещё студент.|From what everyone says, that person is still a student.
 4|r2|子供:n|な@D,xR,xY|[この子は五歳なのに、]＿[ところ]がない。|Ему пять лет, а в нём нет ничего детского.|This child is five, but there is nothing childlike about him.
 4|r2|女の子:n|な|[娘の部屋は、]ピンクが多い＿[部屋]だ。|Комната дочери вся в розовом, настоящая девичья.|My daughter's room is full of pink, a typical girl's room.
 4|r2|日本:n|な|[京都の古い寺で、]＿[景色]を楽しんだ。|В старом храме Киото я любовался по-настоящему японским видом.|At an old temple in Kyoto, I enjoyed a truly Japanese view.
-4|r2|学生:n|な|[面接に行く学生は、]＿[服]を着たほうがいい。|Студенту на собеседование лучше одеться так, как подобает студенту.|Students going to an interview should dress as befits a student.
+3|r2|学生:n|な|[面接に行く学生は、]＿[服]を着たほうがいい。|Студенту на собеседование лучше одеться так, как подобает студенту.|Students going to an interview should dress as befits a student.
 4|r1|やめ/やめる|だ|[うわさでは、]課長が会社を＿よ。|Ходят слухи, что начальник отдела увольняется.|Rumour has it the section chief is leaving the company.
 4|r1|できる|だ|[近所の人が話していたけど、]駅前にスーパーが＿よ。|Соседи говорили, что у станции откроют супермаркет.|The neighbours were saying a supermarket is going to open by the station.
 4|r1|おいし/おいしい|だ|[行ったことはないが、]あの店のラーメンは＿。|Сам я там не был, но рамэн там, говорят, вкусный.|I've never been, but apparently that place's ramen is good.
 4|r1|きびし/きびしかった|だ|[昔の生徒の話を聞くと、]校長先生は若いころ、とても＿。|По рассказам бывших учеников, директор в молодости был очень строгим.|From what former pupils say, the headmaster was very strict when he was young.
-4|r2|先生:n|な|[山田先生は宿題を忘れた生徒にも優しく話す。いかにも]＿[態度]だ。|Ямада-сэнсэй мягко говорит даже с теми, кто забыл задание. Вот так и должен вести себя учитель.|Mr Yamada speaks kindly even to pupils who forgot their homework. It's just how a teacher should behave.
-4|r1|歌手:n|だ|[うわさでは、]隣に引っ越してきた人は＿。|Ходят слухи, что наш новый сосед певец.|Rumour has it that the person who moved in next door is a singer.
+3|r2|先生:n|な|[山田先生は宿題を忘れた生徒にも優しく話す。いかにも]＿[態度]だ。|Ямада-сэнсэй мягко говорит даже с теми, кто забыл задание. Вот так и должен вести себя учитель.|Mr Yamada speaks kindly even to pupils who forgot their homework. It's just how a teacher should behave.
+3|r1|歌手:n|だ|[うわさでは、]隣に引っ越してきた人は＿。|Ходят слухи, что наш новый сосед певец.|Rumour has it that the person who moved in next door is a singer.
 4|r1|きらい:na|だ|[友達の話を聞くと、]彼は犬が＿よ。|По словам друзей, он не любит собак.|From what his friends say, he doesn't like dogs.
-3|r2|男:n|に|[君も男なら、言い訳をせず、]＿[謝りなさい]。|Если ты мужчина, не оправдывайся, а извинись по-мужски.|If you're a man, don't make excuses. Apologise like one.
+2|r2|男:n|に|[君も男なら、言い訳をせず、]＿[謝りなさい]。|Если ты мужчина, не оправдывайся, а извинись по-мужски.|If you're a man, don't make excuses. Apologise like one.
 3|r2|母:n|な|[「ちゃんと食べてる？」という、いかにも]＿[手紙が母から届いた]。|От мамы пришло письмо с вопросом «Хорошо ли ты ешь?». Очень на неё похоже.|A letter came from my mother asking "Are you eating properly?" It was so typical of her.
 3|r2|芸術家:n|な|[有名な画家だけあって、いかにも]＿[服装]だ。|Известный художник, и одет истинно как художник.|He's a famous painter, and he dresses just as an artist would.
-3|r1|別れ/別れた|だ|[うわさによれば、]あの二人は＿よ。|По слухам, эта пара рассталась.|Rumour has it those two have split up.
-3|r1|取り壊され/取り壊される|だ|[近所のうわさでは、]あの古い映画館は＿。|Соседи поговаривают, что старый кинотеатр снесут.|Neighbourhood rumour has it that the old cinema will be demolished.
+4|r1|別れ/別れた|だ|[うわさによれば、]あの二人は＿よ。|По слухам, эта пара рассталась.|Rumour has it those two have split up.
+2|r1|取り壊され/取り壊される|だ|[近所のうわさでは、]あの古い映画館は＿。|Соседи поговаривают, что старый кинотеатр снесут.|Neighbourhood rumour has it that the old cinema will be demolished.
 3|r1|本物:n|だ|[詳しくは知らないが、]あの絵は＿よ。|Подробностей не знаю, но картина, говорят, подлинная.|I don't know the details, but apparently that painting is genuine.
-3|r1|不便:na|だ|[住んでいる人の話を聞くと、]あの島は冬の間、とても＿。|По словам жителей, зимой на острове очень неудобно.|From what residents say, that island is very inconvenient in winter.
-3|r1|亡くなり/亡くなった|だ|[人づてに聞いたところ、]昔の担任の先生は去年＿。|Я слышал через знакомых, что мой бывший классный руководитель в прошлом году умер.|I heard through others that my old homeroom teacher passed away last year.
-3|r2|秋:n|な|[十月に入り、]＿[涼しい風]が吹き始めた。|Наступил октябрь, и подул прохладный, по-настоящему осенний ветер.|October came, and a cool, truly autumnal breeze began to blow.
+4|r1|不便:na|だ|[住んでいる人の話を聞くと、]あの島は冬の間、とても＿。|По словам жителей, зимой на острове очень неудобно.|From what residents say, that island is very inconvenient in winter.
+2|r1|亡くなり/亡くなった|だ|[人づてに聞いたところ、]昔の担任の先生は去年＿。|Я слышал через знакомых, что мой бывший классный руководитель в прошлом году умер.|I heard through others that my old homeroom teacher passed away last year.
+4|r2|秋:n|な|[十月に入り、]＿[涼しい風]が吹き始めた。|Наступил октябрь, и подул прохладный, по-настоящему осенний ветер.|October came, and a cool, truly autumnal breeze began to blow.
 3|r1|高/高かった|だ|[同僚のうわさでは、]社長の車は相当＿。|Коллеги поговаривают, что машина директора стоила немало.|Office gossip has it that the president's car was pretty expensive.
 2|r2|政治家:n|な|[さすがベテラン議員だ。いかにも]＿[答弁]だった。|Вот что значит опытный депутат: ответ настоящего политика.|You can tell he's a veteran MP. It was a very politician-like reply.
 2|r2|プロ:n|な|[長年プロとして活躍してきた、]＿[落ち着いた演技]だった。|Спокойное выступление, достойное профессионала с многолетним стажем.|It was a calm performance, worthy of someone who has been a professional for years.
-2|r1|合併し/合併する|だ|[業界のうわさでは、]あの二社は近く＿。|В отрасли поговаривают, что эти две компании скоро объединятся.|Industry rumour has it that the two companies will soon merge.
+1|r1|合併し/合併する|だ|[業界のうわさでは、]あの二社は近く＿。|В отрасли поговаривают, что эти две компании скоро объединятся.|Industry rumour has it that the two companies will soon merge.
 2|r1|左遷され/左遷された|だ|[社内のうわさでは、]彼は上司と衝突して＿。|В компании поговаривают, что после ссоры с начальником его сослали на худшую должность.|Office rumour has it that he was demoted after clashing with his boss.
-2|r1|円満:na|だ|[人のうわさでは、]あの夫婦は今も＿。|Люди говорят, что в той семье до сих пор мир и согласие.|People say that couple still get along happily.
+1|r1|円満:na|だ|[人のうわさでは、]あの夫婦は今も＿。|Люди говорят, что в той семье до сих пор мир и согласие.|People say that couple still get along happily.
 1|r2|職人:n|な|[この道五十年の彼の、いかにも]＿[緻密な仕事ぶり]に感服した。|Он в ремесле полвека, и я восхитился его тонкой работой, достойной настоящего мастера.|He has fifty years in the trade, and I admired his precise work, so typical of a craftsman.
 1|r1|失脚し/失脚した|だ|[巷のうわさでは、]あの大臣は派閥争いに敗れて＿。|В народе говорят, что министр лишился поста, проиграв в борьбе фракций.|Word on the street is that the minister fell from power after losing a factional struggle.
 1|r1|隠し子:n|だ|[町のうわさでは、]彼は先代の＿。|В городе шепчутся, что он внебрачный сын прежнего главы.|Town gossip has it that he is the previous head's illegitimate son.

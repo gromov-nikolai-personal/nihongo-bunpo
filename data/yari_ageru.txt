@@ -1,32 +1,32 @@
 # уровень|схема|хвост|предложение|X (кто даёт или делает)|Y (кто получает)|RU|EN    схема: 1 вещь, 2 действие 〜て, 3 ловушка
-5|a1|ました|[私は]友達の誕生日に、本を＿。[友達はとても喜びました]。|私|友達|На день рождения я подарил другу книгу. Он очень обрадовался.|I gave my friend a book for their birthday. They were very happy.
+4|a1|ました|[私は]友達の誕生日に、本を＿。[友達はとても喜びました]。|私|友達|На день рождения я подарил другу книгу. Он очень обрадовался.|I gave my friend a book for their birthday. They were very happy.
 5|a1|ます|[私は]毎朝、[犬に]水を＿。|私|犬|Каждое утро я даю собаке воду.|I give the dog water every morning.
 5|a1|ました|[私は]、[猫に]魚を＿。[猫は全部食べました]。|私|猫|Я дал кошке рыбу. Она всё съела.|I gave the cat some fish. It ate it all.
 5|a1|ました|[私は]花を買って、[妹に]＿。|私|妹|Я купил цветы и подарил их сестре.|I bought flowers and gave them to my little sister.
 5|a2|ました|[私は]昨日、[弟の]宿題を見て＿。|私|弟|Вчера я помог брату с уроками.|I looked over my little brother's homework yesterday.
 5|a2|ました|[私は]、[子供に]本を読んで＿。[子供はすぐ寝ました]。|私|子供|Я почитал ребёнку книжку. Он сразу уснул.|I read the child a book. The child fell asleep right away.
-5|a1|ました|[私は]ケーキを作って、[友達に]＿。|私|友達|Я испёк торт и отдал его другу.|I made a cake and gave it to my friend.
+4|a1|ました|[私は]ケーキを作って、[友達に]＿。|私|友達|Я испёк торт и отдал его другу.|I made a cake and gave it to my friend.
 4|a1|る|[庭の花に]毎日水を＿のは、[私の]仕事だ。|私|花|Поливать цветы в саду каждый день моя обязанность.|Watering the garden flowers every day is my job.
-4|a2|た|[私は]、泣いている[妹を]慰めて＿。|私|妹|Я утешил плачущую сестру.|I comforted my crying little sister.
+2|a2|た|[私は]、泣いている[妹を]慰めて＿。|私|妹|Я утешил плачущую сестру.|I comforted my crying little sister.
 4|a2|た|[私は]、荷物が重そうな[友達を]手伝って＿。|私|友達|Я помог другу, у которого были тяжёлые вещи.|I helped my friend, who had heavy luggage.
 4|a2|た|[僕は]、かさのない[友達を]駅まで送って＿。|僕|友達|Я проводил до станции друга, у которого не было зонта.|I walked my friend, who had no umbrella, to the station.
 4|a2|た|[私は]、[近所の子を]公園へ連れていって＿。|私|近所の子|Я сводил соседского ребёнка в парк.|I took a neighbour's child to the park.
 4|a1|たい|もうすぐ[彼女の]誕生日だ。[僕は彼女に]指輪を＿。|僕|彼女|Скоро у моей девушки день рождения. Хочу подарить ей кольцо.|My girlfriend's birthday is coming up. I want to give her a ring.
 4|a1|ないで|[その犬に]チョコレートを＿[ください]。体に悪いですから。|あなた|犬|Не давайте этой собаке шоколад. Ей это вредно.|Please don't give that dog chocolate. It's bad for it.
 4|a2|ましょうか|分からないの？[私が]教えて＿。|私|相手|Не понимаешь? Давай я объясню?|You don't get it? Shall I explain it to you?
-4|a2|た|[兄は]、[友達の]壊れた自転車を直して＿。[友達は大喜びだった]。|兄|友達|Брат починил своему другу сломанный велосипед. Тот был в восторге.|My older brother fixed his friend's broken bike. The friend was overjoyed.
+3|a2|た|[兄は]、[友達の]壊れた自転車を直して＿。[友達は大喜びだった]。|兄|友達|Брат починил своему другу сломанный велосипед. Тот был в восторге.|My older brother fixed his friend's broken bike. The friend was overjoyed.
 4|a1|た|[私は]いらなくなった服を、[妹に]＿。|私|妹|Я отдала сестре одежду, которая мне больше не нужна.|I gave my little sister clothes I no longer needed.
 3|a2|た|[私は]、道に迷っていた[子供を]交番まで連れていって＿。|私|子供|Я отвёл заблудившегося ребёнка в полицейский участок.|I took a lost child to the police box.
 3|a2|た|[彼は]、転んだ[子供を]起こして＿。[優しい人だ]。|彼|子供|Он поднял упавшего ребёнка. Добрый человек.|He helped a child who had fallen over. He's a kind person.
 3|a1|る|[赤ちゃんに]ミルクを＿時間だから、[私は]もう帰るね。|私|赤ちゃん|Мне пора кормить малыша, я пойду домой.|It's time to give the baby milk, so I'm off home.
-3|a2|た|[私は]、落ち込んでいる[友達を]食事に誘って＿。|私|友達|Друг был расстроен, и я пригласил его поужинать.|My friend was feeling down, so I invited them out for a meal.
-3|a3|た|「そのマフラー、手作り？」「うん。[私が編んで]、[彼に]＿の。[気に入ってるみたい]。」|私|彼|«Этот шарф ручной работы?» «Да, я сама связала и подарила ему. Кажется, ему нравится».|"Is that scarf handmade?" "Yes, I knitted it and gave it to him. He seems to like it."
-3|a2|て|[私は]、泣いている[子供を]抱っこして＿、落ち着かせた。|私|子供|Я взял плачущего ребёнка на руки и успокоил.|I picked up the crying child and calmed them down.
+2|a2|た|[私は]、落ち込んでいる[友達を]食事に誘って＿。|私|友達|Друг был расстроен, и я пригласил его поужинать.|My friend was feeling down, so I invited them out for a meal.
+2|a3|た|「そのマフラー、手作り？」「うん。[私が編んで]、[彼に]＿の。[気に入ってるみたい]。」|私|彼|«Этот шарф ручной работы?» «Да, я сама связала и подарила ему. Кажется, ему нравится».|"Is that scarf handmade?" "Yes, I knitted it and gave it to him. He seems to like it."
+2|a2|て|[私は]、泣いている[子供を]抱っこして＿、落ち着かせた。|私|子供|Я взял плачущего ребёнка на руки и успокоил.|I picked up the crying child and calmed them down.
 3|a2|て|かわいそうだから、[その猫を]助けて＿[ください]。|あなた|猫|Жалко её. Помогите, пожалуйста, этой кошке.|Poor thing. Please help that cat.
 2|a2|た|[私は]、試験に落ちた[後輩を]励まして＿。|私|後輩|Я подбодрил младшего товарища, который провалил экзамен.|I encouraged my junior, who had failed the exam.
 2|a2|た|[彼女は]、[新人の]失敗をかばって＿。[新人は感謝している]。|彼女|新人|Она прикрыла ошибку новичка. Он ей благодарен.|She covered for the new recruit's mistake. The recruit is grateful.
 2|a1|た|[私は]、[孫に]お小遣いを＿。[孫は飛び上がって喜んだ]。|私|孫|Я дал внуку карманные деньги. Он запрыгал от радости.|I gave my grandson some pocket money. He jumped for joy.
-2|a2|たい|[私は]、苦労してきた[両親を]楽にして＿。|私|両親|Родители столько трудились. Хочу облегчить им жизнь.|My parents have worked so hard. I want to make life easier for them.
+3|a2|たい|[私は]、苦労してきた[両親を]楽にして＿。|私|両親|Родители столько трудились. Хочу облегчить им жизнь.|My parents have worked so hard. I want to make life easier for them.
 2|a2|た|[僕は]、終電を逃した[友人を]泊めて＿。|僕|友人|Я пустил переночевать друга, который опоздал на последний поезд.|I put up a friend who had missed the last train.
 1|a2|た|[私は]、窮地に陥った[旧友を]救って＿。|私|旧友|Я выручил старого друга, попавшего в отчаянное положение.|I rescued an old friend who was in dire straits.
 1|a2|た|[彼は]、意気消沈した[部下を]ねぎらって＿。|彼|部下|Он поддержал добрым словом павшего духом подчинённого.|He offered kind words to a dispirited subordinate.

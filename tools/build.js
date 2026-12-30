@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),mod=path.resolve(process.argv[2]||root,'node_modules/kuromoji');
 const kuromoji=require(mod);
 const hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),giongo=require('./giongo.js'),kanji=require('./kanji.js'),bare=keigo.bare;
+const keigo=require('./keigo.js'),jita=require('./jita.js'),yari=require('./yari.js'),sou=require('./sou.js'),hazu=require('./hazu.js'),joshi=require('./joshi.js'),giongo=require('./giongo.js'),kanji=require('./kanji.js'),bare=keigo.bare,jlpt=require('./jlpt.js'),levels=require('./levels.js');
 const K=/[一-龯々〆]/;
 // исправления чтений: [слово целиком, чтение]
 const FIX=JSON.parse(fs.readFileSync(path.join(__dirname,'readings.json'),'utf8'));
@@ -45,7 +45,7 @@ function align(w,r){
   return parts.map(x=>K.test(x)?[x,m[i++]]:[x])}
 const enc=a=>a.map(([x,y])=>y?`{${x}|${y}}`:x).join('');
 kuromoji.builder({dicPath:path.join(mod,'dict')}).build((err,tk)=>{ if(err)throw err;
-  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[],giongo:[],kanji:[]},seen=new Set(),errs=[...kanji.errs],reads={},verbs={},turn={};
+  const out={voice:[],keigo:[],cond:[],jita:[],yari:[],sou:[],hazu:[],joshi:[],giongo:[],kanji:[]},seen=new Set(),hardest=levels(tk),lvWarn=[],errs=[...kanji.errs],reads={},verbs={},turn={};
   const src=[...['plain','passive','causative','causative_passive'].map((f,i)=>['voice',f,i,'npck'[i]]),...['keigo_plain','keigo_sonkei','keigo_kenjo'].map((f,i)=>['keigo',f,i,'msh'[i]]),...['cond_to','cond_ba','cond_tara','cond_nara'].map((f,i)=>['cond',f,i,'tban'[i]]),...['jita_i','jita_t','jita_te','jita_aru'].map((f,i)=>['jita',f,i,'itsr'[i]]),...['ageru','kureru','morau','sashi','kudasaru','itadaku'].map((f,i)=>['yari','yari_'+f,i,'akmakm'[i]]),...['s','d','y','r','m'].map((f,i)=>['sou','sou_'+f,i,f]),...['h','w','b','m','k'].map(f=>['hazu','hazu_'+f,0,f]),...['de','ni','wo','he','to'].map((f,i)=>['joshi','joshi_'+f,i,'dnoht'[i]]),...giongo.G.map(g=>['giongo','giongo_'+g,0,g]),...kanji.TOPICS.map(t=>['kanji','kanji_'+t,0,'k'])];
   // чтения для отдельного слова
   const read=w=>{let q='';for(const tok of tk.tokenize(w)){const s=tok.surface_form;if(!K.test(s)){q+=s;continue}const a=tok.reading&&align(s,hira(tok.reading));if(!a){errs.push('чтение варианта '+w);return w}q+=enc(a)}return q};
@@ -107,6 +107,9 @@ w=c.w;
     if(clue)errs.push(at+' скобки');
     const bi=chars.findIndex(c=>c[0]==='＿'),plain=chars.map(c=>c[0]).join(''),full=plain.replace('＿',w[ans]);
     if(seen.has(full))errs.push(at+' повтор');seen.add(full);
+    // уровень: у слов по темам как в списке JLPT, в грамматике не легче самого трудного слова
+    if(gi||ka){const o=gi||ka,l=jlpt.level(o.word,o.read);if(l&&l!==+lv&&!(gi&&/^(バン|パン)$/.test(o.word)))errs.push(`${at} уровень ${o.word}: N${lv}, в списке N${l}. Исправьте или впишите в data/jlpt_fix.txt`)}
+    else{const h=hardest(full);if(h.hard<+lv)lvWarn.push(`${at} N${lv}, а ${h.words.filter(x=>x[1]===h.hard).map(x=>x[0]).join(', ')} N${h.hard}`)}
     // чтения
     const rd=[];let pos=0;const forced=[];
     const hit=[];for(const[a,b]of FIX.words){let i=-1;while((i=full.indexOf(a,i+1))>=0)hit.push([i,i+a.length,a,b])}
@@ -125,6 +128,7 @@ w=c.w;
     if(K.test(q.replace(/\{[^}]*\}/g,'')))errs.push(at+' кандзи без чтения: '+q);
     out[topic].push([ka?kanji.idOf(ka,4):crypto.createHash('md5').update(full).digest('hex').slice(0,7),+lv,pat,ans,v,g,q,opts,X,Y,ru,en,...(gi?[gi.mean]:ka?[ka]:[])]);
   }));
+  if(lvWarn.length)console.log('ВНИМАНИЕ: предложение легче своих слов (уровень или data/jlpt_extra.txt):\n  '+lvWarn.join('\n  '));
   const all=Object.values(out).flat();
   const more=kanji.write(out.kanji,path.join(root,'docs','kanji.js'));
   if(new Set([...all.map(o=>o[0]),...more]).size!==all.length+more.length)errs.push('повтор id');

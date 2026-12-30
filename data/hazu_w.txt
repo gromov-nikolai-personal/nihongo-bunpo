@@ -3,12 +3,12 @@
 5|w2|です|肉は[嫌いな＿が、あまり食べません]。|Не то чтобы я не люблю мясо, но ем его мало.|It's not that I dislike meat, but I don't eat it much.
 5|w2|です|[お金がない＿が、]今日は買いません。|Не то чтобы у меня нет денег, но сегодня покупать не буду.|It's not that I have no money, but I won't buy it today.
 4|w1|-|彼は日本に十年もいたのか。[どうりで]日本語が上手な＿。|Так он десять лет прожил в Японии? Неудивительно, что он хорошо говорит по-японски.|So he was in Japan for ten years? No wonder his Japanese is good.
-4|w1|-|今日は祝日だったのか。[どうりで]道がすいている＿。|Так сегодня праздник? То-то дороги пустые.|So today is a holiday? No wonder the roads are empty.
+2|w1|-|今日は祝日だったのか。[どうりで]道がすいている＿。|Так сегодня праздник? То-то дороги пустые.|So today is a holiday? No wonder the roads are empty.
 4|w1|-|エアコンが壊れているのか。[どうりで]暑い＿。|Кондиционер сломан? То-то жарко.|The air conditioner is broken? No wonder it's hot.
 4|w2|-|料理が[できない＿が、忙しくて作る時間がない]。|Не то чтобы я не умею готовить, просто нет времени.|It's not that I can't cook, I'm just too busy.
 4|w2|-|[毎日運動する＿が、]週に二回は走っている。|Не то чтобы я занимаюсь каждый день, но дважды в неделю бегаю.|I don't exactly exercise every day, but I run twice a week.
 4|w3|-|[一日で漢字を千字も覚えるなんて、]できる＿。|Выучить за день тысячу иероглифов невозможно.|There's no way anyone can learn a thousand kanji in a day.
-4|w3|-|[うちは貧乏なのに、]そんな高い車が買える＿。|Мы же бедные, как мы можем купить такую дорогую машину!|We're poor. There's no way we could buy such an expensive car.
+2|w3|-|[うちは貧乏なのに、]そんな高い車が買える＿。|Мы же бедные, как мы можем купить такую дорогую машину!|We're poor. There's no way we could buy such an expensive car.
 4|w4|-|[明日は大事な試験だから、熱があっても]休む＿。|Завтра важный экзамен, так что даже с температурой пропустить его нельзя.|Tomorrow is an important exam, so I can't miss it even with a fever.
 4|w4|-|[車で来たので、すすめられても]お酒を飲む＿。|Я приехал на машине, так что выпить не могу, даже если предлагают.|I came by car, so I can't drink even if I'm offered.
 3|w1|-|駅前に大型スーパーができたのか。[どうりで]商店街に客が来ない＿。|У станции открылся большой супермаркет? Неудивительно, что в торговые ряды не идут покупатели.|A big supermarket opened by the station? No wonder customers don't come to the shopping street.
@@ -18,14 +18,14 @@
 3|w2|-@0,3,13|[高い物が必ずしも]いい＿。|Дорогое не обязательно хорошее.|Expensive things are not necessarily good.
 3|w2|-@0,3,7|[有名な大学を出たからといって、]必ず成功する＿。|Окончить известный университет ещё не значит непременно добиться успеха.|Graduating from a famous university doesn't mean you will always succeed.
 3|w3|-|[全然勉強していないのに、]合格する＿よ。|Он совсем не занимался, ни за что не сдаст.|He hasn't studied at all. There's no way he'll pass.
-3|w3|-|[こんなに騒がしい所で、]集中できる＿。|В таком шуме невозможно сосредоточиться.|There's no way anyone could concentrate in such a noisy place.
+2|w3|-|[こんなに騒がしい所で、]集中できる＿。|В таком шуме невозможно сосредоточиться.|There's no way anyone could concentrate in such a noisy place.
 3|w4|-|[みんなが残って働いているのに、自分だけ]先に帰る＿。|Все остались работать, и я не могу один уйти раньше.|Everyone is staying to work, so I can't be the only one to go home early.
 3|w4|-|[これは友人と約束した秘密なので、いくら聞かれても]話す＿。|Я обещал другу хранить это в тайне, поэтому не могу рассказать, сколько ни спрашивай.|I promised my friend to keep this secret, so I can't tell you however much you ask.
 3|w4|-|[ここまで来たら、どんなにつらくても]あきらめる＿。|Раз уж я дошёл до этого места, сдаваться нельзя, как бы ни было тяжело.|Having come this far, I can't give up, however hard it is.
 2|w1|-|原料が高騰しているのか。[どうりで]値上げが相次ぐ＿。|Сырьё подорожало? Неудивительно, что цены всё поднимают.|Raw material prices have soared? No wonder there's one price rise after another.
-2|w1|-|部下に全部任せきりだったのか。[どうりで]現場の状況を把握していない＿。|Так он всё свалил на подчинённых? Неудивительно, что он не знает, что происходит на месте.|He left everything to his staff? No wonder he doesn't know what's going on.
+1|w1|-|部下に全部任せきりだったのか。[どうりで]現場の状況を把握していない＿。|Так он всё свалил на подчинённых? Неудивительно, что он не знает, что происходит на месте.|He left everything to his staff? No wonder he doesn't know what's going on.
 2|w2|-|[彼の意見に全面的に賛成する＿が、]一理あるとは思う。|Не то чтобы я полностью с ним согласен, но доля истины в этом есть.|I don't entirely agree with him, but he has a point.
-2|w2|-@0,3,7|[規則を守っているからといって、]問題がまったくない＿。|Соблюдение правил ещё не значит, что проблем совсем нет.|Following the rules doesn't mean there are no problems at all.
+3|w2|-@0,3,7|[規則を守っているからといって、]問題がまったくない＿。|Соблюдение правил ещё не значит, что проблем совсем нет.|Following the rules doesn't mean there are no problems at all.
 2|w3|-|[素人の私に、]そんな複雑な機械が修理できる＿。|Я не специалист, мне такую сложную машину не починить.|I'm an amateur. There's no way I could repair such a complex machine.
 2|w4|-|[責任者である以上、たとえ部下のミスでも]知らないふりをする＿。|Я отвечаю за всё и не могу делать вид, что ничего не знаю, даже если ошибся подчинённый.|As the person in charge, I can't pretend not to know, even if it was my subordinate's mistake.
 2|w4|-|[恩人の頼みとあっては、忙しくても]断る＿。|Просит человек, которому я обязан, и отказать нельзя, даже если занят.|It's a request from someone I owe a lot to, so I can't refuse even if I'm busy.

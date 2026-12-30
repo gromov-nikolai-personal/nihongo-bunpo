@@ -1,27 +1,27 @@
 # уровень|схема|стиль|предложение|RU|EN    стиль: - простой, です вежливый; после @ свои неверные варианты (номера мест из tools/hazu.js через запятую)
 5|m1|です|[人はだれでも]年を取る＿。|Все люди стареют, так уж устроено.|Everyone grows old. That's how it is.
-5|m3|です|[子供のころ、よく]この川で泳いだ＿。[懐かしいです]。|В детстве я часто купался в этой реке. Как вспомню!|I often used to swim in this river as a child. It brings back memories.
-5|m4|-|[まずい！こんな店、二度と]来る＿！|Невкусно! Ноги моей здесь больше не будет!|It's awful! I'm never coming to this place again!
+3|m3|です|[子供のころ、よく]この川で泳いだ＿。[懐かしいです]。|В детстве я часто купался в этой реке. Как вспомню!|I often used to swim in this river as a child. It brings back memories.
+4|m4|-|[まずい！こんな店、二度と]来る＿！|Невкусно! Ноги моей здесь больше не будет!|It's awful! I'm never coming to this place again!
 4|m1|-|[赤ちゃんは]泣く＿。[気にしなくていい]。|Младенцы плачут, это естественно. Не переживайте.|Babies cry, that's just how they are. Don't worry.
 4|m1|-|[楽しい時間は、早く]過ぎる＿。|Счастливые часы всегда пролетают быстро.|Good times always go by quickly.
-4|m2|-|[こら。]食べながら話す＿。[行儀が悪いよ]。|Эй, не разговаривают с набитым ртом. Это некрасиво.|Hey, you don't talk while eating. It's bad manners.
-4|m2|-|[だめだよ。]お年寄りにそんなことを言う＿。|Нельзя так. Пожилым людям такого не говорят.|No. You don't say things like that to elderly people.
-4|m3|-|[学生のころは、よく]友達と朝まで話した＿。[あのころが懐かしい]。|В студенческие годы мы с друзьями часто болтали до утра. Хорошее было время.|As a student, I often used to talk with friends until morning. I miss those days.
-4|m3|-|[若いころは、よく]この店に通った＿。[懐かしいなあ]。|В молодости я часто ходил в это заведение. Эх, были времена.|I often used to come to this shop when I was young. How nostalgic.
+3|m2|-|[こら。]食べながら話す＿。[行儀が悪いよ]。|Эй, не разговаривают с набитым ртом. Это некрасиво.|Hey, you don't talk while eating. It's bad manners.
+3|m2|-|[だめだよ。]お年寄りにそんなことを言う＿。|Нельзя так. Пожилым людям такого не говорят.|No. You don't say things like that to elderly people.
+3|m3|-|[学生のころは、よく]友達と朝まで話した＿。[あのころが懐かしい]。|В студенческие годы мы с друзьями часто болтали до утра. Хорошее было время.|As a student, I often used to talk with friends until morning. I miss those days.
+3|m3|-|[若いころは、よく]この店に通った＿。[懐かしいなあ]。|В молодости я часто ходил в это заведение. Эх, были времена.|I often used to come to this shop when I was young. How nostalgic.
 4|m4|-|[あんな失礼な人とは、もう]話す＿！|С таким грубияном я больше разговаривать не стану!|I'm never talking to such a rude person again!
-4|m4|-|[弱い相手だ。]負ける＿！|Соперник слабый. Чтобы я проиграл? Ни за что!|They're weak. No way am I going to lose!
+3|m4|-|[弱い相手だ。]負ける＿！|Соперник слабый. Чтобы я проиграл? Ни за что!|They're weak. No way am I going to lose!
 3|m1|-|[人間というのは、すぐに]忘れる＿。|Человек быстро всё забывает, такова его природа.|People are quick to forget. It's human nature.
 3|m1|-|[慣れない仕事は、だれでも]疲れる＿。|Непривычная работа утомляет любого.|Unfamiliar work tires anyone out.
 3|m1|-|[人の心は、時間とともに]変わる＿。|Сердце человека со временем меняется.|People's hearts change with time.
 3|m2|-|[いいかい、]人の失敗を笑う＿。|Запомни: над чужими неудачами не смеются.|Listen, you don't laugh at other people's failures.
-3|m2|-|[いい大人が、]小さな子供を相手に本気で怒る＿。|Взрослому не пристало всерьёз злиться на малыша.|A grown adult shouldn't get seriously angry with a small child.
+2|m2|-|[いい大人が、]小さな子供を相手に本気で怒る＿。|Взрослому не пристало всерьёз злиться на малыша.|A grown adult shouldn't get seriously angry with a small child.
 3|m3|-|[昔はよく]父に叱られた＿。[今ではいい思い出だ]。|Раньше мне часто доставалось от отца. Теперь это добрые воспоминания.|My father often used to scold me. It's a good memory now.
 3|m3|-|[子供のころは、祭りの夜になるとよく]遅くまで遊んだ＿。[懐かしい]。|В детстве в праздничную ночь мы часто гуляли допоздна. Как давно это было.|As a child, I often used to play till late on festival nights. How nostalgic.
 3|m4|-|[あんなうそつきの言うことなんか、二度と]信じる＿！|Больше ни единому слову этого лжеца не поверю!|I'll never believe a word that liar says again!
 3|m4|-|[ここであきらめる＿！]最後まで戦うぞ。|Чтобы я сейчас сдался? Буду бороться до конца!|As if I'd give up here! I'll fight to the end.
-2|m1|-|[世の中は、とかく]思いどおりにならない＿。|В жизни редко всё идёт так, как хочется.|Things in this world seldom go the way we want.
-2|m1|-|[権力を握ると、人は得てして]傲慢になる＿。|Получив власть, люди часто становятся высокомерными.|People tend to become arrogant once they gain power.
-2|m2|-|[親をばかにして。]育ててくれた人を粗末に扱う＿。|Насмехаешься над родителями! С теми, кто тебя вырастил, так не обращаются.|Mocking your parents! You don't treat the people who raised you badly.
+3|m1|-|[世の中は、とかく]思いどおりにならない＿。|В жизни редко всё идёт так, как хочется.|Things in this world seldom go the way we want.
+1|m1|-|[権力を握ると、人は得てして]傲慢になる＿。|Получив власть, люди часто становятся высокомерными.|People tend to become arrogant once they gain power.
+3|m2|-|[親をばかにして。]育ててくれた人を粗末に扱う＿。|Насмехаешься над родителями! С теми, кто тебя вырастил, так не обращаются.|Mocking your parents! You don't treat the people who raised you badly.
 2|m2|-|[みっともない。]人前で愚痴をこぼす＿。|Некрасиво. На людях не жалуются.|It's unseemly. You don't grumble in public.
 2|m3|-|[下積み時代は、よく]先輩に怒鳴られた＿。[今となっては懐かしい]。|Когда я только начинал, старшие часто на меня орали. Теперь вспоминаю с теплотой.|In my early days, senior colleagues often used to yell at me. I look back on it fondly now.
 2|m3|-|[貧しかったあのころは、よく]一杯のラーメンを二人で分け合った＿。[懐かしいね]。|В те бедные годы мы часто делили на двоих одну миску рамэна. Было время.|In those poor days, we often used to share one bowl of ramen. How nostalgic.

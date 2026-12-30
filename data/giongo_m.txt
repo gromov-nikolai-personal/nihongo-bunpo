@@ -12,7 +12,7 @@
 2|ドシンドシン|[象が]＿[と歩く]と、地面が揺れた。|тяжёлая поступь: бум, бум|thump, thump, of heavy steps|とても重い物が歩く音|Слон тяжело ступал, и земля дрожала.|The ground shook as the elephant thumped along.
 2|ズルズル!|[重い荷物を]＿[と引きずった]。|волочить; шумно втягивать; затягивать дело|dragging; slurping; dragging on|引きずる様子。すする音。終わらない様子|Я волок по земле тяжёлый груз.|I dragged the heavy luggage along the ground.
 2|コソコソ|弟は[親に隠れて]＿[と何かしている]。|украдкой, тайком|sneakily, on the sly|人に知られないようにする様子|Брат тайком от родителей что-то делает.|My brother is doing something on the sly, hidden from our parents.
-2|そっと!|[赤ちゃんを起こさないように]、＿[ドアを閉めた]。|тихонько, осторожно|softly, quietly|音を立てずに静かにする様子|Я тихонько закрыл дверь, чтобы не разбудить малыша.|I closed the door softly so as not to wake the baby.
+3|そっと!|[赤ちゃんを起こさないように]、＿[ドアを閉めた]。|тихонько, осторожно|softly, quietly|音を立てずに静かにする様子|Я тихонько закрыл дверь, чтобы не разбудить малыша.|I closed the door softly so as not to wake the baby.
 2|スイスイ|[魚が][水の中を]＿[と泳いでいる]。|легко и плавно скользить|gliding smoothly|水や空の中を軽く進む様子|Рыбы легко скользят в воде.|Fish are gliding through the water.
 3|グルグル|犬が[木の周りを]＿[回っている]。|кругами, по кругу|round and round|何度も回る様子|Собака бегает кругами вокруг дерева.|The dog is running round and round the tree.
 2|くるりと|呼ばれて、彼女は＿[後ろを振り向いた]。|разом повернуться|turning around in one motion|軽く一度回る様子|Её окликнули, и она обернулась.|Hearing her name, she turned right around.

@@ -30,6 +30,7 @@ Reference copies retrieved on 2026-12-27. The text at the link prevails, as term
 
 - kuromoji.js 0.1.2: [Apache 2.0](kuromoji-Apache-2.0.txt), [NOTICE + mecab-ipadic](kuromoji-NOTICE-ipadic.md)
 - [async 2.6.4](async-MIT.txt), [doublearray 0.0.2](doublearray-MIT.txt), [lodash 4.18.1](lodash-MIT.txt), [zlibjs 0.3.1](zlibjs-MIT.txt): MIT
+- open-anki-jlpt-decks (`data/jlpt.txt`): [MIT](open-anki-jlpt-decks-MIT.txt) ([web](https://github.com/jamsinclair/open-anki-jlpt-decks/blob/main/LICENSE)), 2026-12-30
 
 ## Размещение · Hosting
 

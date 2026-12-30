@@ -9,33 +9,33 @@
 5|d2|[鉛筆]＿名前を[書いてください]。|Напишите имя карандашом.|Please write your name in pencil.
 5|d2|[日本語]＿手紙を[書きました]。|Я написал письмо по-японски.|I wrote a letter in Japanese.
 5|d4|[病気]＿学校を[休みました]。|Я пропустил школу из-за болезни.|I missed school because of illness.
-5|d5|[世界]＿[一番]高い山は何ですか。|Какая гора самая высокая в мире?|What is the highest mountain in the world?
+4|d5|[世界]＿[一番]高い山は何ですか。|Какая гора самая высокая в мире?|What is the highest mountain in the world?
 5|d5|[果物の中]＿りんごが[一番]好きです。|Из фруктов я больше всего люблю яблоки.|Of all fruits, I like apples best.
 5|d6@に,を,へ|昨日は[一人]＿映画を見ました。|Вчера я смотрел фильм один.|I watched a film alone yesterday.
 5|d6|このりんごは[三つ]＿二百円です。|Эти яблоки стоят двести иен за три штуки.|These apples are three for two hundred yen.
-4|d1|昨日、[体育館]＿試合が[行われた]。|Вчера в спортзале прошёл матч.|A match was held in the gym yesterday.
-4|d1|[事故の現場]＿警官が話を[聞いている]。|Полицейский опрашивает людей на месте аварии.|A police officer is asking questions at the scene of the accident.
-4|d2|この紙を[はさみ]＿[切ってください]。|Разрежьте эту бумагу ножницами.|Please cut this paper with scissors.
-4|d2|そのニュースは[テレビ]＿[知った]。|Об этой новости я узнал из телевизора.|I learned that news from television.
-4|d3|この箱は[木]＿[できている]。|Эта коробка сделана из дерева.|This box is made of wood.
-4|d3|母は[牛乳と卵]＿お菓子を[作った]。|Мама приготовила сладости из молока и яиц.|My mother made sweets with milk and eggs.
+3|d1|昨日、[体育館]＿試合が[行われた]。|Вчера в спортзале прошёл матч.|A match was held in the gym yesterday.
+3|d1|[事故の現場]＿警官が話を[聞いている]。|Полицейский опрашивает людей на месте аварии.|A police officer is asking questions at the scene of the accident.
+5|d2|この紙を[はさみ]＿[切ってください]。|Разрежьте эту бумагу ножницами.|Please cut this paper with scissors.
+5|d2|そのニュースは[テレビ]＿[知った]。|Об этой новости я узнал из телевизора.|I learned that news from television.
+5|d3|この箱は[木]＿[できている]。|Эта коробка сделана из дерева.|This box is made of wood.
+5|d3|母は[牛乳と卵]＿お菓子を[作った]。|Мама приготовила сладости из молока и яиц.|My mother made sweets with milk and eggs.
 4|d4|[地震]＿古い家が[倒れた]。|Из-за землетрясения рухнул старый дом.|An old house collapsed in the earthquake.
 4|d4|[台風]＿電車が[止まっている]。|Из-за тайфуна поезда стоят.|The trains have stopped because of the typhoon.
-4|d6@に,を,へ|[家族みんな]＿写真を撮った。|Мы сфотографировались всей семьёй.|The whole family took a photo together.
-4|d6|この仕事なら[一時間]＿[終わる]。|Эту работу можно закончить за час.|This job can be finished in an hour.
+5|d6@に,を,へ|[家族みんな]＿写真を撮った。|Мы сфотографировались всей семьёй.|The whole family took a photo together.
+5|d6|この仕事なら[一時間]＿[終わる]。|Эту работу можно закончить за час.|This job can be finished in an hour.
 4|d5|[クラスの中]＿彼が[一番]背が高い。|Он самый высокий в классе.|He is the tallest in the class.
 3|d2|結果は[メール]＿[お知らせします]。|О результатах мы сообщим по электронной почте.|We will let you know the results by email.
 3|d2|彼は[笑顔]＿客を[迎えた]。|Он встретил гостей с улыбкой.|He greeted the guests with a smile.
 3|d3|日本酒は[米]＿[造られる]。|Сакэ делают из риса.|Sake is made from rice.
 3|d4|[不注意]＿大きな事故を[起こした]。|По невнимательности он устроил серьёзную аварию.|He caused a serious accident through carelessness.
 3|d4|[寝不足]＿頭が[ぼんやりする]。|От недосыпа голова не соображает.|My head is foggy from lack of sleep.
-3|d6|申し込みは[今日]＿[締め切ります]。|Приём заявок заканчивается сегодня.|Applications close today.
+2|d6|申し込みは[今日]＿[締め切ります]。|Приём заявок заканчивается сегодня.|Applications close today.
 3|d5|[私の知る限り]＿は、彼が一番詳しい。|Насколько я знаю, он разбирается в этом лучше всех.|As far as I know, he is the most knowledgeable.
-2|d2|住民は[投票]＿代表を[選んだ]。|Жители выбрали представителя голосованием.|The residents chose a representative by vote.
+3|d2|住民は[投票]＿代表を[選んだ]。|Жители выбрали представителя голосованием.|The residents chose a representative by vote.
 2|d4|[人手不足]＿工事が大幅に[遅れている]。|Из-за нехватки рабочих рук стройка сильно отстаёт.|Construction is well behind because of a labour shortage.
 2|d4|[一身上の都合]＿会社を[辞めた]。|Он ушёл с работы по личным обстоятельствам.|He left the company for personal reasons.
-2|d1|[国際会議の場]＿新たな提案が[発表された]。|На международной конференции прозвучало новое предложение.|A new proposal was presented at the international conference.
-2|d6|彼は[わずか三日]＿作品を[完成させた]。|Он закончил работу всего за три дня.|He completed the work in just three days.
+3|d1|[国際会議の場]＿新たな提案が[発表された]。|На международной конференции прозвучало новое предложение.|A new proposal was presented at the international conference.
+3|d6|彼は[わずか三日]＿作品を[完成させた]。|Он закончил работу всего за три дня.|He completed the work in just three days.
 1|d2|彼は[巧みな話術]＿聴衆を[魅了した]。|Он очаровал слушателей искусной речью.|He captivated the audience with his skilful speech.
 1|d2|[付け焼き刃の知識]＿難局を[乗り切ろうとした]。|Он пытался выйти из трудного положения с наспех нахватанными знаниями.|He tried to get through the crisis with hastily acquired knowledge.
 1|d4|知事は[収賄の疑い]＿[逮捕された]。|Губернатора арестовали по подозрению во взяточничестве.|The governor was arrested on suspicion of taking bribes.

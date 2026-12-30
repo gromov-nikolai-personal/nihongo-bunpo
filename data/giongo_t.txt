@@ -26,7 +26,7 @@
 2|パリパリ|[新しい][シーツは][のりが利いて]＿[している]。|хрустящий, накрахмаленный|crisp, starchy|薄くて張りがある様子。軽い歯ごたえの様子|Новая простыня накрахмалена и хрустит.|The new sheets are starched and crisp.
 2|ゴワゴワ|[洗いすぎた][タオルが]＿[で痛い]。|жёсткий, задубевший|stiff and scratchy, of cloth|布などが固い様子|Застиранное полотенце жёсткое и царапает.|The over-washed towel is stiff and scratchy.
 2|ピタピタ|[ズボンが小さくて]、[足に]＿[だ]。|в обтяжку; лёгкое шлёпанье|skin-tight; light slapping|体にぴったりつく様子。軽く当たる音|Брюки малы и в обтяжку.|The trousers are too small and skin-tight.
-2|ぴったり!|[この靴は][サイズが]＿[だ]。|точь-в-точь, впору|perfectly, exactly right|ちょうど合う様子|Эти туфли как раз впору.|These shoes fit perfectly.
+3|ぴったり!|[この靴は][サイズが]＿[だ]。|точь-в-точь, впору|perfectly, exactly right|ちょうど合う様子|Эти туфли как раз впору.|These shoes fit perfectly.
 2|フサフサ|[犬の][しっぽの毛が]＿[している]。|густой, пышный (о волосах)|bushy, thick, of hair|毛がたくさんある様子|У собаки пышный хвост.|The dog has a bushy tail.
 2|モコモコ|[羊の毛の][セーターは]＿[して][温かい]。|пышный, ворсистый|fuzzy, puffy, fleecy|柔らかく厚く膨らむ様子|Свитер из овечьей шерсти пышный и тёплый.|The woolly jumper is fleecy and warm.
 2|チリチリ|[火に近づきすぎて]、[髪の先が]＿[になった]。|мелко скрученный, опалённый|frizzled, crinkly|細かく縮れた様子|Я слишком близко подошёл к огню, и кончики волос скрутились.|I got too close to the fire and the ends of my hair frizzled.

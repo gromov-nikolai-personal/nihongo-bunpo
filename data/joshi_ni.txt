@@ -21,19 +21,19 @@
 4|n3@で,を,と|会議の時間を[部長]＿[伝えた]。|Я сообщил начальнику время собрания.|I told the department head the time of the meeting.
 4|n1|この町には大きな工場がある。父はその[工場]＿[勤めている]。|В этом городе большой завод. Отец там работает.|There is a big factory in this town. My father works for it.
 4|n6@で,を,が|信号が[赤]＿[変わった]。|Светофор переключился на красный.|The light turned red.
-4|n6|部屋の温度を[二十度]＿[した]。|Я установил в комнате двадцать градусов.|I set the room temperature to twenty degrees.
+3|n6|部屋の温度を[二十度]＿[した]。|Я установил в комнате двадцать градусов.|I set the room temperature to twenty degrees.
 4|n8|弟は[父]＿よく[似ている]。|Брат очень похож на отца.|My little brother looks a lot like our father.
 4|n8|日本の[生活]＿もう[慣れました]。|Я уже привык к жизни в Японии.|I have got used to life in Japan.
-4|n8@を,へ,が|私はその[意見]＿[賛成だ]。|Я согласен с этим мнением.|I agree with that opinion.
+3|n8@を,へ,が|私はその[意見]＿[賛成だ]。|Я согласен с этим мнением.|I agree with that opinion.
 4|n5|父は空港へ祖母を[迎え]＿[行った]。|Папа поехал в аэропорт встречать бабушку.|My father went to the airport to meet my grandmother.
-4|n7|母は[一週間]＿[二回]プールで泳ぐ。|Мама плавает в бассейне два раза в неделю.|My mother swims at the pool twice a week.
+5|n7|母は[一週間]＿[二回]プールで泳ぐ。|Мама плавает в бассейне два раза в неделю.|My mother swims at the pool twice a week.
 3|n8@を,へ,が|彼女の[歌声]＿[感動した]。|Её голос меня растрогал.|I was moved by her singing.
 3|n8|彼は[約束の時間]＿[遅れた]。|Он опоздал к назначенному времени.|He was late for the appointment.
 3|n8|その[計画]＿[反対する]人は多い。|Многие против этого плана.|Many people oppose the plan.
 3|n8|たばこは[体]＿[悪い]。|Курить вредно для здоровья.|Smoking is bad for your health.
-3|n3|犬が[弟]＿[かみついた]。|Собака вцепилась в брата.|The dog bit my little brother.
-3|n3@で,を,へ|私は[先生]＿[褒められた]。|Меня похвалил учитель.|I was praised by the teacher.
-3|n6@を,が,から|英語の本を[日本語]＿[翻訳した]。|Я перевёл английскую книгу на японский.|I translated an English book into Japanese.
+2|n3|犬が[弟]＿[かみついた]。|Собака вцепилась в брата.|The dog bit my little brother.
+4|n3@で,を,へ|私は[先生]＿[褒められた]。|Меня похвалил учитель.|I was praised by the teacher.
+4|n6@を,が,から|英語の本を[日本語]＿[翻訳した]。|Я перевёл английскую книгу на японский.|I translated an English book into Japanese.
 3|n4@を,と,から|傘を[電車の中]＿[置き忘れた]。|Я забыл зонт в поезде.|I left my umbrella on the train.
 2|n8|この映画は[事実]＿[基づいている]。|Этот фильм основан на реальных событиях.|This film is based on fact.
 2|n8|会社の[方針]＿[従う]。|Я следую политике компании.|I follow the company's policy.

@@ -5,30 +5,30 @@
 5|m2|いなくなり/いなくなった|だ@D,S,xM|[あれ、電気が消えてる。]もうみんな＿ね。|О, свет не горит. Похоже, все уже ушли.|Oh, the lights are off. Looks like everyone's gone.
 5|m1|先生:n|に|[友達なのに、]彼は＿[上手に教えてくれる]ね。|Он мой друг, а объясняет хорошо, как учитель.|He's my friend, but he explains things as well as a teacher.
 5|m2|食べ/食べた|だ@D,S,xM|[お皿が空だよ。]猫が魚を＿。|Тарелка пустая. Похоже, рыбу съела кошка.|The plate's empty. Looks like the cat ate the fish.
-5|m1|お菓子:n|な@D,xM,xY|[この石けん、]＿[形]だね。|Это мыло по форме как сладость.|This soap is shaped like a sweet.
+4|m1|お菓子:n|な@D,xM,xY|[この石けん、]＿[形]だね。|Это мыло по форме как сладость.|This soap is shaped like a sweet.
 4|m2|引いた|だ|[のどが痛い。]かぜを＿。|Горло болит. Кажется, я простудился.|My throat hurts. I think I've caught a cold.
 4|m2|間違えた|だ|[あれ、知らない駅だ。]電車を＿。|Ой, незнакомая станция. Кажется, я сел не на тот поезд.|Huh, I don't know this station. I think I got on the wrong train.
 4|m1|ばか:n|だ@D,xM,xY|[一人でずっと待っていたなんて、]私、[まるで]＿。|Столько времени ждала одна, прямо как дура.|Waiting all that time alone, I feel like an idiot.
-4|m1|おもちゃ:n|な|[本物なのに、]＿[車]だね。|Машина настоящая, а выглядит как игрушечная.|It's a real car, but it looks like a toy.
+3|m1|おもちゃ:n|な|[本物なのに、]＿[車]だね。|Машина настоящая, а выглядит как игрушечная.|It's a real car, but it looks like a toy.
 4|m2|怒らせた|だ|[彼女、返事をくれないんだ。]＿。|Она мне не отвечает. Похоже, я её обидел.|She won't answer me. I think I've made her angry.
 4|m1|赤ちゃん:n|に|[お父さんったら、]＿[よく寝てる]ね。|Папа-то спит как младенец.|Look at Dad, sleeping like a baby.
 4|m1|ホテル:n|な|[この病院、まるで]＿[部屋]だね。|В этой больнице палаты прямо как в отеле.|The rooms in this hospital are just like a hotel.
-4|m2|降った|だ|[見て、外が真っ白だ。]夜のうちに雪が＿。|Смотри, на улице всё белое. Похоже, ночью выпал снег.|Look, it's all white outside. It must have snowed overnight.
+3|m2|降った|だ|[見て、外が真っ白だ。]夜のうちに雪が＿。|Смотри, на улице всё белое. Похоже, ночью выпал снег.|Look, it's all white outside. It must have snowed overnight.
 4|m1|冬:n|だ|[五月なのに]寒いね。[まるで]＿。|Май, а холодно. Прямо как зимой.|It's cold for May. It's just like winter.
 4|m2|忘れ/忘れた|だ@D,S,xM|[ない、ない！]財布を家に＿。|Нет его, нет! Кажется, я забыл кошелёк дома.|It's not here! I think I left my wallet at home.
 4|m1|外国:n|だ|[横浜なのに、]この町は[まるで]＿ね。|Это Иокогама, а квартал прямо как заграница.|We're in Yokohama, but this area is just like a foreign country.
-3|m2|壊れた|だ|[スイッチを押しても動かない。]この扇風機、＿。|Жму на кнопку, а он не работает. Похоже, вентилятор сломался.|It won't start when I press the switch. This fan seems to be broken.
+2|m2|壊れた|だ|[スイッチを押しても動かない。]この扇風機、＿。|Жму на кнопку, а он не работает. Похоже, вентилятор сломался.|It won't start when I press the switch. This fan seems to be broken.
 3|m1|恋人同士:n|だ|[ただの友達なのに、]あの二人は[まるで]＿ね。|Они просто друзья, а ведут себя прямо как влюблённые.|They're just friends, but those two are like a couple.
 3|m1|嘘:n|な@D,xM,xY|[宝くじが当たったなんて、]＿[話]だけど、本当だよ。|Выиграл в лотерею. Звучит как выдумка, но это правда.|I won the lottery. It sounds like a lie, but it's true.
 3|m2|気に入った|だ|[ずっと遊んでるね。]あの子、そのおもちゃが＿。|Всё играет и играет. Похоже, игрушка ребёнку понравилась.|The child hasn't stopped playing. That toy seems to be a hit.
 3|m1|ロボット:n|な|[緊張して、]＿[歩き方]になっちゃった。|От волнения я зашагал как робот.|I was so nervous I ended up walking like a robot.
-3|m2|太った|だ|[ズボンがきつい。]また＿。|Брюки жмут. Похоже, я опять поправился.|My trousers are tight. I seem to have put on weight again.
-3|m1|映画:n|な@D,xM,xY|[本当にあったとは思えない、]＿[話]だね。|Не верится, что это было на самом деле. История прямо как в кино.|It's hard to believe it really happened. It's a story like something out of a film.
+4|m2|太った|だ|[ズボンがきつい。]また＿。|Брюки жмут. Похоже, я опять поправился.|My trousers are tight. I seem to have put on weight again.
+4|m1|映画:n|な@D,xM,xY|[本当にあったとは思えない、]＿[話]だね。|Не верится, что это было на самом деле. История прямо как в кино.|It's hard to believe it really happened. It's a story like something out of a film.
 3|m2|迷った|だ|[さっきと同じ店だ。]私たち、道に＿ね。|Тот же магазин, что и раньше. Кажется, мы заблудились.|It's the same shop as before. Looks like we're lost.
 3|m2|酔った|だ|[顔が熱くてふらふらする。]少し＿。|Лицо горит, и голова кружится. Кажется, я немного опьянел.|My face is hot and I'm unsteady. I think I'm a bit drunk.
 2|m1|蒸し風呂:n|だ|[エアコンが壊れて、]部屋の中は[まるで]＿。|Кондиционер сломался, и в комнате как в парилке.|The air conditioner broke, and the room is like a steam bath.
 2|m1|抜け殻:n|に|[引退してから、]彼は[まるで]＿[ぼんやりしている]。|После ухода из спорта он стал вялым, от него будто осталась одна оболочка.|Since retiring he has been listless, like an empty shell.
-2|m2|騙された|だ|[電話もつながらないし、店もない。]私たち、＿ね。|И телефон не отвечает, и магазина нет. Похоже, нас обманули.|The phone doesn't connect and there's no shop. Looks like we've been cheated.
+3|m2|騙された|だ|[電話もつながらないし、店もない。]私たち、＿ね。|И телефон не отвечает, и магазина нет. Похоже, нас обманули.|The phone doesn't connect and there's no shop. Looks like we've been cheated.
 2|m2|詰まった|だ|[水が流れないよ。]排水口が＿。|Вода не уходит. Похоже, слив засорился.|The water won't drain. The drain seems to be blocked.
 2|m1|他人事:n|に|[自分の失敗なのに、]＿[言わないでよ]。|Это же твоя ошибка, не говори о ней так, будто тебя это не касается.|It's your own mistake, so don't talk as if it had nothing to do with you.
 1|m1|茶番:n|だ|[結論ありきの会議なんて、まるで]＿よ。|Совещание, где всё решено заранее, прямо фарс какой-то.|A meeting where everything's already decided is like a farce.

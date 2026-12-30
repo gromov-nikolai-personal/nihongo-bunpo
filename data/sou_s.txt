@@ -1,41 +1,41 @@
 # уровень|схема|слово|хвост|предложение|RU|EN
 # слово: основа для そう/обычная форма (降り/降る), прилагательное:na, существительное:n. хвост@варианты: S D Y R M, x = с ошибкой
-5|s1|おいし/おいしい|-|[わあ、このケーキ、]＿！[早く食べたい]。|Ух ты, какой аппетитный торт! Хочу скорее попробовать.|Wow, this cake looks delicious! I can't wait to eat it.
+4|s1|おいし/おいしい|-|[わあ、このケーキ、]＿！[早く食べたい]。|Ух ты, какой аппетитный торт! Хочу скорее попробовать.|Wow, this cake looks delicious! I can't wait to eat it.
 5|s1|高/高い|な|[わあ、]＿時計！[いくらだろう]。|Ух ты, какие дорогие на вид часы! Интересно, сколько стоят?|Wow, what an expensive-looking watch! I wonder how much it is.
 5|s1|楽し/楽しい|に|[公園で]子供たちが＿[遊んでいる]。|В парке весело играют дети.|Children are playing happily in the park.
 5|s1|重/重い|な|[あの人は、]＿かばんを[持っていますね]。|У того человека, похоже, тяжёлая сумка.|That person is carrying a heavy-looking bag.
 5|s1|元気:na|な|[写真の]おばあさんは、＿[顔]をしています。|У бабушки на фотографии бодрый вид.|The grandmother in the photo looks well.
-5|s2|降り/降る|です|[空が暗いです。今にも]雨が＿。|Небо тёмное. Вот-вот пойдёт дождь.|The sky is dark. It looks like it will rain any minute.
-5|s1|辛/辛い|です|[わあ、真っ赤な]カレーですね。[見るからに]＿。|Ого, какое красное карри! Сразу видно, что острое.|Wow, that curry is bright red. It looks spicy just from the colour.
-5|s1|おもしろ/おもしろい|な|[本屋で、]＿本を[見つけました]。|В книжном я нашёл интересную на вид книгу.|I found an interesting-looking book at the bookshop.
-4|s2|落ち/落ちる|だ|[危ない！]荷物が[今にも]棚から＿。|Осторожно! Вещи вот-вот упадут с полки.|Look out! The luggage is about to fall off the shelf.
-4|s2|泣き/泣く|な|[その子は、今にも]＿[顔]をしていた。|У ребёнка было такое лицо, будто он сейчас заплачет.|The child looked as if about to cry.
+3|s2|降り/降る|です|[空が暗いです。今にも]雨が＿。|Небо тёмное. Вот-вот пойдёт дождь.|The sky is dark. It looks like it will rain any minute.
+3|s1|辛/辛い|です|[わあ、真っ赤な]カレーですね。[見るからに]＿。|Ого, какое красное карри! Сразу видно, что острое.|Wow, that curry is bright red. It looks spicy just from the colour.
+4|s1|おもしろ/おもしろい|な|[本屋で、]＿本を[見つけました]。|В книжном я нашёл интересную на вид книгу.|I found an interesting-looking book at the bookshop.
+3|s2|落ち/落ちる|だ|[危ない！]荷物が[今にも]棚から＿。|Осторожно! Вещи вот-вот упадут с полки.|Look out! The luggage is about to fall off the shelf.
+3|s2|泣き/泣く|な|[その子は、今にも]＿[顔]をしていた。|У ребёнка было такое лицо, будто он сейчас заплачет.|The child looked as if about to cry.
 4|s1|うれし/うれしい|に|妹はプレゼントを見て、＿[笑った]。|Сестра увидела подарок и радостно улыбнулась.|My sister saw the present and smiled happily.
-4|s1|暇:na|に|[店員が]＿[外を眺めている]。|Продавец от скуки смотрит на улицу.|The shop assistant is gazing outside, looking bored.
-4|s2|切れ/切れる|だ|[見て。]この糸、[今にも]＿よ。|Смотри, эта нитка вот-вот порвётся.|Look, this thread is about to snap.
-4|s3|よさ/いい|な|[窓からのぞくと、]感じの＿店だった。|Я заглянул в окно: заведение показалось приятным.|I looked in through the window, and it seemed a nice place.
+3|s1|暇:na|に|[店員が]＿[外を眺めている]。|Продавец от скуки смотрит на улицу.|The shop assistant is gazing outside, looking bored.
+3|s2|切れ/切れる|だ|[見て。]この糸、[今にも]＿よ。|Смотри, эта нитка вот-вот порвётся.|Look, this thread is about to snap.
+3|s3|よさ/いい|な|[窓からのぞくと、]感じの＿店だった。|Я заглянул в окно: заведение показалось приятным.|I looked in through the window, and it seemed a nice place.
 4|s2|遅れ/遅れる|だった|寝坊して、[もう少しで]電車に＿。|Я проспал и чуть не опоздал на поезд.|I overslept and almost missed the train.
-4|s2|転び/転ぶ|に|雪道で[もう少しで]＿[なった]。|На заснеженной дороге я чуть не упал.|I nearly fell on the snowy road.
+3|s2|転び/転ぶ|に|雪道で[もう少しで]＿[なった]。|На заснеженной дороге я чуть не упал.|I nearly fell on the snowy road.
 4|s1|優し/優しい|な|[初めて会った]先生は、＿[目]をしていた。|У учителя, которого я увидел впервые, были добрые глаза.|The teacher, whom I met for the first time, had kind-looking eyes.
 4|s3|なさ/ない|だ|[彼の顔を見ると、]あまり元気が＿。|Судя по его лицу, сил у него немного.|From the look on his face, he doesn't have much energy.
 4|s1|丈夫:na|な|[店で]＿かばんを[見つけた]ので、買った。|Я нашёл в магазине прочную на вид сумку и купил её.|I found a sturdy-looking bag in the shop, so I bought it.
-4|s2|始まり/始まる|だ|[会場が暗くなった。今にも]映画が＿。|В зале погас свет. Фильм вот-вот начнётся.|The lights have gone down. The film is about to start.
-3|s2|倒れ/倒れる|だ|[古い塀が傾いて、今にも]＿。|Старый забор накренился и вот-вот рухнет.|The old wall is leaning and about to collapse.
-3|s2|溢れ/溢れる|だ|[早く止めて！]お風呂のお湯が[今にも]＿よ。|Скорее закрой кран! Вода из ванны вот-вот перельётся.|Turn it off, quick! The bath is about to overflow.
-3|s1|悔し/悔しい|に|試合に負けた選手は、＿[唇をかんだ]。|Проигравший спортсмен с досадой закусил губу.|The defeated player bit his lip in frustration.
-3|s1|眠/眠い|な|弟は＿[目をこすりながら]、起きてきた。|Брат вышел, сонно потирая глаза.|My brother got up, rubbing his sleepy eyes.
+3|s2|始まり/始まる|だ|[会場が暗くなった。今にも]映画が＿。|В зале погас свет. Фильм вот-вот начнётся.|The lights have gone down. The film is about to start.
+2|s2|倒れ/倒れる|だ|[古い塀が傾いて、今にも]＿。|Старый забор накренился и вот-вот рухнет.|The old wall is leaning and about to collapse.
+2|s2|溢れ/溢れる|だ|[早く止めて！]お風呂のお湯が[今にも]＿よ。|Скорее закрой кран! Вода из ванны вот-вот перельётся.|Turn it off, quick! The bath is about to overflow.
+2|s1|悔し/悔しい|に|試合に負けた選手は、＿[唇をかんだ]。|Проигравший спортсмен с досадой закусил губу.|The defeated player bit his lip in frustration.
+4|s1|眠/眠い|な|弟は＿[目をこすりながら]、起きてきた。|Брат вышел, сонно потирая глаза.|My brother got up, rubbing his sleepy eyes.
 3|s2|破れ/破れる|だ|[詰めすぎて、]この袋は[今にも]＿。|Пакет набит до отказа и вот-вот порвётся.|This bag is so overstuffed it's about to tear.
-3|s2|終わり/終わる|に|仕事が多すぎて、[今日中には]＿[ない]。|Работы столько, что сегодня её вряд ли закончить.|There is so much work that it is unlikely to be finished today.
-3|s2|死に/死ぬ|だった|[あのときは]おなかがすいて、[もう少しで]＿。|Тогда я чуть не умер с голоду.|I was so hungry then that I nearly died.
+4|s2|終わり/終わる|に|仕事が多すぎて、[今日中には]＿[ない]。|Работы столько, что сегодня её вряд ли закончить.|There is so much work that it is unlikely to be finished today.
+4|s2|死に/死ぬ|だった|[あのときは]おなかがすいて、[もう少しで]＿。|Тогда я чуть не умер с голоду.|I was so hungry then that I nearly died.
 3|s1|自信がなさ/自信がない|な@D,R,xD|彼は＿[声で]答えた。|Он ответил неуверенным голосом.|He answered in an unconfident voice.
 3|s1|幸せ:na|な|[結婚式の写真の]二人は、とても＿[顔]をしている。|На свадебной фотографии у них очень счастливые лица.|The couple in the wedding photo look very happy.
 3|s2|吹き出し/吹き出す|に|友達の変な顔を見て、[思わず]＿[なった]。|Я увидел смешную гримасу друга и чуть не прыснул.|I saw my friend's funny face and nearly burst out laughing.
 2|s2|崩れ/崩れる|な|積み上げた本が[今にも]＿[ので、手で押さえた]。|Стопка книг грозила развалиться, и я придержал её рукой.|The pile of books was about to collapse, so I held it with my hand.
 2|s1|気まず/気まずい|に|二人は＿[目をそらした]。|Оба неловко отвели глаза.|The two of them awkwardly looked away.
-2|s1|窮屈:na|に|息子は、小さくなった制服を＿[着ている]。|Сын ходит в форме, которая стала ему мала и явно жмёт.|My son is wearing a uniform he has outgrown, and it looks tight.
+1|s1|窮屈:na|に|息子は、小さくなった制服を＿[着ている]。|Сын ходит в форме, которая стала ему мала и явно жмёт.|My son is wearing a uniform he has outgrown, and it looks tight.
 2|s2|あきらめ/あきらめる|に|あの頑固な父は、[何を言っても]＿[ない]。|Мой упрямый отец вряд ли сдастся, что ему ни говори.|My stubborn father is not likely to give up, whatever you say.
-2|s2|爆発し/爆発する|だった|[あのときは]怒りが[今にも]＿。|Тогда я от злости едва не взорвался.|I was so angry then that I was about to explode.
-2|s1|退屈:na|に|学生は＿[あくびをした]。|Студент скучающе зевнул.|The student yawned, looking bored.
+3|s2|爆発し/爆発する|だった|[あのときは]怒りが[今にも]＿。|Тогда я от злости едва не взорвался.|I was so angry then that I was about to explode.
+3|s1|退屈:na|に|学生は＿[あくびをした]。|Студент скучающе зевнул.|The student yawned, looking bored.
 1|s2|途絶え/途絶える|だ|[患者の]息は弱く、[今にも]＿。|Дыхание больного слабое и вот-вот прервётся.|The patient's breathing is weak and about to stop.
 1|s1|誇らし/誇らしい|に|優勝した選手は、＿[メダルを掲げた]。|Победитель гордо поднял медаль.|The winner proudly held up the medal.
 1|s1|不服:na|な|部下は＿[顔で]うなずいた。|Подчинённый кивнул с недовольным видом.|The subordinate nodded, looking dissatisfied.

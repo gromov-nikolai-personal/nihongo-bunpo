@@ -16,6 +16,9 @@
 - В предложениях и объяснениях возможны ошибки.
 - По условиям Anthropic права на сгенерированный текст, если они есть, передаются пользователю ([условия для частных лиц](licenses/anthropic-consumer-terms.txt), [коммерческие условия](licenses/anthropic-commercial-terms.txt)).
 
+### Уровни JLPT
+Уровни слов сверены со списком [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) ([MIT](licenses/open-anki-jlpt-decks-MIT.txt), © 2020 Jamie Sinclair), в основе которого списки tanos.co.uk. Официального списка слов JLPT нет, поэтому уровни приблизительные. Часть уровней поставлена на глаз: слова, которых в списке нет, и отступления от него. Копия списка лежит в `data/jlpt.txt` и в приложение не входит.
+
 ### Фуригана
 Чтения строятся при сборке программой [kuromoji.js](https://github.com/takuyaa/kuromoji.js) 0.1.2 (Apache 2.0) со словарём mecab-ipadic 2.7.0-20070801 (© Nara Institute of Science and Technology). Часть чтений исправлена вручную в `tools/readings.json`. Сама программа и словарь в приложение не входят.
 
@@ -43,6 +46,9 @@ What the app uses and where it comes from. The license texts are in [`licenses/`
 - The sentences and explanations may contain mistakes.
 - Under Anthropic's terms, any rights in the generated text are assigned to the user ([consumer terms](licenses/anthropic-consumer-terms.txt), [commercial terms](licenses/anthropic-commercial-terms.txt)).
 
+### JLPT levels
+Word levels are checked against the [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) list ([MIT](licenses/open-anki-jlpt-decks-MIT.txt), © 2020 Jamie Sinclair), which is based on the tanos.co.uk lists. There is no official JLPT word list, so the levels are approximate. Some were set by judgment: words missing from the list and deliberate departures from it. A copy of the list is in `data/jlpt.txt` and is not part of the app.
+
 ### Furigana
 Readings are generated at build time by [kuromoji.js](https://github.com/takuyaa/kuromoji.js) 0.1.2 (Apache 2.0) with the mecab-ipadic 2.7.0-20070801 dictionary (© Nara Institute of Science and Technology). Some readings are corrected by hand in `tools/readings.json`. Neither the program nor the dictionary is part of the app.
 
@@ -65,6 +71,7 @@ The app uses the device's fonts, and the project contains no font files. The sit
 **制作：** グロモフ・ニコライ
 
 - **例文**：練習用の日本語の文は、Claude（Anthropic）で生成しました。教科書や既存のコーパスからの引用ではありません。プログラム・説明・翻訳もClaudeを使って作りました。間違いが含まれている可能性があります。
+- **JLPTのレベル**：言葉のレベルは [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks)（[MIT](licenses/open-anki-jlpt-decks-MIT.txt)、© 2020 Jamie Sinclair。もとは tanos.co.uk の一覧）と照らし合わせています。JLPTの公式の単語一覧はないため、目安です。一覧にない言葉などは独自の判断で決めました。一覧の写しは `data/jlpt.txt` にあり、アプリには含まれていません。
 - **ふりがな**：ビルド時に [kuromoji.js](https://github.com/takuyaa/kuromoji.js) 0.1.2（Apache 2.0）と mecab-ipadic 2.7.0-20070801（© 奈良先端科学技術大学院大学）で作り、一部を手作業で直しています。どちらもアプリには含まれていません。
 - **読み上げ**：端末やブラウザにある合成音声を、ブラウザの標準機能（Web Speech API）で使います。人の声の録音ではありません。音声の権利は Apple・Google・Microsoft などの提供元にあります。音声や録音はこのプロジェクトに含まれず、アプリがダウンロードや録音をすることもありません。インターネットを使う音声では、文が提供元に送られます。音声を録音して公開する場合は、先に提供元の条件を確認してください。
 - **フォント**：端末のフォントを使っています。

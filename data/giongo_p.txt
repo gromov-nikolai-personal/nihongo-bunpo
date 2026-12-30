@@ -2,7 +2,7 @@
 2|コツコツ|[毎日少しずつ]、＿[と勉強を続けた]。|упорно, понемногу; стук каблуков|steadily, bit by bit; tapping|地道に努力する様子。固い物が当たる音|Он упорно учился, каждый день понемногу.|He kept studying steadily, a little every day.
 2|せっせと|[ありが]＿[と][食べ物を運んでいる]。|усердно, без устали|diligently, busily|休まず一生懸命する様子|Муравьи усердно таскают еду.|The ants are busily carrying food.
 2|あくせく|[お金のために]＿[と働く]。|надрываться, крутиться как белка в колесе|toiling away|余裕なく忙しく働く様子|Надрываться на работе ради денег.|I toil away for money.
-2|のんびり|[休日は][温泉で]＿[したい]。|неспешно, расслабленно|relaxed, at leisure|急がず、ゆったりする様子|В выходной хочу расслабиться на горячих источниках.|I want to relax at a hot spring on my day off.
+3|のんびり|[休日は][温泉で]＿[したい]。|неспешно, расслабленно|relaxed, at leisure|急がず、ゆったりする様子|В выходной хочу расслабиться на горячих источниках.|I want to relax at a hot spring on my day off.
 2|きっぱり|[誘いを]＿[と断った]。|решительно, наотрез|flatly, firmly|はっきり決めて言う様子|Я наотрез отказался от приглашения.|I flatly turned down the invitation.
 2|じっくり|[時間をかけて]＿[考えたい]。|обстоятельно, вдумчиво|thoroughly, taking one's time|時間をかけて丁寧にする様子|Хочу подумать обстоятельно, не торопясь.|I want to take my time and think it through.
 3|じっと!|[写真を撮るから]、[動かないで]＿[していて]。|неподвижно; пристально|still, motionless; staring|動かない様子|Я фотографирую, стой не двигаясь.|I am taking a photo, so stay still.
@@ -10,7 +10,7 @@
 2|じろりと|[遅刻した私を]、[先生は]＿[にらんだ]。|смерить сердитым взглядом|with a glare|鋭く見る様子|Учитель смерил меня, опоздавшего, взглядом.|The teacher glared at me for being late.
 2|キョロキョロ|[道に迷って]、[周りを]＿[見回した]。|озираться по сторонам|looking around restlessly|落ち着かずに周りを見る様子|Я заблудился и озирался по сторонам.|I was lost and looked all around.
 2|まじまじ|[珍しい物なので]、＿[と見つめた]。|во все глаза|staring intently|目を離さずよく見る様子|Вещь редкая, и я уставился на неё во все глаза.|It was so unusual that I stared at it intently.
-2|うっかり|[傘を][電車に]＿[忘れてきた]。|по рассеянности|carelessly, absent-mindedly|注意が足りない様子|Я по рассеянности забыл зонт в поезде.|I carelessly left my umbrella on the train.
+3|うっかり|[傘を][電車に]＿[忘れてきた]。|по рассеянности|carelessly, absent-mindedly|注意が足りない様子|Я по рассеянности забыл зонт в поезде.|I carelessly left my umbrella on the train.
 2|ちゃっかり|[弟は]＿[していて]、[いつも一番いい席に座る]。|ловкий, себе на уме|shrewd, looking out for oneself|自分の得になるように上手にする様子|Брат себе на уме: всегда занимает лучшее место.|My brother is shrewd and always takes the best seat.
 2|おっとり|[彼女は][怒ったことがない]、＿[した人だ]。|спокойный, кроткий|calm and gentle|落ち着いて穏やかな様子|Она спокойный человек и никогда не сердится.|She is a gentle person who never gets angry.
 2|サバサバ|[彼女は]＿[していて]、[嫌なことをすぐ忘れる]。|лёгкий в общении, не держит обид|easy-going, not dwelling on things|性格がさっぱりしている様子|У неё лёгкий характер, плохое сразу забывает.|She is easy-going and forgets bad things quickly.
@@ -23,7 +23,7 @@
 2|ポイと|[ごみを][道に]＿[捨てるな]。|небрежно швырнуть|tossing away|軽く投げる様子|Не бросай мусор на дорогу.|Do not toss rubbish on the road.
 2|ポンポン|[彼は][アイデアを]＿[と出す]。|один за другим, живо; похлопывать|one after another; patting|次々に勢いよく出る様子。軽くたたく音|Он выдаёт идеи одну за другой.|He comes up with ideas one after another.
 2|ひょっこり|[十年前に別れた友達が]、＿[訪ねてきた]。|нежданно-негаданно|unexpectedly turning up|予想しないときに現れる様子|Нежданно зашёл друг, с которым мы расстались десять лет назад.|A friend I had not seen for ten years turned up unexpectedly.
-2|ばったり|[駅で][昔の先生に]＿[会った]。|случайно (встретить); рухнуть|by chance, running into; collapsing|偶然会う様子。急に倒れる様子|На станции я случайно встретил старого учителя.|I ran into my old teacher at the station.
+3|ばったり|[駅で][昔の先生に]＿[会った]。|случайно (встретить); рухнуть|by chance, running into; collapsing|偶然会う様子。急に倒れる様子|На станции я случайно встретил старого учителя.|I ran into my old teacher at the station.
 2|とことん|[納得するまで]、＿[話し合おう]。|до самого конца|thoroughly, to the very end|最後まで徹底的にする様子|Давай обсудим всё до конца, пока не договоримся.|Let's talk it through to the end until we agree.
 2|しぶしぶ|[母に言われて]、＿[部屋を片付けた]。|нехотя|reluctantly|嫌だが仕方なくする様子|Мама велела, и я нехотя прибрал комнату.|Told by my mother, I reluctantly tidied my room.
 2|いやいや|[行きたくないのに]、＿[歯医者に行った]。|через силу, против воли|unwillingly|嫌だと思いながらする様子|Идти не хотелось, но я через силу пошёл к зубному.|I did not want to go, but I went to the dentist unwillingly.

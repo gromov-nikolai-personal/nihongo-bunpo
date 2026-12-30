@@ -25,17 +25,17 @@
 2|クネクネ|[山の道は]＿[と][曲がっている]。|извилистый|winding, twisting|何度も曲がっている様子|Горная дорога извилистая.|The mountain road twists and winds.
 2|ジグザグ|[山道を]＿[に][曲がりながら登った]。|зигзагом|zigzag|何度も鋭く曲がる様子|Мы поднимались по горе зигзагами.|We climbed the mountain path in zigzags.
 2|ピンと|[ロープを]＿[張ってください]。|туго натянуто|taut, stretched tight|まっすぐ強く張る様子|Натяните верёвку туго.|Please pull the rope taut.
-2|きちんと!|[脱いだ靴は]＿[並べなさい]。|аккуратно, как положено|neatly, properly|整っていて正しい様子|Снял обувь, поставь её аккуратно.|Line up your shoes neatly after taking them off.
-2|ちゃんと!|[食事の前に]＿[手を洗いなさい]。|как следует|properly|正しく、間違いなくする様子|Как следует помой руки перед едой.|Wash your hands properly before eating.
+3|きちんと!|[脱いだ靴は]＿[並べなさい]。|аккуратно, как положено|neatly, properly|整っていて正しい様子|Снял обувь, поставь её аккуратно.|Line up your shoes neatly after taking them off.
+3|ちゃんと!|[食事の前に]＿[手を洗いなさい]。|как следует|properly|正しく、間違いなくする様子|Как следует помой руки перед едой.|Wash your hands properly before eating.
 2|ピシッと|[スーツを]＿[着こなしている]。|безупречно, с иголочки|sharply, smartly dressed|姿や態度が整っている様子|Костюм сидит на нём безупречно.|He wears his suit sharply.
-2|しっかり!|[手すりに]＿[つかまってください]。|крепко, надёжно|firmly, securely|強く、確かな様子|Крепко держитесь за поручень.|Please hold the handrail firmly.
+4|しっかり!|[手すりに]＿[つかまってください]。|крепко, надёжно|firmly, securely|強く、確かな様子|Крепко держитесь за поручень.|Please hold the handrail firmly.
 2|がっちり|[二人は]＿[と握手した]。|крепко, накрепко|firmly, solidly|強く組み合う様子|Они крепко пожали руки.|The two shook hands firmly.
 2|ぎゅっと|[母は][子供を]＿[抱きしめた]。|крепко (обнять, сжать)|tightly|強く締めたり握ったりする様子|Мама крепко обняла ребёнка.|The mother hugged her child tightly.
 2|ちぐはぐ|[左右の靴下が]＿[だ]。|разный, невпопад|mismatched|合っていない様子|Носки на ногах разные.|My socks are mismatched.
 2|まちまち|[集まった人の][年齢は]＿[だ]。|разный, кто как|varied, diverse|それぞれ違う様子|Возраст собравшихся самый разный.|The people who gathered are of various ages.
 2|うねうね|[川が]＿[と][曲がって流れる]。|извиваясь волнами|meandering|波のように曲がる様子|Река течёт, извиваясь.|The river meanders along.
-2|そっくり!|[妹は][母に]＿[だ]。|как две капли воды; целиком|exactly alike; entirely|とてもよく似ている様子。全部|Сестра как две капли воды похожа на маму.|My sister looks exactly like our mother.
-2|すっかり!|[約束を]＿[忘れていた]。|совсем, полностью|completely|全部、完全に|Я совсем забыл о встрече.|I had completely forgotten the appointment.
+3|そっくり!|[妹は][母に]＿[だ]。|как две капли воды; целиком|exactly alike; entirely|とてもよく似ている様子。全部|Сестра как две капли воды похожа на маму.|My sister looks exactly like our mother.
+4|すっかり!|[約束を]＿[忘れていた]。|совсем, полностью|completely|全部、完全に|Я совсем забыл о встрече.|I had completely forgotten the appointment.
 3|ぴたりと|[占いが]＿[当たった]。|точно; разом (остановиться)|exactly; dead (stop)|少しも違わない様子。急に止まる様子|Предсказание точно сбылось.|The fortune came exactly true.
 2|チラホラ|[桜の花が]＿[と][咲き始めた]。|кое-где, понемногу|here and there|少しずつ、あちこちにある様子|Кое-где начала зацветать сакура.|Cherry blossoms have begun to bloom here and there.
 2|ちらりと|[カーテンの隙間から][顔が]＿[見えた]。|мельком|in a glimpse|ほんの少し見える様子|В щёлке между шторами мелькнуло лицо.|I caught a glimpse of a face through the curtains.

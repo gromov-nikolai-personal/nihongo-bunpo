@@ -6,7 +6,7 @@
 2|ハラハラ|[サーカスの綱渡りを]＿[しながら見た]。|замирать от страха за кого-то|in suspense, anxious|危なくて心配する様子|Я с замиранием сердца смотрел на канатоходца.|I watched the tightrope walker with my heart in my mouth.
 2|ソワソワ|[合格発表の日]、弟は[朝から]＿[していた]。|не находить себе места|restless, fidgety|気持ちが落ち着かない様子|В день объявления результатов брат с утра не находил себе места.|On the day the results came out, my brother was restless from morning.
 2|ビクビク|[怒られるのではないかと]、＿[している]。|трястись от страха|nervous, timid with fear|怖くて落ち着かない様子|Я трясусь: вдруг меня отругают.|I am nervous that I will be told off.
-3|びっくり|[急に名前を呼ばれて]、＿[した]。|удивиться, испугаться от неожиданности|surprised, startled|急なことに驚く様子|Меня вдруг окликнули, и я вздрогнул от неожиданности.|I was startled when my name was suddenly called.
+4|びっくり|[急に名前を呼ばれて]、＿[した]。|удивиться, испугаться от неожиданности|surprised, startled|急なことに驚く様子|Меня вдруг окликнули, и я вздрогнул от неожиданности.|I was startled when my name was suddenly called.
 4|がっかり|[試合が中止になって]、＿[した]。|разочароваться|disappointed|期待が外れて残念な様子|Матч отменили, и я огорчился.|The match was cancelled and I was disappointed.
 3|ほっと|[試験が終わって]、＿[した]。|вздохнуть с облегчением|relieved|安心する様子|Экзамен закончился, и я вздохнул с облегчением.|The exam was over and I felt relieved.
 2|むっと|[失礼なことを言われて]、＿[した]。|рассердиться, надуться|offended, sullen|急に怒りを感じる様子|Мне нагрубили, и я обиделся.|I was offended by the rude remark.
@@ -31,7 +31,7 @@
 2|ドギマギ|[好きな人に話しかけられて]、＿[した]。|смутиться и растеряться|flustered, bashful|予想外のことに慌てる様子|Со мной заговорил тот, кто мне нравится, и я смутился.|I got flustered when the person I like spoke to me.
 2|キョトンと|[質問の意味が分からず]、＿[している]。|недоумённо хлопать глазами|with a blank look|意味が分からず、目を開いている様子|Он не понял вопроса и недоумённо смотрит.|He did not understand the question and has a blank look.
 2|すっきり|[悩みを全部話したら]、[気持ちが]＿[した]。|стало легко, ясно; опрятно, просто|refreshed, clear; neat|余計なものがなく気持ちいい様子|Я выговорился, и на душе стало легко.|I felt so much lighter after talking about all my worries.
-2|さっぱり!|[お風呂に入って]、＿[した]。|освежиться; совсем (не)|refreshed; not at all|清潔で気持ちいい様子。全く|Я принял ванну и освежился.|I took a bath and felt refreshed.
+3|さっぱり!|[お風呂に入って]、＿[した]。|освежиться; совсем (не)|refreshed; not at all|清潔で気持ちいい様子。全く|Я принял ванну и освежился.|I took a bath and felt refreshed.
 2|モヤモヤ|[彼の返事があいまいで]、[気持ちが]＿[する]。|неясный осадок на душе|uneasy, unresolved, hazy|はっきりせず、すっきりしない様子|Он ответил уклончиво, и на душе неясный осадок.|His vague reply left me with an uneasy feeling.
 1|うんざり|[毎日同じ話を聞かされて]、もう＿[だ]。|надоесть до смерти|fed up, sick of|飽きて嫌になる様子|Каждый день слушаю одно и то же, уже надоело.|I hear the same story every day and I am fed up.
 2|げんなり|[また残業だと聞いて]、＿[した]。|пасть духом, потерять охоту|dismayed, losing all energy|嫌になって元気をなくす様子|Услышав, что снова переработка, я пал духом.|I was dismayed to hear there was overtime again.

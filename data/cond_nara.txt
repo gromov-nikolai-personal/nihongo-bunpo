@@ -11,22 +11,22 @@
 4|n1|飲む|.|コーヒーを＿、[駅前の喫茶店がおすすめです]。|Если пить кофе, советую кафе у станции.|If you're having coffee, I recommend the café by the station.
 4|n1|借りる|.|アパートを＿、[この町が安くていいですよ]。|Если снимать квартиру, то в этом районе: дёшево и хорошо.|If you're renting a flat, this town is cheap and good.
 3|n1|飼う|.|マンションで＿、[犬より猫のほうがいい]。|Если заводить питомца в квартире, то лучше кошку, чем собаку.|If you're keeping a pet in a flat, a cat is better than a dog.
-3|n1|始める|.|何か運動を＿、[水泳がおすすめです]。|Если начинать заниматься спортом, советую плавание.|If you're going to take up a sport, I recommend swimming.
-3|n1|贈る|.|母の日に花を＿、[やっぱりカーネーションでしょう]。|Если дарить цветы на День матери, то, конечно, гвоздики.|If you're giving flowers for Mother's Day, it has to be carnations.
-3|n1|登る|.|富士山に＿、[七月か八月がいい]。|Если подниматься на Фудзи, то в июле или августе.|If you're climbing Mt Fuji, July or August is best.
-3|n1|住む|.|東京に＿、[静かな所がいいなあ]。|Если жить в Токио, то хотелось бы в тихом месте.|If I'm going to live in Tokyo, I'd like somewhere quiet.
-3|n1|頼む|.|翻訳を＿、[林さんが適任だと思う]。|Если поручать перевод, то, думаю, лучше всех подойдёт Хаяси.|If you want a translation done, I think Hayashi is the right person.
-3|n1|勉強する|.|静かに＿、[図書館が一番だ]。|Если заниматься в тишине, лучше всего библиотека.|If you want to study quietly, the library is best.
+4|n1|始める|.|何か運動を＿、[水泳がおすすめです]。|Если начинать заниматься спортом, советую плавание.|If you're going to take up a sport, I recommend swimming.
+2|n1|贈る|.|母の日に花を＿、[やっぱりカーネーションでしょう]。|Если дарить цветы на День матери, то, конечно, гвоздики.|If you're giving flowers for Mother's Day, it has to be carnations.
+4|n1|登る|.|富士山に＿、[七月か八月がいい]。|Если подниматься на Фудзи, то в июле или августе.|If you're climbing Mt Fuji, July or August is best.
+4|n1|住む|.|東京に＿、[静かな所がいいなあ]。|Если жить в Токио, то хотелось бы в тихом месте.|If I'm going to live in Tokyo, I'd like somewhere quiet.
+2|n1|頼む|.|翻訳を＿、[林さんが適任だと思う]。|Если поручать перевод, то, думаю, лучше всех подойдёт Хаяси.|If you want a translation done, I think Hayashi is the right person.
+4|n1|勉強する|.|静かに＿、[図書館が一番だ]。|Если заниматься в тишине, лучше всего библиотека.|If you want to study quietly, the library is best.
 3|n1|払う|.|カードで＿、[あちらのレジです]。|Если платите картой, то вон в той кассе.|If you're paying by card, it's that till over there.
-3|n1|建てる|.|家を＿、[木の家がいい]。|Если строить дом, то деревянный.|If I'm going to build a house, I want a wooden one.
-3|n1|送る|.|急ぎの荷物を＿、[速達が確実です]。|Если отправлять срочную посылку, надёжнее экспресс-почтой.|If you're sending an urgent parcel, express mail is reliable.
+4|n1|建てる|.|家を＿、[木の家がいい]。|Если строить дом, то деревянный.|If I'm going to build a house, I want a wooden one.
+2|n1|送る|.|急ぎの荷物を＿、[速達が確実です]。|Если отправлять срочную посылку, надёжнее экспресс-почтой.|If you're sending an urgent parcel, express mail is reliable.
 2|n1|転職する|.|＿、[三十代前半までが有利だと言われている]。|Говорят, менять работу выгоднее лет до тридцати пяти.|If you're going to change jobs, they say it's easier before your mid-thirties.
 2|n1|投資する|.|＿、[余裕のあるお金だけにするべきだ]。|Если инвестировать, то только свободные деньги.|If you're going to invest, you should use only spare money.
 2|n1|撮影する|.|夜景を＿、[三脚が必要だ]。|Чтобы снимать ночной город, нужен штатив.|If you're photographing a night view, you need a tripod.
 2|n1|訪れる|.|この寺を＿、[人の少ない早朝がいい]。|Если посещать этот храм, то ранним утром, пока мало людей.|If you're visiting this temple, early morning is best, when it's quiet.
-2|n1|議論する|.|この問題を＿、[正確なデータが欠かせない]。|Чтобы обсуждать этот вопрос, нужны точные данные.|If we're going to discuss this issue, accurate data is essential.
+3|n1|議論する|.|この問題を＿、[正確なデータが欠かせない]。|Чтобы обсуждать этот вопрос, нужны точные данные.|If we're going to discuss this issue, accurate data is essential.
 5|n2|出かける|.|「ちょっと散歩に行ってくる。」「＿、[傘を持っていって]。」|«Пойду прогуляюсь». «Если уходишь, возьми зонт».|"I'm going for a walk." "If you're going out, take an umbrella."
-4|n2|行く|.|海外へ＿、[その前に]パスポートを[取らなければなりません]。|Если собираетесь за границу, сначала надо получить паспорт.|If you're going abroad, you need to get a passport first.
+3|n2|行く|.|海外へ＿、[その前に]パスポートを[取らなければなりません]。|Если собираетесь за границу, сначала надо получить паспорт.|If you're going abroad, you need to get a passport first.
 5|n2|飲む|.|お酒を＿、[車で来ないでください]。|Если будете пить, не приезжайте на машине.|If you're going to drink, please don't come by car.
 5|n2|来る|.|明日うちに＿、[来る前に電話してください]。|Если завтра придёте ко мне, позвоните заранее.|If you're coming to my place tomorrow, please call before you come.
 4|n2|寝る|.|もう＿、[先に歯を磨きなさい]。|Если уже ложишься, сначала почисти зубы.|If you're going to bed, brush your teeth first.
@@ -38,17 +38,17 @@
 3|n2|引っ越す|.|来月＿、[今のうちに荷物をまとめておきなさい]。|Если в следующем месяце переезжаешь, собери вещи уже сейчас.|If you're moving next month, pack your things now.
 3|n2|受ける|.|試験を＿、[今月中に申し込んでおいてください]。|Если будете сдавать экзамен, запишитесь в этом месяце.|If you're taking the exam, please register by the end of this month.
 3|n2|遅れる|.|＿、[前もって連絡してください]。|Если будете опаздывать, предупредите заранее.|If you're going to be late, please let us know beforehand.
-3|n2|登る|.|冬の山に＿、[十分に準備してから行きなさい]。|Если идёшь зимой в горы, сначала хорошенько подготовься.|If you're climbing a mountain in winter, prepare well before you go.
+4|n2|登る|.|冬の山に＿、[十分に準備してから行きなさい]。|Если идёшь зимой в горы, сначала хорошенько подготовься.|If you're climbing a mountain in winter, prepare well before you go.
 3|n2|欠席する|.|明日の会議を＿、[今日中に知らせてください]。|Если завтра не будете на совещании, сообщите сегодня.|If you're going to miss tomorrow's meeting, please let me know today.
-3|n2|けんかする|.|＿、[外でやってくれ]。|Если собрались ругаться, идите на улицу.|If you're going to fight, do it outside.
-3|n2|結婚する|.|彼と＿、[その前に]両親に[紹介しなさい]。|Если выходишь за него замуж, сначала познакомь его с родителями.|If you're going to marry him, introduce him to your parents first.
+4|n2|けんかする|.|＿、[外でやってくれ]。|Если собрались ругаться, идите на улицу.|If you're going to fight, do it outside.
+4|n2|結婚する|.|彼と＿、[その前に]両親に[紹介しなさい]。|Если выходишь за него замуж, сначала познакомь его с родителями.|If you're going to marry him, introduce him to your parents first.
 3|n2|辞める|.|会社を＿、[その前に次の仕事を探しておいたほうがいい]。|Если увольняешься, лучше заранее найти новую работу.|If you're quitting your job, you'd better find the next one first.
 3|n2|貸す|.|人にお金を＿、[返ってこないつもりで貸しなさい]。|Если даёшь деньги в долг, давай так, будто их не вернут.|If you lend people money, do it assuming it won't come back.
-3|n2|運転する|.|夜遅くまで＿、[途中で必ず休んでください]。|Если ведёте машину допоздна, обязательно отдыхайте по дороге.|If you're driving until late at night, be sure to take breaks on the way.
-2|n2|反対する|.|＿、[その理由をはっきり述べてください]。|Если вы против, чётко назовите причину.|If you object, please state your reason clearly.
+4|n2|運転する|.|夜遅くまで＿、[途中で必ず休んでください]。|Если ведёте машину допоздна, обязательно отдыхайте по дороге.|If you're driving until late at night, be sure to take breaks on the way.
+3|n2|反対する|.|＿、[その理由をはっきり述べてください]。|Если вы против, чётко назовите причину.|If you object, please state your reason clearly.
 2|n2|契約する|.|＿、[事前に内容をよく確認しておくべきだ]。|Если заключаешь договор, следует заранее внимательно проверить условия.|If you're signing a contract, you should check the terms carefully beforehand.
 2|n2|参加する|.|大会に＿、[事前の登録が必要です]。|Для участия в соревнованиях нужна предварительная регистрация.|If you're taking part in the tournament, you need to register in advance.
-2|n2|留学する|.|＿、[出発までに語学力をつけておきたい]。|Если ехать учиться за границу, хочется подтянуть язык до отъезда.|If I'm going to study abroad, I want to build up my language skills before I leave.
+3|n2|留学する|.|＿、[出発までに語学力をつけておきたい]。|Если ехать учиться за границу, хочется подтянуть язык до отъезда.|If I'm going to study abroad, I want to build up my language skills before I leave.
 2|n2|献血する|.|＿、[前の晩に十分な睡眠を取っておいてください]。|Если собираетесь сдавать кровь, хорошо выспитесь накануне.|If you're giving blood, please get plenty of sleep the night before.
 1|n1|起業する|.|＿、[綿密な計画が欠かせない]。|Если открывать своё дело, без тщательного плана не обойтись.|If you're going to start a business, a meticulous plan is essential.
 1|n1|隠居する|.|＿、[温暖な土地がいい]。|Если уходить на покой, то в тёплые края.|If I'm going to retire from the world, I'd like somewhere warm.

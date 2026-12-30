@@ -1,5 +1,5 @@
 # уровень|схема|хвост|предложение|X (кто даёт или делает)|Y (кто получает)|RU|EN    схема: 1 вещь, 2 действие 〜て, 3 ловушка
-5|m1|ました|[私は]、[友達から]誕生日のプレゼントを＿。|友達|私|Я получил от друга подарок на день рождения.|I got a birthday present from my friend.
+4|m1|ました|[私は]、[友達から]誕生日のプレゼントを＿。|友達|私|Я получил от друга подарок на день рождения.|I got a birthday present from my friend.
 5|m1|ました|[妹は]、[兄から]古い自転車を＿。|兄|妹|Сестра получила от брата старый велосипед.|My little sister got an old bicycle from our older brother.
 5|m1|ました|[私は]、昨日[母から]手紙を＿。|母|私|Вчера я получил письмо от мамы.|I got a letter from my mother yesterday.
 5|m1|ました|この本は、[友達から]＿。|友達|私|Эту книгу мне дал друг.|I got this book from a friend.
@@ -15,19 +15,19 @@
 4|m1|た|[弟は]、[友達から]お菓子を＿。|友達|弟|Друг угостил моего брата сладостями.|My little brother got some sweets from a friend.
 4|m2|た|[パソコンが壊れたので、]友達[に]直して＿。|友達|私|Компьютер сломался, и друг мне его починил.|My computer broke, so I had a friend fix it.
 4|m2|た|[引っ越しが大変だったので、]兄[に]来て＿。|兄|私|Переезд был тяжёлым, и я попросил брата прийти.|Moving was hard work, so I got my older brother to come.
-4|m1|て|[友達から]子猫を＿、[今、うちで]飼っている。|友達|私|Друг отдал мне котёнка, теперь он живёт у нас.|I got a kitten from a friend and now keep it at home.
+3|m1|て|[友達から]子猫を＿、[今、うちで]飼っている。|友達|私|Друг отдал мне котёнка, теперь он живёт у нас.|I got a kitten from a friend and now keep it at home.
 3|m2|た|[道に迷ったので、]友達[に]電話で案内して＿。|友達|私|Я заблудился, и друг объяснил мне дорогу по телефону.|I got lost, so I had a friend guide me over the phone.
-3|m2|た|[朝起きられないから、]妻[に]起こして＿。|妻|私|Сам я утром не просыпаюсь, поэтому меня разбудила жена.|I can't get up in the morning, so I had my wife wake me.
+4|m2|た|[朝起きられないから、]妻[に]起こして＿。|妻|私|Сам я утром не просыпаюсь, поэтому меня разбудила жена.|I can't get up in the morning, so I had my wife wake me.
 3|m2|た|[熱があったので、]同僚[に]仕事を代わって＿。|同僚|私|У меня была температура, и коллега меня подменил.|I had a fever, so I got a colleague to take over my work.
 3|m2|ば|一人で悩まないで、友達[に]話を聞いて＿[いいのに]。|友達|あなた|Не мучайся один, попросил бы друга выслушать.|Don't worry alone. Why not get a friend to listen?
-3|m1|たら|[会社から]ボーナスを＿、旅行に行くつもりだ。|会社|私|Когда получу на работе премию, поеду путешествовать.|When I get my bonus from work, I plan to go on a trip.
+2|m1|たら|[会社から]ボーナスを＿、旅行に行くつもりだ。|会社|私|Когда получу на работе премию, поеду путешествовать.|When I get my bonus from work, I plan to go on a trip.
 3|m2|た|[日本語が不安だったので、]友人[に]通訳して＿。|友人|私|Я не был уверен в своём японском, и друг мне переводил.|I wasn't confident in my Japanese, so I had a friend interpret.
-3|m2|ない|[この荷物は一人では無理だ。]だれか[に]運んで＿[と困る]。|だれか|私|Одному этот груз не поднять. Без помощи мне не обойтись.|I can't manage this load alone. I'll be stuck unless someone carries it.
-2|m2|た|[資格を取るために、]友人[に]問題集を譲って＿。|友人|私|Чтобы сдать на сертификат, я взял у друга сборник задач.|To get my qualification, I had a friend pass on a workbook.
+4|m2|ない|[この荷物は一人では無理だ。]だれか[に]運んで＿[と困る]。|だれか|私|Одному этот груз не поднять. Без помощи мне не обойтись.|I can't manage this load alone. I'll be stuck unless someone carries it.
+3|m2|た|[資格を取るために、]友人[に]問題集を譲って＿。|友人|私|Чтобы сдать на сертификат, я взял у друга сборник задач.|To get my qualification, I had a friend pass on a workbook.
 2|m2|た|[上司に叱られて落ち込み、]同期[に]愚痴を聞いて＿。|同期|私|Начальник отругал, я расстроился, и коллега выслушал моё нытьё.|I was down after being scolded, so I had a colleague listen to me grumble.
-2|m2|た|[鍵をなくしたので、]妻[に]中からドアを開けて＿。|妻|私|Я потерял ключ, и жена открыла мне дверь изнутри.|I lost my key, so I had my wife open the door from inside.
+4|m2|た|[鍵をなくしたので、]妻[に]中からドアを開けて＿。|妻|私|Я потерял ключ, и жена открыла мне дверь изнутри.|I lost my key, so I had my wife open the door from inside.
 2|m1|た|[彼女は]、[親から]多額の援助を＿[らしい]。|親|彼女|Говорят, она получила от родителей большую помощь.|I hear she got a lot of financial help from her parents.
-2|m2|て|[私は忙しかったので、]弟[に]荷物を受け取って＿[おいた]。|弟|私|Я был занят и попросил брата получить посылку.|I was busy, so I had my brother pick up the parcel.
+3|m2|て|[私は忙しかったので、]弟[に]荷物を受け取って＿[おいた]。|弟|私|Я был занят и попросил брата получить посылку.|I was busy, so I had my brother pick up the parcel.
 1|m2|た|[泥沼の争いになったので、]友人[に]仲裁して＿。|友人|私|Спор зашёл в тупик, и я попросил друга выступить посредником.|The dispute turned ugly, so I got a friend to mediate.
 1|m2|た|[資金繰りに行き詰まり、]弟[に]融通して＿。|弟|私|У меня не сходились концы с концами, и брат ссудил мне денег.|I was in financial straits, so I had my brother lend me money.
 1|m2|た|[身の潔白を示すため、]友人[に]証言して＿。|友人|私|Чтобы доказать мою невиновность, друг дал показания.|To prove my innocence, I had a friend testify.

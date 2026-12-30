@@ -3,32 +3,32 @@
 5|r1|つく|ました|[友達が来るから、]部屋の電気[が]＿。|Придёт друг, поэтому свет в комнате уже включён.|A friend is coming, so the light in the room has been left on.
 5|r1|入る|ました|[雨の日に困らないように、]かばんに傘[が]＿。|В сумку положен зонт, чтобы не попасть впросак в дождь.|An umbrella has been put in the bag in case it rains.
 5|r1|並ぶ|ました|[パーティーのために、]テーブルにお皿[が]＿。|К вечеринке на столе расставлены тарелки.|Plates have been set out on the table for the party.
-5|r1|かかる|ました|[みんなが見るように、]壁に地図[が]＿。|На стене повешена карта, чтобы всем было видно.|A map has been hung on the wall for everyone to see.
+4|r1|かかる|ました|[みんなが見るように、]壁に地図[が]＿。|На стене повешена карта, чтобы всем было видно.|A map has been hung on the wall for everyone to see.
 5|r1|あく|ました|[暑いから、猫のために]窓[が]＿。|Жарко, поэтому окно открыто для кошки.|It's hot, so the window has been left open for the cat.
 5|r1|出る|ました|[今日使うから、]机の上に辞書[が]＿。|Словарь сегодня понадобится, поэтому он уже лежит на столе.|The dictionary has been put out on the desk because we'll use it today.
-4|r1|冷える|た|[パーティーのために、]ビール[が]＿。|К вечеринке пиво уже охлаждено.|The beer has been chilled for the party.
-4|r1|閉まる|た|[雨が入らないように、]窓[が]＿。|Окна закрыты, чтобы не залил дождь.|The windows have been shut to keep the rain out.
-4|r1|決まる|た|[会議で困らないように、][もう]話す順番[が]＿。|Порядок выступлений уже определён, чтобы на совещании не было путаницы.|The speaking order has been decided so there will be no trouble at the meeting.
+3|r1|冷える|た|[パーティーのために、]ビール[が]＿。|К вечеринке пиво уже охлаждено.|The beer has been chilled for the party.
+5|r1|閉まる|た|[雨が入らないように、]窓[が]＿。|Окна закрыты, чтобы не залил дождь.|The windows have been shut to keep the rain out.
+3|r1|決まる|た|[会議で困らないように、][もう]話す順番[が]＿。|Порядок выступлений уже определён, чтобы на совещании не было путаницы.|The speaking order has been decided so there will be no trouble at the meeting.
 4|r1|沸く|た|[すぐお茶が飲めるように、]お湯[が]＿。|Вода вскипячена, чтобы сразу можно было выпить чаю.|Hot water has been boiled so you can have tea right away.
 4|r1|集まる|た|[授業で使うために、]写真[が]＿。|Для урока собраны фотографии.|Photos have been collected for use in class.
 4|r1|直る|た|[明日使えるように、]自転車[が][もう]＿。|Велосипед уже починен, чтобы завтра на нём можно было ехать.|The bicycle has already been repaired so it can be used tomorrow.
 4|r1|消える|た|[赤ちゃんが寝られるように、]電気[が]＿。|Свет погашен, чтобы малыш мог уснуть.|The light has been turned off so the baby can sleep.
-4|r1|止まる|た|[すぐ出かけられるように、]車[が]玄関の前に＿。|Машина поставлена у входа, чтобы сразу можно было выехать.|The car has been parked at the front door so we can leave right away.
+5|r1|止まる|た|[すぐ出かけられるように、]車[が]玄関の前に＿。|Машина поставлена у входа, чтобы сразу можно было выехать.|The car has been parked at the front door so we can leave right away.
 4|r1|焼ける|た|[朝ご飯のために、]パン[が]＿。|К завтраку испечён хлеб.|Bread has been baked for breakfast.
 3|r1|温まる|た|[お客さんのために、]部屋[が]＿。|Для гостей комната натоплена.|The room has been warmed for the guests.
 3|r1|隠れる|た|[弟に食べられないように、]お菓子[が]棚の奥に＿。|Сладости спрятаны в глубине полки, чтобы не съел брат.|The sweets have been hidden at the back of the shelf so my brother won't eat them.
 3|r1|残る|た|[あとから来る人のために、]料理[が]＿。|Для тех, кто придёт позже, оставлена еда.|Food has been set aside for those coming later.
 3|r1|外れる|た|[掃除しやすいように、]カーテン[が]＿。|Шторы сняты, чтобы было удобно убирать.|The curtains have been taken down to make cleaning easier.
-3|r1|立つ|た|[車が入らないように、]道の真ん中に看板[が]＿。|Посреди дороги поставлен щит, чтобы не заезжали машины.|A sign has been put up in the middle of the road to keep cars out.
-3|r1|乾く|た|[明日着るために、]制服[が][もう]＿。|Форма уже высушена, чтобы завтра её надеть.|The uniform has already been dried to wear tomorrow.
+2|r1|立つ|た|[車が入らないように、]道の真ん中に看板[が]＿。|Посреди дороги поставлен щит, чтобы не заезжали машины.|A sign has been put up in the middle of the road to keep cars out.
+2|r1|乾く|た|[明日着るために、]制服[が][もう]＿。|Форма уже высушена, чтобы завтра её надеть.|The uniform has already been dried to wear tomorrow.
 3|r1|重なる|た|[場所を取らないように、]いす[が]＿。|Стулья сложены друг на друга, чтобы не занимали места.|The chairs have been stacked to save space.
 3|r1|混ざる|た|[食べやすいように、][先に]薬[が]ジャムに＿。|Лекарство заранее подмешано в джем, чтобы легче было съесть.|The medicine has been mixed into jam beforehand to make it easier to take.
-3|r1|切れる|た|[子供が食べやすいように、]肉[が]小さく＿。|Мясо мелко нарезано, чтобы ребёнку было удобно есть.|The meat has been cut small so the child can eat it easily.
+5|r1|切れる|た|[子供が食べやすいように、]肉[が]小さく＿。|Мясо мелко нарезано, чтобы ребёнку было удобно есть.|The meat has been cut small so the child can eat it easily.
 3|r1|変わる|た|[他人に見られないように、]パスワード[が][もう]＿。|Пароль уже сменён, чтобы никто не подсмотрел.|The password has already been changed so nobody else can see.
 2|r1|詰まる|た|[輸送中に割れないように、]箱に新聞紙[が]＿。|Коробка набита газетами, чтобы ничего не разбилось в пути.|Newspaper has been packed into the box so nothing breaks in transit.
-2|r1|広がる|た|[床が汚れないように、]新聞紙[が]＿。|Расстелены газеты, чтобы не испачкать пол.|Newspaper has been spread out to keep the floor clean.
+3|r1|広がる|た|[床が汚れないように、]新聞紙[が]＿。|Расстелены газеты, чтобы не испачкать пол.|Newspaper has been spread out to keep the floor clean.
 2|r1|挟まる|た|[すぐ開けるように、]辞書に付箋[が]＿。|В словарь вложен стикер, чтобы сразу открыть нужное место.|A sticky note has been slipped into the dictionary so it can be opened quickly.
-2|r1|加わる|た|[子供でも読めるように、]漢字に説明[が]＿。|К иероглифам добавлены пояснения, чтобы могли прочесть и дети.|Explanations have been added to the kanji so that even children can read it.
+3|r1|加わる|た|[子供でも読めるように、]漢字に説明[が]＿。|К иероглифам добавлены пояснения, чтобы могли прочесть и дети.|Explanations have been added to the kanji so that even children can read it.
 2|r1|埋まる|た|[人が落ちないように、]古い井戸[が]土で＿。|Старый колодец засыпан землёй, чтобы никто не упал.|The old well has been filled in with earth so nobody falls in.
 2|r1|固まる|た|[壊れないように、]土台[が]コンクリートで＿。|Основание укреплено бетоном, чтобы не разрушилось.|The base has been set in concrete so it won't break.
 2|r1|浮く|た|[目印にするために、]海にブイ[が]＿。|Как ориентир, в море установлен буй.|A buoy has been floated on the sea as a marker.

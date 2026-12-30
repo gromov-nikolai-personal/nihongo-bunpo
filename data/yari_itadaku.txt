@@ -9,9 +9,9 @@
 4|m1|ました|[部長から]旅行のお土産を＿。[おいしかったです]。|部長|私|Начальник угостил меня гостинцем из поездки. Было вкусно.|I received a souvenir from the department head's trip. It was delicious.
 3|m2|ました|[大学に出すため、私は]先生[に]推薦状を書いて＿。|先生|私|Для подачи в университет учитель написал мне рекомендацию.|I had my teacher write me a reference to submit to the university.
 3|m1|た|[先生から]＿アドバイスを、[私は]いつも思い出します。|先生|私|Я всегда вспоминаю совет, который получил от учителя.|I always remember the advice I received from my teacher.
-3|m2|ました|[体調が悪かったので、]部長[に]早退を認めて＿。|部長|私|Мне нездоровилось, и начальник разрешил мне уйти пораньше.|I wasn't feeling well, so I had the department head allow me to leave early.
+2|m2|ました|[体調が悪かったので、]部長[に]早退を認めて＿。|部長|私|Мне нездоровилось, и начальник разрешил мне уйти пораньше.|I wasn't feeling well, so I had the department head allow me to leave early.
 3|m2|たい|[私の結婚式で、]部長[に]スピーチをして＿と思っています。|部長|私|Я хотел бы, чтобы начальник произнёс речь на моей свадьбе.|I would like the department head to give a speech at my wedding.
-3|m1|ました|[お客様から]温かいお手紙を＿。[ありがとうございます]。|お客様|私ども|Мы получили от вас тёплое письмо. Спасибо.|We received a warm letter from you. Thank you.
+4|m1|ました|[お客様から]温かいお手紙を＿。[ありがとうございます]。|お客様|私ども|Мы получили от вас тёплое письмо. Спасибо.|We received a warm letter from you. Thank you.
 3|m2|ました|[自信がなかったので、]先生[に]発音を聞いて＿。|先生|私|Я не был уверен, и учитель послушал моё произношение.|I wasn't confident, so I had the teacher listen to my pronunciation.
 3|m1|ます|[毎年、社長から]お年玉を＿。[うれしいです]。|社長|私|Каждый год директор дарит мне деньги на Новый год. Приятно.|Every year I receive New Year's money from the president. It makes me happy.
 3|m2|ました|[機械が壊れたので、]専門家の先生[に]来て＿。|専門家の先生|私ども|Аппарат сломался, и мы пригласили специалиста.|The machine broke, so we had an expert come.
@@ -20,7 +20,7 @@
 2|m2|ました|[経験が浅いので、私は]部長[に]交渉に同席して＿。|部長|私|У меня мало опыта, и начальник присутствовал со мной на переговорах.|I lack experience, so I had the department head sit in on the negotiations.
 2|m1|ました|[このたび、審査員の先生方から]賞を＿。|審査員の先生方|私|Я получил награду от жюри.|I have received an award from the judges.
 2|m2|ました|[私の都合が悪くなったので、]お客様[に]日程を変更して＿。|お客様|私|У меня изменились планы, и клиент согласился перенести встречу.|My schedule changed, so I had the client change the date.
-2|m1|た|[社長から]＿ご指示に従い、[私が]準備を進めております。|社長|私|Я веду подготовку согласно указаниям, полученным от директора.|I am proceeding with preparations following instructions received from the president.
+3|m1|た|[社長から]＿ご指示に従い、[私が]準備を進めております。|社長|私|Я веду подготовку согласно указаниям, полученным от директора.|I am proceeding with preparations following instructions received from the president.
 2|m2|ました|[資料が見つからず、]教授[に]蔵書を見せて＿。|教授|私|Я не мог найти материалы, и профессор показал мне свою библиотеку.|I couldn't find the materials, so I had the professor show me his collection.
 1|m1|ました|[恩師から]身に余る賛辞を＿。[光栄に存じます]。|恩師|私|Мой учитель удостоил меня незаслуженной похвалы. Это большая честь.|I received undeserved praise from my former teacher. I am honoured.
 1|m2|ました|[窮状を訴え、]市長[に]便宜を図って＿。|市長|私ども|Мы рассказали о своём бедственном положении, и мэр пошёл нам навстречу.|We explained our plight and had the mayor accommodate us.

@@ -10,22 +10,22 @@
 5|o2|毎朝、犬と[公園]＿[散歩します]。|Каждое утро я гуляю с собакой по парку.|I walk in the park with my dog every morning.
 5|o3|毎朝、八時に[うち]＿[出ます]。|Каждое утро я выхожу из дома в восемь.|I leave home at eight every morning.
 5|o3|次の駅で[電車]＿[降ります]。|Я выхожу из поезда на следующей станции.|I get off the train at the next station.
-4|o1|父は旅行先で[写真]＿[撮った]。|Папа фотографировал в поездке.|My father took photos on his trip.
-4|o1|友達に借りた[傘]＿[返した]。|Я вернул зонт, который одолжил у друга.|I returned the umbrella I had borrowed from a friend.
+5|o1|父は旅行先で[写真]＿[撮った]。|Папа фотографировал в поездке.|My father took photos on his trip.
+5|o1|友達に借りた[傘]＿[返した]。|Я вернул зонт, который одолжил у друга.|I returned the umbrella I had borrowed from a friend.
 4|o1|大切な[約束]＿[忘れてしまった]。|Я забыл о важной договорённости.|I forgot an important appointment.
 4|o1|警官が[泥棒]＿[捕まえた]。|Полицейский поймал вора.|The police officer caught the thief.
-4|o1|弟は[歯]＿[磨いている]。|Брат чистит зубы.|My little brother is brushing his teeth.
-4|o2@が,と,の|鳥が[空]＿[飛んでいる]。|По небу летит птица.|A bird is flying across the sky.
-4|o2@に,と,が|この[道]＿まっすぐ[行くと]、駅がある。|Если идти прямо по этой дороге, будет станция.|If you go straight along this road, there is a station.
+5|o1|弟は[歯]＿[磨いている]。|Брат чистит зубы.|My little brother is brushing his teeth.
+5|o2@が,と,の|鳥が[空]＿[飛んでいる]。|По небу летит птица.|A bird is flying across the sky.
+5|o2@に,と,が|この[道]＿まっすぐ[行くと]、駅がある。|Если идти прямо по этой дороге, будет станция.|If you go straight along this road, there is a station.
 4|o2|車が家の[前]＿[通った]。|Мимо дома проехала машина.|A car passed in front of the house.
 4|o3|姉は去年、[大学]＿[卒業した]。|Сестра в прошлом году окончила университет.|My older sister graduated from university last year.
-4|o3|父は先月、[会社]＿[辞めた]。|Папа в прошлом месяце ушёл с работы.|My father left his company last month.
+3|o3|父は先月、[会社]＿[辞めた]。|Папа в прошлом месяце ушёл с работы.|My father left his company last month.
 3|o1|彼女は将来の[夢]＿[語った]。|Она рассказала о своей мечте.|She talked about her dream for the future.
-3|o1|会社は新しい[商品]＿[開発した]。|Компания разработала новый товар.|The company developed a new product.
+2|o1|会社は新しい[商品]＿[開発した]。|Компания разработала новый товар.|The company developed a new product.
 3|o1|お互いの[文化]＿[尊重する]。|Мы уважаем культуру друг друга.|We respect each other's culture.
 3|o1|彼は両親の[期待]＿[裏切った]。|Он обманул ожидания родителей.|He betrayed his parents' expectations.
-3|o2|船は狭い[海峡]＿[通り抜けた]。|Корабль прошёл через узкий пролив.|The ship passed through a narrow strait.
-3|o2|走者は最後の[坂]＿[駆け上がった]。|Бегун взбежал на последний холм.|The runner dashed up the final slope.
+2|o2|船は狭い[海峡]＿[通り抜けた]。|Корабль прошёл через узкий пролив.|The ship passed through a narrow strait.
+2|o2|走者は最後の[坂]＿[駆け上がった]。|Бегун взбежал на последний холм.|The runner dashed up the final slope.
 3|o3@に,へ,で|彼は十八歳で[故郷]＿[離れた]。|В восемнадцать лет он покинул родные места.|He left his hometown at eighteen.
 2|o1|政府は消費税の[引き上げ]＿[検討している]。|Правительство рассматривает повышение потребительского налога.|The government is considering a consumption tax rise.
 2|o1|長年の[努力]＿[重ねて]、合格した。|Он сдал благодаря многолетнему труду.|He passed after years of effort.

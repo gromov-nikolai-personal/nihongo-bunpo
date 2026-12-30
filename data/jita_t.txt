@@ -20,10 +20,10 @@
 4|t1|割れる|た|[猫が]さっき花瓶[を]＿。|Кошка только что разбила вазу.|The cat broke the vase just now.
 4|t1|落ちる|た|[私は]駅で財布[を]＿。|Я потерял на станции кошелёк.|I dropped my wallet at the station.
 4|t1|起きる|た|[母は]六時に私[を]＿。|Мама разбудила меня в шесть.|My mother woke me at six.
-4|t1|汚れる|た|[妹は]コーヒーをこぼして、服[を]＿。|Сестра пролила кофе и испачкала одежду.|My little sister spilt coffee and got her clothes dirty.
+3|t1|汚れる|た|[妹は]コーヒーをこぼして、服[を]＿。|Сестра пролила кофе и испачкала одежду.|My little sister spilt coffee and got her clothes dirty.
 4|t1|集まる|た|[兄は]一年で古い切手[を]百枚＿。|За год брат собрал сто старых марок.|My older brother collected a hundred old stamps in a year.
 4|t1|決まる|た|[二人は]先週、結婚式の日[を]＿。|На прошлой неделе они выбрали день свадьбы.|The two of them set the wedding date last week.
-4|t1|見つかる|た|[警官が]昨日、迷子の子供[を]＿。|Вчера полицейский нашёл потерявшегося ребёнка.|A police officer found the lost child yesterday.
+3|t1|見つかる|た|[警官が]昨日、迷子の子供[を]＿。|Вчера полицейский нашёл потерявшегося ребёнка.|A police officer found the lost child yesterday.
 4|t1|直る|た|[父は]一時間で自転車[を]＿。|Папа починил велосипед за час.|My father fixed the bicycle in an hour.
 4|t1|変わる|た|[彼女は]先月、髪型[を]＿。|В прошлом месяце она сменила причёску.|She changed her hairstyle last month.
 4|t1|乗る|た|[父は]車に荷物[を]＿。[それから出発した]。|Папа погрузил вещи в машину. Потом мы поехали.|My father loaded the luggage into the car. Then we set off.
@@ -41,26 +41,26 @@
 3|t1|流れる|て|[掃除の人が]水[を]＿、[床を洗った]。|Уборщик пустил воду и вымыл пол.|The cleaner ran water and washed the floor.
 3|t1|残る|た|[弟は]嫌いな野菜[を]全部＿。|Брат оставил на тарелке все нелюбимые овощи.|My little brother left all the vegetables he dislikes.
 3|t1|隠れる|た|[犬が]庭に骨[を]＿。|Собака спрятала в саду кость.|The dog hid a bone in the garden.
-3|t1|育つ|た|[彼女は]一人で三人の子供[を]＿。|Она одна вырастила троих детей.|She raised three children on her own.
-3|t1|逃げる|た|[おじは]釣った魚[を]川に＿。|Дядя отпустил пойманную рыбу в реку.|My uncle released the fish he had caught into the river.
-3|t1|渡る|た|[部長は]新人に書類[を]＿。|Начальник отдал документы новичку.|The department head handed the papers to the new recruit.
-3|t1|回る|て|[彼は]鍵[を]右に＿、[ドアを開けた]。|Он повернул ключ вправо и открыл дверь.|He turned the key to the right and opened the door.
+4|t1|育つ|た|[彼女は]一人で三人の子供[を]＿。|Она одна вырастила троих детей.|She raised three children on her own.
+2|t1|逃げる|た|[おじは]釣った魚[を]川に＿。|Дядя отпустил пойманную рыбу в реку.|My uncle released the fish he had caught into the river.
+2|t1|渡る|た|[部長は]新人に書類[を]＿。|Начальник отдал документы новичку.|The department head handed the papers to the new recruit.
+4|t1|回る|て|[彼は]鍵[を]右に＿、[ドアを開けた]。|Он повернул ключ вправо и открыл дверь.|He turned the key to the right and opened the door.
 3|t2|乾く|なさい|かぜをひくから、早く髪[を]＿。|Скорее высуши волосы, а то простудишься.|Dry your hair quickly or you'll catch a cold.
 3|t2|温まる|ましょうか|お弁当[を]＿。|Подогреть вам обед?|Shall I heat up your lunch?
 3|t2|混ざる|てください|卵と牛乳[を]よく＿。|Хорошо смешайте яйца с молоком.|Mix the eggs and milk well.
 3|t2|外れる|てください|お風呂に入る前に、眼鏡[を]＿。|Перед тем как войти в ванну, снимите очки.|Please take off your glasses before getting in the bath.
 3|t2|重なる|てください|使ったお皿[を]ここに＿。|Складывайте использованные тарелки сюда стопкой.|Please stack the used plates here.
 2|t1|傾く|て|[彼女は]首[を]＿、[「さあ」と言った]。|Она склонила голову набок и сказала: «Не знаю».|She tilted her head and said, "I wonder."
-2|t1|埋まる|た|[作業員が]穴[を]砂で＿。|Рабочий засыпал яму песком.|The worker filled the hole with sand.
+3|t1|埋まる|た|[作業員が]穴[を]砂で＿。|Рабочий засыпал яму песком.|The worker filled the hole with sand.
 2|t1|潰れる|た|[兄は]空き缶[を]足で＿。|Брат расплющил ногой пустую банку.|My brother crushed the empty can with his foot.
 2|t1|高まる|た|[監督は]新しい練習で選手の体力[を]＿。|Тренер улучшил форму игроков новыми тренировками.|The coach built up the players' stamina with new training.
 2|t1|散らかる|た|[子供たちは]あっという間に部屋[を]＿。|Дети вмиг устроили в комнате беспорядок.|The children made a mess of the room in no time.
-2|t1|詰まる|て|[母は]弁当箱にご飯[を]＿、[ふたをした]。|Мама положила в коробку рис и закрыла крышку.|My mother packed rice into the lunch box and put the lid on.
+3|t1|詰まる|て|[母は]弁当箱にご飯[を]＿、[ふたをした]。|Мама положила в коробку рис и закрыла крышку.|My mother packed rice into the lunch box and put the lid on.
 2|t1|改まる|た|[彼は]注意されて、態度[を]＿。|После замечания он изменил поведение.|He mended his ways after being warned.
-2|t1|広がる|て|[彼は]机の上に地図[を]＿、[場所を確かめた]。|Он развернул на столе карту и уточнил место.|He spread the map out on the desk and checked the place.
+3|t1|広がる|て|[彼は]机の上に地図[を]＿、[場所を確かめた]。|Он развернул на столе карту и уточнил место.|He spread the map out on the desk and checked the place.
 2|t1|崩れる|た|[彼女は]無理をして、体調[を]＿。|Она перетрудилась и подорвала здоровье.|She overdid it and damaged her health.
 2|t2|挟まる|てください|パンにハムとレタス[を]＿。|Положите между ломтиками хлеба ветчину и салат.|Put the ham and lettuce between the slices of bread.
-2|t2|加わる|てください|最後に塩[を]少々＿。|В конце добавьте щепотку соли.|Finally, add a pinch of salt.
+3|t2|加わる|てください|最後に塩[を]少々＿。|В конце добавьте щепотку соли.|Finally, add a pinch of salt.
 2|t2|縮む|ましょう|作業の時間[を]あと十分＿。|Давайте сократим работу ещё на десять минут.|Let's shorten the work by another ten minutes.
 1|t1|覆る|た|[若手研究者が]長年の定説[を]＿。|Молодой учёный опроверг давнюю теорию.|A young researcher overturned a long-held theory.
 1|t1|滅びる|た|[その将軍は]わずか半年で隣国[を]＿。|Этот полководец уничтожил соседнюю страну всего за полгода.|The general destroyed the neighbouring country in just six months.

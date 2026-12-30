@@ -4,9 +4,9 @@
 5|k1|ました|[友達が、妹に]かわいいかばんを＿。|友達|妹|Подруга подарила моей сестре милую сумку.|My friend gave my little sister a cute bag.
 5|k2|ました|[姉が私に]英語を教えて＿。|姉|私|Сестра занималась со мной английским.|My older sister taught me English.
 5|k2|ました|雨の日に、[友達が私に]傘を貸して＿。|友達|私|В дождь друг одолжил мне зонт.|My friend lent me an umbrella on a rainy day.
-5|k2|ました|[母が私に]ケーキを作って＿。|母|私|Мама испекла мне торт.|My mother made me a cake.
+4|k2|ました|[母が私に]ケーキを作って＿。|母|私|Мама испекла мне торт.|My mother made me a cake.
 5|k1|た|これは、[父が私に]＿カメラです。|父|私|Это фотоаппарат, который подарил мне папа.|This is a camera my father gave me.
-4|k2|て|[友達が]引っ越しを手伝って＿、[私は]とても助かった。|友達|私|Друг помог мне с переездом и очень выручил.|My friend helped me move, which was a great help.
+3|k2|て|[友達が]引っ越しを手伝って＿、[私は]とても助かった。|友達|私|Друг помог мне с переездом и очень выручил.|My friend helped me move, which was a great help.
 4|k2|た|道が分からなくて困っていたら、[友達が]迎えに来て＿。|友達|私|Я не знал дороги, и друг пришёл меня встретить.|I was lost, and my friend came to meet me.
 4|k2|た|かぜで寝ていたら、[弟が]薬を買ってきて＿。|弟|私|Я лежал с простудой, и брат сходил мне за лекарством.|I was in bed with a cold, and my little brother went and bought me some medicine.
 4|k2|た|[彼が]空港まで[私を]送って＿。|彼|私|Он отвёз меня в аэропорт.|He took me to the airport.
@@ -19,15 +19,15 @@
 3|k2|た|[妻が]、疲れている[私の]肩をもんで＿。|妻|私|Я устал, и жена размяла мне плечи.|I was tired, and my wife massaged my shoulders.
 3|k2|た|財布を忘れたら、[同僚が]お金を貸して＿。[助かった]。|同僚|私|Я забыл кошелёк, и коллега одолжил мне денег. Выручил.|I forgot my wallet, and a colleague lent me money. What a relief.
 3|k2|ば|[君が]一言言って＿、[私は]助けに行ったのに。|君|私|Сказал бы ты хоть слово, я бы пришёл на помощь.|If you'd only said something, I would have come to help.
-3|k3|た|[クラスの友達が、うちの娘を]誕生日会に招待して＿。|クラスの友達|うちの娘|Подруга из класса пригласила нашу дочь на день рождения.|A classmate invited our daughter to a birthday party.
-3|k2|ない|何度頼んでも、[弟は私の]部屋から出ていって＿。|弟|私|Сколько ни прошу, брат не уходит из моей комнаты.|However often I ask, my little brother won't leave my room.
-3|k2|た|落ち込んでいたとき、[彼女が私を]励まして＿。|彼女|私|Когда мне было грустно, она меня подбодрила.|She cheered me up when I was feeling down.
-3|k2|た|[誰かが私の]落とした鍵を拾って＿[らしい]。|誰か|私|Кажется, кто-то подобрал ключ, который я уронил.|It seems someone picked up the key I dropped.
-2|k2|た|[親友が]、最後まで[私を]信じて＿。|親友|私|Лучший друг верил в меня до конца.|My best friend believed in me to the end.
-2|k2|た|面接の前に、[兄が私の]緊張をほぐして＿。|兄|私|Перед собеседованием брат помог мне расслабиться.|My brother helped me relax before the interview.
+4|k3|た|[クラスの友達が、うちの娘を]誕生日会に招待して＿。|クラスの友達|うちの娘|Подруга из класса пригласила нашу дочь на день рождения.|A classmate invited our daughter to a birthday party.
+4|k2|ない|何度頼んでも、[弟は私の]部屋から出ていって＿。|弟|私|Сколько ни прошу, брат не уходит из моей комнаты.|However often I ask, my little brother won't leave my room.
+2|k2|た|落ち込んでいたとき、[彼女が私を]励まして＿。|彼女|私|Когда мне было грустно, она меня подбодрила.|She cheered me up when I was feeling down.
+4|k2|た|[誰かが私の]落とした鍵を拾って＿[らしい]。|誰か|私|Кажется, кто-то подобрал ключ, который я уронил.|It seems someone picked up the key I dropped.
+3|k2|た|[親友が]、最後まで[私を]信じて＿。|親友|私|Лучший друг верил в меня до конца.|My best friend believed in me to the end.
+3|k2|た|面接の前に、[兄が私の]緊張をほぐして＿。|兄|私|Перед собеседованием брат помог мне расслабиться.|My brother helped me relax before the interview.
 2|k2|た|[同僚が]、[私の]代わりに残業を引き受けて＿。|同僚|私|Коллега остался сверхурочно вместо меня.|A colleague took on the overtime in my place.
 2|k3|た|[友達が]、留守中に[うちの]植木に水をやって＿。|友達|うち|Пока нас не было, друг поливал наши цветы.|A friend watered our plants while we were away.
-2|k2|て|[お前が]そばにいて＿、[本当によかった]。|お前|私|Как хорошо, что ты был рядом.|I'm really glad you were by my side.
+4|k2|て|[お前が]そばにいて＿、[本当によかった]。|お前|私|Как хорошо, что ты был рядом.|I'm really glad you were by my side.
 1|k2|た|[彼だけが]、孤立していた[私を]擁護して＿。|彼|私|Когда я остался один против всех, только он за меня заступился.|He alone defended me when I was isolated.
 1|k2|た|[旧友が]、[私の]借金を肩代わりして＿。|旧友|私|Старый друг взял на себя мой долг.|An old friend took over my debt.
 1|k2|た|[妻が]、くじけそうな[私を]鼓舞して＿。|妻|私|Я был готов сдаться, но жена меня воодушевила.|My wife spurred me on when I was about to give up.
