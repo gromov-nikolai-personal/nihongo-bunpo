@@ -767,3 +767,4612 @@ p:引|당기다
 p:受|받다
 p:朝|아침
 p:礼|예, 인사
+machi:町|마을, 소도시
+machi:駅|역
+machi:銀行|은행
+machi:郵便局|우체국
+machi:図書館|도서관
+machi:公園|공원
+machi:映画館|영화관
+machi:美術館|미술관
+machi:動物園|동물원
+machi:喫茶店|찻집, 카페
+machi:市役所|시청
+machi:交番|파출소
+machi:警察署|경찰서
+machi:博物館|박물관
+machi:建物|건물
+machi:商店街|상점가
+machi:住宅街|주택가
+machi:繁華街|번화가
+machi:駅前|역 앞
+machi:場所|장소, 곳
+machi:住所|주소
+machi:都会|대도시, 도회지
+machi:田舎|시골
+machi:都市|도시
+machi:郊外|교외
+machi:屋上|옥상
+machi:地下|지하
+machi:入口|입구
+machi:出口|출구
+machi:交差点|교차로
+machi:信号|신호등
+machi:横断歩道|횡단보도
+machi:歩道|보도, 인도
+machi:車道|차도
+machi:歩道橋|육교
+machi:道|길
+machi:道路|도로
+machi:通り|거리
+machi:大通り|큰길, 대로
+machi:路地|골목
+machi:橋|다리
+machi:角|모퉁이
+machi:坂|비탈길, 언덕
+machi:踏切|철도 건널목
+machi:広場|광장
+machi:噴水|분수
+machi:看板|간판
+machi:地図|지도
+machi:標識|표지판
+machi:街灯|가로등
+machi:近道|지름길
+machi:遠回り|멀리 돌아감
+machi:突き当たり|막다른 곳, 길 끝
+machi:行き止まり|막다른 길
+machi:方向|방향
+machi:右折|우회전
+machi:左折|좌회전
+machi:直進|직진
+machi:目的地|목적지
+machi:工事|공사
+machi:歩行者|보행자
+machi:通行|통행
+machi:通行止め|통행금지
+machi:一方通行|일방통행
+machi:徐行|서행
+machi:迂回|우회
+machi:電車|전철
+machi:車|차
+machi:自動車|자동차
+machi:自転車|자전거
+machi:飛行機|비행기
+machi:船|배
+machi:港|항구
+machi:地下鉄|지하철
+machi:新幹線|신칸센
+machi:特急|특급 열차
+machi:各駅停車|모든 역에 서는 열차
+machi:切符|표, 승차권
+machi:定期券|정기권
+machi:改札|개찰구
+machi:乗り換え|환승
+machi:終電|막차
+machi:始発|첫차
+machi:終点|종점
+machi:路線|노선
+machi:時刻表|시간표
+machi:運賃|운임, 차비
+machi:料金|요금
+machi:満員|만원, 사람이 꽉 참
+machi:乗客|승객
+machi:車内|차내, 차 안
+machi:車両|차량, 칸
+machi:線路|선로
+machi:優先席|노약자석
+machi:指定席|지정석
+machi:自由席|자유석
+machi:乗り場|타는 곳, 승강장
+machi:停留所|정류장
+machi:券売機|발매기
+machi:精算|정산
+machi:乗車|승차
+machi:下車|하차
+machi:発車|발차
+machi:出発|출발
+machi:到着|도착
+machi:遅延|지연
+machi:運休|운행 중지
+machi:運行|운행
+machi:運転|운전
+machi:運転手|운전사, 기사
+machi:免許|면허
+machi:渋滞|정체, 교통 체증
+machi:駐車場|주차장
+machi:駐車|주차
+machi:停車|정차
+machi:駐輪場|자전거 보관소
+machi:高速道路|고속도로
+machi:交通|교통
+machi:事故|사고
+machi:違反|위반
+machi:速度|속도
+machi:通過|통과
+machi:交通機関|교통 기관, 교통수단
+machi:乗る|타다
+machi:降りる|내리다
+machi:乗り換える|갈아타다
+machi:曲がる|돌다, 꺾다
+machi:渡る|건너다
+machi:歩く|걷다
+machi:走る|달리다, 뛰다
+machi:止まる|멈추다, 서다
+machi:通る|지나가다
+machi:急ぐ|서두르다
+machi:遅れる|늦다
+machi:迷う|길을 헤매다; 망설이다
+machi:混む|붐비다
+machi:運ぶ|나르다, 운반하다
+machi:追い越す|추월하다
+machi:近い|가깝다
+machi:遠い|멀다
+machi:広い|넓다
+machi:狭い|좁다
+machi:速い|빠르다
+machi:危ない|위험하다
+machi:便利|편리
+machi:不便|불편
+machi:賑やか|떠들썩함, 북적임
+machi:静か|조용함
+machi:バス|버스
+machi:タクシー|택시
+machi:ビル|빌딩
+machi:デパート|백화점
+machi:コンビニ|편의점
+machi:エスカレーター|에스컬레이터
+machi:ホーム|승강장, 플랫폼
+machi:トンネル|터널
+machi:ガソリンスタンド|주유소
+machi:ラッシュアワー|러시아워, 출퇴근 혼잡 시간
+machi:トラック|트럭
+machi:パトカー|경찰차, 순찰차
+ryouri:食べ物|음식, 먹을 것
+ryouri:飲み物|음료, 마실 것
+ryouri:料理|요리
+ryouri:食事|식사
+ryouri:野菜|채소
+ryouri:果物|과일
+ryouri:肉|고기
+ryouri:牛肉|소고기
+ryouri:豚肉|돼지고기
+ryouri:鶏肉|닭고기
+ryouri:卵|달걀, 계란
+ryouri:米|쌀
+ryouri:ご飯|밥
+ryouri:豆|콩
+ryouri:大豆|대두, 메주콩
+ryouri:小麦粉|밀가루
+ryouri:調味料|조미료, 양념
+ryouri:砂糖|설탕
+ryouri:塩|소금
+ryouri:醤油|간장
+ryouri:酢|식초
+ryouri:油|기름
+ryouri:味噌|일본 된장
+ryouri:牛乳|우유
+ryouri:紅茶|홍차
+ryouri:緑茶|녹차
+ryouri:お酒|술
+ryouri:お菓子|과자
+ryouri:和菓子|일본 전통 과자
+ryouri:豆腐|두부
+ryouri:納豆|낫토
+ryouri:漬物|채소 절임
+ryouri:刺身|회
+ryouri:大根|무
+ryouri:冷凍食品|냉동식품
+ryouri:食材|식재료
+ryouri:材料|재료
+ryouri:栄養|영양
+ryouri:朝ご飯|아침밥
+ryouri:昼ご飯|점심밥
+ryouri:晩ご飯|저녁밥
+ryouri:食堂|식당, 구내식당
+ryouri:定食|정식
+ryouri:お弁当|도시락
+ryouri:和食|일식
+ryouri:洋食|양식
+ryouri:献立|식단
+ryouri:味|맛
+ryouri:味見|간 보기, 맛보기
+ryouri:匂い|냄새
+ryouri:一口|한 입
+ryouri:大盛り|곱빼기
+ryouri:食べ放題|무한 리필, 뷔페
+ryouri:会計|계산
+ryouri:割り勘|각자 똑같이 나눠 내기
+ryouri:満腹|배부름, 포만
+ryouri:空腹|공복, 배고픔
+ryouri:食欲|식욕
+ryouri:乾杯|건배
+ryouri:居酒屋|선술집
+ryouri:外食|외식
+ryouri:自炊|직접 밥을 해 먹음
+ryouri:出前|배달 음식
+ryouri:持ち帰り|포장, 테이크아웃
+ryouri:満席|만석
+ryouri:試食|시식
+ryouri:好物|좋아하는 음식
+ryouri:好き嫌い|편식, 가려 먹음
+ryouri:食中毒|식중독
+ryouri:賞味期限|최적 섭취 기한
+ryouri:保存|보관, 보존
+ryouri:甘口|순한 맛
+ryouri:辛口|매운맛; (술이) 드라이함
+ryouri:お湯|뜨거운 물
+ryouri:屋台|포장마차, 노점
+ryouri:食券|식권
+ryouri:お皿|접시
+ryouri:茶碗|밥그릇, 찻잔
+ryouri:箸|젓가락
+ryouri:割り箸|나무젓가락
+ryouri:鍋|냄비
+ryouri:包丁|식칼, 부엌칼
+ryouri:まな板|도마
+ryouri:食器|식기, 그릇
+ryouri:湯飲み|(일본식) 찻잔
+ryouri:急須|(일본식) 찻주전자
+ryouri:冷蔵庫|냉장고
+ryouri:冷凍庫|냉동고
+ryouri:炊飯器|전기밥솥
+ryouri:電子レンジ|전자레인지
+ryouri:水筒|물통
+ryouri:缶詰|통조림
+ryouri:瓶|병
+ryouri:食べる|먹다
+ryouri:飲む|마시다
+ryouri:焼く|굽다
+ryouri:煮る|조리다, 끓이다
+ryouri:炒める|볶다
+ryouri:揚げる|튀기다
+ryouri:蒸す|찌다
+ryouri:茹でる|삶다
+ryouri:沸かす|(물을) 끓이다
+ryouri:炊く|(밥을) 짓다
+ryouri:刻む|잘게 썰다
+ryouri:混ぜる|섞다
+ryouri:加える|더하다, 넣다
+ryouri:温める|데우다
+ryouri:冷やす|차게 하다, 식히다
+ryouri:剥く|(껍질을) 벗기다, 깎다
+ryouri:盛る|(음식을) 담다
+ryouri:注ぐ|따르다, 붓다
+ryouri:味わう|음미하다, 맛보다
+ryouri:噛む|씹다, 물다
+ryouri:腐る|썩다, 상하다
+ryouri:焦げる|타다, 눋다
+ryouri:残す|남기다
+ryouri:溶かす|녹이다
+ryouri:漬ける|절이다, 담그다
+ryouri:甘い|달다
+ryouri:辛い|맵다
+ryouri:苦い|쓰다
+ryouri:酸っぱい|시다
+ryouri:塩辛い|짜다
+ryouri:薄い|(맛이) 연하다; 얇다
+ryouri:濃い|진하다
+ryouri:硬い|딱딱하다
+ryouri:柔らかい|부드럽다
+ryouri:熱い|뜨겁다
+ryouri:冷たい|차갑다
+ryouri:美味しい|맛있다
+ryouri:新鮮|신선
+ryouri:苦手|질색, 서투름
+ryouri:得意|잘함, 특기
+ryouri:簡単|간단
+ryouri:パン|빵
+ryouri:カレー|카레
+ryouri:サラダ|샐러드
+ryouri:スープ|수프
+ryouri:ケーキ|케이크
+ryouri:バター|버터
+ryouri:スプーン|숟가락
+ryouri:フォーク|포크
+ryouri:フライパン|프라이팬
+ryouri:やかん|주전자
+ryouri:メニュー|메뉴, 메뉴판
+ryouri:レシピ|레시피, 조리법
+ryouri:デザート|디저트
+ryouri:おかず|반찬
+ryouri:おやつ|간식
+ryouri:アレルギー|알레르기
+ie:部屋|방
+ie:玄関|현관
+ie:台所|부엌
+ie:居間|거실
+ie:寝室|침실
+ie:浴室|욕실
+ie:洗面所|세면실
+ie:和室|일본식 방
+ie:洋室|서양식 방
+ie:書斎|서재
+ie:廊下|복도
+ie:階段|계단
+ie:屋根|지붕
+ie:窓|창문
+ie:壁|벽
+ie:床|바닥
+ie:天井|천장
+ie:柱|기둥
+ie:庭|마당, 정원
+ie:門|대문
+ie:塀|담
+ie:押し入れ|벽장
+ie:畳|다다미
+ie:障子|장지문
+ie:物置|창고, 헛간
+ie:車庫|차고
+ie:一戸建て|단독 주택
+ie:団地|주택 단지
+ie:寮|기숙사
+ie:間取り|방 배치, 집 구조
+ie:家具|가구
+ie:本棚|책장
+ie:机|책상
+ie:椅子|의자
+ie:布団|이불, 요
+ie:毛布|담요
+ie:枕|베개
+ie:座布団|방석
+ie:電気|전기; 전등
+ie:電球|전구
+ie:電池|건전지, 배터리
+ie:照明|조명
+ie:暖房|난방
+ie:冷房|냉방
+ie:扇風機|선풍기
+ie:換気扇|환풍기
+ie:洗濯機|세탁기
+ie:掃除機|청소기
+ie:時計|시계
+ie:鏡|거울
+ie:花瓶|꽃병
+ie:鍵|열쇠; 자물쇠
+ie:引き出し|서랍
+ie:雑巾|걸레
+ie:洗剤|세제
+ie:蛇口|수도꼭지
+ie:洗濯物|빨래, 세탁물
+ie:家事|집안일
+ie:掃除|청소
+ie:洗濯|빨래, 세탁
+ie:修理|수리
+ie:整理|정리
+ie:手入れ|손질, 관리
+ie:裁縫|바느질
+ie:留守|부재중, 집을 비움
+ie:戸締まり|문단속
+ie:模様替え|방 배치 바꾸기
+ie:節電|절전
+ie:停電|정전
+ie:生ごみ|음식물 쓰레기
+ie:粗大ごみ|대형 폐기물
+ie:空き缶|빈 캔
+ie:分別|분리배출, 분류
+ie:回収|수거
+ie:家賃|집세
+ie:敷金|보증금
+ie:礼金|사례금 (돌려받지 못함)
+ie:光熱費|전기·가스 요금
+ie:水道|수도
+ie:大家|집주인
+ie:管理人|관리인
+ie:不動産屋|부동산 중개소
+ie:引っ越し|이사
+ie:同居|함께 삶, 동거
+ie:騒音|소음
+ie:隣|옆, 이웃
+ie:日当たり|볕이 듦, 채광
+ie:片付ける|치우다, 정리하다
+ie:干す|널다, 말리다
+ie:畳む|개다, 접다
+ie:磨く|닦다, 윤내다
+ie:掃く|쓸다
+ie:拭く|(물기나 때를) 훔치다, 닦다
+ie:洗う|씻다
+ie:乾かす|말리다, 건조시키다
+ie:捨てる|버리다
+ie:開ける|열다
+ie:閉める|닫다
+ie:消す|끄다; 지우다
+ie:飾る|장식하다, 꾸미다
+ie:敷く|깔다, 펴다
+ie:借りる|빌리다
+ie:貸す|빌려주다
+ie:引っ越す|이사하다
+ie:住む|살다
+ie:寝る|자다
+ie:起きる|일어나다
+ie:浴びる|(샤워를) 하다, 뒤집어쓰다
+ie:縫う|꿰매다
+ie:汚れる|더러워지다
+ie:壊れる|부서지다, 고장 나다
+ie:散らかる|어질러지다
+ie:明るい|밝다
+ie:暗い|어둡다
+ie:新しい|새롭다
+ie:古い|오래되다, 낡다
+ie:汚い|더럽다
+ie:暖かい|따뜻하다
+ie:重い|무겁다
+ie:軽い|가볍다
+ie:臭い|냄새나다, 구리다
+ie:清潔|청결
+ie:快適|쾌적
+ie:丈夫|튼튼함
+ie:邪魔|방해, 거치적거림
+ie:アパート|(작은) 아파트, 연립
+ie:マンション|맨션, 고층 아파트
+ie:ドア|문
+ie:カーテン|커튼
+ie:ベッド|침대
+ie:テーブル|식탁, 테이블
+ie:トイレ|화장실
+ie:シャワー|샤워
+ie:テレビ|텔레비전
+ie:エアコン|에어컨
+ie:リモコン|리모컨
+ie:ベランダ|베란다
+ie:スリッパ|슬리퍼
+ie:タオル|수건
+ie:アイロン|다리미
+ie:コンセント|콘센트
+kazoku:家族|가족
+kazoku:両親|부모님
+kazoku:父|(나의) 아버지
+kazoku:母|(나의) 어머니
+kazoku:お父さん|아빠; (남의) 아버지
+kazoku:お母さん|엄마; (남의) 어머니
+kazoku:親|부모
+kazoku:子供|아이, 어린이
+kazoku:息子|아들
+kazoku:娘|딸
+kazoku:兄|형, 오빠
+kazoku:姉|누나, 언니
+kazoku:弟|남동생
+kazoku:妹|여동생
+kazoku:兄弟|형제
+kazoku:姉妹|자매
+kazoku:夫|남편
+kazoku:妻|(나의) 아내
+kazoku:夫婦|부부
+kazoku:ご主人|(남의) 남편, 남편분
+kazoku:奥さん|(남의) 부인, 아내분
+kazoku:祖父|(나의) 할아버지
+kazoku:祖母|(나의) 할머니
+kazoku:孫|손주
+kazoku:親戚|친척
+kazoku:甥|남자 조카
+kazoku:姪|여자 조카, 조카딸
+kazoku:長男|장남, 맏아들
+kazoku:長女|장녀, 맏딸
+kazoku:次男|차남, 둘째 아들
+kazoku:末っ子|막내
+kazoku:一人っ子|외동
+kazoku:双子|쌍둥이
+kazoku:赤ん坊|아기, 갓난아기
+kazoku:先祖|조상, 선조
+kazoku:子孫|자손, 후손
+kazoku:義理|결혼으로 맺어진 관계; 의리
+kazoku:実家|본가, 친정
+kazoku:故郷|고향
+kazoku:家庭|가정
+kazoku:核家族|핵가족
+kazoku:世代|세대
+kazoku:友達|친구
+kazoku:親友|절친한 친구
+kazoku:恋人|연인, 애인
+kazoku:知り合い|아는 사람, 지인
+kazoku:他人|남, 타인
+kazoku:仲間|동료, 한패
+kazoku:相手|상대, 상대방
+kazoku:味方|내 편, 아군
+kazoku:敵|적
+kazoku:彼|그; 남자 친구
+kazoku:彼女|그녀; 여자 친구
+kazoku:仲|사이
+kazoku:人間関係|인간관계
+kazoku:付き合い|교제, 왕래
+kazoku:初対面|첫 만남, 초면
+kazoku:友情|우정
+kazoku:愛情|애정
+kazoku:信頼|신뢰
+kazoku:尊敬|존경
+kazoku:喧嘩|싸움, 다툼
+kazoku:仲直り|화해
+kazoku:約束|약속
+kazoku:紹介|소개
+kazoku:挨拶|인사
+kazoku:握手|악수
+kazoku:会話|대화
+kazoku:冗談|농담
+kazoku:悪口|험담, 욕
+kazoku:噂|소문
+kazoku:秘密|비밀
+kazoku:誤解|오해
+kazoku:嫉妬|질투
+kazoku:恩人|은인
+kazoku:恋愛|연애
+kazoku:片思い|짝사랑
+kazoku:失恋|실연
+kazoku:結婚|결혼
+kazoku:結婚式|결혼식
+kazoku:離婚|이혼
+kazoku:再婚|재혼
+kazoku:婚約|약혼
+kazoku:お見合い|맞선
+kazoku:妊娠|임신
+kazoku:出産|출산
+kazoku:誕生日|생일
+kazoku:育児|육아
+kazoku:成長|성장
+kazoku:成人|성인
+kazoku:大人|어른
+kazoku:老人|노인
+kazoku:青年|청년
+kazoku:若者|젊은이
+kazoku:少年|소년
+kazoku:少女|소녀
+kazoku:独身|독신
+kazoku:介護|간병, 돌봄
+kazoku:葬式|장례식
+kazoku:墓|무덤, 묘
+kazoku:人生|인생
+kazoku:老後|노후
+kazoku:遺産|유산
+kazoku:近所|근처, 이웃
+kazoku:贈り物|선물 (증정품)
+kazoku:お祝い|축하
+kazoku:会う|만나다
+kazoku:別れる|헤어지다
+kazoku:付き合う|사귀다
+kazoku:育てる|키우다, 기르다
+kazoku:育つ|자라다
+kazoku:生まれる|태어나다
+kazoku:亡くなる|돌아가시다, 세상을 떠나다
+kazoku:似る|닮다
+kazoku:褒める|칭찬하다
+kazoku:叱る|꾸짖다, 야단치다
+kazoku:助ける|돕다, 구하다
+kazoku:誘う|권하다, 함께하자고 하다
+kazoku:招く|초대하다
+kazoku:訪ねる|찾아가다, 방문하다
+kazoku:慰める|위로하다
+kazoku:励ます|격려하다
+kazoku:裏切る|배신하다
+kazoku:祝う|축하하다
+kazoku:謝る|사과하다
+kazoku:許す|용서하다; 허락하다
+kazoku:贈る|(선물로) 보내다, 증정하다
+kazoku:信じる|믿다
+kazoku:支える|지탱하다, 떠받치다
+kazoku:甘える|응석 부리다, 기대다
+kazoku:親しい|친하다
+kazoku:若い|젊다
+kazoku:幼い|어리다
+kazoku:恋しい|그립다
+kazoku:憎い|밉다
+kazoku:大切|소중함
+kazoku:幸せ|행복
+kazoku:親切|친절
+kazoku:失礼|실례, 무례
+kazoku:いとこ|사촌
+kazoku:おじさん|삼촌, 아저씨
+kazoku:おばさん|이모, 고모, 아주머니
+kazoku:プレゼント|선물
+kazoku:デート|데이트
+kazoku:プロポーズ|프러포즈, 청혼
+kazoku:カップル|커플
+kazoku:ペット|반려동물, 애완동물
+byouin:体|몸
+byouin:頭|머리
+byouin:顔|얼굴
+byouin:目|눈
+byouin:耳|귀
+byouin:鼻|코
+byouin:口|입
+byouin:歯|이, 치아
+byouin:舌|혀
+byouin:唇|입술
+byouin:頬|볼, 뺨
+byouin:額|이마
+byouin:髪|머리카락
+byouin:首|목
+byouin:喉|목구멍, 목
+byouin:肩|어깨
+byouin:腕|팔
+byouin:肘|팔꿈치
+byouin:手|손
+byouin:指|손가락
+byouin:爪|손톱
+byouin:胸|가슴
+byouin:お腹|배
+byouin:背中|등
+byouin:腰|허리
+byouin:足|다리, 발
+byouin:膝|무릎
+byouin:骨|뼈
+byouin:筋肉|근육
+byouin:皮膚|피부
+byouin:血|피
+byouin:血液|혈액
+byouin:汗|땀
+byouin:涙|눈물
+byouin:息|숨, 입김
+byouin:脳|뇌
+byouin:心臓|심장
+byouin:胃|위
+byouin:肺|폐
+byouin:腸|장, 창자
+byouin:肝臓|간
+byouin:神経|신경
+byouin:身長|키, 신장
+byouin:体重|체중, 몸무게
+byouin:体温|체온
+byouin:体力|체력
+byouin:体質|체질
+byouin:視力|시력
+byouin:血圧|혈압
+byouin:呼吸|호흡
+byouin:寿命|수명
+byouin:命|목숨, 생명
+byouin:病気|병
+byouin:風邪|감기
+byouin:熱|열
+byouin:咳|기침
+byouin:鼻水|콧물
+byouin:頭痛|두통
+byouin:腹痛|복통
+byouin:高熱|고열
+byouin:吐き気|구역질, 메스꺼움
+byouin:下痢|설사
+byouin:怪我|부상, 다침
+byouin:傷|상처
+byouin:傷口|상처 부위, 상처 난 자리
+byouin:出血|출혈
+byouin:骨折|골절
+byouin:捻挫|염좌, 삠
+byouin:虫歯|충치
+byouin:花粉症|꽃가루 알레르기
+byouin:花粉|꽃가루
+byouin:肺炎|폐렴
+byouin:近視|근시
+byouin:糖尿病|당뇨병
+byouin:認知症|치매
+byouin:脳卒中|뇌졸중
+byouin:症状|증상
+byouin:感染|감염
+byouin:病院|병원
+byouin:医者|의사
+byouin:歯医者|치과 의사, 치과
+byouin:看護師|간호사
+byouin:患者|환자
+byouin:内科|내과
+byouin:外科|외과
+byouin:眼科|안과
+byouin:歯科|치과 (진료과)
+byouin:小児科|소아과
+byouin:病室|병실
+byouin:救急車|구급차
+byouin:薬|약
+byouin:薬局|약국
+byouin:錠剤|알약
+byouin:副作用|부작용
+byouin:処方箋|처방전
+byouin:注射|주사
+byouin:点滴|링거, 수액 주사
+byouin:手術|수술
+byouin:麻酔|마취
+byouin:診察|진찰
+byouin:診断|진단
+byouin:検査|검사
+byouin:健康診断|건강 검진
+byouin:治療|치료
+byouin:入院|입원
+byouin:退院|퇴원
+byouin:看病|간호, 병간호
+byouin:お見舞い|병문안
+byouin:体温計|체온계
+byouin:包帯|붕대
+byouin:眼鏡|안경
+byouin:睡眠|수면
+byouin:運動|운동
+byouin:予防|예방
+byouin:回復|회복
+byouin:過労|과로
+byouin:禁煙|금연
+byouin:具合|(몸) 상태, 컨디션
+byouin:治る|낫다
+byouin:治す|고치다, 치료하다
+byouin:診る|진찰하다
+byouin:倒れる|쓰러지다
+byouin:吐く|토하다; 내쉬다
+byouin:休む|쉬다; 결석하다
+byouin:疲れる|지치다, 피곤해지다
+byouin:痩せる|살이 빠지다, 마르다
+byouin:太る|살찌다
+byouin:塗る|바르다
+byouin:測る|재다
+byouin:折れる|부러지다
+byouin:腫れる|붓다
+byouin:震える|떨리다
+byouin:転ぶ|넘어지다
+byouin:眠る|잠들다
+byouin:効く|듣다, 효과가 있다
+byouin:防ぐ|막다, 방지하다
+byouin:鍛える|단련하다
+byouin:巻く|감다
+byouin:吸う|들이마시다; 피우다
+byouin:死ぬ|죽다
+byouin:生きる|살다, 살아 있다
+byouin:痛い|아프다
+byouin:苦しい|괴롭다, 답답하다
+byouin:眠い|졸리다
+byouin:強い|강하다
+byouin:弱い|약하다
+byouin:太い|굵다
+byouin:細い|가늘다
+byouin:元気|기운참, 활기참
+byouin:健康|건강
+byouin:敏感|민감
+byouin:平気|태연함, 아무렇지 않음
+byouin:無理|무리
+byouin:重症|중증
+byouin:ウイルス|바이러스
+byouin:マスク|마스크
+byouin:レントゲン|엑스레이
+byouin:ワクチン|백신
+byouin:インフルエンザ|독감, 인플루엔자
+byouin:ストレス|스트레스
+byouin:カルテ|진료 기록부, 차트
+byouin:リハビリ|재활
+byouin:くしゃみ|재채기
+byouin:めまい|현기증
+byouin:やけど|화상
+jikan:今日|오늘
+jikan:昨日|어제
+jikan:明日|내일
+jikan:一昨日|그저께
+jikan:明後日|모레
+jikan:今朝|오늘 아침
+jikan:今夜|오늘 밤
+jikan:昨夜|어젯밤
+jikan:朝|아침
+jikan:昼|낮, 점심때
+jikan:夜|밤
+jikan:夕方|저녁때, 해 질 녘
+jikan:午前|오전
+jikan:午後|오후
+jikan:正午|정오
+jikan:早朝|이른 아침
+jikan:深夜|심야
+jikan:夜中|한밤중
+jikan:昼間|낮 동안
+jikan:明け方|새벽녘, 동틀 무렵
+jikan:時間|시간
+jikan:時刻|시각
+jikan:時|때
+jikan:四時|네 시
+jikan:七時|일곱 시
+jikan:九時|아홉 시
+jikan:半|(몇 시) 반
+jikan:秒|초
+jikan:一日|1일
+jikan:二日|2일; 이틀
+jikan:三日|3일; 사흘
+jikan:四日|4일; 나흘
+jikan:五日|5일; 닷새
+jikan:六日|6일; 엿새
+jikan:七日|7일; 이레
+jikan:八日|8일; 여드레
+jikan:九日|9일; 아흐레
+jikan:十日|10일; 열흘
+jikan:二十日|20일; 스무 날
+jikan:二十歳|스무 살
+jikan:四月|4월
+jikan:七月|7월
+jikan:九月|9월
+jikan:月曜日|월요일
+jikan:水曜日|수요일
+jikan:金曜日|금요일
+jikan:土曜日|토요일
+jikan:日曜日|일요일
+jikan:曜日|요일
+jikan:平日|평일
+jikan:休日|휴일
+jikan:祝日|공휴일
+jikan:週末|주말
+jikan:元日|설날 당일 (1월 1일)
+jikan:大晦日|섣달그믐날 (12월 31일)
+jikan:正月|설, 정초
+jikan:年末|연말
+jikan:年始|연초
+jikan:月末|월말
+jikan:上旬|상순
+jikan:中旬|중순
+jikan:下旬|하순
+jikan:先週|지난주
+jikan:今週|이번 주
+jikan:来週|다음 주
+jikan:再来週|다다음 주
+jikan:先月|지난달
+jikan:今月|이번 달
+jikan:来月|다음 달
+jikan:去年|작년
+jikan:今年|올해
+jikan:来年|내년
+jikan:再来年|내후년
+jikan:一昨年|재작년
+jikan:毎日|매일
+jikan:毎週|매주
+jikan:毎年|매년
+jikan:日付|날짜
+jikan:日程|일정
+jikan:期日|기일
+jikan:期限|기한
+jikan:期間|기간
+jikan:延期|연기
+jikan:予約|예약
+jikan:開始|개시
+jikan:終了|종료
+jikan:今|지금
+jikan:昔|옛날
+jikan:過去|과거
+jikan:現在|현재
+jikan:未来|미래
+jikan:将来|장래
+jikan:最近|최근, 요즘
+jikan:最初|최초, 처음
+jikan:最後|마지막
+jikan:当日|당일
+jikan:前日|전날
+jikan:翌日|이튿날
+jikan:直前|직전
+jikan:直後|직후
+jikan:事前|사전
+jikan:同時|동시
+jikan:当時|당시
+jikan:時代|시대
+jikan:世紀|세기
+jikan:年代|연대
+jikan:年度|연도 (회계·학년)
+jikan:年月|세월
+jikan:週間|주간
+jikan:週|주
+jikan:晩|저녁, 밤
+jikan:半年|반년
+jikan:半日|반나절
+jikan:季節|계절
+jikan:春|봄
+jikan:夏|여름
+jikan:秋|가을
+jikan:冬|겨울
+jikan:暦|책력, 달력상의 절기
+jikan:瞬間|순간
+jikan:一瞬|일순간, 눈 깜짝할 사이
+jikan:一度|한 번
+jikan:時々|때때로, 가끔씩
+jikan:突然|돌연, 갑자기
+jikan:永遠|영원
+jikan:頻繁|빈번
+jikan:正確|정확
+jikan:暇|한가함
+jikan:急速|급속
+jikan:早い|이르다
+jikan:遅い|늦다; 느리다
+jikan:長い|길다
+jikan:短い|짧다
+jikan:久しい|오래되다
+jikan:過ぎる|지나다
+jikan:過ごす|보내다, 지내다
+jikan:始まる|시작되다
+jikan:終わる|끝나다
+jikan:続く|계속되다
+jikan:続ける|계속하다
+jikan:間に合う|제시간에 대다
+jikan:経つ|(시간이) 흐르다, 경과하다
+jikan:延びる|연장되다, 미뤄지다
+jikan:延ばす|연장하다, 미루다
+jikan:待つ|기다리다
+jikan:明ける|날이 새다; 새해가 되다
+jikan:暮れる|날이 저물다; 한 해가 저물다
+jikan:数える|세다
+jikan:迎える|맞이하다
+jikan:繰り返す|반복하다
+jikan:カレンダー|벽걸이 달력
+jikan:クリスマス|크리스마스
+jikan:ゴールデンウィーク|골든 위크 (5월 초 연휴)
+jikan:いつも|언제나, 늘
+jikan:たまに|어쩌다 한 번
+jikan:もうすぐ|곧, 머지않아
+jikan:さっき|아까
+jikan:ずっと|쭉, 내내
+jikan:やっと|겨우, 드디어
+jikan:懐かしい|(옛일이) 그립다, 정겹다
+jikan:慌ただしい|분주하다, 어수선하다
+jikan:シーズン|시즌, 철
+jikan:タイミング|타이밍
+kaimono:買い物|장보기, 쇼핑
+kaimono:お金|돈
+kaimono:値段|값
+kaimono:価格|가격
+kaimono:定価|정가
+kaimono:割引|할인
+kaimono:半額|반값
+kaimono:税込|세금 포함
+kaimono:税抜|세금 별도
+kaimono:消費税|소비세
+kaimono:税金|세금
+kaimono:現金|현금
+kaimono:領収書|영수증 (정식)
+kaimono:返品|반품
+kaimono:返金|환불
+kaimono:交換|교환
+kaimono:送料|배송비
+kaimono:手数料|수수료
+kaimono:財布|지갑
+kaimono:小銭|잔돈
+kaimono:お札|지폐
+kaimono:硬貨|동전
+kaimono:お釣り|거스름돈
+kaimono:口座|계좌
+kaimono:通帳|통장
+kaimono:暗証番号|비밀번호
+kaimono:残高|잔액
+kaimono:振込|계좌 이체
+kaimono:貯金|저금
+kaimono:預金|예금
+kaimono:両替|환전
+kaimono:借金|빚
+kaimono:利子|이자
+kaimono:返済|상환
+kaimono:支払い|지불
+kaimono:前払い|선불
+kaimono:後払い|후불
+kaimono:分割払い|할부
+kaimono:小遣い|용돈
+kaimono:収入|수입
+kaimono:支出|지출
+kaimono:物価|물가
+kaimono:値上げ|가격 인상
+kaimono:値下げ|가격 인하
+kaimono:無料|무료
+kaimono:有料|유료
+kaimono:店|가게
+kaimono:本屋|서점
+kaimono:花屋|꽃집
+kaimono:八百屋|채소 가게
+kaimono:売り場|매장
+kaimono:売店|매점
+kaimono:百貨店|백화점
+kaimono:市場|시장
+kaimono:自動販売機|자동판매기
+kaimono:行列|줄, 행렬
+kaimono:開店|개점
+kaimono:閉店|폐점
+kaimono:品切れ|품절
+kaimono:特売|특가 판매
+kaimono:中古|중고
+kaimono:新品|신품, 새 물건
+kaimono:本物|진짜, 진품
+kaimono:偽物|가짜
+kaimono:品質|품질
+kaimono:種類|종류
+kaimono:保証書|보증서
+kaimono:通販|통신 판매, 온라인 쇼핑
+kaimono:配達|배달
+kaimono:宅配便|택배
+kaimono:荷物|짐
+kaimono:包装|포장
+kaimono:節約|절약
+kaimono:無駄遣い|낭비
+kaimono:試着|입어 보기, 시착
+kaimono:服|옷
+kaimono:洋服|양복, 서양식 옷
+kaimono:着物|기모노
+kaimono:上着|겉옷, 상의
+kaimono:下着|속옷
+kaimono:靴|신발, 구두
+kaimono:靴下|양말
+kaimono:帽子|모자
+kaimono:手袋|장갑
+kaimono:傘|우산
+kaimono:指輪|반지
+kaimono:袋|봉지, 봉투
+kaimono:箱|상자
+kaimono:贅沢|사치
+kaimono:貧乏|가난
+kaimono:高価|고가, 값비쌈
+kaimono:安価|저렴함
+kaimono:派手|화려함, 야함
+kaimono:地味|수수함
+kaimono:高い|비싸다; 높다
+kaimono:安い|싸다
+kaimono:欲しい|갖고 싶다
+kaimono:大きい|크다
+kaimono:小さい|작다
+kaimono:可愛い|귀엽다
+kaimono:買う|사다
+kaimono:売る|팔다
+kaimono:払う|(돈을) 내다
+kaimono:貯める|(돈을) 모으다
+kaimono:返す|돌려주다
+kaimono:選ぶ|고르다
+kaimono:比べる|비교하다
+kaimono:着る|입다
+kaimono:脱ぐ|벗다
+kaimono:履く|신다; (바지를) 입다
+kaimono:被る|(모자 등을) 쓰다
+kaimono:届く|도착하다, 배달되다
+kaimono:届ける|갖다주다, 배달하다
+kaimono:送る|보내다
+kaimono:包む|싸다, 포장하다
+kaimono:並ぶ|줄을 서다
+kaimono:売り切れる|다 팔리다
+kaimono:足りる|충분하다, 모자라지 않다
+kaimono:余る|남다
+kaimono:値切る|값을 깎다
+kaimono:預ける|맡기다
+kaimono:試す|시험해 보다
+kaimono:似合う|어울리다
+kaimono:レジ|계산대
+kaimono:レシート|영수증 (계산대)
+kaimono:クレジットカード|신용카드
+kaimono:ポイント|포인트
+kaimono:セール|세일
+kaimono:サイズ|사이즈
+kaimono:スーパー|슈퍼마켓
+kaimono:シャツ|셔츠
+kaimono:ズボン|바지
+kaimono:スカート|치마
+kaimono:セーター|스웨터
+kaimono:クーポン|쿠폰
+kaimono:ブランド|브랜드
+kaimono:キャンセル|취소
+tenki:天気|날씨
+tenki:天気予報|일기 예보
+tenki:天候|기상 상태, 일기
+tenki:気候|기후
+tenki:気温|기온
+tenki:湿度|습도
+tenki:気圧|기압
+tenki:高気圧|고기압
+tenki:低気圧|저기압
+tenki:前線|전선 (기상)
+tenki:降水確率|강수 확률
+tenki:最高気温|최고 기온
+tenki:最低気温|최저 기온
+tenki:空|하늘
+tenki:青空|푸른 하늘
+tenki:雲|구름
+tenki:太陽|태양, 해
+tenki:晴れ|맑음
+tenki:快晴|쾌청
+tenki:曇り|흐림
+tenki:雨|비
+tenki:大雨|큰비, 폭우
+tenki:小雨|가랑비, 적은 비
+tenki:豪雨|호우
+tenki:夕立|(여름 저녁의) 소나기
+tenki:梅雨|장마
+tenki:台風|태풍
+tenki:風|바람
+tenki:強風|강풍
+tenki:雪|눈
+tenki:大雪|대설, 폭설
+tenki:初雪|첫눈
+tenki:吹雪|눈보라
+tenki:雪だるま|눈사람
+tenki:雷|천둥, 번개
+tenki:霧|안개
+tenki:虹|무지개
+tenki:氷|얼음
+tenki:霜|서리
+tenki:露|이슬
+tenki:波|파도
+tenki:日差し|햇살, 햇볕
+tenki:日陰|그늘
+tenki:日焼け|햇볕에 탐
+tenki:日の出|해돋이
+tenki:日の入り|일몰, 해 지는 때
+tenki:夕日|석양, 지는 해
+tenki:夕焼け|저녁노을
+tenki:気象|기상
+tenki:異常気象|이상 기후
+tenki:温暖化|온난화
+tenki:真夏|한여름
+tenki:真冬|한겨울
+tenki:猛暑|폭염
+tenki:残暑|늦더위
+tenki:熱帯夜|열대야
+tenki:熱中症|열사병
+tenki:寒波|한파
+tenki:乾燥|건조
+tenki:桜|벚꽃, 벚나무
+tenki:花見|꽃놀이
+tenki:満開|만개
+tenki:紅葉|단풍
+tenki:落ち葉|낙엽
+tenki:花火|불꽃놀이
+tenki:海水浴|해수욕
+tenki:衣替え|철 따라 옷 정리하기
+tenki:雨宿り|비를 피함
+tenki:雨具|우비, 비 올 때 쓰는 용품
+tenki:長靴|장화
+tenki:雪かき|눈 치우기
+tenki:降る|(비·눈이) 내리다
+tenki:晴れる|개다, 맑아지다
+tenki:曇る|흐려지다
+tenki:吹く|(바람이) 불다
+tenki:止む|(비·눈이) 그치다
+tenki:積もる|쌓이다
+tenki:凍る|얼다
+tenki:溶ける|녹다
+tenki:光る|빛나다
+tenki:鳴る|(소리가) 울리다
+tenki:咲く|(꽃이) 피다
+tenki:散る|(꽃이) 지다, 흩날리다
+tenki:枯れる|시들다, 마르다
+tenki:濡れる|젖다
+tenki:乾く|마르다
+tenki:冷える|차가워지다, 식다
+tenki:照る|(해가) 비치다, 내리쬐다
+tenki:荒れる|거칠어지다
+tenki:昇る|(해가) 떠오르다
+tenki:沈む|(해가) 지다, 가라앉다
+tenki:暑い|덥다
+tenki:寒い|춥다
+tenki:涼しい|시원하다, 선선하다
+tenki:蒸し暑い|무덥다, 후덥지근하다
+tenki:肌寒い|쌀쌀하다
+tenki:激しい|심하다, 격렬하다
+tenki:眩しい|눈부시다
+tenki:穏やか|잔잔함, 온화함
+tenki:爽やか|상쾌함
+tenki:不安定|불안정
+tenki:温暖|온난
+tenki:急激|급격
+tenki:異常|이상, 비정상
+tenki:みぞれ|진눈깨비
+tenki:つらら|고드름
+tenki:コート|코트, 외투
+tenki:マフラー|목도리
+tenki:レインコート|비옷
+tenki:ストーブ|난로
+tenki:サングラス|선글라스
+tenki:プール|수영장
+tenki:スキー|스키
+tenki:キャンプ|캠핑
+shizen:自然|자연
+shizen:山|산
+shizen:川|강
+shizen:海|바다
+shizen:森|숲 (큰 숲)
+shizen:林|작은 숲, 수풀
+shizen:島|섬
+shizen:湖|호수
+shizen:池|연못
+shizen:谷|골짜기
+shizen:滝|폭포
+shizen:丘|언덕
+shizen:崖|벼랑, 절벽
+shizen:岩|바위
+shizen:石|돌
+shizen:砂|모래
+shizen:土|흙
+shizen:泥|진흙
+shizen:砂漠|사막
+shizen:砂浜|모래사장
+shizen:海岸|해안
+shizen:岸|물가, 기슭
+shizen:半島|반도
+shizen:大陸|대륙
+shizen:平野|평야
+shizen:盆地|분지
+shizen:山脈|산맥
+shizen:山頂|산꼭대기, 정상
+shizen:火山|화산
+shizen:噴火|분화
+shizen:温泉|온천
+shizen:氷河|빙하
+shizen:洞窟|동굴
+shizen:草原|초원
+shizen:田んぼ|논
+shizen:畑|밭
+shizen:地面|땅바닥, 지면
+shizen:地球|지구
+shizen:月|달
+shizen:星|별
+shizen:宇宙|우주
+shizen:惑星|행성
+shizen:星座|별자리
+shizen:酸素|산소
+shizen:二酸化炭素|이산화탄소
+shizen:空気|공기
+shizen:植物|식물
+shizen:動物|동물
+shizen:生き物|생물
+shizen:木|나무
+shizen:花|꽃
+shizen:草|풀
+shizen:葉|잎
+shizen:枝|가지
+shizen:幹|줄기 (나무)
+shizen:根|뿌리
+shizen:種|씨앗
+shizen:芽|싹
+shizen:松|소나무
+shizen:竹|대나무
+shizen:菊|국화
+shizen:雑草|잡초
+shizen:芝生|잔디밭
+shizen:昆虫|곤충
+shizen:虫|벌레
+shizen:蝶|나비
+shizen:蜂|벌
+shizen:蚊|모기
+shizen:蟻|개미
+shizen:魚|물고기
+shizen:鳥|새
+shizen:犬|개
+shizen:猫|고양이
+shizen:馬|말
+shizen:牛|소
+shizen:豚|돼지
+shizen:羊|양
+shizen:猿|원숭이
+shizen:熊|곰
+shizen:鹿|사슴
+shizen:象|코끼리
+shizen:虎|호랑이
+shizen:蛇|뱀
+shizen:亀|거북
+shizen:鳩|비둘기
+shizen:鶴|학, 두루미
+shizen:鯨|고래
+shizen:貝|조개
+shizen:恐竜|공룡
+shizen:化石|화석
+shizen:哺乳類|포유류
+shizen:渡り鳥|철새
+shizen:巣|둥지
+shizen:羽|깃털, 날개
+shizen:尾|꼬리
+shizen:牙|송곳니, 엄니
+shizen:餌|먹이
+shizen:雄|수컷
+shizen:雌|암컷
+shizen:群れ|무리, 떼
+shizen:野生|야생
+shizen:冬眠|겨울잠
+shizen:進化|진화
+shizen:絶滅|멸종
+shizen:絶滅危惧種|멸종 위기종
+shizen:生態系|생태계
+shizen:環境|환경
+shizen:汚染|오염
+shizen:森林|산림, 삼림
+shizen:資源|자원
+shizen:石油|석유
+shizen:飛ぶ|날다
+shizen:泳ぐ|헤엄치다
+shizen:鳴く|(동물이) 울다
+shizen:飼う|기르다
+shizen:植える|심다
+shizen:生える|나다, 돋다
+shizen:登る|오르다
+shizen:流れる|흐르다
+shizen:実る|열매를 맺다, 여물다
+shizen:掘る|파다
+shizen:捕まえる|잡다
+shizen:逃げる|도망치다
+shizen:守る|지키다
+shizen:増える|늘다
+shizen:減る|줄다
+shizen:吠える|짖다
+shizen:美しい|아름답다
+shizen:深い|깊다
+shizen:浅い|얕다
+shizen:珍しい|드물다, 희귀하다
+shizen:鋭い|날카롭다
+shizen:青い|파랗다
+shizen:赤い|빨갛다
+shizen:白い|하얗다
+shizen:黒い|까맣다
+shizen:豊か|풍부, 풍요
+shizen:巨大|거대
+shizen:貴重|귀중
+shizen:危険|위험
+shizen:身近|친숙함, 가까움
+shizen:ライオン|사자
+shizen:ペンギン|펭귄
+shizen:パンダ|판다
+shizen:ゴリラ|고릴라
+shizen:イルカ|돌고래
+shizen:バラ|장미
+shizen:チューリップ|튤립
+shizen:エネルギー|에너지
+shizen:リサイクル|재활용
+shizen:ダム|댐
+shizen:ジャングル|정글, 밀림
+gakkou:学校|학교
+gakkou:大学|대학교
+gakkou:大学院|대학원
+gakkou:小学校|초등학교
+gakkou:中学校|중학교
+gakkou:高校|고등학교
+gakkou:幼稚園|유치원
+gakkou:保育園|어린이집
+gakkou:専門学校|전문학교
+gakkou:塾|학원
+gakkou:教室|교실
+gakkou:体育館|체육관
+gakkou:校庭|교정, 운동장
+gakkou:研究室|연구실
+gakkou:先生|선생님
+gakkou:学生|(대)학생
+gakkou:生徒|(중고등)학생
+gakkou:留学生|유학생
+gakkou:教師|교사
+gakkou:教授|교수
+gakkou:校長|교장
+gakkou:担任|담임
+gakkou:同級生|동급생, 동창
+gakkou:新入生|신입생
+gakkou:受験生|수험생
+gakkou:博士|박사
+gakkou:入学|입학
+gakkou:卒業|졸업
+gakkou:進学|진학
+gakkou:留学|유학
+gakkou:退学|퇴학, 자퇴
+gakkou:転校|전학
+gakkou:通学|통학
+gakkou:登校|등교
+gakkou:下校|하교
+gakkou:出席|출석
+gakkou:欠席|결석
+gakkou:入学式|입학식
+gakkou:卒業式|졸업식
+gakkou:授業|수업
+gakkou:講義|강의
+gakkou:講座|강좌
+gakkou:宿題|숙제
+gakkou:課題|과제
+gakkou:予習|예습
+gakkou:復習|복습
+gakkou:自習|자습
+gakkou:勉強|공부
+gakkou:教育|교육
+gakkou:指導|지도
+gakkou:練習|연습
+gakkou:暗記|암기
+gakkou:暗唱|암송
+gakkou:発表|발표
+gakkou:実験|실험
+gakkou:研究|연구
+gakkou:調査|조사
+gakkou:試験|시험
+gakkou:受験|수험, 응시
+gakkou:入試|입시
+gakkou:合格|합격
+gakkou:不合格|불합격
+gakkou:成績|성적
+gakkou:点数|점수
+gakkou:満点|만점
+gakkou:採点|채점
+gakkou:偏差値|편차치
+gakkou:正解|정답
+gakkou:間違い|실수, 틀린 곳
+gakkou:問題|문제
+gakkou:質問|질문
+gakkou:答え|답
+gakkou:単位|학점; 단위
+gakkou:学位|학위
+gakkou:学部|학부
+gakkou:専攻|전공
+gakkou:科目|과목
+gakkou:必修|필수
+gakkou:時間割|수업 시간표
+gakkou:学期|학기
+gakkou:夏休み|여름 방학
+gakkou:遠足|소풍
+gakkou:修学旅行|수학여행
+gakkou:運動会|운동회
+gakkou:文化祭|학교 축제, 문화제
+gakkou:部活|동아리 활동 (중고교)
+gakkou:給食|급식
+gakkou:学費|학비
+gakkou:奨学金|장학금
+gakkou:校則|교칙
+gakkou:制服|교복, 제복
+gakkou:教科書|교과서
+gakkou:参考書|참고서
+gakkou:辞書|사전
+gakkou:黒板|칠판
+gakkou:鉛筆|연필
+gakkou:消しゴム|지우개
+gakkou:定規|자
+gakkou:筆箱|필통
+gakkou:数学|수학
+gakkou:算数|산수
+gakkou:国語|국어 (일본어)
+gakkou:英語|영어
+gakkou:歴史|역사
+gakkou:地理|지리
+gakkou:理科|과학 (학교 과목)
+gakkou:化学|화학
+gakkou:物理|물리
+gakkou:体育|체육
+gakkou:音楽|음악
+gakkou:文学|문학
+gakkou:哲学|철학
+gakkou:心理学|심리학
+gakkou:漢字|한자
+gakkou:平仮名|히라가나
+gakkou:片仮名|가타카나
+gakkou:文字|문자, 글자
+gakkou:単語|단어
+gakkou:文法|문법
+gakkou:発音|발음
+gakkou:意味|의미, 뜻
+gakkou:例文|예문
+gakkou:作文|작문
+gakkou:論文|논문
+gakkou:文章|글, 문장
+gakkou:翻訳|번역
+gakkou:知識|지식
+gakkou:習う|(누구에게) 배우다
+gakkou:教える|가르치다
+gakkou:学ぶ|익히다, 공부하다
+gakkou:覚える|외우다, 기억하다
+gakkou:忘れる|잊다
+gakkou:書く|쓰다
+gakkou:読む|읽다
+gakkou:話す|이야기하다, 말하다
+gakkou:聞く|듣다; 묻다
+gakkou:答える|대답하다
+gakkou:調べる|조사하다, 찾아보다
+gakkou:考える|생각하다
+gakkou:解く|풀다
+gakkou:受ける|(시험을) 치르다; 받다
+gakkou:受かる|(시험에) 붙다
+gakkou:落ちる|(시험에) 떨어지다; 떨어지다
+gakkou:通う|다니다
+gakkou:怠ける|게으름 피우다
+gakkou:難しい|어렵다
+gakkou:易しい|쉽다
+gakkou:賢い|똑똑하다, 영리하다
+gakkou:熱心|열심
+gakkou:優秀|우수
+gakkou:基礎|기초
+gakkou:複雑|복잡
+gakkou:単純|단순
+gakkou:ノート|공책, 노트
+gakkou:ボールペン|볼펜
+gakkou:テスト|테스트, 쪽지 시험
+gakkou:クラス|반, 학급
+gakkou:クラスメート|반 친구
+gakkou:レポート|리포트, 보고서
+gakkou:サークル|동아리 (대학)
+gakkou:ゼミ|세미나 수업
+gakkou:チャイム|차임, 종소리
+gakkou:アルファベット|알파벳
+kimochi:気持ち|기분, 마음
+kimochi:感情|감정
+kimochi:感覚|감각
+kimochi:心|마음, 심정
+kimochi:性格|성격
+kimochi:個性|개성
+kimochi:態度|태도
+kimochi:印象|인상
+kimochi:機嫌|(그때그때의) 기분, 비위
+kimochi:癖|버릇
+kimochi:長所|장점
+kimochi:短所|단점
+kimochi:欠点|결점
+kimochi:弱点|약점
+kimochi:才能|재능
+kimochi:魅力|매력
+kimochi:本音|속마음, 본심
+kimochi:建前|겉치레 말, 명분
+kimochi:笑顔|웃는 얼굴
+kimochi:夢|꿈
+kimochi:希望|희망
+kimochi:願望|소망, 갈망
+kimochi:期待|기대
+kimochi:心配|걱정
+kimochi:安心|안심
+kimochi:不安|불안
+kimochi:感動|감동
+kimochi:感謝|감사
+kimochi:感心|감탄, 기특하게 여김
+kimochi:感激|감격
+kimochi:興奮|흥분
+kimochi:緊張|긴장
+kimochi:後悔|후회
+kimochi:反省|반성
+kimochi:満足|만족
+kimochi:不満|불만
+kimochi:我慢|참음, 인내
+kimochi:遠慮|사양
+kimochi:同情|동정
+kimochi:共感|공감
+kimochi:苦労|고생
+kimochi:努力|노력
+kimochi:挑戦|도전
+kimochi:自信|자신감
+kimochi:自慢|자랑
+kimochi:誇り|긍지, 자부심
+kimochi:勇気|용기
+kimochi:覚悟|각오
+kimochi:信念|신념
+kimochi:喜び|기쁨
+kimochi:悲しみ|슬픔
+kimochi:怒り|분노
+kimochi:楽しみ|즐거움, 기다려지는 일
+kimochi:憧れ|동경
+kimochi:恐怖|공포
+kimochi:絶望|절망
+kimochi:孤独|고독
+kimochi:退屈|지루함
+kimochi:憂鬱|우울
+kimochi:劣等感|열등감
+kimochi:好奇心|호기심
+kimochi:責任感|책임감
+kimochi:想像力|상상력
+kimochi:罪悪感|죄책감
+kimochi:冷静|냉정, 침착
+kimochi:陽気|명랑함, 흥겨움
+kimochi:陰気|음침함
+kimochi:正直|정직
+kimochi:素直|순순함, 순진함
+kimochi:率直|솔직함
+kimochi:誠実|성실
+kimochi:真剣|진지함
+kimochi:慎重|신중함
+kimochi:頑固|완고함
+kimochi:短気|성급함, 욱하는 성격
+kimochi:臆病|겁이 많음
+kimochi:乱暴|난폭함
+kimochi:寛大|관대함
+kimochi:謙虚|겸손
+kimochi:傲慢|오만
+kimochi:冷淡|냉담함
+kimochi:無責任|무책임
+kimochi:積極的|적극적
+kimochi:消極的|소극적
+kimochi:楽観的|낙관적
+kimochi:悲観的|비관적
+kimochi:感情的|감정적
+kimochi:社交的|사교적
+kimochi:神経質|신경질적임, 예민함
+kimochi:内気|내성적임
+kimochi:活発|활발
+kimochi:夢中|열중, 푹 빠짐
+kimochi:必死|필사적
+kimochi:意地悪|심술궂음
+kimochi:嫌悪感|혐오감
+kimochi:嬉しい|기쁘다
+kimochi:楽しい|즐겁다
+kimochi:悲しい|슬프다
+kimochi:寂しい|쓸쓸하다, 외롭다
+kimochi:悔しい|분하다
+kimochi:恥ずかしい|부끄럽다, 창피하다
+kimochi:羨ましい|부럽다
+kimochi:怖い|무섭다
+kimochi:優しい|상냥하다, 다정하다
+kimochi:大人しい|얌전하다
+kimochi:図々しい|뻔뻔하다
+kimochi:勇ましい|용맹하다, 씩씩하다
+kimochi:頼もしい|듬직하다, 믿음직하다
+kimochi:怪しい|수상하다
+kimochi:鈍い|둔하다
+kimochi:喜ぶ|기뻐하다
+kimochi:悲しむ|슬퍼하다
+kimochi:楽しむ|즐기다
+kimochi:怒る|화내다
+kimochi:笑う|웃다
+kimochi:泣く|울다
+kimochi:驚く|놀라다
+kimochi:悩む|고민하다
+kimochi:憧れる|동경하다
+kimochi:諦める|포기하다
+kimochi:慌てる|당황하다, 허둥대다
+kimochi:慣れる|익숙해지다
+kimochi:飽きる|질리다, 싫증 나다
+kimochi:恐れる|두려워하다
+kimochi:疑う|의심하다
+kimochi:落ち着く|안정되다, 차분해지다
+kimochi:傷つく|상처받다
+kimochi:焦る|초조해하다
+kimochi:照れる|쑥스러워하다
+kimochi:威張る|으스대다, 뽐내다
+kimochi:頑張る|힘내다, 분발하다
+kimochi:ユーモア|유머
+kimochi:プライド|자존심
+kimochi:ショック|충격
+kimochi:センス|센스, 감각
+kimochi:びっくり|깜짝 놀람
+kimochi:がっかり|실망, 낙담
+kimochi:わくわく|두근두근, 설렘
+kimochi:いらいら|짜증, 안달
+kimochi:のんびり|느긋하게, 한가로이
+kimochi:うんざり|지긋지긋함
+kimochi:マナー|매너
+kimochi:ライバル|라이벌, 경쟁자
+tetsuzuki:手続き|절차, 수속
+tetsuzuki:役所|관공서
+tetsuzuki:区役所|구청
+tetsuzuki:役場|(읍·면) 사무소
+tetsuzuki:窓口|창구
+tetsuzuki:受付|접수처, 안내 데스크
+tetsuzuki:番号札|번호표
+tetsuzuki:番号|번호
+tetsuzuki:順番|차례, 순서
+tetsuzuki:待合室|대기실
+tetsuzuki:大使館|대사관
+tetsuzuki:領事館|영사관
+tetsuzuki:入国管理局|출입국 관리국
+tetsuzuki:税務署|세무서
+tetsuzuki:職員|(기관) 직원
+tetsuzuki:係員|담당 직원, 안내원
+tetsuzuki:担当者|담당자
+tetsuzuki:市民|시민
+tetsuzuki:国民|국민
+tetsuzuki:住民|주민
+tetsuzuki:外国人|외국인
+tetsuzuki:本人|본인
+tetsuzuki:代理人|대리인
+tetsuzuki:保証人|보증인
+tetsuzuki:申請|신청 (기관에)
+tetsuzuki:申請書|신청서 (허가용)
+tetsuzuki:申込書|참가 신청서
+tetsuzuki:申し込み|참가 신청, 접수
+tetsuzuki:申し込む|신청하다
+tetsuzuki:届け|신고서, 계
+tetsuzuki:更新|갱신
+tetsuzuki:変更|변경
+tetsuzuki:登録|등록
+tetsuzuki:記入|기입
+tetsuzuki:記入例|작성 예시
+tetsuzuki:提出|제출
+tetsuzuki:発行|발행, 발급
+tetsuzuki:再発行|재발급
+tetsuzuki:許可|허가
+tetsuzuki:不許可|불허
+tetsuzuki:証明|증명
+tetsuzuki:証明書|증명서
+tetsuzuki:身分証明書|신분증
+tetsuzuki:必要|필요
+tetsuzuki:必要書類|필요 서류
+tetsuzuki:用紙|용지
+tetsuzuki:印鑑|도장, 인감
+tetsuzuki:サイン|사인
+tetsuzuki:署名|서명
+tetsuzuki:名前|이름
+tetsuzuki:氏名|성명
+tetsuzuki:名字|성, 성씨
+tetsuzuki:現住所|현주소
+tetsuzuki:国籍|국적
+tetsuzuki:生年月日|생년월일
+tetsuzuki:性別|성별
+tetsuzuki:年齢|연령, 나이
+tetsuzuki:電話番号|전화번호
+tetsuzuki:郵便番号|우편 번호
+tetsuzuki:連絡先|연락처
+tetsuzuki:世帯|세대 (주거 단위)
+tetsuzuki:世帯主|세대주
+tetsuzuki:住民票|주민등록 등본
+tetsuzuki:戸籍|호적
+tetsuzuki:住民税|주민세
+tetsuzuki:年金|연금
+tetsuzuki:保険|보험
+tetsuzuki:健康保険|건강 보험
+tetsuzuki:保険料|보험료
+tetsuzuki:手当|수당
+tetsuzuki:納税|납세
+tetsuzuki:納める|납부하다
+tetsuzuki:免除|면제
+tetsuzuki:控除|공제
+tetsuzuki:扶養|부양
+tetsuzuki:出生届|출생 신고서
+tetsuzuki:婚姻届|혼인 신고서
+tetsuzuki:死亡届|사망 신고서
+tetsuzuki:委任状|위임장
+tetsuzuki:同意書|동의서
+tetsuzuki:在留カード|재류 카드
+tetsuzuki:在留資格|체류 자격
+tetsuzuki:在留期間|체류 기간
+tetsuzuki:資格|자격
+tetsuzuki:永住|영주
+tetsuzuki:帰化|귀화
+tetsuzuki:入国|입국
+tetsuzuki:出国|출국
+tetsuzuki:帰国|귀국
+tetsuzuki:滞在|체류, 체재
+tetsuzuki:転入|전입
+tetsuzuki:転出|전출
+tetsuzuki:転居|이거, 주거 이전
+tetsuzuki:パスポート|여권, 패스포트
+tetsuzuki:旅券|여권 (공식 명칭)
+tetsuzuki:ビザ|비자, 사증
+tetsuzuki:マイナンバーカード|마이넘버 카드 (개인 번호 카드)
+tetsuzuki:運転免許証|운전면허증
+tetsuzuki:コピー|복사
+tetsuzuki:写し|사본
+tetsuzuki:原本|원본
+tetsuzuki:写真|사진
+tetsuzuki:証明写真|증명사진
+tetsuzuki:封筒|봉투
+tetsuzuki:切手|우표
+tetsuzuki:郵送|우송
+tetsuzuki:返信|답장
+tetsuzuki:通知|통지
+tetsuzuki:添付|첨부
+tetsuzuki:確認|확인
+tetsuzuki:審査|심사
+tetsuzuki:訂正|정정
+tetsuzuki:下書き|초안
+tetsuzuki:空欄|빈칸
+tetsuzuki:不備|미비
+tetsuzuki:有効|유효
+tetsuzuki:無効|무효
+tetsuzuki:有効期限|유효 기간
+tetsuzuki:延長|연장
+tetsuzuki:紛失|분실
+tetsuzuki:案内|안내
+tetsuzuki:条件|조건
+tetsuzuki:対象|대상
+tetsuzuki:該当|해당
+tetsuzuki:制度|제도
+tetsuzuki:オンライン|온라인
+tetsuzuki:受け取る|받다, 수령하다
+tetsuzuki:受け付ける|접수하다, 받아 주다
+tetsuzuki:取り消す|취소하다
+tetsuzuki:書き直す|다시 쓰다
+tetsuzuki:呼び出す|불러내다, 호출하다
+tetsuzuki:間違える|틀리다, 잘못하다
+tetsuzuki:押す|누르다, (도장을) 찍다
+tetsuzuki:貼る|붙이다
+keizai:経済|경제
+keizai:景気|경기 (경제 상황)
+keizai:不況|불황
+keizai:好況|호황
+keizai:円安|엔저
+keizai:円高|엔고
+keizai:為替|환, 외환
+keizai:株|주식
+keizai:株価|주가
+keizai:株主|주주
+keizai:投資|투자
+keizai:貿易|무역
+keizai:輸出|수출
+keizai:輸入|수입 (외국에서)
+keizai:関税|관세
+keizai:需要|수요
+keizai:供給|공급
+keizai:消費|소비
+keizai:消費者|소비자
+keizai:生産者|생산자
+keizai:投資家|투자자
+keizai:経営者|경영자
+keizai:労働者|노동자
+keizai:銀行員|은행원
+keizai:産業|산업
+keizai:工業|공업
+keizai:農業|농업
+keizai:漁業|어업
+keizai:林業|임업
+keizai:商業|상업
+keizai:製造業|제조업
+keizai:製造|제조
+keizai:大企業|대기업
+keizai:中小企業|중소기업
+keizai:労働|노동
+keizai:賃金|임금
+keizai:雇用|고용
+keizai:失業率|실업률
+keizai:人手不足|일손 부족
+keizai:人件費|인건비
+keizai:成長率|성장률
+keizai:増加|증가
+keizai:減少|감소
+keizai:上昇|상승
+keizai:下落|(가격) 하락
+keizai:低下|저하
+keizai:拡大|확대
+keizai:縮小|축소
+keizai:安定|안정
+keizai:変動|변동
+keizai:値上がり|값이 오름
+keizai:値下がり|값이 내림
+keizai:割合|비율
+keizai:統計|통계
+keizai:平均|평균
+keizai:予測|예측
+keizai:影響|영향
+keizai:競争|경쟁
+keizai:独占|독점
+keizai:合併|합병
+keizai:買収|인수, 매수
+keizai:取引|거래
+keizai:売買|매매
+keizai:損失|손실
+keizai:損害|손해
+keizai:損する|손해 보다
+keizai:得する|이득 보다
+keizai:儲かる|벌이가 되다, 돈이 벌리다
+keizai:儲ける|(돈을) 벌다
+keizai:負債|부채
+keizai:破産|파산
+keizai:利息|(예금) 이자
+keizai:金利|금리
+keizai:融資|융자
+keizai:ローン|대출, 할부금
+keizai:資金|자금
+keizai:資産|자산
+keizai:財産|재산
+keizai:資本|자본
+keizai:不動産|부동산
+keizai:地価|땅값
+keizai:財政|재정
+keizai:国債|국채
+keizai:増税|증세
+keizai:減税|감세
+keizai:紙幣|지폐
+keizai:通貨|통화
+keizai:外貨|외화
+keizai:原料|원료
+keizai:原油|원유
+keizai:燃料|연료
+keizai:部品|부품
+keizai:輸送|수송
+keizai:物流|물류
+keizai:小売|소매
+keizai:家計|가계, 살림살이
+keizai:貧困|빈곤
+keizai:格差|격차
+keizai:先進国|선진국
+keizai:発展|발전
+keizai:国際|국제
+keizai:国内|국내
+keizai:海外|해외
+keizai:進出|진출
+keizai:負担|부담
+keizai:補助|보조
+keizai:補償|보상
+keizai:規模|규모
+keizai:効率|효율
+keizai:高齢化|고령화
+keizai:上がる|오르다
+keizai:下がる|내려가다
+keizai:伸びる|늘다, 신장되다
+keizai:売れる|팔리다
+keizai:インフレ|인플레이션
+keizai:デフレ|디플레이션
+keizai:コスト|비용, 원가
+keizai:グローバル|글로벌, 세계적
+keizai:落ち込む|침체되다; 풀이 죽다
+seiji:政治|정치
+seiji:政治家|정치인
+seiji:政府|정부
+seiji:国会|국회
+seiji:議会|(지방) 의회
+seiji:議員|의원
+seiji:首相|수상
+seiji:総理大臣|총리대신 (정식 명칭)
+seiji:大臣|대신, 장관
+seiji:大統領|대통령
+seiji:内閣|내각
+seiji:知事|(도·현의) 지사
+seiji:市長|시장 (시의 장)
+seiji:選挙|선거
+seiji:投票|투표
+seiji:投票率|투표율
+seiji:候補者|후보자
+seiji:立候補|입후보, 출마
+seiji:当選|당선
+seiji:落選|낙선
+seiji:演説|연설
+seiji:政党|정당
+seiji:与党|여당
+seiji:野党|야당
+seiji:多数決|다수결
+seiji:過半数|과반수
+seiji:賛成|찬성
+seiji:反対|반대
+seiji:意見|의견
+seiji:議論|논의
+seiji:討論|토론
+seiji:主張|주장
+seiji:批判|비판
+seiji:支持|지지
+seiji:世論|여론
+seiji:政策|정책
+seiji:改革|개혁
+seiji:憲法|헌법
+seiji:法律|법률
+seiji:法案|법안
+seiji:条例|조례
+seiji:改正|개정
+seiji:可決|가결
+seiji:否決|부결
+seiji:成立|성립
+seiji:廃止|폐지
+seiji:規制|규제
+seiji:禁止|금지
+seiji:強制|강제
+seiji:違法|위법
+seiji:合法|합법
+seiji:外交|외교
+seiji:条約|조약
+seiji:首脳|정상, 수뇌
+seiji:会談|회담
+seiji:同盟|동맹
+seiji:協力|협력
+seiji:国連|유엔, 국제연합
+seiji:領土|영토
+seiji:国境|국경
+seiji:難民|난민
+seiji:移民|이민
+seiji:権利|권리
+seiji:義務|의무
+seiji:自由|자유
+seiji:平等|평등
+seiji:人権|인권
+seiji:民主主義|민주주의
+seiji:主義|주의, 신조
+seiji:差別|차별
+seiji:平和|평화
+seiji:戦争|전쟁
+seiji:軍隊|군대
+seiji:兵士|병사
+seiji:武器|무기
+seiji:首都|수도 (나라의)
+seiji:国家|국가
+seiji:国旗|국기
+seiji:王|왕
+seiji:天皇|(일본) 천황
+seiji:独立|독립
+seiji:植民地|식민지
+seiji:革命|혁명
+seiji:福祉|복지
+seiji:少子化|저출산
+seiji:裁判|재판
+seiji:裁判所|법원
+seiji:裁判官|판사
+seiji:弁護士|변호사
+seiji:検事|검사 (직책)
+seiji:被告|피고
+seiji:被害者|피해자
+seiji:加害者|가해자
+seiji:証拠|증거
+seiji:証人|증인
+seiji:証言|증언
+seiji:判決|판결
+seiji:有罪|유죄
+seiji:無罪|무죄
+seiji:罰金|벌금
+seiji:罰|벌
+seiji:刑|형, 형벌
+seiji:死刑|사형
+seiji:刑務所|교도소
+seiji:警察|경찰
+seiji:警察官|경찰관
+seiji:犯罪|범죄
+seiji:犯人|범인
+seiji:事件|사건
+seiji:泥棒|도둑
+seiji:強盗|강도
+seiji:殺人|살인
+seiji:詐欺|사기
+seiji:逮捕|체포
+seiji:捜査|수사
+seiji:訴訟|소송
+seiji:罪|죄
+seiji:公平|공평
+seiji:不正|부정
+seiji:汚職|부패, 독직
+seiji:辞任|사임
+seiji:任期|임기
+seiji:訴える|고소하다; 호소하다
+seiji:認める|인정하다
+seiji:争う|다투다, 겨루다
+seiji:破る|어기다; 찢다
+seiji:盗む|훔치다
+seiji:殺す|죽이다
+seiji:デモ|시위, 데모
+seiji:ストライキ|파업
+seiji:スパイ|스파이, 간첩
+seiji:テロ|테러
+saigai:災害|재해
+saigai:地震|지진
+saigai:震度|진도
+saigai:震源|진원
+saigai:余震|여진
+saigai:津波|쓰나미, 지진 해일
+saigai:洪水|홍수
+saigai:土砂崩れ|산사태
+saigai:雪崩|눈사태
+saigai:竜巻|회오리바람, 토네이도
+saigai:暴風|폭풍
+saigai:落雷|낙뢰, 벼락
+saigai:浸水|침수
+saigai:水害|수해
+saigai:火事|불, 불난리
+saigai:火災|화재
+saigai:山火事|산불
+saigai:火|불
+saigai:煙|연기
+saigai:炎|불꽃, 화염
+saigai:放火|방화
+saigai:爆発|폭발
+saigai:避難|피난, 대피
+saigai:避難所|대피소
+saigai:避難経路|대피 경로
+saigai:訓練|훈련
+saigai:警報|경보
+saigai:注意報|주의보
+saigai:速報|속보
+saigai:緊急|긴급
+saigai:非常|비상
+saigai:非常口|비상구
+saigai:非常食|비상식량
+saigai:消火器|소화기
+saigai:消火|소화, 불을 끔
+saigai:消防署|소방서
+saigai:消防車|소방차
+saigai:消防士|소방관
+saigai:救助|구조
+saigai:救急箱|구급상자
+saigai:応急手当|응급 처치
+saigai:懐中電灯|손전등
+saigai:飲料水|식수, 마시는 물
+saigai:断水|단수
+saigai:被害|피해
+saigai:被災者|이재민
+saigai:被災地|재해 지역
+saigai:復旧|복구
+saigai:復興|부흥, 재건
+saigai:支援|지원
+saigai:募金|모금
+saigai:寄付|기부
+saigai:ボランティア|자원봉사
+saigai:安全|안전
+saigai:無事|무사
+saigai:安否|안부, 생사 여부
+saigai:防災|방재
+saigai:防犯|방범
+saigai:備える|대비하다
+saigai:備え|대비, 채비
+saigai:注意|주의
+saigai:警告|경고
+saigai:警戒|경계
+saigai:用心|조심, 단속
+saigai:油断|방심
+saigai:点検|점검
+saigai:停止|정지
+saigai:立入禁止|출입 금지
+saigai:警備|경비
+saigai:警備員|경비원
+saigai:通報|신고 (경찰 등에)
+saigai:伝言|전언, 전하는 말
+saigai:行方不明|행방불명
+saigai:死者|사망자
+saigai:負傷者|부상자
+saigai:犠牲者|희생자
+saigai:生存者|생존자
+saigai:重傷|중상
+saigai:軽傷|경상
+saigai:衝突|충돌
+saigai:墜落|추락
+saigai:転落|굴러떨어짐, 전락
+saigai:転倒|넘어짐, 전도
+saigai:感電|감전
+saigai:堤防|제방, 둑
+saigai:耐震|내진
+saigai:頑丈|튼튼함, 견고함
+saigai:恐ろしい|무시무시하다, 끔찍하다
+saigai:揺れる|흔들리다
+saigai:崩れる|무너지다
+saigai:倒す|쓰러뜨리다
+saigai:燃える|타다
+saigai:燃やす|태우다
+saigai:焼ける|불타다; 구워지다
+saigai:溺れる|물에 빠지다
+saigai:埋まる|파묻히다
+saigai:漏れる|새다
+saigai:助かる|살아나다, 구조되다
+saigai:救う|구하다
+saigai:隠れる|숨다
+saigai:叫ぶ|외치다, 소리치다
+saigai:襲う|덮치다, 습격하다
+saigai:サイレン|사이렌
+saigai:ヘルメット|헬멧
+saigai:ロープ|밧줄, 로프
+saigai:パニック|공황, 패닉
+saigai:ラジオ|라디오
+ryokou:旅行|여행
+ryokou:旅|여정, 나그넷길
+ryokou:旅行者|여행자
+ryokou:旅行会社|여행사
+ryokou:旅費|여비, 여행 경비
+ryokou:費用|비용
+ryokou:旅館|일본식 여관
+ryokou:民宿|민박
+ryokou:宿|숙소
+ryokou:宿泊|숙박
+ryokou:ホテル|호텔
+ryokou:泊まる|묵다
+ryokou:泊める|재워 주다
+ryokou:一泊|1박
+ryokou:日帰り|당일치기
+ryokou:満室|만실
+ryokou:空室|빈방
+ryokou:空席|빈자리
+ryokou:客室|객실
+ryokou:露天風呂|노천탕
+ryokou:浴衣|유카타 (여름용 기모노)
+ryokou:朝食|조식
+ryokou:夕食|석식
+ryokou:郷土料理|향토 요리
+ryokou:観光|관광
+ryokou:観光地|관광지
+ryokou:観光客|관광객
+ryokou:名所|명소
+ryokou:名物|명물
+ryokou:見所|볼거리
+ryokou:景色|경치
+ryokou:風景|풍경
+ryokou:眺め|전망, 조망
+ryokou:夜景|야경
+ryokou:世界遺産|세계 유산
+ryokou:遺跡|유적
+ryokou:城|성
+ryokou:水族館|수족관, 아쿠아리움
+ryokou:遊園地|놀이공원
+ryokou:展望台|전망대
+ryokou:見学|견학
+ryokou:見物|구경
+ryokou:出かける|나가다, 외출하다
+ryokou:巡る|순례하다, 돌아다니다
+ryokou:訪れる|방문하다
+ryokou:回る|돌다
+ryokou:航空券|항공권
+ryokou:航空会社|항공사
+ryokou:空港|공항
+ryokou:国際線|국제선
+ryokou:国内線|국내선
+ryokou:便|(항공)편
+ryokou:直行便|직항편
+ryokou:搭乗|탑승
+ryokou:搭乗口|탑승구
+ryokou:搭乗券|탑승권
+ryokou:離陸|이륙
+ryokou:着陸|착륙
+ryokou:欠航|결항
+ryokou:時差|시차
+ryokou:税関|세관
+ryokou:免税店|면세점
+ryokou:往復|왕복
+ryokou:片道|편도
+ryokou:行き先|행선지
+ryokou:船旅|배 여행
+ryokou:夜行バス|심야 버스
+ryokou:団体|단체
+ryokou:新婚旅行|신혼여행
+ryokou:海外旅行|해외여행
+ryokou:一人旅|혼자 하는 여행
+ryokou:集合|집합
+ryokou:解散|해산
+ryokou:添乗員|(여행사의) 인솔자
+ryokou:記念|기념
+ryokou:撮影|촬영
+ryokou:お土産|여행 선물, 기념품
+ryokou:葉書|엽서
+ryokou:絵葉書|그림엽서
+ryokou:荷造り|짐 싸기
+ryokou:手荷物|수하물, 손짐
+ryokou:貴重品|귀중품
+ryokou:忘れ物|잊고 온 물건, 분실물
+ryokou:預かる|맡아 주다, 보관하다
+ryokou:現地|현지
+ryokou:見送り|배웅
+ryokou:見送る|배웅하다
+ryokou:迎え|마중
+ryokou:出迎える|마중 나가다
+ryokou:入場|입장
+ryokou:入場料|입장료
+ryokou:開館|개관
+ryokou:休館日|휴관일
+ryokou:混雑|혼잡
+ryokou:有名|유명
+ryokou:素晴らしい|훌륭하다, 멋지다
+ryokou:チケット|티켓
+ryokou:ツアー|패키지여행, 투어
+ryokou:ガイド|가이드
+ryokou:パンフレット|팸플릿, 안내 책자
+ryokou:チェックイン|체크인
+ryokou:チェックアウト|체크아웃
+ryokou:フロント|(호텔) 프런트
+ryokou:ロビー|로비
+ryokou:スーツケース|여행 가방, 캐리어
+ryokou:カメラ|카메라
+bunka:文化|문화
+bunka:行事|행사
+bunka:年中行事|연중행사
+bunka:祭り|축제
+bunka:花火大会|불꽃 축제
+bunka:神社|신사
+bunka:寺|절
+bunka:教会|교회
+bunka:神|신
+bunka:神様|신님, 하느님
+bunka:仏|부처
+bunka:仏像|불상
+bunka:大仏|대불, 큰 불상
+bunka:仏教|불교
+bunka:神道|신도 (일본 고유 신앙)
+bunka:宗教|종교
+bunka:信仰|신앙
+bunka:鳥居|도리이 (신사 입구의 문)
+bunka:お守り|부적
+bunka:お参り|(절·신사에) 참배하러 감
+bunka:参拝|참배
+bunka:祈る|기도하다
+bunka:祈り|기도
+bunka:拝む|(두 손 모아) 절하다
+bunka:願い事|소원
+bunka:新年|신년, 새해
+bunka:初詣|새해 첫 참배
+bunka:初日の出|새해 첫 해돋이
+bunka:年賀状|연하장
+bunka:お年玉|세뱃돈
+bunka:餅|떡
+bunka:節分|세쓰분 (입춘 전날)
+bunka:豆まき|콩 뿌리기
+bunka:鬼|도깨비, 귀신
+bunka:福|복
+bunka:ひな祭り|히나마쓰리 (3월 3일 여자아이 축제)
+bunka:人形|인형
+bunka:鯉のぼり|고이노보리 (잉어 모양 깃발)
+bunka:七夕|칠석 (7월 7일)
+bunka:短冊|(소원·시를 쓰는) 종이쪽지
+bunka:お盆|오본 (조상을 기리는 명절)
+bunka:盆踊り|본오도리 (오본 춤)
+bunka:墓参り|성묘
+bunka:月見|달구경
+bunka:七五三|시치고산 (3·5·7세 아이의 축하 행사)
+bunka:成人式|성인식
+bunka:お歳暮|연말 선물
+bunka:お中元|한여름 선물, 중원 선물
+bunka:太鼓|북
+bunka:笛|피리
+bunka:琴|고토 (일본 거문고)
+bunka:三味線|샤미센 (세 줄 현악기)
+bunka:和服|일본 옷
+bunka:帯|오비 (기모노 허리띠)
+bunka:袴|하카마 (통 넓은 바지)
+bunka:下駄|게다, 나막신
+bunka:草履|조리 (일본식 샌들)
+bunka:扇子|접부채
+bunka:茶道|다도
+bunka:茶室|다실
+bunka:書道|서예
+bunka:華道|화도, 꽃꽂이 예도
+bunka:生け花|꽃꽂이
+bunka:筆|붓
+bunka:墨|먹
+bunka:掛け軸|족자
+bunka:屏風|병풍
+bunka:浮世絵|우키요에 (목판화)
+bunka:折り紙|종이접기
+bunka:焼き物|도자기
+bunka:陶器|도기, 오지그릇
+bunka:漆器|칠기
+bunka:工芸品|공예품
+bunka:職人|장인
+bunka:芸術|예술
+bunka:芸術家|예술가
+bunka:芸能|연예
+bunka:舞台|무대
+bunka:俳優|배우
+bunka:役者|연극배우
+bunka:観客|관객
+bunka:歌舞伎|가부키
+bunka:能|노 (가면극)
+bunka:狂言|교겐 (전통 희극)
+bunka:落語|라쿠고 (1인 만담)
+bunka:漫才|만자이 (2인 만담)
+bunka:相撲|스모
+bunka:俳句|하이쿠
+bunka:短歌|단카 (31음의 시)
+bunka:和歌|와카 (일본 고전 시가)
+bunka:詩|시
+bunka:詩人|시인
+bunka:物語|이야기
+bunka:昔話|옛날이야기
+bunka:神話|신화
+bunka:伝説|전설
+bunka:古典|고전
+bunka:ことわざ|속담
+bunka:民謡|민요
+bunka:伝統|전통
+bunka:伝統的|전통적
+bunka:習慣|습관, 관습
+bunka:風習|풍습
+bunka:作法|예법
+bunka:礼儀|예의
+bunka:儀式|의식
+bunka:縁起|길흉의 조짐, 재수
+bunka:迷信|미신
+bunka:占い|점, 운세
+bunka:国宝|국보
+bunka:文化財|문화재
+bunka:武士|무사
+bunka:侍|사무라이
+bunka:刀|칼, 일본도
+bunka:将軍|쇼군, 장군
+bunka:忍者|닌자
+bunka:貴族|귀족
+bunka:江戸時代|에도 시대 (1603–1868)
+bunka:飾り|장식
+bunka:招き猫|마네키네코 (손님 부르는 고양이상)
+bunka:庭園|정원 (꾸민 정원)
+bunka:塔|탑
+bunka:民族|민족
+bunka:交流|교류
+bunka:異文化|이문화, 다른 문화
+bunka:踊り|춤
+bunka:踊る|춤추다
+bunka:伝わる|전해지다
+bunka:伝える|전하다
+bunka:受け継ぐ|이어받다, 계승하다
+bunka:盛ん|성행, 활발함
+bunka:盛大|성대함
+bunka:華やか|화사함
+bunka:神聖|신성함
+bunka:独特|독특함
+bunka:ハロウィン|핼러윈
+bunka:バレンタインデー|밸런타인데이
+bunka:クリスマスツリー|크리스마스트리
+shumi:趣味|취미
+shumi:読書|독서
+shumi:小説|소설
+shumi:小説家|소설가
+shumi:作家|작가
+shumi:漫画|만화
+shumi:雑誌|잡지
+shumi:歌|노래
+shumi:歌う|노래하다, 부르다
+shumi:歌手|가수
+shumi:曲|곡
+shumi:作曲|작곡
+shumi:作詞|작사
+shumi:演奏|연주
+shumi:演奏会|연주회
+shumi:楽器|악기
+shumi:楽譜|악보
+shumi:合唱|합창
+shumi:指揮者|지휘자
+shumi:弾く|(피아노·기타를) 치다
+shumi:映画|영화
+shumi:監督|감독
+shumi:主役|주연
+shumi:演劇|연극
+shumi:演技|연기
+shumi:演じる|연기하다, (역을) 맡다
+shumi:劇場|극장
+shumi:撮る|찍다
+shumi:絵|그림
+shumi:絵画|회화
+shumi:画家|화가
+shumi:描く|그리다
+shumi:油絵|유화
+shumi:水彩画|수채화
+shumi:彫刻|조각
+shumi:展覧会|전람회, 전시회
+shumi:作品|작품
+shumi:鑑賞|감상 (예술 작품)
+shumi:手芸|수예
+shumi:編み物|뜨개질
+shumi:編む|뜨다, 엮다
+shumi:園芸|원예
+shumi:陶芸|도예
+shumi:釣り|낚시
+shumi:釣る|낚다
+shumi:散歩|산책
+shumi:体操|체조
+shumi:野球|야구
+shumi:水泳|수영
+shumi:卓球|탁구
+shumi:柔道|유도
+shumi:剣道|검도
+shumi:空手|가라테
+shumi:弓道|궁도
+shumi:陸上|육상
+shumi:競技|경기 (종목)
+shumi:競技場|경기장
+shumi:球場|야구장
+shumi:球|구슬, (야구 등의) 공
+shumi:試合|시합
+shumi:大会|대회
+shumi:選手|선수
+shumi:選手権|선수권 대회
+shumi:審判|심판
+shumi:応援|응원
+shumi:観戦|(경기) 관전
+shumi:勝つ|이기다
+shumi:負ける|지다
+shumi:勝ち|이김, 승
+shumi:負け|짐, 패
+shumi:勝利|승리
+shumi:敗北|패배
+shumi:勝負|승부, 겨루기
+shumi:引き分け|무승부
+shumi:逆転|역전
+shumi:優勝|우승
+shumi:決勝|결승
+shumi:得点|득점
+shumi:新記録|신기록
+shumi:賞|상
+shumi:賞品|상품 (상으로 주는 물건)
+shumi:金メダル|금메달
+shumi:拍手|박수
+shumi:参加|참가
+shumi:出場|출전
+shumi:引退|은퇴
+shumi:活躍|활약
+shumi:実力|실력
+shumi:初心者|초보자
+shumi:上達|향상, 실력이 늚
+shumi:上手|잘함, 능숙함
+shumi:下手|못함, 서투름
+shumi:囲碁|바둑
+shumi:碁|바둑 (짧은 말)
+shumi:将棋|쇼기 (일본 장기)
+shumi:手品|마술
+shumi:遊び|놀이
+shumi:遊ぶ|놀다
+shumi:収集|수집
+shumi:集める|모으다
+shumi:投げる|던지다
+shumi:打つ|치다, 때리다
+shumi:蹴る|차다
+shumi:滑る|미끄러지다, (스키를) 타다
+shumi:跳ぶ|뛰다, 도약하다
+shumi:潜る|잠수하다
+shumi:競う|겨루다, 경쟁하다
+shumi:会員|회원
+shumi:入会|입회, 가입
+shumi:娯楽|오락
+shumi:余暇|여가
+shumi:コンサート|콘서트
+shumi:ピアノ|피아노
+shumi:ギター|기타
+shumi:ダンス|댄스
+shumi:スポーツ|스포츠
+shumi:サッカー|축구
+shumi:テニス|테니스
+shumi:ジョギング|조깅
+shumi:カラオケ|노래방
+shumi:アニメ|애니메이션
+shumi:ゲーム|게임
+shumi:トランプ|트럼프 카드
+shumi:パズル|퍼즐
+shumi:チーム|팀
+shumi:ルール|규칙, 룰
+shumi:ボール|볼, 공
+shumi:ファン|팬
+shumi:マラソン|마라톤
+shumi:登山|등산
+jouhou:情報|정보
+jouhou:新聞|신문
+jouhou:新聞社|신문사
+jouhou:朝刊|조간
+jouhou:夕刊|석간
+jouhou:記事|기사
+jouhou:記者|기자
+jouhou:見出し|표제, 헤드라인
+jouhou:編集|편집
+jouhou:編集者|편집자
+jouhou:報道|보도
+jouhou:取材|취재
+jouhou:記者会見|기자 회견
+jouhou:放送|방송
+jouhou:放送局|방송국
+jouhou:生放送|생방송
+jouhou:再放送|재방송
+jouhou:番組|(방송) 프로그램
+jouhou:司会者|사회자
+jouhou:視聴者|시청자
+jouhou:視聴率|시청률
+jouhou:録音|녹음
+jouhou:録画|녹화
+jouhou:画面|화면
+jouhou:映像|영상
+jouhou:動画|동영상
+jouhou:音声|음성
+jouhou:字幕|자막
+jouhou:広告|광고
+jouhou:宣伝|선전, 홍보
+jouhou:出版社|출판사
+jouhou:出版|출판
+jouhou:印刷|인쇄
+jouhou:週刊誌|주간지
+jouhou:著者|저자
+jouhou:作者|작자, 지은이
+jouhou:読者|독자
+jouhou:著作権|저작권
+jouhou:電子書籍|전자책
+jouhou:電子|전자
+jouhou:携帯電話|휴대 전화
+jouhou:携帯|휴대
+jouhou:電話|전화
+jouhou:着信|(전화) 착신
+jouhou:留守番電話|자동 응답 전화, 음성 사서함
+jouhou:充電|충전
+jouhou:充電器|충전기
+jouhou:圏外|통화권 이탈, 서비스 지역 밖
+jouhou:通話|통화 (전화)
+jouhou:通信|통신
+jouhou:電波|전파
+jouhou:無線|무선
+jouhou:検索|검색
+jouhou:迷惑|민폐, 폐
+jouhou:迷惑メール|스팸 메일
+jouhou:個人情報|개인 정보
+jouhou:人工知能|인공 지능
+jouhou:人工|인공
+jouhou:投稿|투고, 게시
+jouhou:共有|공유
+jouhou:公開|공개
+jouhou:入力|입력
+jouhou:出力|출력
+jouhou:変換|변환
+jouhou:文字化け|글자 깨짐
+jouhou:削除|삭제
+jouhou:設定|설정
+jouhou:接続|접속, 연결
+jouhou:電源|전원
+jouhou:起動|기동, 부팅
+jouhou:再起動|재시작, 재부팅
+jouhou:機能|기능
+jouhou:性能|성능
+jouhou:機械|기계
+jouhou:機器|기기
+jouhou:装置|장치
+jouhou:技術|기술
+jouhou:故障|고장
+jouhou:操作|조작
+jouhou:使用|사용
+jouhou:利用|이용
+jouhou:利用者|이용자
+jouhou:発明|발명
+jouhou:最新|최신
+jouhou:新製品|신제품
+jouhou:流行|유행
+jouhou:話題|화제
+jouhou:注目|주목
+jouhou:掲載|게재
+jouhou:掲示板|게시판
+jouhou:知らせ|소식, 알림
+jouhou:知らせる|알리다
+jouhou:匿名|익명
+jouhou:本名|본명
+jouhou:真実|진실
+jouhou:事実|사실
+jouhou:嘘|거짓말
+jouhou:信用|신용
+jouhou:引用|인용
+jouhou:複製|복제
+jouhou:侵入|침입
+jouhou:防止|방지
+jouhou:監視|감시
+jouhou:送信|송신, 전송
+jouhou:受信|수신
+jouhou:転送|전달 (메일 등을)
+jouhou:返事|답장, 대답
+jouhou:暗号|암호
+jouhou:手軽|간편함, 손쉬움
+jouhou:流す|흘리다; 틀다
+jouhou:映る|비치다, (화면에) 나오다
+jouhou:写す|베끼다, 옮겨 적다
+jouhou:切れる|끊기다; 다 떨어지다
+jouhou:消える|꺼지다, 사라지다
+jouhou:ニュース|뉴스
+jouhou:マスコミ|매스컴, 언론
+jouhou:アナウンサー|아나운서
+jouhou:ドラマ|드라마
+jouhou:コマーシャル|(방송) 광고, CM
+jouhou:チャンネル|채널
+jouhou:アンテナ|안테나
+jouhou:インターネット|인터넷
+jouhou:パソコン|컴퓨터, PC
+jouhou:スマートフォン|스마트폰
+jouhou:ソフト|소프트웨어
+jouhou:アプリ|앱
+jouhou:パスワード|비밀번호, 패스워드
+jouhou:メール|이메일
+jouhou:サイト|웹사이트
+jouhou:ブログ|블로그
+jouhou:アドレス|(이메일) 주소
+jouhou:プリンター|프린터
+jouhou:キーボード|키보드
+jouhou:クリック|클릭
+jouhou:ダウンロード|다운로드
+jouhou:ログイン|로그인
+jouhou:データ|데이터
+jouhou:ファイル|파일
+fukushi:とても|아주, 매우
+fukushi:もっと|더, 더욱
+fukushi:もう|이제, 벌써
+fukushi:まだ|아직
+fukushi:あまり|별로, 그다지
+fukushi:たくさん|많이
+fukushi:少し|조금
+fukushi:多分|아마
+fukushi:全部|전부
+fukushi:初めて|처음으로
+fukushi:また|또
+fukushi:すぐに|바로, 곧
+fukushi:だんだん|점점
+fukushi:必ず|반드시, 꼭
+fukushi:きっと|분명히, 틀림없이
+fukushi:特に|특히
+fukushi:とうとう|드디어, 마침내
+fukushi:全然|전혀
+fukushi:決して|결코, 절대로
+fukushi:なるべく|되도록, 가능한 한
+fukushi:例えば|예를 들면
+fukushi:もし|만약
+fukushi:大体|대체로, 대강
+fukushi:ずいぶん|꽤, 몹시
+fukushi:ほとんど|거의
+fukushi:ぜひ|꼭, 부디 (권유·희망)
+fukushi:しばらく|잠시, 한동안
+fukushi:非常に|대단히, 상당히
+fukushi:まず|먼저, 우선
+fukushi:やはり|역시
+fukushi:ちょうど|딱, 마침
+fukushi:なかなか|좀처럼; 꽤
+fukushi:急に|갑자기
+fukushi:別に|별로, 딱히
+fukushi:実は|사실은
+fukushi:結局|결국
+fukushi:いつか|언젠가
+fukushi:相変わらず|여전히, 변함없이
+fukushi:徐々に|서서히
+fukushi:次第に|차츰, 점차
+fukushi:ふと|문득
+fukushi:思わず|엉겁결에, 나도 모르게
+fukushi:つい|무심코, 그만
+fukushi:わざと|일부러 (고의로)
+fukushi:わざわざ|일부러 (수고롭게)
+fukushi:せっかく|모처럼, 애써
+fukushi:一斉に|일제히
+fukushi:一気に|단숨에
+fukushi:たちまち|순식간에, 금세
+fukushi:さっそく|당장, 즉시 (바로 해 봄)
+fukushi:至急|급히, 지급으로
+fukushi:直ちに|즉각, 곧바로 (격식)
+fukushi:既に|이미
+fukushi:かつて|일찍이, 옛날에
+fukushi:以前|이전에
+fukushi:当分|당분간
+fukushi:いずれ|언젠가는, 조만간
+fukushi:常に|항상, 늘
+fukushi:絶えず|끊임없이
+fukushi:しょっちゅう|노상, 허구한 날
+fukushi:めったに|좀처럼, 거의 (드물게)
+fukushi:少しも|조금도
+fukushi:まったく|완전히, 전혀
+fukushi:必ずしも|반드시 (~인 것은 아니다)
+fukushi:一切|일절, 일체
+fukushi:まさか|설마
+fukushi:おそらく|필시, 아마도
+fukushi:どうせ|어차피
+fukushi:どうやら|아무래도, 아마
+fukushi:いわば|말하자면
+fukushi:いわゆる|이른바, 소위
+fukushi:要するに|요컨대
+fukushi:つまり|즉, 다시 말해
+fukushi:たとえ|설령, 비록
+fukushi:仮に|가령, 만일 (가정)
+fukushi:まるで|마치
+fukushi:せめて|하다못해, 적어도 (바람)
+fukushi:少なくとも|최소한, 적어도 (수량)
+fukushi:多少|다소
+fukushi:わずか|겨우, 불과
+fukushi:かなり|상당히, 제법
+fukushi:割と|비교적, 그런대로
+fukushi:比較的|비교적 (격식)
+fukushi:案外|의외로, 뜻밖에
+fukushi:最も|가장, 제일
+fukushi:極めて|극히, 지극히
+fukushi:はるかに|훨씬
+fukushi:ますます|점점 더, 갈수록
+fukushi:一層|한층
+fukushi:さらに|더욱더, 게다가 더
+fukushi:ほぼ|거의, 얼추
+fukushi:およそ|약, 대략
+fukushi:せいぜい|기껏해야, 고작
+fukushi:たった|단, 단지 (적은 수)
+fukushi:主に|주로
+fukushi:単に|단순히, 그저
+fukushi:偶然|우연히
+fukushi:たまたま|마침, 어쩌다
+fukushi:あいにく|공교롭게도
+fukushi:幸い|다행히
+fukushi:どうしても|무슨 일이 있어도, 도저히
+fukushi:何とか|어떻게든
+fukushi:なんとなく|왠지 모르게, 어쩐지
+fukushi:なぜか|왜인지, 웬일인지
+fukushi:いくら|아무리
+fukushi:さすが|과연, 역시 (감탄)
+fukushi:むしろ|오히려, 차라리 (~라 할 정도)
+fukushi:かえって|도리어, 되레
+fukushi:逆に|반대로, 거꾸로
+fukushi:改めて|다시 (정식으로), 새로
+fukushi:再び|재차, 또다시
+fukushi:同時に|동시에
+fukushi:互いに|서로
+fukushi:それぞれ|각각, 각자
+fukushi:一人で|혼자서
+fukushi:自ら|스스로, 몸소
+fukushi:直接|직접
+fukushi:勝手に|멋대로, 마음대로
+fukushi:無理に|억지로, 무리하게
+fukushi:いちいち|일일이, 하나하나
+fukushi:ざっと|대충, 쭉
+fukushi:とにかく|어쨌든, 아무튼
+fukushi:一旦|일단 (한 번)
+fukushi:とりあえず|우선은, 일단은 (임시로)
+fukushi:あらかじめ|미리
+fukushi:前もって|앞서, 미리미리
+fukushi:事前に|사전에
+fukushi:今にも|당장이라도, 금방이라도
+fukushi:やがて|이윽고, 머지않아
+fukushi:まもなく|곧, 이제 곧
+fukushi:ついに|드디어, 끝내
+fukushi:いよいよ|드디어, 바야흐로
+fukushi:ようやく|겨우, 간신히
+fukushi:いまだに|아직껏, 지금까지도
+fukushi:今さら|이제 와서
+fukushi:そのうち|가까운 시일에, 조만간 한번
+fukushi:まさに|바로, 그야말로
+fukushi:確かに|확실히, 분명
+fukushi:当然|당연히
+fukushi:もちろん|물론
+fukushi:本当に|정말로
+fukushi:実際|실제로
+fukushi:案の定|아니나 다를까
+fukushi:果たして|과연 (의문)
+fukushi:ひたすら|오로지, 한결같이
+fukushi:あえて|굳이
+fukushi:大いに|크게, 대단히 (마음껏)
+fukushi:大幅に|대폭
+fukushi:若干|약간
+fukushi:しばしば|종종, 자주 (격식)
+fukushi:たびたび|여러 번, 누차
+fukushi:とりわけ|유달리, 그중에서도
+fukushi:次々と|잇따라, 차례차례
+fukushi:着々と|착착
+fukushi:黙々と|묵묵히
+fukushi:堂々と|당당하게
+fukushi:一概に|일률적으로, 무조건
+fukushi:一向に|도무지, 조금도 (변화 없이)
+fukushi:到底|도저히
+fukushi:さほど|그리, 그다지 (격식)
+fukushi:ろくに|제대로 (~않다)
+fukushi:どうか|부디, 제발
+fukushi:よほど|어지간히, 무척
+fukushi:いっそ|차라리
+fukushi:万一|만일의 경우, 만에 하나
+fukushi:もともと|원래
+fukushi:そもそも|애초에
+fukushi:とっさに|순간적으로, 얼떨결에
+fukushi:自然に|자연히, 저절로
+fukushi:こっそり|몰래, 살짝
+yoji:一石二鳥|일석이조
+yoji:一挙両得|일거양득
+yoji:自業自得|자업자득
+yoji:十人十色|각인각색, 사람마다 다름
+yoji:一生懸命|열심히, 온 힘을 다해
+yoji:四季折々|사계절 저마다의 정취
+yoji:春夏秋冬|춘하추동
+yoji:東西南北|동서남북
+yoji:老若男女|남녀노소
+yoji:喜怒哀楽|희로애락
+yoji:一期一会|일생에 한 번뿐인 만남
+yoji:半信半疑|반신반의
+yoji:優柔不断|우유부단
+yoji:弱肉強食|약육강식
+yoji:絶体絶命|절체절명
+yoji:四苦八苦|몹시 애먹음, 온갖 고생
+yoji:七転八起|칠전팔기
+yoji:異口同音|이구동성
+yoji:以心伝心|이심전심
+yoji:意気投合|의기투합
+yoji:意気消沈|의기소침
+yoji:一致団結|일치단결
+yoji:一心不乱|일심불란, 한눈팔지 않고 몰두함
+yoji:一部始終|자초지종
+yoji:一喜一憂|일희일비
+yoji:一進一退|일진일퇴
+yoji:一目瞭然|일목요연
+yoji:一長一短|일장일단
+yoji:一刻千金|일각천금
+yoji:一朝一夕|일조일석
+yoji:千差万別|천차만별
+yoji:千載一遇|천재일우
+yoji:前代未聞|전대미문
+yoji:空前絶後|전무후무, 공전절후
+yoji:前途多難|전도다난, 앞길이 험난함
+yoji:大器晩成|대기만성
+yoji:起死回生|기사회생
+yoji:起承転結|기승전결
+yoji:公明正大|공명정대
+yoji:臨機応変|임기응변
+yoji:試行錯誤|시행착오
+yoji:悪戦苦闘|악전고투
+yoji:支離滅裂|지리멸렬
+yoji:言語道断|언어도단
+yoji:無我夢中|무아몽중, 정신없이
+yoji:用意周到|용의주도
+yoji:針小棒大|침소봉대
+yoji:単刀直入|단도직입
+yoji:日進月歩|일진월보, 나날이 발전함
+yoji:温故知新|온고지신
+yoji:花鳥風月|화조풍월, 자연의 아름다움
+yoji:完全無欠|완전무결
+yoji:危機一髪|위기일발
+yoji:疑心暗鬼|의심암귀, 의심이 의심을 낳음
+yoji:因果応報|인과응보
+yoji:晴耕雨読|청경우독
+yoji:山紫水明|산자수명, 산수가 아름다움
+yoji:自給自足|자급자족
+yoji:自画自賛|자화자찬
+yoji:自暴自棄|자포자기
+yoji:質疑応答|질의응답
+yoji:取捨選択|취사선택
+yoji:心機一転|심기일전
+yoji:正々堂々|정정당당
+yoji:誠心誠意|성심성의
+yoji:適材適所|적재적소
+yoji:徹頭徹尾|철두철미
+yoji:電光石火|전광석화
+yoji:天真爛漫|천진난만
+yoji:波乱万丈|파란만장
+yoji:八方美人|팔방미인 (누구에게나 좋게 보이려는 사람)
+yoji:美辞麗句|미사여구
+yoji:不眠不休|불면불휴, 자지도 쉬지도 않음
+yoji:付和雷同|부화뇌동
+yoji:暴飲暴食|폭음폭식
+yoji:有名無実|유명무실
+yoji:油断大敵|방심은 금물
+yoji:理路整然|이로정연, 논리가 정연함
+yoji:我田引水|아전인수
+yoji:馬耳東風|마이동풍
+yoji:責任転嫁|책임 전가
+kanyouku:顔が広い|발이 넓다
+kanyouku:口が軽い|입이 가볍다
+kanyouku:口が堅い|입이 무겁다
+kanyouku:口が滑る|말실수로 입을 잘못 놀리다
+kanyouku:口に合う|입에 맞다
+kanyouku:口を出す|말참견하다
+kanyouku:口を割る|입을 열다, 자백하다
+kanyouku:開いた口が塞がらない|벌어진 입이 다물어지지 않는다
+kanyouku:耳が痛い|(찔려서) 듣기 괴롭다
+kanyouku:耳が遠い|귀가 어둡다, 가는귀먹다
+kanyouku:耳に入る|귀에 들어가다
+kanyouku:耳にたこができる|귀에 못이 박히다
+kanyouku:耳を疑う|귀를 의심하다
+kanyouku:耳を傾ける|귀를 기울이다
+kanyouku:目が高い|안목이 높다
+kanyouku:目がない|사족을 못 쓰다
+kanyouku:目が回る|눈이 핑핑 돌다
+kanyouku:目が覚める|잠이 깨다
+kanyouku:目を通す|훑어보다
+kanyouku:目を盗む|눈을 피하다
+kanyouku:目を引く|눈길을 끌다
+kanyouku:目と鼻の先|엎어지면 코 닿을 데
+kanyouku:目に入れても痛くない|눈에 넣어도 아프지 않다
+kanyouku:目の敵にする|눈엣가시로 여기다
+kanyouku:鼻が高い|콧대가 높아지다, 자랑스럽다
+kanyouku:鼻にかける|내세우며 뽐내다
+kanyouku:顔から火が出る|얼굴이 화끈거리다
+kanyouku:顔を出す|얼굴을 내밀다
+kanyouku:顔に泥を塗る|얼굴에 먹칠을 하다
+kanyouku:頭に来る|열받다
+kanyouku:頭が上がらない|머리를 못 들다, 꼼짝 못 하다
+kanyouku:頭を下げる|머리를 숙이다
+kanyouku:頭を冷やす|머리를 식히다
+kanyouku:首を長くする|목을 빼고 기다리다
+kanyouku:首になる|해고되다, 잘리다
+kanyouku:首を突っ込む|간섭하고 나서다
+kanyouku:首をかしげる|고개를 갸웃하다
+kanyouku:肩を持つ|편을 들다
+kanyouku:肩を落とす|어깨가 축 처지다
+kanyouku:肩の荷が下りる|어깨가 가벼워지다
+kanyouku:腕が上がる|솜씨가 늘다
+kanyouku:腕を磨く|솜씨를 갈고닦다
+kanyouku:手を貸す|도와주다, 거들다
+kanyouku:手を借りる|도움을 받다
+kanyouku:手を抜く|(일을) 대충 하다
+kanyouku:手に入れる|손에 넣다
+kanyouku:手が離せない|손을 뗄 수 없다
+kanyouku:手が足りない|일손이 모자라다
+kanyouku:手がかかる|손이 많이 가다
+kanyouku:手も足も出ない|속수무책이다, 손도 못 대다
+kanyouku:喉から手が出る|몹시 탐나다
+kanyouku:足が出る|예산을 넘다, 적자가 나다
+kanyouku:足が棒になる|다리가 뻣뻣해지도록 지치다
+kanyouku:足を引っ張る|발목을 잡다
+kanyouku:足を運ぶ|(직접) 발걸음하다
+kanyouku:足を洗う|손을 씻다 (나쁜 일에서)
+kanyouku:揚げ足を取る|말꼬리를 잡다
+kanyouku:腹が立つ|화가 나다
+kanyouku:腹が減る|배가 고프다
+kanyouku:腹を立てる|화를 내다
+kanyouku:腹を割る|속을 터놓다
+kanyouku:胸を張る|가슴을 펴다
+kanyouku:胸がいっぱいになる|가슴이 벅차다
+kanyouku:骨が折れる|힘이 들다, 고생스럽다
+kanyouku:気が合う|마음이 맞다
+kanyouku:気が短い|성미가 급하다
+kanyouku:気が長い|느긋하다, 성미가 느리다
+kanyouku:気が強い|기가 세다
+kanyouku:気が弱い|마음이 약하다
+kanyouku:気がつく|알아차리다, 정신이 들다
+kanyouku:気に入る|마음에 들다
+kanyouku:気にする|신경 쓰다
+kanyouku:気になる|마음에 걸리다, 궁금하다
+kanyouku:気が置けない|허물없다
+kanyouku:気が遠くなる|정신이 아득해지다
+kanyouku:手に負えない|감당할 수 없다
+kanyouku:猫の手も借りたい|고양이 손이라도 빌리고 싶다 (몹시 바쁘다)
+kanyouku:猫の額|손바닥만 한 땅
+kanyouku:猫をかぶる|얌전한 척하다
+kanyouku:馬が合う|죽이 맞다
+kanyouku:虫がいい|뻔뻔스럽다, 얌체 같다
+kanyouku:虫の知らせ|불길한 예감
+kanyouku:水に流す|없던 일로 하다
+kanyouku:水の泡|물거품
+kanyouku:雲の上の人|하늘 같은 사람, 까마득히 높은 사람
+kanyouku:氷山の一角|빙산의 일각
+kanyouku:火に油を注ぐ|불난 집에 부채질하다
+kanyouku:棚に上げる|(제 잘못은) 덮어 두다
+kanyouku:さじを投げる|(가망 없다고) 포기하다, 손들다
+kanyouku:油を売る|노닥거리다
+kanyouku:ごまをする|아부하다
+kanyouku:白い目で見る|따가운 눈초리로 보다
+kanyouku:赤の他人|생판 남
+kanyouku:一から十まで|하나부터 열까지
+kanyouku:二の足を踏む|망설이다, 주저하다
+hantai:大きい|크다
+hantai:小さい|작다
+hantai:高い|높다; 비싸다
+hantai:低い|낮다
+hantai:長い|길다
+hantai:短い|짧다
+hantai:新しい|새롭다
+hantai:古い|오래되다, 낡다
+hantai:重い|무겁다
+hantai:軽い|가볍다
+hantai:広い|넓다
+hantai:狭い|좁다
+hantai:明るい|밝다
+hantai:暗い|어둡다
+hantai:暑い|덥다
+hantai:寒い|춥다
+hantai:多い|많다
+hantai:少ない|적다
+hantai:強い|강하다
+hantai:弱い|약하다
+hantai:遠い|멀다
+hantai:近い|가깝다
+hantai:厚い|두껍다
+hantai:薄い|얇다; 옅다
+hantai:深い|깊다
+hantai:浅い|얕다
+hantai:太い|굵다
+hantai:細い|가늘다
+hantai:早い|이르다
+hantai:遅い|늦다; 느리다
+hantai:硬い|딱딱하다
+hantai:柔らかい|부드럽다
+hantai:易しい|쉽다
+hantai:難しい|어렵다
+hantai:増える|늘다
+hantai:減る|줄다
+hantai:開ける|열다
+hantai:閉める|닫다
+hantai:始まる|시작되다
+hantai:終わる|끝나다
+hantai:入る|들어가다
+hantai:出る|나가다
+hantai:乗る|타다
+hantai:降りる|내리다
+hantai:起きる|일어나다
+hantai:寝る|자다
+hantai:勝つ|이기다
+hantai:負ける|지다
+hantai:貸す|빌려주다
+hantai:借りる|빌리다
+hantai:売る|팔다
+hantai:買う|사다
+hantai:押す|밀다
+hantai:引く|당기다
+hantai:笑う|웃다
+hantai:泣く|울다
+hantai:生まれる|태어나다
+hantai:死ぬ|죽다
+hantai:覚える|외우다
+hantai:忘れる|잊다
+hantai:拾う|줍다
+hantai:捨てる|버리다
+hantai:太る|살찌다
+hantai:痩せる|살이 빠지다
+hantai:濡れる|젖다
+hantai:乾く|마르다
+hantai:教える|가르치다
+hantai:習う|배우다
+hantai:集まる|모이다
+hantai:散る|흩어지다
+hantai:治る|낫다
+hantai:悪化する|악화되다
+hantai:賛成|찬성
+hantai:反対|반대
+hantai:安全|안전
+hantai:危険|위험
+hantai:便利|편리
+hantai:不便|불편
+hantai:原因|원인
+hantai:結果|결과
+hantai:入学|입학
+hantai:卒業|졸업
+hantai:出発|출발
+hantai:到着|도착
+hantai:結婚|결혼
+hantai:離婚|이혼
+hantai:成功|성공
+hantai:失敗|실패
+hantai:輸出|수출
+hantai:輸入|수입 (외국에서)
+hantai:増加|증가
+hantai:減少|감소
+hantai:開始|개시
+hantai:終了|종료
+hantai:入院|입원
+hantai:退院|퇴원
+hantai:収入|수입 (버는 돈)
+hantai:支出|지출
+hantai:需要|수요
+hantai:供給|공급
+hantai:生産|생산
+hantai:消費|소비
+hantai:出席|출석
+hantai:欠席|결석
+hantai:許可|허가
+hantai:禁止|금지
+hantai:権利|권리
+hantai:義務|의무
+hantai:理想|이상 (꿈꾸는 것)
+hantai:現実|현실
+hantai:全体|전체
+hantai:部分|부분
+hantai:多数|다수
+hantai:少数|소수
+hantai:自然|자연
+hantai:人工|인공
+hantai:平等|평등
+hantai:差別|차별
+hantai:平和|평화
+hantai:戦争|전쟁
+hantai:正常|정상
+hantai:異常|이상 (정상이 아님)
+hantai:得意|자신 있음, 특기
+hantai:苦手|서투름, 질색
+hantai:上手|잘함, 능숙함
+hantai:下手|못함, 솜씨 없음
+hantai:建設|건설
+hantai:破壊|파괴
+hantai:延長|연장
+hantai:短縮|단축
+hantai:拡大|확대
+hantai:縮小|축소
+hantai:上昇|상승
+hantai:下降|하강
+hantai:積極的|적극적
+hantai:消極的|소극적
+hantai:具体的|구체적
+hantai:抽象的|추상적
+hantai:主観的|주관적
+hantai:客観的|객관적
+hantai:絶対的|절대적
+hantai:相対的|상대적
+hantai:楽観的|낙관적
+hantai:悲観的|비관적
+hantai:単純|단순
+hantai:複雑|복잡
+hantai:過去|과거
+hantai:未来|미래
+hantai:都会|도시
+hantai:田舎|시골
+hantai:貯金|저금
+hantai:借金|빚
+hantai:長所|장점
+hantai:短所|단점
+hantai:味方|아군, 내 편
+hantai:敵|적
+hantai:黒字|흑자
+hantai:赤字|적자
+hantai:先輩|선배
+hantai:後輩|후배
+hantai:上司|상사
+hantai:部下|부하
+hantai:父親|아버지
+hantai:母親|어머니
+hantai:夫|남편
+hantai:妻|아내
+hantai:加害者|가해자
+hantai:被害者|피해자
+hantai:生産者|생산자
+hantai:消費者|소비자
+hantai:前半|전반
+hantai:後半|후반
+hantai:最高|최고
+hantai:最低|최저, 최악
+hantai:内側|안쪽
+hantai:外側|바깥쪽
+hantai:以上|이상 (수량)
+hantai:以下|이하
+hantai:有料|유료
+hantai:無料|무료
+hantai:合格|합격
+hantai:不合格|불합격
+hantai:満足|만족
+hantai:不満|불만
+hantai:有利|유리
+hantai:不利|불리
+hantai:有罪|유죄
+hantai:無罪|무죄
+douon:機会|기회
+douon:機械|기계
+douon:奇怪|기괴함
+douon:意外|의외
+douon:以外|이외
+douon:対象|대상 (목표)
+douon:対照|대조
+douon:対称|대칭
+douon:大賞|대상 (최고상)
+douon:関心|관심
+douon:感心|감탄
+douon:歓心|환심
+douon:期間|기간
+douon:機関|기관 (조직·수단)
+douon:器官|(몸의) 기관
+douon:帰還|귀환
+douon:保証|보증
+douon:保障|보장
+douon:補償|보상
+douon:追求|추구
+douon:追及|추궁
+douon:追究|구명, 탐구
+douon:解放|해방, 석방
+douon:開放|개방
+douon:快方|(병의) 차도, 회복세
+douon:介抱|(환자를) 돌봄, 간호
+douon:感情|감정
+douon:勘定|계산
+douon:環状|환상, 고리 모양
+douon:習慣|습관
+douon:週間|주일, 주간
+douon:週刊|주간 (잡지)
+douon:自信|자신 (감)
+douon:自身|자신 (스스로)
+douon:地震|지진
+douon:時期|시기
+douon:時機|시기, 때 (좋은 기회)
+douon:次期|차기
+douon:磁気|자기 (자석의 힘)
+douon:支持|지지
+douon:指示|지시
+douon:私事|사적인 일
+douon:事態|사태
+douon:辞退|사퇴, 사양
+douon:字体|글자체
+douon:制作|제작 (작품)
+douon:政策|정책
+douon:製作|제작 (기계·부품)
+douon:以前|이전
+douon:依然|여전히
+douon:異常|이상 (비정상)
+douon:以上|이상 (수량)
+douon:委譲|이양
+douon:過程|과정 (진행)
+douon:家庭|가정 (집안)
+douon:仮定|가정 (가설)
+douon:課程|과정 (교육)
+douon:公園|공원
+douon:講演|강연
+douon:公演|공연
+douon:後援|후원
+douon:行動|행동
+douon:講堂|강당
+douon:公道|공공 도로
+douon:高度|고도
+douon:硬度|경도
+douon:最後|마지막, 최후
+douon:最期|임종
+douon:自動|자동
+douon:児童|아동
+douon:人工|인공
+douon:人口|인구
+douon:成長|성장
+douon:清聴|경청
+douon:正確|정확
+douon:性格|성격
+douon:移動|이동 (자리)
+douon:異動|(인사) 이동
+douon:異同|다른 점, 차이
+douon:回答|(질문·설문에 대한) 답변, 응답
+douon:解答|해답
+douon:解凍|해동
+douon:怪盗|괴도
+douon:競争|경쟁
+douon:競走|달리기 시합, 경주
+douon:公正|공정
+douon:構成|구성
+douon:後世|후세
+douon:更生|갱생
+douon:想像|상상
+douon:創造|창조
+douon:特長|특장점
+douon:特徴|특징
+douon:非常|비상
+douon:非情|비정
+douon:不信|불신
+douon:不審|수상함
+douon:不振|부진
+douon:腐心|부심, 애씀
+douon:用意|준비
+douon:容易|용이함, 쉬움
+douon:予知|예지
+douon:余地|여지
+douon:独創|독창
+douon:独走|독주 (앞서 달림)
+douon:独奏|독주 (악기)
+douon:適性|적성
+douon:適正|적정
+douon:確信|확신
+douon:核心|핵심
+douon:革新|혁신
+douon:司会|사회 (행사 진행)
+douon:視界|시야
+douon:歯科医|치과 의사
+douon:支店|지점
+douon:視点|시점
+douon:受賞|수상 (상을 받음)
+douon:受章|훈장 수훈
+doukun:暑い|덥다
+doukun:熱い|뜨겁다
+doukun:厚い|두껍다
+doukun:早い|이르다
+doukun:速い|빠르다
+doukun:計る|(시간을) 재다
+doukun:測る|(길이·깊이를) 재다
+doukun:量る|(무게를) 달다
+doukun:図る|도모하다
+doukun:直す|고치다 (물건·잘못)
+doukun:治す|고치다 (병), 낫게 하다
+doukun:取る|집다, 잡다
+doukun:撮る|(사진을) 찍다
+doukun:採る|채취하다; 채용하다
+doukun:捕る|(짐승을) 잡다
+doukun:初め|초, 첫머리
+doukun:始め|시작
+doukun:泣く|울다 (사람)
+doukun:鳴く|울다 (동물·벌레)
+doukun:帰る|돌아가다 (집에)
+doukun:返る|되돌아오다 (물건)
+doukun:変える|바꾸다
+doukun:代える|대신하다
+doukun:会う|만나다
+doukun:合う|맞다
+doukun:遭う|(나쁜 일을) 당하다
+doukun:暖かい|따뜻하다 (날씨)
+doukun:温かい|따뜻하다 (음식·마음)
+doukun:開ける|열다
+doukun:空ける|비우다
+doukun:明ける|(날이) 새다, 밝다
+doukun:上がる|오르다 (가격 등)
+doukun:揚がる|튀겨지다
+doukun:着る|입다
+doukun:切る|자르다, 썰다
+doukun:聞く|듣다; 묻다
+doukun:聴く|귀 기울여 듣다
+doukun:効く|효과가 있다, 듣다 (약이)
+doukun:利く|잘 기능하다, 예민하다
+doukun:立つ|서다, 일어서다
+doukun:建つ|(건물이) 세워지다
+doukun:断つ|끊다
+doukun:経つ|(시간이) 지나다
+doukun:着く|도착하다
+doukun:付く|붙다, 묻다
+doukun:就く|(직책에) 취임하다, 종사하다
+doukun:突く|찌르다 (막대기 등으로)
+doukun:昇る|(해가) 떠오르다
+doukun:登る|(산에) 오르다
+doukun:上る|올라가다; (수량에) 달하다
+doukun:住む|살다
+doukun:済む|끝나다, 마무리되다
+doukun:澄む|맑아지다
+doukun:写す|베끼다
+doukun:移す|옮기다
+doukun:映す|비추다
+doukun:送る|보내다
+doukun:贈る|선물하다
+doukun:起こす|깨우다
+doukun:興す|(사업을) 일으키다
+doukun:押す|누르다, 밀다
+doukun:推す|추천하다
+doukun:降りる|(탈것에서) 내리다
+doukun:下りる|내려오다
+doukun:折る|접다, 꺾다
+doukun:織る|(천을) 짜다
+doukun:飼う|기르다 (동물)
+doukun:買う|사다
+doukun:掛ける|걸다; (안경을) 쓰다
+doukun:欠ける|이가 빠지다, 모자라다
+doukun:駆ける|달리다, 질주하다
+doukun:賭ける|(돈을) 걸다, 내기하다
+doukun:努める|힘쓰다, 노력하다
+doukun:勤める|근무하다
+doukun:務める|(역할을) 맡다
+doukun:伸びる|자라다, 늘어나다
+doukun:延びる|연기되다, 길어지다
+doukun:離れる|떠나다, 떨어지다
+doukun:放れる|풀려나다
+doukun:破れる|찢어지다
+doukun:敗れる|패하다
+doukun:分かれる|갈라지다, 나뉘다
+doukun:別れる|헤어지다
+doukun:供える|(제단에) 바치다
+doukun:備える|대비하다
+doukun:訪ねる|방문하다
+doukun:尋ねる|여쭈다, 묻다
+doukun:超える|초과하다, 넘어서다
+doukun:越える|(산·경계를) 넘다
+doukun:肥える|살찌다; 비옥해지다
+doukun:覚める|(잠에서) 깨다
+doukun:冷める|식다
+doukun:痛む|아프다, 쑤시다
+doukun:傷む|상하다
+doukun:悼む|애도하다
+doukun:現れる|나타나다 (모습)
+doukun:表れる|드러나다 (감정)
+doukun:皮|껍질
+doukun:革|가죽
+doukun:川|강
+doukun:橋|다리
+doukun:箸|젓가락
+doukun:端|가장자리, 끝
+doukun:花|꽃
+doukun:鼻|코
+doukun:葉|잎
+doukun:歯|이, 치아
+doukun:刃|(칼의) 날
+doukun:日|날; 해
+doukun:火|불
+doukun:灯|등불, 불빛
+doukun:紙|종이
+doukun:髪|머리카락
+doukun:神|신
+doukun:雨|비
+doukun:飴|사탕
+doukun:柔らかい|부드럽다, 보드랍다
+doukun:軟らかい|무르다, 물렁하다
+doukun:固い|굳다, 단단하다
+doukun:硬い|딱딱하다
+doukun:堅い|견실하다, 야무지다
+doukun:収める|거두다; 넣어 두다
+doukun:納める|(세금을) 내다
+doukun:治める|다스리다
+doukun:修める|(학문을) 닦다
+doukun:指す|가리키다
+doukun:刺す|쏘다, 찌르다 (침·칼로)
+doukun:差す|(우산을) 쓰다
+doukun:挿す|꽂다
+doukun:引く|당기다
+doukun:弾く|(악기를) 치다
+doukun:吹く|(바람이) 불다
+doukun:拭く|닦다 (물기를)
+doukun:噴く|내뿜다
+p:銀|은
+p:行|가다, 행하다
+p:郵便|우편
+p:局|국, 부서
+p:図|그림, 도면
+p:館|큰 건물, 관
+p:園|동산, 공원
+p:映画|영화
+p:美術|미술
+p:動物|동물
+p:喫茶|차를 마심
+p:市|시
+p:役所|관공서
+p:番|차례, 번호
+p:警察|경찰
+p:署|서, 관청
+p:博|넓다
+p:物|물건
+p:建|세우다
+p:街|거리
+p:住宅|주택
+p:繁華|번화
+p:駅|역
+p:前|앞
+p:住|살다
+p:都|도읍
+p:田|논
+p:舎|집, 건물
+p:郊|교외
+p:外|바깥
+p:屋|집, 가게
+p:地|땅
+p:口|입, 입구
+p:差|엇갈리다, 차이
+p:点|점
+p:信|믿다, 신호
+p:号|기호, 번호
+p:横|가로
+p:断|끊다
+p:歩|걷다
+p:道|길
+p:車|차, 수레
+p:橋|다리
+p:路|길, 노선
+p:大|크다
+p:踏|밟다
+p:広|넓다
+p:噴|뿜다
+p:水|물
+p:看|보다
+p:板|판자
+p:標|표시
+p:識|알다
+p:灯|등불
+p:近|가깝다
+p:遠|멀다
+p:回|돌다
+p:突|찌르다, 부딪치다
+p:止|멈추다
+p:方|방향, 쪽
+p:向|향하다
+p:右|오른쪽
+p:折|꺾다, 접다
+p:左|왼쪽
+p:直|곧다
+p:目的|목적
+p:者|사람, 자
+p:一方|한쪽
+p:徐|천천히
+p:迂|에돌다
+p:電|전기
+p:自|스스로
+p:動|움직이다
+p:飛|날다
+p:機|기계
+p:鉄|쇠
+p:幹|줄기
+p:線|선
+p:特|특별하다
+p:急|급하다
+p:各|각각
+p:停|머무르다
+p:符|부호, 표
+p:券|표, 권
+p:改|고치다, 검사하다
+p:札|표, 패
+p:乗|타다
+p:換|바꾸다
+p:終|끝나다
+p:始|시작하다
+p:表|표
+p:運|나르다
+p:賃|삯
+p:金|돈, 금
+p:満|가득 차다
+p:内|안
+p:両|둘, 량
+p:優先|우선
+p:席|자리
+p:指定|지정
+p:自由|자유
+p:留|머물다
+p:精|자세하다
+p:到|이르다
+p:着|도착하다
+p:延|늘이다
+p:免|면하다, 허가
+p:許|허락하다
+p:渋|떫다, 막히다
+p:滞|막히다
+p:駐|머무르다
+p:輪|바퀴, 고리
+p:高|높다
+p:速|빠르다
+p:故|까닭, 사고
+p:違|다르다, 어기다
+p:反|반대하다
+p:度|정도, 도
+p:過|지나다
+p:機関|기관
+p:便|편하다
+p:不|아니다
+p:食|먹다
+p:飲|마시다
+p:理|다스리다, 이치
+p:野|들
+p:菜|나물, 채소
+p:果|열매, 결과
+p:牛|소
+p:肉|고기
+p:豚|돼지
+p:鶏|닭
+p:飯|밥
+p:豆|콩
+p:小麦|밀
+p:粉|가루
+p:調|고르다
+p:味|맛
+p:砂|모래
+p:糖|당, 설탕
+p:醤|장
+p:油|기름
+p:噌|(된장 표기에만 씀)
+p:乳|젖
+p:紅|다홍
+p:茶|차
+p:緑|초록
+p:酒|술
+p:菓子|과자
+p:和|일본, 화합
+p:腐|썩다
+p:漬|절이다
+p:身|몸
+p:根|뿌리
+p:冷|차갑다
+p:凍|얼다
+p:材|재료
+p:栄|번영하다
+p:養|기르다
+p:昼|낮
+p:晩|저녁
+p:堂|집, 큰 방
+p:弁|분별하다
+p:洋|서양, 큰 바다
+p:献|바치다
+p:立|서다
+p:見|보다
+p:一|하나
+p:盛|담다
+p:放題|마음껏
+p:割|나누다
+p:勘|헤아리다
+p:腹|배
+p:空|비다, 하늘
+p:欲|욕심
+p:乾|마르다
+p:杯|잔
+p:居|있다, 살다
+p:炊|밥을 짓다
+p:持|가지다
+p:帰|돌아가다
+p:試|시험하다
+p:好|좋아하다
+p:嫌|싫어하다
+p:中|가운데
+p:毒|독
+p:賞|칭찬하다, 즐기다
+p:限|한계
+p:保|지키다
+p:存|있다, 보존하다
+p:甘|달다
+p:辛|맵다
+p:湯|뜨거운 물
+p:台|대, 받침
+p:皿|접시
+p:碗|그릇
+p:箸|젓가락
+p:包|싸다, 부엌
+p:丁|일꾼
+p:器|그릇, 도구
+p:蔵|저장하다
+p:電子|전자
+p:筒|통
+p:缶|깡통
+p:詰|채우다
+p:鮮|신선하다
+p:苦|쓰다, 괴롭다
+p:得|얻다
+p:意|뜻
+p:簡|간단하다
+p:単|홑, 단순하다
+p:玄|검다, 깊다
+p:関|관문
+p:間|사이
+p:寝|자다
+p:室|방
+p:浴|목욕하다
+p:洗|씻다
+p:斎|서재
+p:廊|복도
+p:階|층
+p:段|계단
+p:天|하늘
+p:井|우물
+p:押|누르다
+p:障|막다
+p:子|아이, 접미사
+p:置|두다
+p:戸|문, 집
+p:団|둥글다, 모임
+p:取|잡다
+p:家|집
+p:具|갖추다, 도구
+p:棚|선반
+p:布|천
+p:毛|털
+p:座|앉다
+p:気|기운
+p:球|공
+p:池|못
+p:照|비추다
+p:明|밝다
+p:暖|따뜻하다
+p:房|방
+p:扇|부채
+p:風|바람
+p:濯|씻다
+p:掃|쓸다
+p:除|없애다
+p:花|꽃
+p:瓶|병
+p:雑|섞이다
+p:巾|수건
+p:剤|약제
+p:蛇|뱀
+p:整|가지런하다
+p:裁|마르다, 자르다
+p:縫|꿰매다
+p:守|지키다
+p:模様|모양
+p:替|바꾸다
+p:節|절약하다
+p:粗|거칠다
+p:分|나누다
+p:別|따로, 나누다
+p:収|거두다
+p:敷|깔다
+p:光|빛
+p:熱|열
+p:管|관리하다, 대롱
+p:越|넘다
+p:騒|떠들다
+p:音|소리
+p:日|해, 날
+p:清|맑다
+p:潔|깨끗하다
+p:快|상쾌하다
+p:適|알맞다
+p:丈|키, 길이
+p:夫|사내, 남편
+p:邪|그릇되다
+p:魔|마귀
+p:族|겨레
+p:親|어버이, 친하다
+p:父|아버지
+p:母|어머니
+p:供|함께하다, 바치다
+p:息|숨, 자식
+p:兄|형
+p:弟|아우
+p:姉|손위 누이
+p:妹|손아래 누이
+p:婦|여자, 아내
+p:主|주인
+p:奥|깊은 안쪽
+p:祖|조상
+p:戚|친척
+p:男|남자
+p:女|여자
+p:次|다음
+p:末|끝
+p:双|둘, 쌍
+p:坊|아이, 스님
+p:孫|손자
+p:義|옳다
+p:実|참, 열매
+p:郷|고향
+p:庭|뜰
+p:核|핵
+p:世|세상, 세대
+p:代|대신하다, 시대
+p:友|벗
+p:達|이르다, 복수 접미사
+p:恋|그리워하다
+p:知|알다
+p:他|다르다
+p:仲|사이
+p:彼|그
+p:関係|관계
+p:付|붙이다
+p:初|처음
+p:対|마주하다
+p:情|정
+p:愛|사랑
+p:頼|의지하다
+p:尊|높이다
+p:敬|공경하다
+p:喧|떠들썩하다
+p:嘩|시끄럽다
+p:束|묶다
+p:紹|잇다
+p:介|끼이다
+p:挨|밀치다
+p:拶|닥치다
+p:握|쥐다
+p:話|말하다
+p:冗|쓸데없다
+p:悪|나쁘다
+p:秘|숨기다
+p:密|빽빽하다
+p:誤|그르치다
+p:嫉|시기하다
+p:妬|샘내다
+p:恩|은혜
+p:片|조각, 한쪽
+p:思|생각하다
+p:結|맺다
+p:婚|혼인하다
+p:式|의식
+p:離|떠나다
+p:再|다시
+p:妊|아이 배다
+p:娠|임신
+p:誕|태어나다
+p:育|기르다
+p:児|아이
+p:成|이루다
+p:老|늙다
+p:青|푸르다, 젊다
+p:若|젊다
+p:少|적다
+p:独|홀로
+p:護|보호하다
+p:葬|장사 지내다
+p:遺|남기다
+p:贈|주다
+p:祝|축하하다
+p:背|등
+p:筋|힘줄
+p:皮|가죽, 껍질
+p:膚|살갗
+p:血|피
+p:液|액체
+p:心|마음
+p:臓|내장
+p:肝|간
+p:神|신, 정신
+p:体|몸
+p:重|무겁다
+p:温|따뜻하다
+p:力|힘
+p:質|바탕
+p:視|보다
+p:圧|누르다
+p:呼|부르다, 내쉬다
+p:吸|들이쉬다
+p:寿|목숨
+p:命|목숨
+p:病|병
+p:鼻|코
+p:頭|머리
+p:痛|아프다
+p:吐|토하다
+p:痢|설사
+p:怪|기이하다
+p:我|나
+p:傷|상처
+p:骨|뼈
+p:捻|비틀다
+p:挫|꺾다
+p:虫|벌레
+p:歯|이
+p:症|증세
+p:肺|허파
+p:炎|불꽃, 염증
+p:尿|오줌
+p:認|알다, 인정하다
+p:脳|뇌
+p:卒|갑자기, 마치다
+p:状|모양, 상태
+p:感|느끼다
+p:染|물들다
+p:院|집, 기관
+p:医|의원
+p:師|스승
+p:患|앓다
+p:科|과목
+p:眼|눈
+p:小|작다
+p:救|구하다
+p:薬|약
+p:錠|알약, 자물쇠
+p:副|버금
+p:処|곳, 처리하다
+p:箋|쪽지
+p:射|쏘다
+p:滴|물방울
+p:術|재주
+p:麻|삼, 저리다
+p:酔|취하다
+p:診|진찰하다
+p:察|살피다
+p:検|검사하다
+p:査|조사하다
+p:健康|건강
+p:治|다스리다
+p:療|병 고치다
+p:舞|춤추다
+p:帯|띠
+p:鏡|거울
+p:睡|졸다
+p:眠|자다
+p:防|막다
+p:復|돌아오다, 다시
+p:労|일하다
+p:禁|금하다
+p:煙|연기
+p:元|으뜸, 근원
+p:健|튼튼하다
+p:康|편안하다
+p:敏|재빠르다
+p:平|평평하다
+p:無|없다
+p:今|이제
+p:昨|어제
+p:夕|저녁
+p:午|낮
+p:正|바르다
+p:深|깊다
+p:四|넷
+p:七|일곱
+p:九|아홉
+p:二|둘
+p:三|셋
+p:五|다섯
+p:六|여섯
+p:八|여덟
+p:十|열
+p:歳|살, 해
+p:曜|요일
+p:土|흙
+p:週|주
+p:晦|그믐
+p:旬|열흘
+p:来|오다
+p:去|가다
+p:毎|매번
+p:程|한도, 과정
+p:了|마치다
+p:現|나타나다, 지금
+p:未|아직
+p:将|장차, 장수
+p:最|가장
+p:翌|다음
+p:紀|벼리, 연대
+p:半|반
+p:季|계절
+p:瞬|눈 깜짝하다
+p:々|반복 부호
+p:然|그러하다
+p:永|길다, 오래
+p:頻|자주
+p:繁|번성하다
+p:確|확실하다
+p:買|사다
+p:値|값
+p:価|값
+p:格|격식
+p:額|액수, 이마
+p:税|세금
+p:込|들어가다, 담다
+p:抜|빼다
+p:消|사라지다, 끄다
+p:領|받다, 다스리다
+p:返|돌려주다
+p:送|보내다
+p:数|수
+p:財|재물
+p:銭|돈
+p:硬|단단하다
+p:貨|재화
+p:釣|낚다, 거스름돈
+p:帳|장부
+p:暗|어둡다
+p:証|증명
+p:振|흔들다
+p:貯|쌓다
+p:預|맡기다
+p:借|빌리다
+p:済|끝내다
+p:払|치르다
+p:遣|보내다, 쓰다
+p:有|있다
+p:百|백
+p:販|팔다
+p:列|줄
+p:閉|닫다
+p:古|오래되다
+p:偽|거짓
+p:種|종류, 씨
+p:配|나누다
+p:宅|집
+p:荷|짐
+p:装|꾸미다
+p:駄|쓸모없다, 짐 싣다
+p:服|옷
+p:靴|신
+p:帽|모자
+p:袋|자루
+p:指|손가락
+p:贅|군더더기
+p:沢|윤택하다, 못
+p:貧|가난하다
+p:乏|모자라다
+p:安|싸다, 편안하다
+p:派|갈래
+p:候|기후, 조짐
+p:湿|축축하다
+p:低|낮다
+p:降|내리다
+p:率|비율
+p:太|굵다, 크다
+p:陽|볕
+p:晴|개다
+p:曇|흐리다
+p:雨|비
+p:豪|호걸, 굉장하다
+p:梅|매화
+p:強|강하다
+p:雪|눈
+p:吹|불다
+p:陰|그늘
+p:焼|굽다, 타다
+p:象|모양, 코끼리
+p:異|다르다
+p:常|늘, 보통
+p:化|변하다
+p:真|참
+p:夏|여름
+p:冬|겨울
+p:猛|사납다
+p:暑|덥다
+p:寒|춥다
+p:波|물결
+p:燥|마르다
+p:葉|잎
+p:落|떨어지다
+p:火|불
+p:海|바다
+p:衣|옷
+p:宿|묵다
+p:激|격하다
+p:漠|사막
+p:浜|바닷가
+p:岸|언덕, 물가
+p:島|섬
+p:陸|뭍
+p:盆|동이, 쟁반
+p:山|산
+p:脈|줄기, 맥
+p:頂|꼭대기
+p:泉|샘
+p:氷|얼음
+p:河|강
+p:洞|동굴
+p:窟|굴
+p:草|풀
+p:原|벌판, 근원
+p:宇|집, 우주
+p:宙|하늘
+p:惑|헷갈리다
+p:星|별
+p:酸|시다, 산
+p:素|바탕
+p:炭|숯
+p:植|심다
+p:芝|잔디
+p:昆|벌레, 많다
+p:恐|두렵다
+p:竜|용
+p:石|돌
+p:哺|먹이다
+p:渡|건너다
+p:鳥|새
+p:群|무리
+p:絶|끊다
+p:滅|멸망하다
+p:危|위태롭다
+p:惧|두려워하다
+p:態|모양, 상태
+p:系|계통
+p:環|고리
+p:境|경계
+p:汚|더럽다
+p:森|숲
+p:林|수풀
+p:源|근원
+p:巨|거대하다
+p:貴|귀하다
+p:険|험하다
+p:学|배우다
+p:校|학교
+p:幼|어리다
+p:稚|어리다, 미숙하다
+p:専|오로지
+p:門|문, 분야
+p:教|가르치다
+p:究|궁구하다
+p:徒|무리, 제자
+p:授|주다
+p:級|등급
+p:験|시험하다
+p:士|선비, 자격 있는 사람
+p:登|오르다
+p:講|강의하다
+p:題|제목
+p:習|익히다
+p:勉|힘쓰다
+p:導|이끌다
+p:練|익히다
+p:記|적다
+p:唱|부르다, 외다
+p:績|실적
+p:偏|치우치다
+p:問|묻다
+p:答|대답하다
+p:位|자리
+p:攻|치다, 파고들다
+p:目|눈, 항목
+p:必|반드시
+p:足|발
+p:旅|나그네, 여행
+p:祭|제사, 축제
+p:活|살다
+p:奨|장려하다
+p:則|법칙
+p:制|제도, 누르다
+p:参|참여하다
+p:考|생각하다
+p:辞|말
+p:鉛|납
+p:筆|붓
+p:規|법, 규칙
+p:箱|상자
+p:国|나라
+p:語|말
+p:英|영국, 뛰어나다
+p:歴|지내다
+p:史|역사
+p:楽|음악, 즐겁다
+p:哲|슬기롭다
+p:漢|한나라, 중국
+p:仮|거짓, 임시
+p:法|법
+p:例|보기
+p:論|논하다
+p:章|글, 장
+p:翻|뒤집다
+p:訳|번역하다
+p:優|뛰어나다
+p:秀|빼어나다
+p:基|터
+p:礎|주춧돌
+p:複|겹치다
+p:純|순수하다
+p:覚|깨닫다, 외우다
+p:性|성질
+p:個|낱
+p:印|도장, 표시
+p:短|짧다
+p:弱|약하다
+p:才|재주
+p:能|능하다
+p:魅|매혹하다
+p:笑|웃다
+p:顔|얼굴
+p:希|바라다, 드물다
+p:望|바라다
+p:願|원하다
+p:待|기다리다
+p:謝|사례하다, 사과하다
+p:興|일어나다, 흥
+p:奮|떨치다
+p:緊|팽팽하다
+p:悔|뉘우치다
+p:省|살피다, 덜다
+p:慢|게으르다, 거만하다
+p:慮|생각하다
+p:共|함께
+p:努|힘쓰다
+p:挑|돋우다
+p:戦|싸우다
+p:誇|자랑하다
+p:勇|날래다
+p:悟|깨닫다
+p:念|생각
+p:喜|기쁘다
+p:悲|슬프다
+p:怒|성내다
+p:憧|동경하다
+p:怖|두려워하다
+p:孤|외롭다
+p:屈|굽히다
+p:憂|근심하다
+p:鬱|답답하다
+p:劣|못하다
+p:等|같다, 등급
+p:奇|기이하다
+p:想|생각하다
+p:像|모습
+p:罪|죄
+p:静|고요하다
+p:誠|정성
+p:剣|칼, 검
+p:慎|삼가다
+p:頑|완고하다
+p:固|굳다
+p:臆|겁내다
+p:乱|어지럽다
+p:暴|사납다
+p:寛|너그럽다
+p:謙|겸손하다
+p:虚|비다
+p:傲|거만하다
+p:淡|묽다, 옅다
+p:積|쌓다
+p:極|극, 다하다
+p:的|과녁, ~적
+p:観|보다
+p:夢|꿈
+p:死|죽다
+p:威|위엄
+p:続|잇다
+p:役|역할
+p:区|구역
+p:窓|창
+p:順|차례, 순하다
+p:使|부리다, 쓰다
+p:民|백성
+p:申|아뢰다
+p:請|청하다
+p:届|이르다, 신고하다
+p:更|고치다, 다시
+p:変|변하다
+p:録|기록하다
+p:可|옳다, 가능하다
+p:要|요긴하다
+p:紙|종이
+p:鑑|거울, 도장
+p:氏|성씨
+p:籍|문서, 적
+p:齢|나이
+p:郵|우편
+p:票|표
+p:控|당기다, 빼다
+p:扶|돕다
+p:姻|혼인
+p:亡|망하다, 죽다
+p:委|맡기다
+p:写|베끼다
+p:封|봉하다
+p:添|더하다
+p:審|살피다
+p:訂|바로잡다
+p:欄|난, 칸
+p:備|갖추다
+p:効|효과
+p:紛|어지럽다, 섞이다
+p:条|조목
+p:件|사건
+p:該|해당하다, 그
+p:景|볕, 경치
+p:況|상황
+p:円|엔, 둥글다
+p:株|주식, 그루
+p:投|던지다
+p:貿|바꾸다, 무역하다
+p:易|바꾸다, 쉽다
+p:輸|나르다
+p:需|쓰이다, 구하다
+p:働|일하다
+p:農|농사
+p:漁|고기잡이
+p:造|만들다
+p:増|불어나다
+p:加|더하다
+p:減|줄다
+p:拡|넓히다
+p:縮|줄어들다
+p:統|거느리다
+p:均|고르다
+p:測|재다
+p:影|그림자
+p:響|울리다
+p:競|겨루다
+p:争|다투다
+p:占|차지하다, 점치다
+p:併|아우르다
+p:損|덜다, 손해
+p:害|해치다
+p:儲|벌다
+p:負|지다
+p:債|빚
+p:破|깨뜨리다
+p:融|녹다, 융통하다
+p:政|정사
+p:幣|화폐
+p:燃|타다
+p:流|흐르다
+p:困|곤란하다
+p:展|펴다
+p:際|가, 사이
+p:補|깁다, 보태다
+p:助|돕다
+p:償|갚다
+p:模|본뜨다
+p:府|관청
+p:首|머리, 목
+p:総|모두
+p:臣|신하
+p:閣|누각, 내각
+p:選|가리다
+p:挙|들다
+p:演|펼치다
+p:説|말하다
+p:党|무리
+p:与|주다, 참여하다
+p:多|많다
+p:決|결단하다
+p:賛|찬성하다
+p:討|치다, 따지다
+p:批|비평하다
+p:判|판단하다
+p:策|꾀
+p:革|가죽, 고치다
+p:憲|법
+p:律|법칙
+p:否|아니다
+p:廃|폐하다
+p:盟|맹세
+p:協|화합하다
+p:難|어렵다
+p:移|옮기다
+p:権|권세
+p:由|말미암다
+p:軍|군사
+p:隊|무리
+p:兵|병사
+p:武|굳세다, 무력
+p:旗|기
+p:皇|임금
+p:福|복
+p:祉|복
+p:官|벼슬
+p:被|입다, 당하다
+p:拠|근거
+p:言|말씀
+p:罰|벌하다
+p:刑|형벌
+p:警|경계하다
+p:犯|범하다
+p:泥|진흙
+p:棒|막대
+p:盗|훔치다
+p:殺|죽이다
+p:詐|속이다
+p:欺|속이다
+p:逮|붙잡다
+p:捕|잡다
+p:捜|찾다
+p:訴|하소연하다
+p:訟|송사하다
+p:災|재앙
+p:震|벼락, 떨리다
+p:余|남다
+p:津|나루
+p:洪|큰물
+p:崩|무너지다
+p:巻|말다
+p:雷|우레
+p:浸|잠기다
+p:放|놓다
+p:爆|터지다
+p:避|피하다
+p:訓|가르치다
+p:非|아니다
+p:懐|품다
+p:旧|옛
+p:援|돕다
+p:寄|부치다, 다가가다
+p:全|온전하다
+p:戒|경계하다
+p:犠|희생
+p:牲|희생
+p:軽|가볍다
+p:衝|부딪치다
+p:墜|떨어지다
+p:堤|둑
+p:耐|견디다
+p:揺|흔들리다
+p:溺|빠지다
+p:埋|묻다
+p:漏|새다
+p:隠|숨다
+p:叫|부르짖다
+p:襲|덮치다
+p:泊|묵다
+p:露|이슬, 드러나다
+p:風呂|목욕
+p:眺|바라보다
+p:界|경계
+p:跡|자취
+p:遊|놀다
+p:巡|돌다
+p:訪|찾다
+p:航|건너다, 배
+p:港|항구
+p:搭|타다
+p:往|가다
+p:船|배
+p:散|흩어지다
+p:撮|찍다
+p:絵|그림
+p:忘|잊다
+p:迎|맞다
+p:混|섞다
+p:様|모양, 님
+p:仏|부처
+p:宗|종파, 마루
+p:仰|우러르다
+p:拝|절하다
+p:祈|빌다
+p:詣|참배하다
+p:賀|하례하다
+p:玉|구슬
+p:形|모양
+p:鯉|잉어
+p:踊|뛰다, 춤추다
+p:墓|무덤
+p:暮|저물다, 살다
+p:鼓|북
+p:華|빛나다, 꽃
+p:掛|걸다
+p:軸|굴대, 축
+p:浮|뜨다
+p:陶|질그릇
+p:漆|옻
+p:芸|재주
+p:俳|배우
+p:歌|노래
+p:伎|재간
+p:狂|미치다
+p:漫|흩어지다, 익살
+p:句|글귀
+p:詩|시
+p:昔|옛날
+p:典|책, 법
+p:謡|노래
+p:慣|익숙하다
+p:儀|거동, 예의
+p:縁|인연, 가장자리
+p:起|일어나다
+p:迷|헤매다
+p:宝|보배
+p:忍|참다, 숨다
+p:江|강
+p:飾|꾸미다
+p:招|부르다
+p:猫|고양이
+p:継|잇다
+p:聖|성스럽다
+p:趣|뜻, 재미
+p:読|읽다
+p:誌|기록하다
+p:曲|굽다, 가락
+p:詞|말
+p:奏|아뢰다, 연주하다
+p:譜|족보, 악보
+p:揮|휘두르다
+p:弾|타다, 탄알
+p:映|비치다
+p:監|살펴보다
+p:督|감독하다
+p:劇|연극
+p:技|재주
+p:描|그리다
+p:彩|채색
+p:彫|새기다
+p:覧|보다
+p:編|엮다
+p:操|잡다, 부리다
+p:泳|헤엄치다
+p:卓|탁자
+p:柔|부드럽다
+p:弓|활
+p:勝|이기다
+p:敗|지다
+p:北|북쪽, 달아나다
+p:逆|거스르다
+p:拍|치다, 박자
+p:躍|뛰다
+p:囲|둘러싸다
+p:碁|바둑
+p:棋|바둑, 장기
+p:蹴|차다
+p:滑|미끄럽다
+p:跳|뛰다
+p:潜|잠기다
+p:娯|즐거워하다
+p:聞|듣다
+p:刊|새기다, 펴내다
+p:組|짜다
+p:聴|듣다
+p:声|소리
+p:幕|장막
+p:宣|펴다, 알리다
+p:版|판목, 판
+p:刷|인쇄하다
+p:著|짓다, 뚜렷하다
+p:携|들다
+p:充|채우다
+p:圏|범위
+p:索|찾다
+p:稿|원고
+p:削|깎다
+p:設|베풀다
+p:械|기계
+p:掲|걸다
+p:載|싣다
+p:示|보이다
+p:匿|숨기다
+p:侵|침노하다
+p:第|차례
+p:斉|가지런하다
+p:至|이르다
+p:既|이미
+p:以|~로써
+p:比|견주다
+p:較|비교하다
+p:層|층
+p:偶|우연, 짝
+p:幸|다행
+p:何|무엇
+p:互|서로
+p:旦|아침
+p:幅|폭
+p:干|마르다, 방패
+p:黙|잠잠하다
+p:概|대개
+p:底|밑
+p:万|만
+p:色|빛깔
+p:懸|매달다
+p:春|봄
+p:秋|가을
+p:東|동쪽
+p:西|서쪽
+p:南|남쪽
+p:哀|슬프다
+p:疑|의심하다
+p:沈|가라앉다
+p:致|이르다, 이루다
+p:瞭|밝다
+p:千|천
+p:遇|만나다
+p:途|길
+p:承|받들다, 잇다
+p:臨|임하다
+p:錯|섞이다, 어긋나다
+p:闘|싸우다
+p:裂|찢어지다
+p:周|두루, 둘레
+p:針|바늘
+p:刀|칼
+p:完|완전하다
+p:髪|머리털
+p:鬼|귀신
+p:因|까닭
+p:耕|밭을 갈다
+p:紫|자줏빛
+p:棄|버리다
+p:捨|버리다
+p:択|가리다
+p:徹|통하다, 뚫다
+p:尾|꼬리
+p:爛|빛나다
+p:美|아름답다
+p:麗|곱다
+p:敵|원수
+p:馬|말
+p:耳|귀
+p:嫁|시집가다, 떠넘기다
+p:堅|굳다
+p:塞|막히다
+p:傾|기울다
+p:塗|칠하다
+p:肩|어깨
+p:腕|팔, 솜씨
+p:磨|갈다
+p:貸|빌려주다
+p:喉|목구멍
+p:揚|날리다, 튀기다
+p:胸|가슴
+p:泡|거품
+p:雲|구름
+p:角|뿔, 모서리
+p:白|희다
+p:狭|좁다
+p:厚|두껍다
+p:薄|얇다
+p:浅|얕다
+p:細|가늘다
+p:泣|울다
+p:拾|줍다
+p:痩|여위다
+p:濡|젖다
+p:功|공
+p:壊|무너지다, 부수다
+p:抽|뽑다
+p:側|곁, 쪽
+p:称|일컫다, 저울질하다
+p:歓|기뻐하다
+p:還|돌아오다
+p:追|쫓다
+p:求|구하다
+p:及|미치다
+p:抱|안다
+p:磁|자석
+p:私|나, 사사롭다
+p:依|의지하다
+p:譲|사양하다, 넘기다
+p:童|아이
+p:走|달리다
+p:構|얽다, 짜임새
+p:創|비롯하다, 만들다
+p:徴|부르다, 조짐
+p:容|얼굴, 담다
+p:量|헤아리다, 양
+p:鳴|울다
+p:遭|만나다, 당하다
+p:澄|맑다
+p:推|밀다, 추천하다
+p:織|짜다
+p:飼|기르다
+p:駆|몰다, 달리다
+p:賭|걸다, 내기
+p:伸|펴다
+p:尋|찾다, 묻다
+p:超|뛰어넘다
+p:肥|살찌다, 기름지다
+p:悼|슬퍼하다
+p:軟|연하다
+p:挿|꽂다
+p:拭|닦다
