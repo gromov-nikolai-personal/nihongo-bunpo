@@ -22,7 +22,7 @@
 3|s2|始まり/始まる|だ|[会場が暗くなった。今にも]映画が＿。|В зале погас свет. Фильм вот-вот начнётся.|The lights have gone down. The film is about to start.
 2|s2|倒れ/倒れる|だ|[古い塀が傾いて、今にも]＿。|Старый забор накренился и вот-вот рухнет.|The old wall is leaning and about to collapse.
 2|s2|溢れ/溢れる|だ|[早く止めて！]お風呂のお湯が[今にも]＿よ。|Скорее закрой кран! Вода из ванны вот-вот перельётся.|Turn it off, quick! The bath is about to overflow.
-2|s1|悔し/悔しい|に|試合に負けた選手は、＿[唇をかんだ]。|Проигравший спортсмен с досадой закусил губу.|The defeated player bit his lip in frustration.
+3|s1|悔し/悔しい|に|試合に負けた選手は、＿[唇をかんだ]。|Проигравший спортсмен с досадой закусил губу.|The defeated player bit his lip in frustration.
 4|s1|眠/眠い|な|弟は＿[目をこすりながら]、起きてきた。|Брат вышел, сонно потирая глаза.|My brother got up, rubbing his sleepy eyes.
 3|s2|破れ/破れる|だ|[詰めすぎて、]この袋は[今にも]＿。|Пакет набит до отказа и вот-вот порвётся.|This bag is so overstuffed it's about to tear.
 4|s2|終わり/終わる|に|仕事が多すぎて、[今日中には]＿[ない]。|Работы столько, что сегодня её вряд ли закончить.|There is so much work that it is unlikely to be finished today.

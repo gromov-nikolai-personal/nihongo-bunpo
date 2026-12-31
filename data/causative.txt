@@ -27,8 +27,8 @@
 4|c1|約束する|た|何度も嘘をついた[息子に]、もう二度としないと＿。|私|息子|Я заставил сына, который много раз врал, пообещать, что он больше так не будет.|I made my son, who had lied many times, promise never to do it again.
 3|c1|払う|る|割れたガラスの代金は、[割った人に]＿[つもりだ]。|私|割った人|Я намерен заставить того, кто разбил стекло, заплатить за него.|I intend to make the person who broke the glass pay for it.
 3|c1|諦める|た|家族は[彼に]危険な登山[を]何とか＿。[彼は残念そうだった]。|家族|彼|Семье удалось заставить его отказаться от опасного восхождения. Он был разочарован.|His family managed to make him give up the dangerous climb. He looked disappointed.
-2|c1|持つ|て|祖母は[帰る私に]たくさんのお土産[を]＿、[駅まで見送ってくれた]。|祖母|私|Когда я уезжал, бабушка вручила мне с собой кучу гостинцев и проводила до станции.|When I was leaving, my grandmother loaded me with gifts to take and saw me off at the station.
-2|c1|歌う|た|先輩たちは[恥ずかしがる新入生に]みんなの前で[歌を]＿。|先輩たち|新入生|Старшие заставили стеснявшегося первокурсника петь перед всеми.|The seniors made the shy new student sing in front of everyone.
+3|c1|持つ|て|祖母は[帰る私に]たくさんのお土産[を]＿、[駅まで見送ってくれた]。|祖母|私|Когда я уезжал, бабушка вручила мне с собой кучу гостинцев и проводила до станции.|When I was leaving, my grandmother loaded me with gifts to take and saw me off at the station.
+3|c1|歌う|た|先輩たちは[恥ずかしがる新入生に]みんなの前で[歌を]＿。|先輩たち|新入生|Старшие заставили стеснявшегося первокурсника петь перед всеми.|The seniors made the shy new student sing in front of everyone.
 2|c1|想像する|る|この作家の文章は、[読者に]色や匂いまで＿[力がある]。|文章|読者|Тексты этого писателя заставляют читателя вообразить даже цвета и запахи.|This author's writing has the power to make readers imagine even colors and smells.
 2|c1|参加する|た|会社は[全社員を]研修に＿。|会社|全社員|Компания обязала всех сотрудников пройти обучение.|The company had all employees take part in the training.
 3|c1|する|て|親が[子供に]習い事[を]たくさん＿も、[本人にやる気がなければ意味がない]。|親|子供|Даже если родители запишут ребёнка на множество кружков, без его желания в этом нет смысла.|Even if parents make a child take many lessons, it's pointless if the child isn't motivated.
@@ -105,7 +105,7 @@
 2|c6|体験する|て|農家の人は、[私たちに]田植えを＿[くれた]。|農家の人|私たち|Фермеры дали нам попробовать себя в посадке риса.|The farmers let us experience rice planting.
 2|c6|見学する|て|先方にお願いして、[私たちは]工場を＿[もらった]。|先方|私たち|Мы попросили, и нам разрешили осмотреть завод.|We asked the company and were allowed to tour the factory.
 3|c6|触る|て|動物園の人は、[私たちに]蛇を＿[くれた]。|動物園の人|私たち|Сотрудник зоопарка дал нам потрогать змею.|The zookeeper let us touch a snake.
-2|c6|担当する|て|入社一年目なのに、部長は[私に]大事な仕事を＿[くれた]。|部長|私|Я работал всего первый год, а начальник доверил мне важную работу.|Though it was my first year, the manager let me take charge of an important job.
+3|c6|担当する|て|入社一年目なのに、部長は[私に]大事な仕事を＿[くれた]。|部長|私|Я работал всего первый год, а начальник доверил мне важную работу.|Though it was my first year, the manager let me take charge of an important job.
 5|c6|食べる|て|料理教室の先生は、[私たちに]できた料理を＿[くれた]。|先生|私たち|Преподаватель кулинарных курсов дал нам поесть приготовленное.|The cooking teacher let us eat the finished dishes.
 3|c7|発展する|た|新しい技術は[この国の経済を]大きく＿。|新しい技術|経済|Новые технологии сильно развили экономику этой страны.|New technology greatly advanced this country's economy.
 3|c7|成功する|る|実験[を]＿[ために]、彼らは何年も努力した。|彼ら|実験|Они трудились годами, чтобы эксперимент удался.|They worked for years to make the experiment succeed.
@@ -126,7 +126,7 @@
 3|c7|乾燥する|て|花を十分に＿[から、箱に入れてください]。|あなた|花|Хорошо высушите цветы и только потом кладите в коробку.|Dry the flowers thoroughly before putting them in the box.
 1|c1|辞退する|た|監督は不祥事を起こした[選手に]大会への出場[を]＿。|監督|選手|Тренер заставил провинившегося игрока отказаться от участия в турнире.|The manager made the player involved in the scandal withdraw from the tournament.
 1|c1|謝罪する|た|社長は[担当者を]被害者の家へ行かせ、[直接]＿。|社長|担当者|Директор отправил ответственного домой к пострадавшему и велел лично извиниться.|The president sent the person in charge to the victim's home and had them apologise in person.
-1|c1|誓う|た|裁判官は[証人に]真実を述べること[を]＿。|裁判官|証人|Судья привёл свидетеля к присяге говорить правду.|The judge had the witness swear to tell the truth.
+2|c1|誓う|た|裁判官は[証人に]真実を述べること[を]＿。|裁判官|証人|Судья привёл свидетеля к присяге говорить правду.|The judge had the witness swear to tell the truth.
 1|c4|落胆する|た|相次ぐ敗戦[は]、[ファンを]大いに＿。|敗戦|ファン|Череда поражений сильно расстроила болельщиков.|The string of defeats greatly disheartened the fans.
 1|c4|憤慨する|た|大臣の無神経な発言[は]、[遺族を]＿。|大臣の発言|遺族|Бестактные слова министра возмутили родственников погибших.|The minister's insensitive remark outraged the bereaved families.
 1|c4|陶酔する|る|彼女の歌声には、[聴衆を]＿[力がある]。|歌声|聴衆|Её голос способен опьянить публику.|Her singing voice has the power to intoxicate an audience.

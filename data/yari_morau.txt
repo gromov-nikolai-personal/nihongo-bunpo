@@ -20,7 +20,7 @@
 4|m2|た|[朝起きられないから、]妻[に]起こして＿。|妻|私|Сам я утром не просыпаюсь, поэтому меня разбудила жена.|I can't get up in the morning, so I had my wife wake me.
 3|m2|た|[熱があったので、]同僚[に]仕事を代わって＿。|同僚|私|У меня была температура, и коллега меня подменил.|I had a fever, so I got a colleague to take over my work.
 3|m2|ば|一人で悩まないで、友達[に]話を聞いて＿[いいのに]。|友達|あなた|Не мучайся один, попросил бы друга выслушать.|Don't worry alone. Why not get a friend to listen?
-2|m1|たら|[会社から]ボーナスを＿、旅行に行くつもりだ。|会社|私|Когда получу на работе премию, поеду путешествовать.|When I get my bonus from work, I plan to go on a trip.
+3|m1|たら|[会社から]ボーナスを＿、旅行に行くつもりだ。|会社|私|Когда получу на работе премию, поеду путешествовать.|When I get my bonus from work, I plan to go on a trip.
 3|m2|た|[日本語が不安だったので、]友人[に]通訳して＿。|友人|私|Я не был уверен в своём японском, и друг мне переводил.|I wasn't confident in my Japanese, so I had a friend interpret.
 4|m2|ない|[この荷物は一人では無理だ。]だれか[に]運んで＿[と困る]。|だれか|私|Одному этот груз не поднять. Без помощи мне не обойтись.|I can't manage this load alone. I'll be stuck unless someone carries it.
 3|m2|た|[資格を取るために、]友人[に]問題集を譲って＿。|友人|私|Чтобы сдать на сертификат, я взял у друга сборник задач.|To get my qualification, I had a friend pass on a workbook.

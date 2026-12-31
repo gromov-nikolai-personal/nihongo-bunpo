@@ -20,10 +20,10 @@
 3|n1|払う|.|カードで＿、[あちらのレジです]。|Если платите картой, то вон в той кассе.|If you're paying by card, it's that till over there.
 4|n1|建てる|.|家を＿、[木の家がいい]。|Если строить дом, то деревянный.|If I'm going to build a house, I want a wooden one.
 2|n1|送る|.|急ぎの荷物を＿、[速達が確実です]。|Если отправлять срочную посылку, надёжнее экспресс-почтой.|If you're sending an urgent parcel, express mail is reliable.
-2|n1|転職する|.|＿、[三十代前半までが有利だと言われている]。|Говорят, менять работу выгоднее лет до тридцати пяти.|If you're going to change jobs, they say it's easier before your mid-thirties.
+3|n1|転職する|.|＿、[三十代前半までが有利だと言われている]。|Говорят, менять работу выгоднее лет до тридцати пяти.|If you're going to change jobs, they say it's easier before your mid-thirties.
 2|n1|投資する|.|＿、[余裕のあるお金だけにするべきだ]。|Если инвестировать, то только свободные деньги.|If you're going to invest, you should use only spare money.
 2|n1|撮影する|.|夜景を＿、[三脚が必要だ]。|Чтобы снимать ночной город, нужен штатив.|If you're photographing a night view, you need a tripod.
-2|n1|訪れる|.|この寺を＿、[人の少ない早朝がいい]。|Если посещать этот храм, то ранним утром, пока мало людей.|If you're visiting this temple, early morning is best, when it's quiet.
+3|n1|訪れる|.|この寺を＿、[人の少ない早朝がいい]。|Если посещать этот храм, то ранним утром, пока мало людей.|If you're visiting this temple, early morning is best, when it's quiet.
 3|n1|議論する|.|この問題を＿、[正確なデータが欠かせない]。|Чтобы обсуждать этот вопрос, нужны точные данные.|If we're going to discuss this issue, accurate data is essential.
 5|n2|出かける|.|「ちょっと散歩に行ってくる。」「＿、[傘を持っていって]。」|«Пойду прогуляюсь». «Если уходишь, возьми зонт».|"I'm going for a walk." "If you're going out, take an umbrella."
 3|n2|行く|.|海外へ＿、[その前に]パスポートを[取らなければなりません]。|Если собираетесь за границу, сначала надо получить паспорт.|If you're going abroad, you need to get a passport first.

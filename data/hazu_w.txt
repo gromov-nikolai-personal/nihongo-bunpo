@@ -3,12 +3,12 @@
 5|w2|です|肉は[嫌いな＿が、あまり食べません]。|Не то чтобы я не люблю мясо, но ем его мало.|It's not that I dislike meat, but I don't eat it much.
 5|w2|です|[お金がない＿が、]今日は買いません。|Не то чтобы у меня нет денег, но сегодня покупать не буду.|It's not that I have no money, but I won't buy it today.
 4|w1|-|彼は日本に十年もいたのか。[どうりで]日本語が上手な＿。|Так он десять лет прожил в Японии? Неудивительно, что он хорошо говорит по-японски.|So he was in Japan for ten years? No wonder his Japanese is good.
-2|w1|-|今日は祝日だったのか。[どうりで]道がすいている＿。|Так сегодня праздник? То-то дороги пустые.|So today is a holiday? No wonder the roads are empty.
+3|w1|-|今日は祝日だったのか。[どうりで]道がすいている＿。|Так сегодня праздник? То-то дороги пустые.|So today is a holiday? No wonder the roads are empty.
 4|w1|-|エアコンが壊れているのか。[どうりで]暑い＿。|Кондиционер сломан? То-то жарко.|The air conditioner is broken? No wonder it's hot.
 4|w2|-|料理が[できない＿が、忙しくて作る時間がない]。|Не то чтобы я не умею готовить, просто нет времени.|It's not that I can't cook, I'm just too busy.
 4|w2|-|[毎日運動する＿が、]週に二回は走っている。|Не то чтобы я занимаюсь каждый день, но дважды в неделю бегаю.|I don't exactly exercise every day, but I run twice a week.
 4|w3|-|[一日で漢字を千字も覚えるなんて、]できる＿。|Выучить за день тысячу иероглифов невозможно.|There's no way anyone can learn a thousand kanji in a day.
-2|w3|-|[うちは貧乏なのに、]そんな高い車が買える＿。|Мы же бедные, как мы можем купить такую дорогую машину!|We're poor. There's no way we could buy such an expensive car.
+3|w3|-|[うちは貧乏なのに、]そんな高い車が買える＿。|Мы же бедные, как мы можем купить такую дорогую машину!|We're poor. There's no way we could buy such an expensive car.
 4|w4|-|[明日は大事な試験だから、熱があっても]休む＿。|Завтра важный экзамен, так что даже с температурой пропустить его нельзя.|Tomorrow is an important exam, so I can't miss it even with a fever.
 4|w4|-|[車で来たので、すすめられても]お酒を飲む＿。|Я приехал на машине, так что выпить не могу, даже если предлагают.|I came by car, so I can't drink even if I'm offered.
 3|w1|-|駅前に大型スーパーができたのか。[どうりで]商店街に客が来ない＿。|У станции открылся большой супермаркет? Неудивительно, что в торговые ряды не идут покупатели.|A big supermarket opened by the station? No wonder customers don't come to the shopping street.

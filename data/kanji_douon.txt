@@ -5,19 +5,19 @@
 3|意外|いがい|неожиданный|unexpected|思っていたことと違う様子|[強いチームが最初に負けるという]、＿[な結果になった]。|Результат неожиданный: сильная команда вылетела в первом круге.|The result was unexpected: a strong team lost in the first round.
 4|以外|いがい|кроме|except, other than|それを除いた、ほかのもの|[日曜日]＿[は]、[毎日開いています]。|Мы открыты каждый день, кроме воскресенья.|We're open every day except Sunday.
 3|対象|たいしょう|объект, целевая группа|target, object|何かをする相手や目標|[この調査は]、[大学生を]＿[にしている]。|Объект этого опроса: студенты.|This survey targets university students.
-3|対照|たいしょう|контраст, сопоставление|contrast|二つを比べて、違いをはっきりさせること|[明るい姉と静かな妹は]、[性格が]＿[的だ]。|Весёлая старшая сестра и тихая младшая по характеру полная противоположность.|The cheerful older sister and the quiet younger one are a contrast in personality.
-1|対称|たいしょう|симметрия|symmetry|左と右などが、同じ形で向き合うこと|[この建物は]、[右と左が]＿[で同じ形だ]。|Здание симметрично: правая и левая части одинаковы.|This building is symmetrical, with the same shape on the left and right.
+2|対照|たいしょう|контраст, сопоставление|contrast|二つを比べて、違いをはっきりさせること|[明るい姉と静かな妹は]、[性格が]＿[的だ]。|Весёлая старшая сестра и тихая младшая по характеру полная противоположность.|The cheerful older sister and the quiet younger one are a contrast in personality.
+2|対称|たいしょう|симметрия|symmetry|左と右などが、同じ形で向き合うこと|[この建物は]、[右と左が]＿[で同じ形だ]。|Здание симметрично: правая и левая части одинаковы.|This building is symmetrical, with the same shape on the left and right.
 2|大賞|たいしょう|главный приз|grand prize|一番いい作品などに、贈られるもの|[彼女の歌が]、[音楽祭で]＿[を取った]。|Её песня получила главный приз на музыкальном фестивале.|Her song won the grand prize at the music festival.
 3|関心|かんしん|интерес|interest, concern|もっと知りたいと思う気持ち|[若い人は]、[政治に]＿[がない]。|Молодёжь не интересуется политикой.|Young people have no interest in politics.
 3|感心|かんしん|восхищение|admiration, being impressed|立派だと、心から思うこと|[小さい子のきれいな字に]、[立派だと]＿[した]。|Меня восхитил красивый почерк малыша.|I was impressed by the small child's beautiful handwriting.
 1|歓心|かんしん|чьё-то расположение|someone's favor|うれしいと思う、人の気持ち|[高い贈り物で]、[社長の]＿[を買おうとした]。|Дорогим подарком он пытался купить расположение директора.|He tried to win the president's favor with an expensive gift.
 3|期間|きかん|период, срок|period of time|ある時から、ある時までの間|[夏休みの]＿[は]、[七月から八月までだ]。|Летние каникулы длятся с июля по август.|The summer vacation period is from July to August.
 3|機関|きかん|учреждение; средство (транспорта)|institution; means|ある目的のために、作られたしくみ|[電車やバスなどの]、[交通]＿[が止まった]。|Общественный транспорт, поезда и автобусы, встал.|Public transportation, such as trains and buses, came to a stop.
-3|器官|きかん|орган (тела)|organ (of the body)|心臓や胃など、体の中で働く部分|[胃は]、[食べ物を消化する]＿[だ]。|Желудок: орган, который переваривает пищу.|The stomach is an organ that digests food.
+2|器官|きかん|орган (тела)|organ (of the body)|心臓や胃など、体の中で働く部分|[胃は]、[食べ物を消化する]＿[だ]。|Желудок: орган, который переваривает пищу.|The stomach is an organ that digests food.
 1|帰還|きかん|возвращение (с задания)|return (from a mission)|遠くの大変な所から、戻ること|[宇宙から]、[無事に]＿[した]。|Он благополучно вернулся из космоса.|They returned safely from space.
 3|保証|ほしょう|гарантия|guarantee|確かだと、約束すること|[この時計は]、[一年間の]＿[が付いているので]、[壊れたら無料で直せる]。|На часы год гарантии: сломаются, починят бесплатно.|This watch comes with a one-year guarantee, so repairs are free if it breaks.
 3|保障|ほしょう|обеспечение, защита|security, protection|安全や生活などを、守ること|[国の安全]＿[について]、[首相が話し合った]。|Премьер-министры обсудили вопросы национальной безопасности.|The prime ministers discussed national security.
-3|補償|ほしょう|компенсация, возмещение|compensation|与えた損を、お金などで償うこと|[工事で家が壊れたので]、[会社に]＿[のお金を求めた]。|Из-за стройки пострадал дом, я потребовал от фирмы компенсацию.|My house was damaged by the construction, so I demanded compensation from the company.
+2|補償|ほしょう|компенсация, возмещение|compensation|与えた損を、お金などで償うこと|[工事で家が壊れたので]、[会社に]＿[のお金を求めた]。|Из-за стройки пострадал дом, я потребовал от фирмы компенсацию.|My house was damaged by the construction, so I demanded compensation from the company.
 2|追求|ついきゅう|стремление, погоня за чем-то|pursuit|欲しいものを、どこまでも求めること|[会社は]、[利益だけを]＿[してはいけない]。|Фирма не должна гнаться только за прибылью.|A company mustn't pursue only profit.
 1|追及|ついきゅう|допытываться, призвать к ответу|grilling, pressing (for answers)|責任などを、厳しく問うこと|[事故を起こした会社の]、[責任を]＿[する]。|Компанию, виновную в аварии, призывают к ответу.|They're pressing the company that caused the accident to take responsibility.
 1|追究|ついきゅう|исследование (истины)|inquiry (into truth)|わからないことを、深く調べて明らかにすること|[学者は]、[病気の原因を深く調べて]＿[している]。|Учёные глубоко исследуют причины болезни.|Scholars are inquiring deeply into the causes of the disease.
@@ -30,14 +30,14 @@
 1|環状|かんじょう|кольцевой|ring-shaped|輪のような形|[町の周りを一周する]＿[道路ができた]。|Построили кольцевую дорогу вокруг города.|A ring road going all the way around the city has been built.
 4|習慣|しゅうかん|привычка, обычай|habit, custom|いつも決まってすること|[毎朝走るのが]、[私の]＿[だ]。|Бегать каждое утро: моя привычка.|Running every morning is my habit.
 5|週間|しゅうかん|неделя (счёт)|week(s)|七日を一つとして数える言葉|[風邪で]、[1]＿[も学校を休んだ]。|Из-за простуды я пропустил целую неделю в школе.|I missed a whole week of school because of a cold.
-2|週刊|しゅうかん|еженедельный (об издании)|weekly (publication)|雑誌などが、七日に一度出ること|[毎週月曜日に]、＿[の漫画の雑誌を買う]。|По понедельникам я покупаю еженедельный журнал манги.|Every Monday I buy a weekly manga magazine.
+3|週刊|しゅうかん|еженедельный (об издании)|weekly (publication)|雑誌などが、七日に一度出ること|[毎週月曜日に]、＿[の漫画の雑誌を買う]。|По понедельникам я покупаю еженедельный журнал манги.|Every Monday I buy a weekly manga magazine.
 3|自信|じしん|уверенность в себе|self-confidence|自分はできると、思う気持ち|[たくさん練習したので]、[試合に勝つ]＿[がある]。|Я много тренировался и уверен в победе.|I practiced a lot, so I'm confident I'll win the match.
 3|自身|じしん|сам|oneself|ほかの人ではなく、その人|[これは人に聞かず]、[自分]＿[で考えなさい]。|Никого не спрашивай, подумай над этим сам.|Don't ask others; think about this yourself.
 4|地震|じしん|землетрясение|earthquake|地面が揺れること|[ゆうべ大きい]＿[があって]、[家が揺れた]。|Вчера вечером было сильное землетрясение, дом трясло.|There was a big earthquake last night, and the house shook.
 3|時期|じき|пора, период|time, season|何かをするころ|[今は]、[海で泳ぐのに一番いい]＿[だ]。|Сейчас лучшая пора для купания в море.|Now is the best time of year for swimming in the sea.
 2|時機|じき|подходящий момент|the right moment|何かをするのに、一番いいタイミング|[言おうと思っていたが]、[言い出す]＿[を逃した]。|Я собирался сказать, но упустил подходящий момент.|I meant to say it but missed the right moment to bring it up.
 1|次期|じき|следующий срок, следующий (о должности)|next term|今の人などの、すぐ後の期間|[今の社長が辞めるので]、＿[社長を選ぶ]。|Нынешний президент уходит, выбирают следующего.|The current president is stepping down, so they'll choose the next one.
-3|磁気|じき|магнетизм|magnetism|鉄を引きつける力|[このカードは]、＿[が弱くなると]、[機械で読めなくなる]。|Если магнитное поле ослабнет, автомат не прочтёт карту.|If the magnetism on this card weakens, machines can't read it.
+2|磁気|じき|магнетизм|magnetism|鉄を引きつける力|[このカードは]、＿[が弱くなると]、[機械で読めなくなる]。|Если магнитное поле ослабнет, автомат не прочтёт карту.|If the magnetism on this card weakens, machines can't read it.
 2|支持|しじ|поддержка (взглядов)|support|人の意見などに賛成して、助けること|[首相を]＿[する人が]、[半分より少なくなった]。|Премьера поддерживает уже меньше половины.|Fewer than half of the people now support the prime minister.
 3|指示|しじ|указание, распоряжение|instructions|こうしなさいと、言うこと|[火事のときは]、[係の人の]＿[に従って逃げてください]。|При пожаре эвакуируйтесь по указаниям персонала.|In case of fire, please follow the staff's instructions to evacuate.
 1|私事|しじ|личные дела|personal matters|自分だけの、個人的なこと|[仕事中に]、[家庭のことなど]＿[を話すのはよくない]。|На работе не стоит говорить о личных делах, например о семье.|It isn't good to talk about personal matters, such as family, during work.
@@ -54,7 +54,7 @@
 1|委譲|いじょう|передача полномочий|transfer (of authority)|力や権利を、ほかに任せて譲ること|[国の権限を]、[県に]＿[した]。|Государство передало полномочия префектуре.|The national government transferred its authority to the prefecture.
 3|過程|かてい|процесс, ход|process|物事が進んでいく途中|[結果だけでなく]、[そこまでの]＿[も大切だ]。|Важен не только результат, но и процесс.|Not only the result but also the process leading to it is important.
 5|家庭|かてい|семья, домашний очаг|home, family|一緒に暮らす親子などの集まり|[結婚して]、[明るい]＿[を作りたい]。|Хочу жениться и создать счастливую семью.|I want to get married and make a happy home.
-3|仮定|かてい|предположение, допущение|assumption|もしそうだったらと、考えること|[大地震が起きたと]＿[して]、[逃げる練習をする]。|Допустив, что случилось сильное землетрясение, проводят учения.|We assume a big earthquake has struck and practice evacuating.
+2|仮定|かてい|предположение, допущение|assumption|もしそうだったらと、考えること|[大地震が起きたと]＿[して]、[逃げる練習をする]。|Допустив, что случилось сильное землетрясение, проводят учения.|We assume a big earthquake has struck and practice evacuating.
 3|課程|かてい|курс обучения|course of study|学校で、ある期間に学ぶことの全体|[大学で]、[先生になるための]＿[を取っている]。|В университете я прохожу курс подготовки учителей.|At university, I'm taking the course for becoming a teacher.
 5|公園|こうえん|парк|park|みんなが遊んだり休んだりする、広い所|[子供が]＿[のブランコで遊んでいる]。|Дети качаются на качелях в парке.|Children are playing on the swings in the park.
 3|講演|こうえん|публичная лекция|lecture, talk|大勢の人の前で、ある題の話をすること|[有名な学者が]、[平和について]＿[した]。|Известный учёный прочитал лекцию о мире.|A famous scholar gave a lecture on peace.
@@ -79,11 +79,11 @@
 3|異動|いどう|перевод на другую должность|personnel transfer|会社の中で、仕事や地位が変わること|[四月の人事]＿[で]、[営業部に変わった]。|При апрельских кадровых перестановках я перешёл в отдел продаж.|In the April personnel transfers, I moved to the sales department.
 1|異同|いどう|различия|differences|二つの間の、違っているところ|[二つの本の文章を比べて]、＿[を調べる]。|Сравниваю тексты двух книг и изучаю различия.|I compare the texts of the two books and look for differences.
 2|回答|かいとう|ответ (на запрос, анкету)|reply (to an inquiry)|質問や要求に、返事をすること|[アンケートに]＿[した人に]、[お茶をあげます]。|Ответившим на анкету дарим чай.|We give tea to people who reply to the questionnaire.
-2|解答|かいとう|решение, ответ (задачи)|answer, solution|問題を解いて、答えを出すこと|[数学の問題の]＿[は]、[本の後ろに載っている]。|Ответы к задачам по математике в конце книги.|The answers to the math problems are at the back of the book.
-1|解凍|かいとう|размораживание|thawing|凍った物を、元に戻すこと|[凍った肉を]、[電子レンジで]＿[する]。|Размораживаю мясо в микроволновке.|I thaw the frozen meat in the microwave.
+3|解答|かいとう|решение, ответ (задачи)|answer, solution|問題を解いて、答えを出すこと|[数学の問題の]＿[は]、[本の後ろに載っている]。|Ответы к задачам по математике в конце книги.|The answers to the math problems are at the back of the book.
+2|解凍|かいとう|размораживание|thawing|凍った物を、元に戻すこと|[凍った肉を]、[電子レンジで]＿[する]。|Размораживаю мясо в микроволновке.|I thaw the frozen meat in the microwave.
 1|怪盗|かいとう|таинственный вор|phantom thief|正体がわからない、不思議な泥棒|[この小説では]、＿[が夜の美術館から宝石を盗む]。|В этом романе таинственный вор крадёт из музея драгоценности.|In this novel, a phantom thief steals jewels from a museum at night.
 4|競争|きょうそう|соревнование, конкуренция|competition|ほかの人に勝とうとして、争うこと|[二つの店が]、[値段を安くする]＿[をしている]。|Два магазина соревнуются, кто сильнее снизит цены.|The two shops are competing to lower their prices.
-1|競走|きょうそう|забег, гонка|race|だれが一番速いか、足の速さを比べること|[百メートル]＿[で]、[一番速かったのは弟だ]。|В забеге на сто метров быстрее всех был мой брат.|My little brother was the fastest in the hundred-meter race.
+3|競走|きょうそう|забег, гонка|race|だれが一番速いか、足の速さを比べること|[百メートル]＿[で]、[一番速かったのは弟だ]。|В забеге на сто метров быстрее всех был мой брат.|My little brother was the fastest in the hundred-meter race.
 3|公正|こうせい|справедливый, беспристрастный|fair, impartial|片方だけの味方をせず、正しいこと|[裁判は]、[だれに対しても]＿[でなければならない]。|Суд должен быть справедливым ко всем.|A trial must be fair to everyone.
 3|構成|こうせい|состав, структура|composition, structure|いくつかの部分を、組み立てること|[この本は]、[三つの章で]＿[されている]。|Книга состоит из трёх глав.|This book is composed of three chapters.
 1|後世|こうせい|будущие поколения|later generations|ずっと後の時代|[この美しい町を]、[百年後の]＿[に残したい]。|Хочется сохранить этот красивый город для будущих поколений.|I want to leave this beautiful town to generations a hundred years from now.
@@ -107,12 +107,12 @@
 1|独奏|どくそう|сольное исполнение|solo (instrumental)|一人だけで、楽器を弾くこと|[音楽会で]、[姉がピアノを]＿[した]。|На концерте сестра исполнила соло на фортепиано.|At the concert, my sister played a piano solo.
 1|適性|てきせい|способность, склонность|aptitude|その仕事などに、合っている性質|[この人には]、[人に教える]＿[がある]。|У этого человека есть способность учить других.|This person has an aptitude for teaching others.
 1|適正|てきせい|надлежащий, разумный|proper, reasonable|ちょうどよくて、正しい様子|[高すぎず安すぎない]、＿[な値段で売る]。|Продаём по разумной цене: не дорого и не дёшево.|We sell at a proper price, neither too high nor too low.
-1|確信|かくしん|уверенность, убеждённость|conviction|絶対にそうだと、信じること|[証拠を見て]、[彼が犯人だと]＿[した]。|Увидев улики, я убедился, что преступник он.|Seeing the evidence, I was convinced he was the culprit.
+2|確信|かくしん|уверенность, убеждённость|conviction|絶対にそうだと、信じること|[証拠を見て]、[彼が犯人だと]＿[した]。|Увидев улики, я убедился, что преступник он.|Seeing the evidence, I was convinced he was the culprit.
 1|核心|かくしん|суть, ядро|the core, the heart|物事の、中心になる大切なところ|[長い前置きのあと]、[話はやっと問題の]＿[に入った]。|После долгого вступления разговор дошёл до сути дела.|After a long preamble, the talk finally got to the heart of the matter.
 1|革新|かくしん|обновление, новаторство|innovation|古いやり方を、新しく変えること|[技術の]＿[が進んで]、[生活が便利になった]。|Благодаря техническому прогрессу жить стало удобнее.|Technological innovation has made life more convenient.
 2|司会|しかい|ведущий; вести собрание|emcee, chairing|会を進める役|[友達の結婚式で]、＿[を頼まれた]。|Меня попросили быть ведущим на свадьбе друга.|I was asked to be the emcee at my friend's wedding.
-1|視界|しかい|видимость, поле зрения|visibility, field of view|目で見ることができる範囲|[霧が濃くて]、＿[が悪い]。|Густой туман, видимость плохая.|The fog is thick, and visibility is poor.
-1|歯科医|しかい|зубной врач|dentist|歯の病気を治す人|[虫歯が痛いので]、＿[に見てもらった]。|Болел зуб, и я сходил к зубному врачу.|My cavity hurt, so I had a dentist look at it.
+2|視界|しかい|видимость, поле зрения|visibility, field of view|目で見ることができる範囲|[霧が濃くて]、＿[が悪い]。|Густой туман, видимость плохая.|The fog is thick, and visibility is poor.
+2|歯科医|しかい|зубной врач|dentist|歯の病気を治す人|[虫歯が痛いので]、＿[に見てもらった]。|Болел зуб, и я сходил к зубному врачу.|My cavity hurt, so I had a dentist look at it.
 3|支店|してん|филиал|branch office|本店から分かれた店|[この銀行は]、[大阪にも]＿[がある]。|У этого банка есть филиал и в Осаке.|This bank has a branch in Osaka too.
 3|視点|してん|точка зрения|point of view|物を見たり、考えたりする立場|[この話は]、[犬の]＿[で書かれている]。|Рассказ написан с точки зрения собаки.|This story is written from a dog's point of view.
 2|受賞|じゅしょう|получение премии|winning a prize|ほうびや賞を、もらうこと|[この作家は]、[去年ノーベル賞を]＿[した]。|Этот писатель в прошлом году получил Нобелевскую премию.|This writer won the Nobel Prize last year.

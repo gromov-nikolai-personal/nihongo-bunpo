@@ -181,7 +181,7 @@
 3|h2|出発する|ます|[お客様]、[この電車は]三番線からまもなく＿。|電車|-|Поезд скоро отправится с третьего пути.|This train will depart shortly from platform three.
 2|h2|到着する|ます|[お客様]にお知らせします。[当機は]あと十分で成田空港に＿。|当機|-|Уважаемые пассажиры, через десять минут наш самолёт прибудет в аэропорт Нарита.|Ladies and gentlemen, we will be arriving at Narita Airport in ten minutes.
 3|h2|帰国する|ました|[先生、私は]先週、無事に＿。大変お世話になりました。|私|-|Сэнсэй, на прошлой неделе я благополучно вернулся на родину. Большое вам спасибо.|Sensei, I returned safely to my country last week. Thank you for everything.
-2|h2|注文する|て|[お客様]、その部品は、ただ今[私どもで]＿[おります]。|私ども|-|Мы сейчас заказываем эту деталь.|We are ordering that part now.
+3|h2|注文する|て|[お客様]、その部品は、ただ今[私どもで]＿[おります]。|私ども|-|Мы сейчас заказываем эту деталь.|We are ordering that part now.
 2|h2|確認する|ます|[お客様]、在庫があるかどうか、[私が]すぐに＿。|私|-|Сейчас проверю, есть ли товар на складе.|I will check right away whether it is in stock.
 2|h2|検討する|ます|[お客様]のご提案を、[弊社で]前向きに＿。|弊社|-|Мы внимательно рассмотрим ваше предложение.|Our company will give your proposal positive consideration.
 4|h3|旅行する|て|[先生、両親は]今、九州を＿[おります]。|両親|先生|Сэнсэй, мои родители сейчас путешествуют по Кюсю.|Sensei, my parents are travelling around Kyushu now.

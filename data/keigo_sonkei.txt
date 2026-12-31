@@ -90,9 +90,9 @@
 3|s3|待つ|ください|[お客様]、こちらで少々＿。|お客様|-|Подождите здесь немного, пожалуйста.|Please wait here for a moment.
 4|s1|待つ|て|課長、[お客様が]一階で＿[います]。|お客様|-|Шеф, на первом этаже вас ждёт клиент.|Chief, a customer is waiting on the ground floor.
 4|s2|待つ|ました|[お客様]、どのくらい＿か。|お客様|-|Как долго вы ждали?|How long did you wait?
-2|s2|持つ|={持|も}っていますか/お{持|も}ちですか/お{持|も}ちしていますか/ご{持|も}ちですか@b|[お客様]、割引券を＿。|お客様|-|У вас есть купон на скидку?|Do you have a discount coupon?
+3|s2|持つ|={持|も}っていますか/お{持|も}ちですか/お{持|も}ちしていますか/ご{持|も}ちですか@b|[お客様]、割引券を＿。|お客様|-|У вас есть купон на скидку?|Do you have a discount coupon?
 4|s1|持つ|={持|も}っています/お{持|も}ちです/お{持|も}ちしています/ご{持|も}ちです@b|[社長は]車を五台も＿。|社長|-|У директора целых пять машин.|The president owns as many as five cars.
-2|s3|持つ|={持|も}ってきてください/お{持|も}ちください/お{持|も}ちしてください/ご{持|も}ちください@b|[皆様]、当日はお弁当と飲み物を＿。|皆様|-|Возьмите с собой, пожалуйста, обед и напитки.|Everyone, please bring a packed lunch and a drink on the day.
+3|s3|持つ|={持|も}ってきてください/お{持|も}ちください/お{持|も}ちしてください/ご{持|も}ちください@b|[皆様]、当日はお弁当と飲み物を＿。|皆様|-|Возьмите с собой, пожалуйста, обед и напитки.|Everyone, please bring a packed lunch and a drink on the day.
 3|s1|送る|ました|[先生は]卒業生に手紙を＿。|先生|-|Учитель отправил письма выпускникам.|The teacher sent letters to the graduates.
 3|s3|送る|ください|[お客様]、申込書はこちらの住所に＿。|お客様|-|Отправьте, пожалуйста, заявление на этот адрес.|Please send the application form to this address.
 4|s1|呼ぶ|て|田中さん、[社長が]＿[います]よ。|社長|-|Танака-сан, вас зовёт директор.|Tanaka, the president is calling for you.
@@ -143,7 +143,7 @@
 3|s1|譲る|ました|[社長は]息子さんに会社を＿。|社長|-|Директор передал компанию сыну.|The president handed the company over to his son.
 4|s1|説明する|ました|[先生は]学生に文法を＿。|先生|-|Учитель объяснил студентам грамматику.|The teacher explained the grammar to the students.
 3|s1|説明する|た|[部長が]＿計画に、社員は全員賛成しました。|部長|-|План, который изложил начальник, поддержали все сотрудники.|All the employees agreed with the plan the department head explained.
-2|s1|案内する|ました|[校長先生は]新入生に学校の中を＿。|校長先生|-|Директор школы провёл новичков по школе.|The principal showed the new students around the school.
+3|s1|案内する|ました|[校長先生は]新入生に学校の中を＿。|校長先生|-|Директор школы провёл новичков по школе.|The principal showed the new students around the school.
 4|s1|紹介する|ました|[先生は]クラスのみんなに留学生を＿。|先生|-|Учитель представил классу иностранного студента.|The teacher introduced the exchange student to the class.
 3|s1|相談する|ました|そのことについて、[社長は]弁護士に＿。|社長|-|По этому вопросу директор посоветовался с юристом.|The president consulted a lawyer about that matter.
 4|s3|相談する|ください|[お客様]、お困りのことがあれば、いつでも＿。|お客様|-|Если возникнут трудности, обращайтесь к нам в любое время.|If you have any problems, please consult us at any time.

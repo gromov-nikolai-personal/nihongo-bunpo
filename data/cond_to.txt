@@ -54,4 +54,4 @@
 1|t1|締めくくる|.|[議長は]議論を＿、[足早に]議場を[後にした]。|Подведя итог прениям, председатель быстро покинул зал.|The chairman wrapped up the debate and quickly left the chamber.
 1|t1|振り払う|.|[彼女は]彼の手を＿、[きびすを返して][立ち去った]。|Стряхнув его руку, она развернулась и ушла.|She shook off his hand, turned on her heel and walked away.
 1|t2|怠る|!ば,たら|[一般に]、点検を＿、事故の危険が[高まる]。|Как правило, если пренебрегать осмотром, риск аварии растёт.|Generally, when inspections are neglected, the risk of accidents rises.
-1|t2|高騰する|!ば,たら|原油が＿、[決まって]物価も[上昇する]。|Когда дорожает нефть, неизменно растут и цены.|When crude oil soars, prices invariably rise too.
+2|t2|高騰する|!ば,たら|原油が＿、[決まって]物価も[上昇する]。|Когда дорожает нефть, неизменно растут и цены.|When crude oil soars, prices invariably rise too.

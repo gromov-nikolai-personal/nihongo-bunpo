@@ -35,12 +35,12 @@
 3|b4|降る|ない!たら|雨[さえ]＿、試合は行われます。|Матч состоится, лишь бы не пошёл дождь.|As long as it doesn't rain, the match will go ahead.
 3|b4|そろう|!たら|材料[さえ]＿、すぐに作り始められる。|Были бы все продукты, и можно сразу начинать готовить.|As long as we have all the ingredients, we can start cooking right away.
 3|b4|分かる|!たら|住所[さえ]＿、一人で行けます。|Мне бы только адрес, и я доеду сам.|As long as I know the address, I can go by myself.
-2|b4|守る|!たら|締め切り[さえ]＿、やり方は自由です。|Главное соблюсти срок, а как делать, решайте сами.|As long as you meet the deadline, you can do it however you like.
+3|b4|守る|!たら|締め切り[さえ]＿、やり方は自由です。|Главное соблюсти срок, а как делать, решайте сами.|As long as you meet the deadline, you can do it however you like.
 5|b5|買う|!たら|安かったのに。もっと[たくさん]＿[よかった]。|Ведь дёшево было. Надо было купить побольше.|It was cheap. I should have bought more.
 5|b5|帰る|!たら|雨が強くなってきた。もっと早く＿[よかった]。|Дождь усиливается. Надо было уйти домой раньше.|The rain is getting heavier. I should have gone home earlier.
 4|b5|寝る|!たら|眠い。昨日、もっと早く＿[よかった]。|Спать хочется. Надо было вчера лечь пораньше.|I'm sleepy. I should have gone to bed earlier last night.
 4|b5|言う|ない!たら|彼女を怒らせてしまった。あんなことを＿[よかった]。|Я её рассердил. Не надо было такого говорить.|I made her angry. I shouldn't have said that.
-2|b5|予約する|!たら|満席か。先に＿[よかった]。|Мест нет? Надо было забронировать заранее.|It's full? I should have booked in advance.
+3|b5|予約する|!たら|満席か。先に＿[よかった]。|Мест нет? Надо было забронировать заранее.|It's full? I should have booked in advance.
 4|b5|勉強する|!たら|試験に落ちた。もっと＿[よかった]。|Провалил экзамен. Надо было больше заниматься.|I failed the exam. I should have studied more.
 3|b5|食べる|ない!たら|おなかが痛い。あんなに＿[よかった]。|Живот болит. Не надо было столько есть.|My stomach hurts. I shouldn't have eaten so much.
 3|b5|相談する|!たら|一人で悩まないで、早く先生に＿[よかった]。|Не надо было мучиться одному, стоило сразу посоветоваться с учителем.|I should have talked to the teacher sooner instead of worrying alone.

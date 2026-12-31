@@ -33,7 +33,7 @@
 2|すっきり|[悩みを全部話したら]、[気持ちが]＿[した]。|стало легко, ясно; опрятно, просто|refreshed, clear; neat|余計なものがなく気持ちいい様子|Я выговорился, и на душе стало легко.|I felt so much lighter after talking about all my worries.
 3|さっぱり!|[お風呂に入って]、＿[した]。|освежиться; совсем (не)|refreshed; not at all|清潔で気持ちいい様子。全く|Я принял ванну и освежился.|I took a bath and felt refreshed.
 2|モヤモヤ|[彼の返事があいまいで]、[気持ちが]＿[する]。|неясный осадок на душе|uneasy, unresolved, hazy|はっきりせず、すっきりしない様子|Он ответил уклончиво, и на душе неясный осадок.|His vague reply left me with an uneasy feeling.
-1|うんざり|[毎日同じ話を聞かされて]、もう＿[だ]。|надоесть до смерти|fed up, sick of|飽きて嫌になる様子|Каждый день слушаю одно и то же, уже надоело.|I hear the same story every day and I am fed up.
+2|うんざり|[毎日同じ話を聞かされて]、もう＿[だ]。|надоесть до смерти|fed up, sick of|飽きて嫌になる様子|Каждый день слушаю одно и то же, уже надоело.|I hear the same story every day and I am fed up.
 2|げんなり|[また残業だと聞いて]、＿[した]。|пасть духом, потерять охоту|dismayed, losing all energy|嫌になって元気をなくす様子|Услышав, что снова переработка, я пал духом.|I was dismayed to hear there was overtime again.
 1|ほのぼの|[家族の温かい話を読んで]、＿[とした気持ちになった]。|тепло на душе|heartwarming|心が温かくなる様子|Я прочёл добрую историю о семье, и на душе потеплело.|I read a warm family story and it was heartwarming.
 2|ルンルン|[給料日なので]、[妹は]＿[と歌を歌っている]。|весёлый, окрылённый|happy as a lark|楽しくて気分がいい様子|Сегодня зарплата, и сестра весело напевает.|It is payday and my little sister is happily singing.

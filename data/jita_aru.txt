@@ -19,8 +19,8 @@
 3|r1|隠れる|た|[弟に食べられないように、]お菓子[が]棚の奥に＿。|Сладости спрятаны в глубине полки, чтобы не съел брат.|The sweets have been hidden at the back of the shelf so my brother won't eat them.
 3|r1|残る|た|[あとから来る人のために、]料理[が]＿。|Для тех, кто придёт позже, оставлена еда.|Food has been set aside for those coming later.
 3|r1|外れる|た|[掃除しやすいように、]カーテン[が]＿。|Шторы сняты, чтобы было удобно убирать.|The curtains have been taken down to make cleaning easier.
-2|r1|立つ|た|[車が入らないように、]道の真ん中に看板[が]＿。|Посреди дороги поставлен щит, чтобы не заезжали машины.|A sign has been put up in the middle of the road to keep cars out.
-2|r1|乾く|た|[明日着るために、]制服[が][もう]＿。|Форма уже высушена, чтобы завтра её надеть.|The uniform has already been dried to wear tomorrow.
+3|r1|立つ|た|[車が入らないように、]道の真ん中に看板[が]＿。|Посреди дороги поставлен щит, чтобы не заезжали машины.|A sign has been put up in the middle of the road to keep cars out.
+3|r1|乾く|た|[明日着るために、]制服[が][もう]＿。|Форма уже высушена, чтобы завтра её надеть.|The uniform has already been dried to wear tomorrow.
 3|r1|重なる|た|[場所を取らないように、]いす[が]＿。|Стулья сложены друг на друга, чтобы не занимали места.|The chairs have been stacked to save space.
 3|r1|混ざる|た|[食べやすいように、][先に]薬[が]ジャムに＿。|Лекарство заранее подмешано в джем, чтобы легче было съесть.|The medicine has been mixed into jam beforehand to make it easier to take.
 5|r1|切れる|た|[子供が食べやすいように、]肉[が]小さく＿。|Мясо мелко нарезано, чтобы ребёнку было удобно есть.|The meat has been cut small so the child can eat it easily.

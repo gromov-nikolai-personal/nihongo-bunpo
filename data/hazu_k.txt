@@ -29,7 +29,7 @@
 2|k2|-|[単なるうわさなのだから、]いちいち気にする＿よ。|Это всего лишь слухи, не стоит каждый раз обращать внимание.|It's only gossip, so there's no need to let it bother you.
 2|k3|-|[契約上、]違約金は借り手が負担する＿。|По договору неустойку платит арендатор.|Under the contract, the penalty is borne by the tenant.
 2|k4|-|[散々迷った末、]内定を辞退する＿。|После долгих колебаний я решил отказаться от предложенной работы.|After much hesitation, I decided to turn down the job offer.
-1|k5|-|[私は若いころ、一度だけ]無断で欠勤した＿。|В молодости я один раз прогулял работу.|I skipped work without notice just once when I was young.
+2|k5|-|[私は若いころ、一度だけ]無断で欠勤した＿。|В молодости я один раз прогулял работу.|I skipped work without notice just once when I was young.
 2|k6|-|[恩師の励ましに、どれだけ]救われた＿。|Как же выручала меня поддержка учителя!|How much my teacher's encouragement helped me!
 1|k1|-|[真に再起を期するなら、まず]己の慢心を戒める＿。|Если действительно хочешь подняться вновь, сперва обуздай свою самонадеянность.|If you truly mean to make a comeback, first curb your own conceit.
 1|k1|-|[師の域に達したければ、]日々の鍛錬を怠らない＿。|Хочешь достичь уровня учителя, не пренебрегай ежедневными упражнениями.|If you want to reach your master's level, never neglect daily training.

@@ -16,7 +16,7 @@
 3|a1|受け取る|.|荷物を＿、[すぐに]連絡して[ください]。|Когда получите посылку, сразу сообщите, пожалуйста.|Please let me know as soon as you receive the parcel.
 4|a1|退院する|.|＿、[まず]おいしい物を[食べたい]。|Когда выпишусь из больницы, первым делом хочу вкусно поесть.|When I get out of hospital, the first thing I want is good food.
 4|a1|見つける|.|私の眼鏡を＿、[教えてください]。|Если найдёте мои очки, скажите мне.|If you find my glasses, please tell me.
-2|a1|忘れる|.|暗証番号を＿、窓口で[聞いてください]。|Если забудете код, спросите в окошке.|If you forget your PIN, please ask at the counter.
+3|a1|忘れる|.|暗証番号を＿、窓口で[聞いてください]。|Если забудете код, спросите в окошке.|If you forget your PIN, please ask at the counter.
 4|a1|買い終わる|.|必要な物を＿、[すぐ戻ってきなさい]。|Как купишь всё нужное, сразу возвращайся.|Come straight back when you have bought everything you need.
 3|a1|決める|.|日にちを＿、[すぐ知らせてください]。|Сообщите сразу, как выберете дату.|Please let me know as soon as you have chosen a date.
 3|a1|なくす|.|万一パスポートを＿、[すぐに]大使館へ[行きなさい]。|Если вдруг потеряешь паспорт, сразу иди в посольство.|If you happen to lose your passport, go to the embassy at once.

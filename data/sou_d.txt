@@ -29,7 +29,7 @@
 3|d1|完成し/完成した|だ|[市の発表によると、]新しい橋が＿。|Город сообщил, что новый мост достроен.|The city has announced that the new bridge is finished.
 2|d1|盛ん:na|だ|[ガイドの説明では、]この地方は漁業が＿。|Гид рассказал, что в этих краях развито рыболовство.|The guide says fishing thrives in this region.
 2|d1|倒産し/倒産した|だ|[新聞によると、]老舗の旅館が＿。|В газете пишут, что старинная гостиница обанкротилась.|According to the paper, a long-established inn has gone bankrupt.
-2|d1|延期:n|だ|[事務局からの連絡によると、]説明会は来月まで＿。|Из секретариата сообщили, что встреча отложена до следующего месяца.|According to the office, the briefing has been postponed until next month.
+3|d1|延期:n|だ|[事務局からの連絡によると、]説明会は来月まで＿。|Из секретариата сообщили, что встреча отложена до следующего месяца.|According to the office, the briefing has been postponed until next month.
 2|d1|深刻:na|だ|[報告書によると、]この地域の水不足は＿。|Согласно отчёту, нехватка воды в этом районе серьёзная.|According to the report, the water shortage in this area is serious.
 2|d1|普及し/普及している|だ|[統計によると、]この国では電気自動車がかなり＿。|По статистике, в этой стране электромобили уже довольно распространены.|According to statistics, electric cars are quite widespread in this country.
 1|d1|著し/著しい|だ|[専門家によると、]この分野の進歩は＿。|По словам специалистов, прогресс в этой области поразительный.|According to experts, progress in this field is remarkable.

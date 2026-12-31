@@ -16,7 +16,7 @@
 2|b2|-|[偏見につながるから、]人を外見で判断する＿。|Судить о людях по внешности не следует: это ведёт к предубеждениям.|You shouldn't judge people by appearance, because it leads to prejudice.
 3|b2|-|[信頼を失うから、]守れない約束をする＿。|Не следует обещать того, чего не выполнишь: потеряешь доверие.|You shouldn't make promises you can't keep, because you'll lose trust.
 2|b3|-|[歯がひどく痛む。]もっと早く歯医者に行く＿。|Зуб ужасно болит. Надо было раньше пойти к врачу.|My tooth hurts terribly. I should have gone to the dentist sooner.
-2|b3|-|[彼を傷つけてしまった。]言う前によく考える＿。|Я его обидел. Надо было подумать, прежде чем говорить.|I hurt him. I should have thought before I spoke.
+3|b3|-|[彼を傷つけてしまった。]言う前によく考える＿。|Я его обидел. Надо было подумать, прежде чем говорить.|I hurt him. I should have thought before I spoke.
 2|b1|-|[利用者の安全に関わる以上、]企業は欠陥を直ちに公表する＿と思う。|Раз речь о безопасности пользователей, компания, я считаю, обязана сразу сообщить о дефекте.|Since users' safety is at stake, I think the company should disclose the defect at once.
 1|b1|-|[同じ仕事をしているのだから、]賃金の格差は是正する＿と思う。|Работа одинаковая, и я считаю, что разницу в зарплатах следует устранить.|They do the same work, so I think the wage gap should be corrected.
 2|b2|-|[誤解を招くから、]根拠のない情報を広める＿。|Не следует распространять непроверенные сведения: это вводит в заблуждение.|You shouldn't spread unfounded information, because it is misleading.

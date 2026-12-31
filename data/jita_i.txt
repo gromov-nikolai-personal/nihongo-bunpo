@@ -35,7 +35,7 @@
 3|i1|破れる|た|[転んだときに、]ズボン[が]＿。|Когда я упал, порвались брюки.|My trousers tore when I fell.
 3|i1|鳴る|た|[夜中に突然、]電話[が]＿。|Среди ночи вдруг зазвонил телефон.|The phone suddenly rang in the middle of the night.
 3|i1|外れる|た|[さっき]シャツのボタン[が]＿。|Только что расстегнулась пуговица на рубашке.|A button on my shirt came undone just now.
-2|i1|溶ける|た|[日が出ると、すぐに]雪だるま[が]＿。|Как только вышло солнце, снеговик растаял.|The snowman melted as soon as the sun came out.
+3|i1|溶ける|た|[日が出ると、すぐに]雪だるま[が]＿。|Как только вышло солнце, снеговик растаял.|The snowman melted as soon as the sun came out.
 4|i1|逃げる|た|[かごを開けたとき、]小鳥[が]＿。|Когда я открыл клетку, птичка улетела.|The little bird escaped when I opened the cage.
 3|i1|抜ける|た|[昨日、]弟の歯[が]一本＿。|Вчера у брата выпал зуб.|One of my little brother's teeth came out yesterday.
 3|i1|助かる|た|[昨夜の手術で、]犬の命[が]＿。|Вчерашняя операция спасла собаке жизнь.|The dog's life was saved by last night's operation.
@@ -50,7 +50,7 @@
 2|i1|潰れる|た|[先月、]長く続いた老舗[が]＿。|В прошлом месяце разорился старый магазин с историей.|A long-established shop went out of business last month.
 3|i1|刺さる|た|[釣りをしていて、]指に針[が]＿。|На рыбалке мне в палец вонзился крючок.|A hook stuck in my finger while I was fishing.
 3|i1|加わる|た|[先週、]チームに新しい選手[が]＿。|На прошлой неделе в команду пришёл новый игрок.|A new player joined the team last week.
-2|i1|沈む|た|[衝突の直後、]船[が]海に＿。|Сразу после столкновения корабль затонул.|The ship sank right after the collision.
+3|i1|沈む|た|[衝突の直後、]船[が]海に＿。|Сразу после столкновения корабль затонул.|The ship sank right after the collision.
 3|i1|深まる|た|[昨日の話し合いで、一気に]お互いの理解[が]＿。|После вчерашнего разговора мы сразу стали лучше понимать друг друга.|Yesterday's discussion deepened our mutual understanding at a stroke.
 2|i1|剥がれる|た|[風が吹いた瞬間、]ポスター[が]＿。|Подул ветер, и плакат тут же сорвало.|The moment the wind blew, the poster came off.
 2|i1|収まる|た|[三十分後、ようやく]騒ぎ[が]＿。|Через полчаса шум наконец утих.|The commotion finally died down half an hour later.
@@ -59,7 +59,7 @@
 1|i1|和らぐ|た|[彼の冗談で、一瞬にして]緊迫した空気[が]＿。|От его шутки напряжение вмиг спало.|His joke instantly eased the tense atmosphere.
 1|i1|揺らぐ|た|[不祥事が発覚した瞬間、]企業への信頼[が]＿。|В тот миг, когда вскрылся скандал, доверие к компании пошатнулось.|The moment the scandal came to light, trust in the company was shaken.
 1|i1|尽きる|た|[長い籠城の末、ついに]食糧[が]＿。|После долгой осады провиант наконец кончился.|After a long siege the provisions finally ran out.
-1|i1|漏れる|た|[先日、]顧客の個人情報[が]外部に＿。|На днях произошла утечка персональных данных клиентов.|Customers' personal information leaked out the other day.
+2|i1|漏れる|た|[先日、]顧客の個人情報[が]外部に＿。|На днях произошла утечка персональных данных клиентов.|Customers' personal information leaked out the other day.
 1|i1|緩む|た|[合格の知らせを聞いた途端、]張り詰めていた気[が]＿。|Едва узнав, что сдал, я сразу расслабился.|The moment I heard I had passed, my tension eased.
 1|i1|静まる|た|[議長の一喝で、]場内[が]＿。|От окрика председателя зал притих.|The hall fell silent at the chairman's rebuke.
 1|i1|定まる|た|[長い議論の末、ようやく]基本方針[が]＿。|После долгих споров основной курс наконец определился.|After long debate, the basic policy was finally settled.

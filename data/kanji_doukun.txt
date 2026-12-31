@@ -28,14 +28,14 @@
 5|暖かい|あたたかい|тёплый (о погоде)|warm (weather)|気温がちょうどよくて、寒くない様子|[春になって]、[天気のいい]＿[日が続いている]。|Весна, стоят погожие тёплые дни.|Spring has come, and fine, warm days continue.
 3|温かい|あたたかい|тёплый (на ощупь, о чувствах)|warm (to the touch); kind|物が冷たくない様子。優しい様子|[寒いので]、＿[スープが飲みたい]。|Холодно, хочется тёплого супа.|It's cold, so I'd like some warm soup.
 5|開ける|あける|открывать|to open|閉まっている物を、開く|[暑いので]、[窓を]＿。|Жарко, открываю окно.|It's hot, so I'll open the window.
-2|空ける|あける|освобождать (место)|to vacate, to make space|中の物をなくして、使えるようにする|[お年寄りのために]、[席を]＿。|Освобождаю место для пожилого человека.|I give up my seat for an elderly person.
+3|空ける|あける|освобождать (место)|to vacate, to make space|中の物をなくして、使えるようにする|[お年寄りのために]、[席を]＿。|Освобождаю место для пожилого человека.|I give up my seat for an elderly person.
 3|明ける|あける|рассветать; наступать (о годе)|to dawn; to begin (a new year)|夜が終わって、朝になる|[夜が]＿[と]、[外が明るくなる]。|Ночь кончается, и на улице светлеет.|When day breaks, it gets light outside.
 4|上がる|あがる|повышаться, подниматься|to go up|値段や温度などが高くなる|[来月から]、[電車の料金が]＿。|Со следующего месяца проезд на поезде дорожает.|Train fares will go up from next month.
 2|揚がる|あがる|прожариться во фритюре|to be deep-fried|油の中で、料理ができる|[油の中の天ぷらが]、[もうすぐ]＿。|Тэмпура в масле скоро будет готова.|The tempura in the oil will soon be done frying.
 5|着る|きる|надевать|to put on, to wear|服を体につける|[寒いので]、[セーターを]＿。|Холодно, надеваю свитер.|It's cold, so I'm putting on a sweater.
 5|切る|きる|резать|to cut|刃物などで分ける|[包丁で]、[野菜を小さく]＿。|Мелко режу овощи ножом.|I cut the vegetables into small pieces with a kitchen knife.
 5|聞く|きく|слышать; спрашивать|to hear; to ask|音や声を、耳で感じる。質問する|[道がわからないので]、[交番で]＿。|Не знаю дороги, спрошу в полиции.|I don't know the way, so I'll ask at the police box.
-2|聴く|きく|слушать (музыку, внимательно)|to listen to (attentively)|音楽などに、注意して耳を傾ける|[コンサートで]、[美しい音楽を静かに]＿。|На концерте тихо слушаю прекрасную музыку.|At the concert, I listen quietly to beautiful music.
+3|聴く|きく|слушать (музыку, внимательно)|to listen to (attentively)|音楽などに、注意して耳を傾ける|[コンサートで]、[美しい音楽を静かに]＿。|На концерте тихо слушаю прекрасную музыку.|At the concert, I listen quietly to beautiful music.
 3|効く|きく|действовать (о лекарстве)|to be effective|薬などの、働きが出る|[この薬は]、[頭痛によく]＿。|Это лекарство хорошо помогает от головной боли.|This medicine works well for headaches.
 2|利く|きく|работать, слушаться (о тормозах, нюхе)|to function well|機能などが、よく働く|[犬は]、[人間より鼻が]＿[動物だ]。|Собака: животное, у которого нюх острее, чем у человека.|A dog is an animal with a keener nose than a human's.
 5|立つ|たつ|стоять, вставать|to stand|足で、まっすぐに体を支える|[先生に呼ばれた生徒が]、[椅子から]＿。|Ученик, которого вызвал учитель, встаёт со стула.|The student called on by the teacher stands up from the chair.
@@ -79,11 +79,11 @@
 3|離れる|はなれる|отдаляться, расставаться|to leave, to be apart|間が空いて、遠くなる|[大学に入るので]、[来月親元を]＿。|Поступаю в университет и через месяц уезжаю от родителей.|I'm entering university, so I'll leave my parents' home next month.
 3|放れる|はなれる|сорваться, вырваться|to get free|つながれていた動物などが、自由になる|[ひもが切れて]、[つないでいた犬が鎖から]＿[と危ない]。|Опасно, если пёс сорвётся с цепи.|It's dangerous if the leash breaks and the tied-up dog gets loose from its chain.
 3|破れる|やぶれる|рваться|to be torn|紙や布などが、裂ける|[くぎに引っかけると]、[シャツが]＿[よ]。|Зацепишься за гвоздь, порвёшь рубашку.|If you catch it on a nail, your shirt will tear.
-1|敗れる|やぶれる|потерпеть поражение|to be defeated|戦いや試合に負ける|[決勝で強い相手に]＿[と]、[二位になる]。|Проиграешь сильному сопернику в финале, будешь вторым.|If you're defeated by a strong opponent in the final, you come in second.
+2|敗れる|やぶれる|потерпеть поражение|to be defeated|戦いや試合に負ける|[決勝で強い相手に]＿[と]、[二位になる]。|Проиграешь сильному сопернику в финале, будешь вторым.|If you're defeated by a strong opponent in the final, you come in second.
 3|分かれる|わかれる|разделяться|to be divided, to branch|一つのものが、いくつかになる|[この先で]、[道が二つに]＿。|Дальше дорога разделяется надвое.|Up ahead, the road branches into two.
 4|別れる|わかれる|расставаться|to part, to break up|一緒にいた人と、離れる|[駅の前で]、[友達と手を振って]＿。|У станции мы с другом машем друг другу и расстаёмся.|My friend and I wave and part in front of the station.
 2|供える|そなえる|подносить (духам, предкам)|to offer (at an altar)|神や仏などの前に、物を置く|[お墓の前に]、[花を]＿。|Кладу цветы к могиле.|I place flowers in front of the grave.
-2|備える|そなえる|готовиться (на случай); оснащать|to prepare for|これから起こることのために、用意をする|[地震に]＿[ために]、[水と食べ物を買っておく]。|На случай землетрясения запасаю воду и еду.|I stock up on water and food to prepare for an earthquake.
+3|備える|そなえる|готовиться (на случай); оснащать|to prepare for|これから起こることのために、用意をする|[地震に]＿[ために]、[水と食べ物を買っておく]。|На случай землетрясения запасаю воду и еду.|I stock up on water and food to prepare for an earthquake.
 4|訪ねる|たずねる|навещать|to visit|人に会うために、その家などへ行く|[旅行の途中で]、[京都の友達の家を]＿。|По пути загляну домой к другу в Киото.|On my trip, I'll visit my friend's house in Kyoto.
 4|尋ねる|たずねる|спрашивать|to ask|わからないことを、人に聞く|[駅へ行く道を]、[近くの人に]＿。|Спрашиваю у прохожего дорогу к станции.|I ask someone nearby the way to the station.
 3|超える|こえる|превышать|to exceed|ある数や程度の、上になる|[この町の人口は]、[もうすぐ百万人を]＿。|Население города скоро превысит миллион.|This city's population will soon exceed one million.
@@ -95,7 +95,7 @@
 2|傷む|いたむ|портиться|to spoil, to be damaged|食べ物が悪くなる。物が古くなって壊れる|[夏は]、[魚がすぐに]＿[から]、[冷蔵庫に入れて]。|Летом рыба быстро портится, убери в холодильник.|Fish spoils quickly in summer, so put it in the fridge.
 1|悼む|いたむ|скорбеть|to mourn|人の死を、悲しむ|[事故で死んだ人たちを]＿[ために]、[みんなで集まった]。|Все собрались почтить память погибших в аварии.|Everyone gathered to mourn those who died in the accident.
 3|現れる|あらわれる|появляться|to appear|見えなかったものが、出てくる|[雲が切れると]、[富士山が目の前に]＿。|Облака расходятся, и перед глазами появляется Фудзи.|When the clouds part, Mt. Fuji appears before our eyes.
-2|表れる|あらわれる|проявляться (о чувствах)|to show (feelings)|気持ちなどが、顔や態度に出る|[彼は]、[うれしい気持ちがすぐ顔に]＿。|Радость у него сразу проступает на лице.|His happiness shows on his face right away.
+3|表れる|あらわれる|проявляться (о чувствах)|to show (feelings)|気持ちなどが、顔や態度に出る|[彼は]、[うれしい気持ちがすぐ顔に]＿。|Радость у него сразу проступает на лице.|His happiness shows on his face right away.
 3|皮|かわ|кожура, шкура|skin, peel|果物や動物の、外側を包むもの|[りんごの]＿[を]、[ナイフでむく]。|Чищу яблоко ножом.|I peel the skin off an apple with a knife.
 3|革|かわ|кожа (материал)|leather|動物の外側を加工した、かばんなどの材料|[このかばんは]、[牛の]＿[で作られている]。|Эта сумка из воловьей кожи.|This bag is made of cow leather.
 5|川|かわ|река|river|山から海へ、水が流れる所|＿[に橋がかかっている]。[下を船が通る]。|Через реку перекинут мост, под ним проходят лодки.|There's a bridge over the river, and boats pass under it.
@@ -106,10 +106,10 @@
 5|鼻|はな|нос|nose|顔の真ん中にあって、においを感じる所|[象は]＿[が長い動物だ]。|Слон: животное с длинным носом.|An elephant is an animal with a long nose.
 4|葉|は|лист|leaf|木や草の、緑色の平たい部分|[秋になると]、＿[が赤くなる木がある]。|Есть деревья, у которых осенью краснеют листья.|There are trees whose leaves turn red in autumn.
 5|歯|は|зуб|tooth|口の中で、食べ物を噛むもの|[ご飯を食べたら]、＿[を磨きなさい]。|После еды чисти зубы.|Brush your teeth after you eat.
-1|刃|は|лезвие|blade|包丁などの、物を切る部分|[包丁の]＿[が古くなって]、[肉がよく切れない]。|Лезвие ножа затупилось, мясо плохо режется.|The blade of the knife is old and doesn't cut meat well.
+2|刃|は|лезвие|blade|包丁などの、物を切る部分|[包丁の]＿[が古くなって]、[肉がよく切れない]。|Лезвие ножа затупилось, мясо плохо режется.|The blade of the knife is old and doesn't cut meat well.
 4|日|ひ|день; солнце|day; sun|朝から夜までの時間。太陽|[学校が休みの]＿[に]、[映画を見た]。|В выходной от школы я посмотрел фильм.|I watched a movie on a day off from school.
 4|火|ひ|огонь|fire|物が燃えるときに出る、熱と光|[料理が終わったら]、[ガスの]＿[を消してください]。|Закончив готовить, выключите газ.|When you finish cooking, please turn off the gas flame.
-3|灯|ひ|огонёк, свет|a light, a lamp|暗い所を照らす、小さい明かり|[夜の山から]、[町の家の]＿[が見える]。|Ночью с горы видны огоньки домов.|From the mountain at night, you can see the lights of the houses in town.
+2|灯|ひ|огонёк, свет|a light, a lamp|暗い所を照らす、小さい明かり|[夜の山から]、[町の家の]＿[が見える]。|Ночью с горы видны огоньки домов.|From the mountain at night, you can see the lights of the houses in town.
 5|紙|かみ|бумага|paper|字を書いたり、物を包んだりする薄い物|[白い]＿[に]、[鉛筆で絵をかいた]。|Я нарисовал карандашом рисунок на белой бумаге.|I drew a picture in pencil on white paper.
 4|髪|かみ|волосы|hair|頭に生える毛|[長い]＿[を]、[短く切った]。|Я коротко остриг длинные волосы.|I cut my long hair short.
 3|神|かみ|бог, божество|god|人間を超えた力があって、祈る相手|[お参りをして]、＿[に願い事をした]。|В святилище я помолился божеству об исполнении желания.|I visited the shrine and asked the god to grant my wish.
@@ -127,7 +127,7 @@
 3|指す|さす|указывать|to point at|指などで、方向や物を示す|[時計の針が]、[十二時を]＿。|Стрелки часов показывают двенадцать.|The hands of the clock point to twelve.
 3|刺す|さす|жалить, колоть|to sting, to stab|先のとがった物を、突き入れる|[怒った蜂が]、[人を]＿[ことがある]。|Разозлённая пчела может ужалить человека.|An angry bee may sting a person.
 5|差す|さす|раскрывать (зонт)|to put up (an umbrella)|傘を広げて、持つ|[雨が降ってきたので]、[傘を]＿。|Пошёл дождь, раскрываю зонт.|It's started raining, so I put up my umbrella.
-3|挿す|さす|вставлять (в вазу, в волосы)|to insert|花などを、細い所に入れる|[花瓶に]、[庭のばらを]＿。|Ставлю в вазу розы из сада.|I put roses from the garden in a vase.
+2|挿す|さす|вставлять (в вазу, в волосы)|to insert|花などを、細い所に入れる|[花瓶に]、[庭のばらを]＿。|Ставлю в вазу розы из сада.|I put roses from the garden in a vase.
 5|引く|ひく|тянуть|to pull|自分のほうへ、力を加えて動かす|[ドアを手前に]＿[と]、[簡単に開いた]。|Я потянул дверь на себя, и она легко открылась.|When I pulled the door toward me, it opened easily.
 5|弾く|ひく|играть (на струнных, клавишных)|to play (piano, guitar)|ピアノやギターを鳴らす|[妹は]、[毎日ピアノを]＿。|Сестра каждый день играет на пианино.|My little sister plays the piano every day.
 5|吹く|ふく|дуть|to blow|風が動く。口から息を出す|[秋になると]、[涼しい風が]＿。|Осенью дует прохладный ветер.|In autumn, a cool wind blows.

@@ -81,7 +81,7 @@
 3|m1|知らせる|て|[じゃあ、]試合の結果が出たら、すぐ＿[ね]。|-|-|Ну, как будет результат матча, сразу скажи.|OK, let me know right away when the match result is out.
 4|m1|伝える|て|[ごめん、健太に]「先に帰る」って＿[くれる？]|-|健太|Прости, передашь Кэнте, что я ушёл домой?|Sorry, can you tell Kenta I'm going home first?
 4|m1|教える|て|[ねえ]、この漢字の読み方、＿[よ]。|-|-|Слушай, скажи, как читается этот иероглиф.|Hey, tell me how to read this kanji.
-2|m2|教える|て|[兄は弟に]毎晩、算数を＿[いる]。|兄|弟|Старший брат каждый вечер занимается с младшим арифметикой.|My older brother teaches our little brother maths every night.
+3|m2|教える|て|[兄は弟に]毎晩、算数を＿[いる]。|兄|弟|Старший брат каждый вечер занимается с младшим арифметикой.|My older brother teaches our little brother maths every night.
 4|m2|尋ねる|た|[子供が]警官の人形に名前を＿。|子供|人形|Ребёнок спросил у куклы-полицейского, как её зовут.|The child asked the policeman doll its name.
 3|m2|誘う|た|[弟は友達を]サッカーに＿。|弟|友達|Брат позвал друга играть в футбол.|My little brother invited a friend to play football.
 3|m1|預かる|る|[旅行に行くの？]じゃあ、猫はうちで＿[よ]。|うち|-|Уезжаешь? Тогда кошку оставь у нас.|You're going on a trip? Then we'll look after your cat.
@@ -107,7 +107,7 @@
 4|m1|紹介する|て|[なあ]、今度、彼女を＿[くれよ]。|-|-|Слушай, познакомь как-нибудь со своей девушкой.|Hey, introduce me to your girlfriend sometime.
 4|m1|相談する|て|[水くさいな。]困ってるなら、早く俺に＿[くれよ]。|-|俺|Ну что ты как чужой. Есть проблема, так сразу скажи мне.|Don't be a stranger. If you're in trouble, talk to me sooner.
 4|m2|招待する|た|[妹は友達を]誕生日会に＿。|妹|友達|Сестра пригласила подруг на день рождения.|My little sister invited her friends to her birthday party.
-2|m2|準備する|て|[弟は]遠足の荷物を＿[いる]。|弟|-|Брат собирается на экскурсию.|My little brother is getting his things ready for the school trip.
+3|m2|準備する|て|[弟は]遠足の荷物を＿[いる]。|弟|-|Брат собирается на экскурсию.|My little brother is getting his things ready for the school trip.
 4|m1|連絡する|て|[じゃあ、]駅に着いたら＿[ね]。|-|-|Ну, как приедешь на станцию, напиши.|OK, message me when you get to the station.
 3|m1|約束する|た|[お兄ちゃん、]昨日、遊んでくれるって＿[じゃん]！|お兄ちゃん|-|Братик, ты же вчера обещал со мной поиграть!|Big brother, you promised yesterday that you'd play with me!
 4|m1|電話する|て|[じゃあね。]うちに着いたら＿[よ]。|-|-|Ну пока. Позвони, как будешь дома.|See you. Call me when you get home.

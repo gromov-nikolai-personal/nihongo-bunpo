@@ -28,7 +28,7 @@
 3|r1|高/高かった|だ|[同僚のうわさでは、]社長の車は相当＿。|Коллеги поговаривают, что машина директора стоила немало.|Office gossip has it that the president's car was pretty expensive.
 2|r2|政治家:n|な|[さすがベテラン議員だ。いかにも]＿[答弁]だった。|Вот что значит опытный депутат: ответ настоящего политика.|You can tell he's a veteran MP. It was a very politician-like reply.
 2|r2|プロ:n|な|[長年プロとして活躍してきた、]＿[落ち着いた演技]だった。|Спокойное выступление, достойное профессионала с многолетним стажем.|It was a calm performance, worthy of someone who has been a professional for years.
-1|r1|合併し/合併する|だ|[業界のうわさでは、]あの二社は近く＿。|В отрасли поговаривают, что эти две компании скоро объединятся.|Industry rumour has it that the two companies will soon merge.
+2|r1|合併し/合併する|だ|[業界のうわさでは、]あの二社は近く＿。|В отрасли поговаривают, что эти две компании скоро объединятся.|Industry rumour has it that the two companies will soon merge.
 2|r1|左遷され/左遷された|だ|[社内のうわさでは、]彼は上司と衝突して＿。|В компании поговаривают, что после ссоры с начальником его сослали на худшую должность.|Office rumour has it that he was demoted after clashing with his boss.
 1|r1|円満:na|だ|[人のうわさでは、]あの夫婦は今も＿。|Люди говорят, что в той семье до сих пор мир и согласие.|People say that couple still get along happily.
 1|r2|職人:n|な|[この道五十年の彼の、いかにも]＿[緻密な仕事ぶり]に感服した。|Он в ремесле полвека, и я восхитился его тонкой работой, достойной настоящего мастера.|He has fifty years in the trade, and I admired his precise work, so typical of a craftsman.

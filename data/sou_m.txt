@@ -17,7 +17,7 @@
 4|m1|冬:n|だ|[五月なのに]寒いね。[まるで]＿。|Май, а холодно. Прямо как зимой.|It's cold for May. It's just like winter.
 4|m2|忘れ/忘れた|だ@D,S,xM|[ない、ない！]財布を家に＿。|Нет его, нет! Кажется, я забыл кошелёк дома.|It's not here! I think I left my wallet at home.
 4|m1|外国:n|だ|[横浜なのに、]この町は[まるで]＿ね。|Это Иокогама, а квартал прямо как заграница.|We're in Yokohama, but this area is just like a foreign country.
-2|m2|壊れた|だ|[スイッチを押しても動かない。]この扇風機、＿。|Жму на кнопку, а он не работает. Похоже, вентилятор сломался.|It won't start when I press the switch. This fan seems to be broken.
+3|m2|壊れた|だ|[スイッチを押しても動かない。]この扇風機、＿。|Жму на кнопку, а он не работает. Похоже, вентилятор сломался.|It won't start when I press the switch. This fan seems to be broken.
 3|m1|恋人同士:n|だ|[ただの友達なのに、]あの二人は[まるで]＿ね。|Они просто друзья, а ведут себя прямо как влюблённые.|They're just friends, but those two are like a couple.
 3|m1|嘘:n|な@D,xM,xY|[宝くじが当たったなんて、]＿[話]だけど、本当だよ。|Выиграл в лотерею. Звучит как выдумка, но это правда.|I won the lottery. It sounds like a lie, but it's true.
 3|m2|気に入った|だ|[ずっと遊んでるね。]あの子、そのおもちゃが＿。|Всё играет и играет. Похоже, игрушка ребёнку понравилась.|The child hasn't stopped playing. That toy seems to be a hit.

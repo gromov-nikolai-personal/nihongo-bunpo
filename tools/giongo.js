@@ -11,7 +11,7 @@ const md=s=>crypto.createHash('md5').update(s).digest('hex');
 const all=G.flatMap(g=>fs.readFileSync(path.join(D,`giongo_${g}.txt`),'utf8').split(/\r?\n/).map((l,n)=>({l,n,g})).filter(x=>x.l&&x.l[0]!=='#').map(({l,n,g})=>{
   const[lv,w,s,mr,me,mj,ru,en,...x]=l.split('|');return{at:`giongo_${g}:${n+1}`,g,lv,word:w.replace('!',''),solo:w.endsWith('!'),s,mean:[mr,me,mj],ru,en,bad:x.length>0||!en}}));
 // 2026-12-30 уровни этих слов исправлены по списку JLPT. Неверные варианты подбираем по прежним, чтобы не сбить наборы, проверенные вручную
-const WAS={そっと:2,そろそろ:3,びっくり:3,さっぱり:2,はっきり:3,ぴったり:2,きちんと:2,ちゃんと:2,しっかり:2,そっくり:2,すっかり:2,のんびり:2,うっかり:2,ばったり:2},lvOf=o=>WAS[o.word]||o.lv;
+const WAS={うんざり:1,そっと:2,そろそろ:3,びっくり:3,さっぱり:2,はっきり:3,ぴったり:2,きちんと:2,ちゃんと:2,しっかり:2,そっくり:2,すっかり:2,のんびり:2,うっかり:2,ばったり:2},lvOf=o=>WAS[o.word]||o.lv;
 const used={};
 for(const o of all){
   const ok=all.filter(c=>!c.solo&&!near(o.g,c.g)&&!o.s.includes(c.word)),pick=[];

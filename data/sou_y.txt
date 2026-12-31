@@ -27,7 +27,7 @@
 3|y3|前に述べた|に|＿、[この方法には欠点もある]。|Как уже было сказано, у этого способа есть и недостатки.|As mentioned earlier, this method also has drawbacks.
 3|y1|何もなかった|に|けんかの翌日、彼は[まるで]＿[話しかけてきた]。|На следующий день после ссоры он заговорил со мной как ни в чём не бывало.|The day after our fight, he talked to me as if nothing had happened.
 3|y2|増えた|だ|[最近、駅が混んでいる。どうやら]観光客が＿。|В последнее время на станции тесно. Похоже, туристов стало больше.|The station has been crowded lately. The number of tourists seems to have increased.
-2|y1|滝:n|に|額から汗が[まるで]＿[流れた]。|Пот лил со лба ручьём.|Sweat poured down my forehead like a waterfall.
+3|y1|滝:n|に|額から汗が[まるで]＿[流れた]。|Пот лил со лба ручьём.|Sweat poured down my forehead like a waterfall.
 3|y2|乗り遅れ/乗り遅れた|だ@D,S,xM|[ホームにはもう誰もいない。どうやら]終電に＿。|На платформе уже никого. Похоже, я опоздал на последний поезд.|There's nobody left on the platform. I seem to have missed the last train.
 3|y1|実の親子:n|に|二人は[血はつながっていないが、]＿[仲がいい]。|Они не родные, но дружны, как настоящие родитель и ребёнок.|They aren't related by blood, but they are as close as a real parent and child.
 3|y2|故障した|だ|[変な音がして動かない。どうやら]エンジンが＿。|Странный звук, и машина не едет. Похоже, сломался двигатель.|There was a strange noise and it won't move. The engine seems to have broken down.

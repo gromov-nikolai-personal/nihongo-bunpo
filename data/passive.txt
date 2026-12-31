@@ -11,7 +11,7 @@
 4|p1|注意する|た|電車の中で大きい声で話していたら、駅員[に]＿。|私|駅員|Я громко разговаривал в поезде, и сотрудник станции сделал мне замечание.|I was talking loudly on the train and was told off by a station attendant.
 4|p1|紹介する|た|パーティーで、山田さん[に]奥さんを＿。きれいな人だった。|私|山田さん|На вечеринке Ямада познакомил меня со своей женой. Она красивая.|At the party I was introduced by Yamada to his wife. She was lovely.
 4|p1|噛む|て|公園で知らない犬[に]＿、[病院へ行った]。|私|犬|В парке меня укусила чужая собака, и я пошёл в больницу.|I was bitten by a strange dog in the park and went to the hospital.
-2|p1|押す|て|満員電車で後ろの人[に]＿、[転びそうになった]。|私|後ろの人|В переполненном поезде меня толкнули сзади, и я чуть не упал.|I was pushed by the person behind me on a packed train and nearly fell.
+3|p1|押す|て|満員電車で後ろの人[に]＿、[転びそうになった]。|私|後ろの人|В переполненном поезде меня толкнули сзади, и я чуть не упал.|I was pushed by the person behind me on a packed train and nearly fell.
 3|p1|殴る|た|弟はけんかをして、相手[に]＿らしい。顔が赤くなっている。|弟|相手|Похоже, брат подрался, и противник его ударил. Лицо покраснело.|It seems my brother got into a fight and was hit by the other guy. His face is red.
 3|p1|追いかける|て|子供のころ、大きな犬[に]＿、[泣きながら逃げた]。|私|犬|В детстве за мной погналась большая собака, и я убегал в слезах.|As a child I was chased by a big dog and ran away crying.
 3|p1|騙す|た|うまい話だと思ったが、結局その男[に]＿。[悔しい]。|私|その男|Предложение казалось выгодным, но в итоге этот человек меня обманул. Обидно.|It sounded like a good deal, but in the end I was deceived by that man. How frustrating.
@@ -96,12 +96,12 @@
 4|p4|届ける|た|今朝、[大きな荷物が]家に＿。|荷物|-|Сегодня утром домой доставили большую посылку.|A large package was delivered to the house this morning.
 3|p4|育てる|て|この地方では、[おいしい米が]＿いる。|米|-|В этом регионе выращивают вкусный рис.|Delicious rice is grown in this region.
 2|p4|公開する|る|話題の[映画が]来月＿ことになった。|映画|-|Нашумевший фильм выйдет на экраны в следующем месяце.|The much-discussed movie is going to be released next month.
-2|p4|発表する|た|入試の[結果が]ホームページで＿。|結果|-|Результаты вступительных экзаменов опубликовали на сайте.|The entrance exam results were announced on the website.
+3|p4|発表する|た|入試の[結果が]ホームページで＿。|結果|-|Результаты вступительных экзаменов опубликовали на сайте.|The entrance exam results were announced on the website.
 2|p4|実施する|る|来年度から[新しい制度が]＿予定だ。|新しい制度|-|Новую систему планируют ввести со следующего года.|The new system is scheduled to be implemented from next fiscal year.
 3|p4|含む|て|この料金には[朝食が]＿いません。|朝食|-|Завтрак в эту стоимость не входит.|Breakfast is not included in this price.
 3|p4|求める|て|社会人には[責任ある行動が]＿いる。|責任ある行動|-|От взрослого работающего человека требуется ответственное поведение.|Responsible behavior is expected of working adults.
 2|p4|設置する|た|駅に[新しいエレベーターが]＿。|エレベーター|-|На станции установили новый лифт.|A new elevator was installed at the station.
-2|p4|削除する|て|気づいたら、[大事なデータが]＿いた。|データ|-|Я обнаружил, что важные данные удалены.|I noticed that important data had been deleted.
+3|p4|削除する|て|気づいたら、[大事なデータが]＿いた。|データ|-|Я обнаружил, что важные данные удалены.|I noticed that important data had been deleted.
 3|p4|延期する|た|雨のため、[運動会は]来週に＿。|運動会|-|Из-за дождя спортивный праздник перенесли на следующую неделю.|The sports day was postponed to next week because of rain.
 3|p4|運ぶ|た|事故でけがをした[人が]救急車で病院に＿。|けがをした人|-|Пострадавшего в аварии увезли в больницу на скорой.|The person injured in the accident was taken to the hospital by ambulance.
 4|p4|飾る|て|玄関に[きれいな花が]＿いる。|花|-|Прихожая украшена красивыми цветами.|Pretty flowers are displayed in the entrance hall.

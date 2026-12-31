@@ -43,7 +43,7 @@
 3|t1|隠れる|た|[犬が]庭に骨[を]＿。|Собака спрятала в саду кость.|The dog hid a bone in the garden.
 4|t1|育つ|た|[彼女は]一人で三人の子供[を]＿。|Она одна вырастила троих детей.|She raised three children on her own.
 2|t1|逃げる|た|[おじは]釣った魚[を]川に＿。|Дядя отпустил пойманную рыбу в реку.|My uncle released the fish he had caught into the river.
-2|t1|渡る|た|[部長は]新人に書類[を]＿。|Начальник отдал документы новичку.|The department head handed the papers to the new recruit.
+3|t1|渡る|た|[部長は]新人に書類[を]＿。|Начальник отдал документы новичку.|The department head handed the papers to the new recruit.
 4|t1|回る|て|[彼は]鍵[を]右に＿、[ドアを開けた]。|Он повернул ключ вправо и открыл дверь.|He turned the key to the right and opened the door.
 3|t2|乾く|なさい|かぜをひくから、早く髪[を]＿。|Скорее высуши волосы, а то простудишься.|Dry your hair quickly or you'll catch a cold.
 3|t2|温まる|ましょうか|お弁当[を]＿。|Подогреть вам обед?|Shall I heat up your lunch?

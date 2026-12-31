@@ -37,8 +37,8 @@
 3|n4@を,と,から|傘を[電車の中]＿[置き忘れた]。|Я забыл зонт в поезде.|I left my umbrella on the train.
 2|n8|この映画は[事実]＿[基づいている]。|Этот фильм основан на реальных событиях.|This film is based on fact.
 2|n8|会社の[方針]＿[従う]。|Я следую политике компании.|I follow the company's policy.
-2|n8|彼は[責任感]＿[欠けている]。|Ему не хватает чувства ответственности.|He lacks a sense of responsibility.
-2|n8@で,を,と|台風の[被害]＿[備える]。|Мы готовимся к возможному ущербу от тайфуна.|We prepare for typhoon damage.
+3|n8|彼は[責任感]＿[欠けている]。|Ему не хватает чувства ответственности.|He lacks a sense of responsibility.
+3|n8@で,を,と|台風の[被害]＿[備える]。|Мы готовимся к возможному ущербу от тайфуна.|We prepare for typhoon damage.
 2|n8|弁護士は[依頼人]＿[代わって]交渉した。|Адвокат вёл переговоры вместо клиента.|The lawyer negotiated on behalf of the client.
 2|n8|年齢[＿かかわらず]、だれでも参加できる。|Участвовать может любой, независимо от возраста.|Anyone can take part regardless of age.
 1|n8|彼の態度は[批判]＿[値する]。|Его поведение заслуживает критики.|His attitude deserves criticism.

@@ -23,7 +23,7 @@
 5|s1|曲がる|る|このスプーンは[買った時から]＿。|Эта ложка с самой покупки погнутая.|This spoon has been bent since I bought it.
 3|s1|燃える|る|[見て！]山[が][昨日からずっと]＿。|Смотри! Гора горит со вчерашнего дня.|Look! The mountain has been on fire since yesterday.
 4|s1|濡れる|る|[座らないで。雨のせいで]いす[が]＿[から]。|Не садись, стул мокрый от дождя.|Don't sit down. The chair is wet from the rain.
-2|s1|枯れる|る|庭の木は[去年の夏から]＿。|Дерево в саду засохло ещё прошлым летом.|The tree in the garden has been dead since last summer.
+3|s1|枯れる|る|庭の木は[去年の夏から]＿。|Дерево в саду засохло ещё прошлым летом.|The tree in the garden has been dead since last summer.
 3|s1|隠れる|る|月は[さっきからずっと]雲に＿。|Луна уже давно скрыта за облаками.|The moon has been hidden behind the clouds for a while.
 2|s1|傾く|る|[地震のあとずっと、]あの塔は＿。|После землетрясения та башня стоит наклонившись.|That tower has been leaning ever since the earthquake.
 2|s1|散らばる|る|[泥棒が入ったらしく、]床に服や本[が]＿。|Похоже, побывал вор: по полу разбросаны одежда и книги.|It looks like a burglar got in: clothes and books are scattered on the floor.
@@ -38,4 +38,4 @@
 1|s1|漏れる|る|[天井から、昨夜からずっと]水[が]＿。|С потолка со вчерашней ночи течёт вода.|Water has been leaking from the ceiling since last night.
 1|s1|緩む|る|[このねじは、以前から]＿。[危険だ]。|Этот винт давно разболтан. Это опасно.|This screw has been loose for some time. It's dangerous.
 1|s1|染まる|た|[見渡すと、]夕日で山々[が]真っ赤に＿。|Куда ни глянь, горы алеют в лучах заката.|As far as you can see, the mountains are dyed red by the setting sun.
-1|s1|埋まる|る|[この地下には、何千年も前から]遺跡[が]＿。|Под землёй здесь тысячи лет лежат древние руины.|Ruins have lain buried beneath here for thousands of years.
+2|s1|埋まる|る|[この地下には、何千年も前から]遺跡[が]＿。|Под землёй здесь тысячи лет лежат древние руины.|Ruins have lain buried beneath here for thousands of years.

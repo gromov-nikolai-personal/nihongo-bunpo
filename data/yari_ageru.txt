@@ -20,11 +20,11 @@
 3|a2|た|[彼は]、転んだ[子供を]起こして＿。[優しい人だ]。|彼|子供|Он поднял упавшего ребёнка. Добрый человек.|He helped a child who had fallen over. He's a kind person.
 3|a1|る|[赤ちゃんに]ミルクを＿時間だから、[私は]もう帰るね。|私|赤ちゃん|Мне пора кормить малыша, я пойду домой.|It's time to give the baby milk, so I'm off home.
 2|a2|た|[私は]、落ち込んでいる[友達を]食事に誘って＿。|私|友達|Друг был расстроен, и я пригласил его поужинать.|My friend was feeling down, so I invited them out for a meal.
-2|a3|た|「そのマフラー、手作り？」「うん。[私が編んで]、[彼に]＿の。[気に入ってるみたい]。」|私|彼|«Этот шарф ручной работы?» «Да, я сама связала и подарила ему. Кажется, ему нравится».|"Is that scarf handmade?" "Yes, I knitted it and gave it to him. He seems to like it."
-2|a2|て|[私は]、泣いている[子供を]抱っこして＿、落ち着かせた。|私|子供|Я взял плачущего ребёнка на руки и успокоил.|I picked up the crying child and calmed them down.
+3|a3|た|「そのマフラー、手作り？」「うん。[私が編んで]、[彼に]＿の。[気に入ってるみたい]。」|私|彼|«Этот шарф ручной работы?» «Да, я сама связала и подарила ему. Кажется, ему нравится».|"Is that scarf handmade?" "Yes, I knitted it and gave it to him. He seems to like it."
+3|a2|て|[私は]、泣いている[子供を]抱っこして＿、落ち着かせた。|私|子供|Я взял плачущего ребёнка на руки и успокоил.|I picked up the crying child and calmed them down.
 3|a2|て|かわいそうだから、[その猫を]助けて＿[ください]。|あなた|猫|Жалко её. Помогите, пожалуйста, этой кошке.|Poor thing. Please help that cat.
 2|a2|た|[私は]、試験に落ちた[後輩を]励まして＿。|私|後輩|Я подбодрил младшего товарища, который провалил экзамен.|I encouraged my junior, who had failed the exam.
-2|a2|た|[彼女は]、[新人の]失敗をかばって＿。[新人は感謝している]。|彼女|新人|Она прикрыла ошибку новичка. Он ей благодарен.|She covered for the new recruit's mistake. The recruit is grateful.
+3|a2|た|[彼女は]、[新人の]失敗をかばって＿。[新人は感謝している]。|彼女|新人|Она прикрыла ошибку новичка. Он ей благодарен.|She covered for the new recruit's mistake. The recruit is grateful.
 2|a1|た|[私は]、[孫に]お小遣いを＿。[孫は飛び上がって喜んだ]。|私|孫|Я дал внуку карманные деньги. Он запрыгал от радости.|I gave my grandson some pocket money. He jumped for joy.
 3|a2|たい|[私は]、苦労してきた[両親を]楽にして＿。|私|両親|Родители столько трудились. Хочу облегчить им жизнь.|My parents have worked so hard. I want to make life easier for them.
 2|a2|た|[僕は]、終電を逃した[友人を]泊めて＿。|僕|友人|Я пустил переночевать друга, который опоздал на последний поезд.|I put up a friend who had missed the last train.
