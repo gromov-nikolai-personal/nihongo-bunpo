@@ -132,7 +132,7 @@
 | Событие | Когда | Параметры |
 |---|---|---|
 | `QUESTION_ANSWERED` | выбрали вариант ответа | `PARAM_TOPIC`: код темы; `PARAM_QUESTION`: предложение с пропуском `＿`, без фуриганы; `PARAM_ANSWER`: текст выбранного варианта; `PARAM_IS_CORRECT`: `1` верно, `0` неверно |
-| `QUESTION_REPEAT_CLICKED` | после ответа нажали «Повторить позже» | `PARAM_TOPIC`, `PARAM_QUESTION`: как в `QUESTION_ANSWERED`; `PARAM_IS_CORRECT`: верным ли был ответ перед нажатием |
+| `QUESTION_REPEAT_CLICKED` | после верного ответа нажали «Повторить позже» | `PARAM_TOPIC`, `PARAM_QUESTION`: как в `QUESTION_ANSWERED`; `PARAM_IS_CORRECT`: верным ли был ответ перед нажатием; с версии v52 всегда верный, после ошибки кнопки нет |
 
 ### Прогресс
 
