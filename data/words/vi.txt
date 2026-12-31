@@ -767,3 +767,4612 @@ p:引|kéo
 p:受|nhận
 p:朝|buổi sáng
 p:礼|cúi chào, lễ
+machi:町|thị trấn, phố
+machi:駅|ga tàu
+machi:銀行|ngân hàng
+machi:郵便局|bưu điện
+machi:図書館|thư viện
+machi:公園|công viên
+machi:映画館|rạp chiếu phim
+machi:美術館|bảo tàng mỹ thuật
+machi:動物園|vườn thú
+machi:喫茶店|quán cà phê
+machi:市役所|tòa thị chính
+machi:交番|bốt cảnh sát
+machi:警察署|đồn cảnh sát
+machi:博物館|viện bảo tàng
+machi:建物|công trình, tòa nhà
+machi:商店街|phố mua sắm
+machi:住宅街|khu dân cư
+machi:繁華街|khu phố sầm uất
+machi:駅前|khu trước ga
+machi:場所|địa điểm, nơi
+machi:住所|địa chỉ
+machi:都会|thành phố lớn, đô thị
+machi:田舎|nông thôn, quê
+machi:都市|thành phố
+machi:郊外|ngoại ô
+machi:屋上|sân thượng
+machi:地下|dưới đất, tầng hầm
+machi:入口|lối vào
+machi:出口|lối ra
+machi:交差点|ngã tư
+machi:信号|đèn giao thông
+machi:横断歩道|vạch sang đường
+machi:歩道|vỉa hè
+machi:車道|lòng đường
+machi:歩道橋|cầu vượt cho người đi bộ
+machi:道|đường, lối đi
+machi:道路|đường bộ, đường xe chạy
+machi:通り|con phố
+machi:大通り|đại lộ, phố lớn
+machi:路地|ngõ, hẻm
+machi:橋|cây cầu
+machi:角|góc đường
+machi:坂|dốc
+machi:踏切|chỗ đường tàu cắt ngang
+machi:広場|quảng trường
+machi:噴水|đài phun nước
+machi:看板|biển hiệu
+machi:地図|bản đồ
+machi:標識|biển báo giao thông
+machi:街灯|đèn đường
+machi:近道|đường tắt
+machi:遠回り|đường vòng xa hơn
+machi:突き当たり|cuối đường
+machi:行き止まり|đường cụt
+machi:方向|hướng
+machi:右折|sự rẽ phải
+machi:左折|sự rẽ trái
+machi:直進|sự đi thẳng
+machi:目的地|điểm đến
+machi:工事|công trình thi công
+machi:歩行者|người đi bộ
+machi:通行|sự đi lại, qua lại
+machi:通行止め|đường bị cấm qua lại
+machi:一方通行|đường một chiều
+machi:徐行|sự chạy xe chậm
+machi:迂回|sự đi đường vòng tránh
+machi:電車|tàu điện
+machi:車|xe hơi
+machi:自動車|ô tô
+machi:自転車|xe đạp
+machi:飛行機|máy bay
+machi:船|tàu thủy, thuyền
+machi:港|bến cảng
+machi:地下鉄|tàu điện ngầm
+machi:新幹線|tàu siêu tốc Shinkansen
+machi:特急|tàu tốc hành đặc biệt
+machi:各駅停車|tàu dừng ở mọi ga
+machi:切符|vé tàu
+machi:定期券|vé tháng đi tàu
+machi:改札|cửa soát vé
+machi:乗り換え|sự đổi tàu
+machi:終電|chuyến tàu cuối
+machi:始発|chuyến tàu đầu
+machi:終点|bến cuối
+machi:路線|tuyến đường
+machi:時刻表|bảng giờ tàu xe
+machi:運賃|tiền vé tàu xe
+machi:料金|phí, cước
+machi:満員|chật kín người
+machi:乗客|hành khách
+machi:車内|trong toa, trong xe
+machi:車両|toa tàu
+machi:線路|đường ray
+machi:優先席|ghế ưu tiên
+machi:指定席|ghế đặt trước
+machi:自由席|ghế tự do
+machi:乗り場|bến đón xe
+machi:停留所|trạm xe buýt
+machi:券売機|máy bán vé
+machi:精算|sự trả bù tiền vé
+machi:乗車|sự lên tàu xe
+machi:下車|sự xuống tàu xe
+machi:発車|sự chuyển bánh
+machi:出発|sự khởi hành
+machi:到着|sự đến nơi
+machi:遅延|sự chậm giờ
+machi:運休|sự ngừng chạy
+machi:運行|sự vận hành, chạy tuyến
+machi:運転|sự lái xe
+machi:運転手|tài xế
+machi:免許|giấy phép, bằng lái
+machi:渋滞|tắc đường
+machi:駐車場|bãi đỗ xe
+machi:駐車|sự đỗ xe
+machi:停車|sự dừng tàu xe
+machi:駐輪場|bãi để xe đạp
+machi:高速道路|đường cao tốc
+machi:交通|giao thông
+machi:事故|tai nạn
+machi:違反|sự vi phạm
+machi:速度|tốc độ
+machi:通過|sự đi qua không dừng
+machi:交通機関|phương tiện giao thông
+machi:乗る|lên (tàu xe), đi bằng
+machi:降りる|xuống (tàu xe)
+machi:乗り換える|đổi (tàu, xe)
+machi:曲がる|rẽ, quẹo
+machi:渡る|đi qua, băng qua
+machi:歩く|đi bộ
+machi:走る|chạy
+machi:止まる|dừng lại
+machi:通る|đi ngang qua, đi dọc
+machi:急ぐ|vội, gấp
+machi:遅れる|muộn, trễ
+machi:迷う|lạc đường; phân vân
+machi:混む|đông, chật
+machi:運ぶ|chở, mang
+machi:追い越す|vượt (xe)
+machi:近い|gần
+machi:遠い|xa
+machi:広い|rộng
+machi:狭い|hẹp, chật
+machi:速い|nhanh
+machi:危ない|nguy hiểm
+machi:便利|tiện lợi
+machi:不便|bất tiện
+machi:賑やか|nhộn nhịp
+machi:静か|yên tĩnh
+machi:バス|xe buýt
+machi:タクシー|taxi
+machi:ビル|tòa nhà cao tầng
+machi:デパート|cửa hàng bách hóa
+machi:コンビニ|cửa hàng tiện lợi
+machi:エスカレーター|thang cuốn
+machi:ホーム|sân ga
+machi:トンネル|đường hầm
+machi:ガソリンスタンド|trạm xăng
+machi:ラッシュアワー|giờ cao điểm
+machi:トラック|xe tải
+machi:パトカー|xe cảnh sát
+ryouri:食べ物|đồ ăn
+ryouri:飲み物|đồ uống
+ryouri:料理|nấu ăn, món ăn
+ryouri:食事|bữa ăn
+ryouri:野菜|rau củ
+ryouri:果物|trái cây
+ryouri:肉|thịt
+ryouri:牛肉|thịt bò
+ryouri:豚肉|thịt lợn
+ryouri:鶏肉|thịt gà
+ryouri:卵|trứng
+ryouri:米|gạo
+ryouri:ご飯|cơm; bữa ăn
+ryouri:豆|đậu
+ryouri:大豆|đậu nành
+ryouri:小麦粉|bột mì
+ryouri:調味料|gia vị nêm
+ryouri:砂糖|đường (gia vị)
+ryouri:塩|muối
+ryouri:醤油|nước tương
+ryouri:酢|giấm
+ryouri:油|dầu ăn
+ryouri:味噌|tương miso
+ryouri:牛乳|sữa bò
+ryouri:紅茶|trà đen
+ryouri:緑茶|trà xanh
+ryouri:お酒|rượu
+ryouri:お菓子|bánh kẹo
+ryouri:和菓子|bánh kẹo truyền thống Nhật
+ryouri:豆腐|đậu phụ
+ryouri:納豆|natto, đậu nành lên men
+ryouri:漬物|dưa muối
+ryouri:刺身|sashimi, cá sống thái lát
+ryouri:大根|củ cải trắng
+ryouri:冷凍食品|đồ đông lạnh
+ryouri:食材|thực phẩm để nấu
+ryouri:材料|nguyên liệu
+ryouri:栄養|dinh dưỡng
+ryouri:朝ご飯|bữa sáng
+ryouri:昼ご飯|bữa trưa
+ryouri:晩ご飯|bữa tối
+ryouri:食堂|nhà ăn
+ryouri:定食|suất ăn, cơm phần
+ryouri:お弁当|cơm hộp
+ryouri:和食|món Nhật
+ryouri:洋食|món Âu
+ryouri:献立|thực đơn (lên sẵn)
+ryouri:味|vị
+ryouri:味見|sự nếm thử
+ryouri:匂い|mùi
+ryouri:一口|một miếng
+ryouri:大盛り|suất lớn
+ryouri:食べ放題|ăn thỏa thích, buffet
+ryouri:会計|tính tiền
+ryouri:割り勘|chia đều tiền
+ryouri:満腹|no bụng
+ryouri:空腹|bụng đói
+ryouri:食欲|sự thèm ăn
+ryouri:乾杯|cạn ly, dô
+ryouri:居酒屋|quán nhậu kiểu Nhật
+ryouri:外食|ăn ngoài, ăn tiệm
+ryouri:自炊|tự nấu ăn
+ryouri:出前|giao đồ ăn
+ryouri:持ち帰り|mua mang về
+ryouri:満席|hết chỗ ngồi
+ryouri:試食|ăn thử
+ryouri:好物|món khoái khẩu
+ryouri:好き嫌い|kén ăn
+ryouri:食中毒|ngộ độc thực phẩm
+ryouri:賞味期限|hạn dùng ngon nhất
+ryouri:保存|sự bảo quản
+ryouri:甘口|vị ngọt nhẹ, không cay
+ryouri:辛口|vị cay; vị gắt (rượu)
+ryouri:お湯|nước nóng
+ryouri:屋台|quầy hàng rong
+ryouri:食券|phiếu ăn
+ryouri:お皿|đĩa
+ryouri:茶碗|bát ăn cơm, chén trà
+ryouri:箸|đũa
+ryouri:割り箸|đũa dùng một lần
+ryouri:鍋|nồi
+ryouri:包丁|dao bếp
+ryouri:まな板|cái thớt
+ryouri:食器|bát đĩa
+ryouri:湯飲み|chén uống trà Nhật
+ryouri:急須|ấm trà
+ryouri:冷蔵庫|tủ lạnh
+ryouri:冷凍庫|tủ đông
+ryouri:炊飯器|nồi cơm điện
+ryouri:電子レンジ|lò vi sóng
+ryouri:水筒|bình nước
+ryouri:缶詰|đồ hộp
+ryouri:瓶|chai
+ryouri:食べる|ăn
+ryouri:飲む|uống
+ryouri:焼く|nướng, rán
+ryouri:煮る|ninh, kho
+ryouri:炒める|xào
+ryouri:揚げる|chiên ngập dầu
+ryouri:蒸す|hấp
+ryouri:茹でる|luộc
+ryouri:沸かす|đun sôi
+ryouri:炊く|nấu (cơm)
+ryouri:刻む|băm, thái nhỏ
+ryouri:混ぜる|trộn
+ryouri:加える|thêm vào
+ryouri:温める|hâm nóng
+ryouri:冷やす|làm lạnh
+ryouri:剥く|gọt, bóc vỏ
+ryouri:盛る|bày, xới (ra đĩa)
+ryouri:注ぐ|rót
+ryouri:味わう|thưởng thức
+ryouri:噛む|nhai, cắn
+ryouri:腐る|ôi, thiu, thối
+ryouri:焦げる|cháy khét
+ryouri:残す|để thừa
+ryouri:溶かす|làm tan, hòa tan
+ryouri:漬ける|muối, ngâm
+ryouri:甘い|ngọt
+ryouri:辛い|cay
+ryouri:苦い|đắng
+ryouri:酸っぱい|chua
+ryouri:塩辛い|mặn
+ryouri:薄い|nhạt, loãng; mỏng
+ryouri:濃い|đậm, đặc
+ryouri:硬い|cứng, dai
+ryouri:柔らかい|mềm
+ryouri:熱い|nóng (khi chạm)
+ryouri:冷たい|lạnh (khi chạm)
+ryouri:美味しい|ngon
+ryouri:新鮮|tươi
+ryouri:苦手|không ưa, kém về
+ryouri:得意|giỏi, sở trường
+ryouri:簡単|đơn giản, dễ
+ryouri:パン|bánh mì
+ryouri:カレー|cà ri
+ryouri:サラダ|sa-lát, nộm
+ryouri:スープ|súp
+ryouri:ケーキ|bánh ngọt, bánh kem
+ryouri:バター|bơ
+ryouri:スプーン|thìa, muỗng
+ryouri:フォーク|nĩa
+ryouri:フライパン|chảo rán
+ryouri:やかん|ấm đun nước
+ryouri:メニュー|thực đơn (nhà hàng)
+ryouri:レシピ|công thức nấu ăn
+ryouri:デザート|món tráng miệng
+ryouri:おかず|món ăn kèm cơm
+ryouri:おやつ|bữa ăn vặt chiều
+ryouri:アレルギー|dị ứng
+ie:部屋|căn phòng
+ie:玄関|sảnh vào nhà
+ie:台所|nhà bếp
+ie:居間|phòng khách, phòng sinh hoạt
+ie:寝室|phòng ngủ
+ie:浴室|phòng tắm
+ie:洗面所|chỗ rửa mặt
+ie:和室|phòng kiểu Nhật
+ie:洋室|phòng kiểu Tây
+ie:書斎|phòng làm việc, thư phòng
+ie:廊下|hành lang
+ie:階段|cầu thang
+ie:屋根|mái nhà
+ie:窓|cửa sổ
+ie:壁|bức tường
+ie:床|sàn nhà
+ie:天井|trần nhà
+ie:柱|cột nhà
+ie:庭|sân vườn
+ie:門|cổng
+ie:塀|tường rào
+ie:押し入れ|tủ tường để chăn nệm
+ie:畳|chiếu tatami
+ie:障子|cửa giấy shoji
+ie:物置|nhà kho nhỏ
+ie:車庫|nhà để xe
+ie:一戸建て|nhà riêng
+ie:団地|khu nhà tập thể
+ie:寮|ký túc xá
+ie:間取り|sơ đồ bố trí phòng
+ie:家具|đồ nội thất
+ie:本棚|giá sách
+ie:机|bàn học, bàn làm việc
+ie:椅子|ghế
+ie:布団|chăn nệm futon
+ie:毛布|chăn, mền
+ie:枕|cái gối
+ie:座布団|đệm ngồi
+ie:電気|điện; đèn
+ie:電球|bóng đèn
+ie:電池|pin
+ie:照明|ánh sáng đèn, chiếu sáng
+ie:暖房|sưởi ấm
+ie:冷房|làm mát, máy lạnh
+ie:扇風機|quạt điện
+ie:換気扇|quạt thông gió
+ie:洗濯機|máy giặt
+ie:掃除機|máy hút bụi
+ie:時計|đồng hồ
+ie:鏡|cái gương
+ie:花瓶|bình hoa
+ie:鍵|chìa khóa; ổ khóa
+ie:引き出し|ngăn kéo
+ie:雑巾|giẻ lau
+ie:洗剤|nước rửa, bột giặt
+ie:蛇口|vòi nước
+ie:洗濯物|quần áo giặt
+ie:家事|việc nhà
+ie:掃除|dọn dẹp
+ie:洗濯|giặt giũ
+ie:修理|sửa chữa
+ie:整理|sắp xếp
+ie:手入れ|chăm sóc, bảo dưỡng
+ie:裁縫|may vá
+ie:留守|vắng nhà
+ie:戸締まり|khóa cửa nẻo
+ie:模様替え|bài trí lại phòng
+ie:節電|tiết kiệm điện
+ie:停電|mất điện
+ie:生ごみ|rác thức ăn
+ie:粗大ごみ|rác cồng kềnh
+ie:空き缶|lon rỗng
+ie:分別|phân loại (rác)
+ie:回収|thu gom
+ie:家賃|tiền thuê nhà
+ie:敷金|tiền đặt cọc
+ie:礼金|tiền lễ cho chủ nhà
+ie:光熱費|tiền điện, ga
+ie:水道|nước máy
+ie:大家|chủ nhà trọ
+ie:管理人|người quản lý tòa nhà
+ie:不動産屋|văn phòng nhà đất
+ie:引っ越し|việc chuyển nhà
+ie:同居|sống chung
+ie:騒音|tiếng ồn
+ie:隣|bên cạnh, sát vách
+ie:日当たり|độ đón nắng
+ie:片付ける|dọn, cất đi
+ie:干す|phơi
+ie:畳む|gấp
+ie:磨く|chải, đánh bóng
+ie:掃く|quét
+ie:拭く|lau
+ie:洗う|rửa, giặt
+ie:乾かす|làm khô, sấy
+ie:捨てる|vứt
+ie:開ける|mở
+ie:閉める|đóng
+ie:消す|tắt; xóa
+ie:飾る|trang trí, trưng bày
+ie:敷く|trải
+ie:借りる|mượn, thuê
+ie:貸す|cho mượn, cho thuê
+ie:引っ越す|chuyển nhà
+ie:住む|sống, ở
+ie:寝る|ngủ, đi ngủ
+ie:起きる|thức dậy
+ie:浴びる|tắm (vòi sen)
+ie:縫う|khâu, may
+ie:汚れる|bị bẩn
+ie:壊れる|bị hỏng, bị vỡ
+ie:散らかる|bừa bộn
+ie:明るい|sáng
+ie:暗い|tối
+ie:新しい|mới
+ie:古い|cũ, cổ
+ie:汚い|bẩn
+ie:暖かい|ấm áp
+ie:重い|nặng
+ie:軽い|nhẹ
+ie:臭い|hôi, thối
+ie:清潔|sạch sẽ, vệ sinh
+ie:快適|thoải mái
+ie:丈夫|chắc chắn, bền
+ie:邪魔|vướng, cản trở
+ie:アパート|nhà trọ, chung cư nhỏ
+ie:マンション|chung cư cao cấp
+ie:ドア|cửa ra vào
+ie:カーテン|rèm cửa
+ie:ベッド|giường
+ie:テーブル|bàn ăn, bàn
+ie:トイレ|nhà vệ sinh
+ie:シャワー|vòi sen
+ie:テレビ|tivi
+ie:エアコン|máy điều hòa
+ie:リモコン|điều khiển từ xa
+ie:ベランダ|ban công
+ie:スリッパ|dép đi trong nhà
+ie:タオル|khăn tắm, khăn mặt
+ie:アイロン|bàn là, bàn ủi
+ie:コンセント|ổ cắm điện
+kazoku:家族|gia đình
+kazoku:両親|bố mẹ
+kazoku:父|bố (tôi)
+kazoku:母|mẹ (tôi)
+kazoku:お父さん|bố, ba (của ai đó)
+kazoku:お母さん|mẹ, má (của ai đó)
+kazoku:親|cha hoặc mẹ, phụ huynh
+kazoku:子供|trẻ em, con
+kazoku:息子|con trai
+kazoku:娘|con gái
+kazoku:兄|anh trai
+kazoku:姉|chị gái
+kazoku:弟|em trai
+kazoku:妹|em gái
+kazoku:兄弟|anh em
+kazoku:姉妹|chị em gái
+kazoku:夫|chồng
+kazoku:妻|vợ (tôi)
+kazoku:夫婦|vợ chồng
+kazoku:ご主人|chồng (người khác)
+kazoku:奥さん|vợ (người khác)
+kazoku:祖父|ông
+kazoku:祖母|bà
+kazoku:孫|cháu (nội, ngoại)
+kazoku:親戚|họ hàng
+kazoku:甥|cháu trai (con anh chị em)
+kazoku:姪|cháu gái (con anh chị em)
+kazoku:長男|con trai cả
+kazoku:長女|con gái cả
+kazoku:次男|con trai thứ hai
+kazoku:末っ子|con út
+kazoku:一人っ子|con một
+kazoku:双子|cặp sinh đôi
+kazoku:赤ん坊|em bé
+kazoku:先祖|tổ tiên
+kazoku:子孫|con cháu đời sau
+kazoku:義理|bên chồng, bên vợ; nghĩa vụ
+kazoku:実家|nhà bố mẹ đẻ
+kazoku:故郷|quê hương
+kazoku:家庭|tổ ấm, gia đình riêng
+kazoku:核家族|gia đình hạt nhân
+kazoku:世代|thế hệ
+kazoku:友達|bạn bè
+kazoku:親友|bạn thân nhất
+kazoku:恋人|người yêu
+kazoku:知り合い|người quen
+kazoku:他人|người dưng
+kazoku:仲間|đồng đội, bạn cùng nhóm
+kazoku:相手|đối phương, người kia
+kazoku:味方|người đứng về phía mình
+kazoku:敵|kẻ thù, địch
+kazoku:彼|anh ấy; bạn trai
+kazoku:彼女|cô ấy; bạn gái
+kazoku:仲|quan hệ (thân hay không)
+kazoku:人間関係|quan hệ giữa người với người
+kazoku:付き合い|sự giao thiệp, qua lại
+kazoku:初対面|lần gặp đầu tiên
+kazoku:友情|tình bạn
+kazoku:愛情|tình thương yêu
+kazoku:信頼|sự tin cậy
+kazoku:尊敬|sự kính trọng
+kazoku:喧嘩|cãi nhau, đánh nhau
+kazoku:仲直り|làm lành
+kazoku:約束|lời hứa, cuộc hẹn
+kazoku:紹介|sự giới thiệu
+kazoku:挨拶|lời chào
+kazoku:握手|cái bắt tay
+kazoku:会話|cuộc trò chuyện
+kazoku:冗談|lời đùa
+kazoku:悪口|lời nói xấu
+kazoku:噂|tin đồn
+kazoku:秘密|bí mật
+kazoku:誤解|sự hiểu lầm
+kazoku:嫉妬|sự ghen tị
+kazoku:恩人|ân nhân
+kazoku:恋愛|tình yêu, yêu đương
+kazoku:片思い|yêu đơn phương
+kazoku:失恋|thất tình
+kazoku:結婚|kết hôn
+kazoku:結婚式|đám cưới
+kazoku:離婚|ly hôn
+kazoku:再婚|tái hôn
+kazoku:婚約|đính hôn
+kazoku:お見合い|xem mặt, mai mối
+kazoku:妊娠|mang thai
+kazoku:出産|sinh con
+kazoku:誕生日|ngày sinh nhật
+kazoku:育児|nuôi con nhỏ
+kazoku:成長|sự trưởng thành, lớn lên
+kazoku:成人|người thành niên
+kazoku:大人|người lớn
+kazoku:老人|người già
+kazoku:青年|chàng thanh niên
+kazoku:若者|giới trẻ
+kazoku:少年|cậu bé
+kazoku:少女|cô bé
+kazoku:独身|độc thân
+kazoku:介護|chăm sóc người già, người bệnh
+kazoku:葬式|đám tang
+kazoku:墓|ngôi mộ
+kazoku:人生|cuộc đời
+kazoku:老後|tuổi già
+kazoku:遺産|tài sản thừa kế
+kazoku:近所|hàng xóm, quanh nhà
+kazoku:贈り物|món quà
+kazoku:お祝い|sự chúc mừng
+kazoku:会う|gặp
+kazoku:別れる|chia tay
+kazoku:付き合う|hẹn hò; giao du
+kazoku:育てる|nuôi dạy
+kazoku:育つ|lớn lên
+kazoku:生まれる|ra đời, được sinh ra
+kazoku:亡くなる|qua đời
+kazoku:似る|giống nhau
+kazoku:褒める|khen
+kazoku:叱る|mắng
+kazoku:助ける|giúp đỡ, cứu
+kazoku:誘う|rủ
+kazoku:招く|mời (khách)
+kazoku:訪ねる|đến thăm
+kazoku:慰める|an ủi
+kazoku:励ます|động viên
+kazoku:裏切る|phản bội
+kazoku:祝う|chúc mừng
+kazoku:謝る|xin lỗi
+kazoku:許す|tha thứ; cho phép
+kazoku:贈る|tặng
+kazoku:信じる|tin
+kazoku:支える|chống đỡ, nâng đỡ
+kazoku:甘える|làm nũng, ỷ lại
+kazoku:親しい|thân thiết
+kazoku:若い|trẻ
+kazoku:幼い|còn bé, thơ dại
+kazoku:恋しい|nhớ nhung
+kazoku:憎い|đáng ghét, căm ghét
+kazoku:大切|quan trọng, quý giá
+kazoku:幸せ|hạnh phúc
+kazoku:親切|tử tế, tốt bụng
+kazoku:失礼|bất lịch sự
+kazoku:いとこ|anh chị em họ
+kazoku:おじさん|chú, bác, cậu
+kazoku:おばさん|cô, dì, bác gái
+kazoku:プレゼント|quà tặng
+kazoku:デート|buổi hẹn hò
+kazoku:プロポーズ|lời cầu hôn
+kazoku:カップル|cặp đôi
+kazoku:ペット|thú cưng
+byouin:体|cơ thể
+byouin:頭|đầu
+byouin:顔|mặt
+byouin:目|mắt
+byouin:耳|tai
+byouin:鼻|mũi
+byouin:口|miệng
+byouin:歯|răng
+byouin:舌|lưỡi
+byouin:唇|môi
+byouin:頬|má
+byouin:額|trán
+byouin:髪|tóc
+byouin:首|cổ
+byouin:喉|họng
+byouin:肩|vai
+byouin:腕|cánh tay
+byouin:肘|khuỷu tay
+byouin:手|bàn tay
+byouin:指|ngón tay
+byouin:爪|móng tay
+byouin:胸|ngực
+byouin:お腹|bụng
+byouin:背中|lưng
+byouin:腰|thắt lưng, eo
+byouin:足|chân
+byouin:膝|đầu gối
+byouin:骨|xương
+byouin:筋肉|cơ bắp
+byouin:皮膚|da
+byouin:血|máu
+byouin:血液|máu (y học)
+byouin:汗|mồ hôi
+byouin:涙|nước mắt
+byouin:息|hơi thở
+byouin:脳|não
+byouin:心臓|tim
+byouin:胃|dạ dày
+byouin:肺|phổi
+byouin:腸|ruột
+byouin:肝臓|gan
+byouin:神経|dây thần kinh
+byouin:身長|chiều cao
+byouin:体重|cân nặng
+byouin:体温|thân nhiệt
+byouin:体力|thể lực, sức bền
+byouin:体質|cơ địa, thể chất
+byouin:視力|thị lực
+byouin:血圧|huyết áp
+byouin:呼吸|sự hô hấp, thở
+byouin:寿命|tuổi thọ
+byouin:命|mạng sống
+byouin:病気|bệnh
+byouin:風邪|cảm lạnh
+byouin:熱|sốt
+byouin:咳|ho
+byouin:鼻水|nước mũi, sổ mũi
+byouin:頭痛|đau đầu
+byouin:腹痛|đau bụng
+byouin:高熱|sốt cao
+byouin:吐き気|buồn nôn
+byouin:下痢|tiêu chảy
+byouin:怪我|bị thương, vết thương
+byouin:傷|vết xước, vết cắt
+byouin:傷口|miệng vết thương
+byouin:出血|chảy máu
+byouin:骨折|gãy xương
+byouin:捻挫|bong gân
+byouin:虫歯|răng sâu
+byouin:花粉症|dị ứng phấn hoa
+byouin:花粉|phấn hoa
+byouin:肺炎|viêm phổi
+byouin:近視|cận thị
+byouin:糖尿病|bệnh tiểu đường
+byouin:認知症|chứng sa sút trí tuệ
+byouin:脳卒中|đột quỵ
+byouin:症状|triệu chứng
+byouin:感染|sự nhiễm bệnh
+byouin:病院|bệnh viện
+byouin:医者|bác sĩ
+byouin:歯医者|nha sĩ
+byouin:看護師|y tá
+byouin:患者|bệnh nhân
+byouin:内科|khoa nội
+byouin:外科|khoa ngoại
+byouin:眼科|khoa mắt
+byouin:歯科|nha khoa
+byouin:小児科|khoa nhi
+byouin:病室|phòng bệnh
+byouin:救急車|xe cấp cứu
+byouin:薬|thuốc
+byouin:薬局|hiệu thuốc
+byouin:錠剤|thuốc viên
+byouin:副作用|tác dụng phụ
+byouin:処方箋|đơn thuốc
+byouin:注射|mũi tiêm
+byouin:点滴|truyền dịch
+byouin:手術|phẫu thuật
+byouin:麻酔|gây tê, gây mê
+byouin:診察|sự khám bệnh
+byouin:診断|chẩn đoán
+byouin:検査|xét nghiệm, kiểm tra
+byouin:健康診断|khám sức khỏe định kỳ
+byouin:治療|điều trị
+byouin:入院|nhập viện
+byouin:退院|xuất viện
+byouin:看病|chăm người ốm
+byouin:お見舞い|thăm người ốm
+byouin:体温計|nhiệt kế
+byouin:包帯|băng (quấn vết thương)
+byouin:眼鏡|kính mắt
+byouin:睡眠|giấc ngủ
+byouin:運動|vận động, tập thể dục
+byouin:予防|phòng ngừa
+byouin:回復|sự hồi phục
+byouin:過労|làm việc quá sức
+byouin:禁煙|bỏ thuốc; cấm hút thuốc
+byouin:具合|tình trạng (sức khỏe)
+byouin:治る|khỏi bệnh
+byouin:治す|chữa bệnh
+byouin:診る|khám (bệnh nhân)
+byouin:倒れる|ngã quỵ, đổ
+byouin:吐く|nôn; thở ra
+byouin:休む|nghỉ ngơi; nghỉ (làm, học)
+byouin:疲れる|mệt mỏi
+byouin:痩せる|gầy đi, giảm cân
+byouin:太る|béo lên, tăng cân
+byouin:塗る|bôi, thoa
+byouin:測る|đo
+byouin:折れる|gãy
+byouin:腫れる|sưng
+byouin:震える|run
+byouin:転ぶ|ngã, vấp
+byouin:眠る|ngủ (thiếp đi)
+byouin:効く|có hiệu quả
+byouin:防ぐ|ngăn, phòng tránh
+byouin:鍛える|rèn luyện
+byouin:巻く|quấn
+byouin:吸う|hít vào; hút
+byouin:死ぬ|chết
+byouin:生きる|sống
+byouin:痛い|đau
+byouin:苦しい|khó chịu, khó thở
+byouin:眠い|buồn ngủ
+byouin:強い|mạnh
+byouin:弱い|yếu
+byouin:太い|to, dày (vật tròn dài)
+byouin:細い|mảnh, gầy
+byouin:元気|khỏe khoắn
+byouin:健康|sức khỏe, khỏe mạnh
+byouin:敏感|nhạy cảm
+byouin:平気|thản nhiên, không sao
+byouin:無理|quá sức, không thể
+byouin:重症|bệnh nặng
+byouin:ウイルス|vi-rút
+byouin:マスク|khẩu trang
+byouin:レントゲン|chụp X-quang
+byouin:ワクチン|vắc-xin
+byouin:インフルエンザ|cúm
+byouin:ストレス|căng thẳng, stress
+byouin:カルテ|bệnh án
+byouin:リハビリ|phục hồi chức năng
+byouin:くしゃみ|hắt hơi
+byouin:めまい|chóng mặt
+byouin:やけど|bỏng
+jikan:今日|hôm nay
+jikan:昨日|hôm qua
+jikan:明日|ngày mai
+jikan:一昨日|hôm kia
+jikan:明後日|ngày kia
+jikan:今朝|sáng nay
+jikan:今夜|tối nay
+jikan:昨夜|đêm qua
+jikan:朝|buổi sáng
+jikan:昼|buổi trưa
+jikan:夜|ban đêm
+jikan:夕方|chiều tối
+jikan:午前|buổi sáng (trước trưa)
+jikan:午後|buổi chiều
+jikan:正午|đúng mười hai giờ trưa
+jikan:早朝|sáng sớm
+jikan:深夜|đêm khuya
+jikan:夜中|nửa đêm, giữa đêm
+jikan:昼間|ban ngày
+jikan:明け方|rạng sáng
+jikan:時間|thời gian; giờ
+jikan:時刻|giờ (trên đồng hồ)
+jikan:時|khi, lúc
+jikan:四時|bốn giờ
+jikan:七時|bảy giờ
+jikan:九時|chín giờ
+jikan:半|rưỡi
+jikan:秒|giây
+jikan:一日|ngày mồng một
+jikan:二日|ngày mồng hai; hai ngày
+jikan:三日|ngày mồng ba; ba ngày
+jikan:四日|ngày mồng bốn; bốn ngày
+jikan:五日|ngày mồng năm; năm ngày
+jikan:六日|ngày mồng sáu; sáu ngày
+jikan:七日|ngày mồng bảy; bảy ngày
+jikan:八日|ngày mồng tám; tám ngày
+jikan:九日|ngày mồng chín; chín ngày
+jikan:十日|ngày mồng mười; mười ngày
+jikan:二十日|ngày hai mươi; hai mươi ngày
+jikan:二十歳|hai mươi tuổi
+jikan:四月|tháng Tư
+jikan:七月|tháng Bảy
+jikan:九月|tháng Chín
+jikan:月曜日|thứ Hai
+jikan:水曜日|thứ Tư
+jikan:金曜日|thứ Sáu
+jikan:土曜日|thứ Bảy
+jikan:日曜日|Chủ nhật
+jikan:曜日|thứ (trong tuần)
+jikan:平日|ngày thường
+jikan:休日|ngày nghỉ
+jikan:祝日|ngày lễ (quốc gia)
+jikan:週末|cuối tuần
+jikan:元日|ngày đầu năm mới
+jikan:大晦日|đêm giao thừa
+jikan:正月|Tết
+jikan:年末|cuối năm
+jikan:年始|đầu năm
+jikan:月末|cuối tháng
+jikan:上旬|mười ngày đầu tháng
+jikan:中旬|mười ngày giữa tháng
+jikan:下旬|mười ngày cuối tháng
+jikan:先週|tuần trước
+jikan:今週|tuần này
+jikan:来週|tuần sau
+jikan:再来週|tuần sau nữa
+jikan:先月|tháng trước
+jikan:今月|tháng này
+jikan:来月|tháng sau
+jikan:去年|năm ngoái
+jikan:今年|năm nay
+jikan:来年|năm sau
+jikan:再来年|năm sau nữa
+jikan:一昨年|năm kia
+jikan:毎日|hằng ngày
+jikan:毎週|hằng tuần
+jikan:毎年|hằng năm
+jikan:日付|ngày tháng
+jikan:日程|lịch trình
+jikan:期日|ngày đến hạn
+jikan:期限|thời hạn
+jikan:期間|khoảng thời gian
+jikan:延期|hoãn lại
+jikan:予約|đặt chỗ
+jikan:開始|bắt đầu (trang trọng)
+jikan:終了|kết thúc (trang trọng)
+jikan:今|bây giờ
+jikan:昔|ngày xưa
+jikan:過去|quá khứ
+jikan:現在|hiện nay
+jikan:未来|tương lai (xa)
+jikan:将来|tương lai (của ai)
+jikan:最近|dạo này, gần đây
+jikan:最初|đầu tiên
+jikan:最後|cuối cùng
+jikan:当日|đúng ngày hôm đó
+jikan:前日|ngày hôm trước
+jikan:翌日|ngày hôm sau
+jikan:直前|ngay trước khi
+jikan:直後|ngay sau khi
+jikan:事前|trước (để chuẩn bị)
+jikan:同時|đồng thời, cùng lúc
+jikan:当時|hồi đó
+jikan:時代|thời đại
+jikan:世紀|thế kỷ
+jikan:年代|thập niên
+jikan:年度|năm tài chính, năm học
+jikan:年月|năm tháng
+jikan:週間|tuần (thời lượng)
+jikan:週|tuần
+jikan:晩|buổi tối
+jikan:半年|nửa năm
+jikan:半日|nửa ngày
+jikan:季節|mùa
+jikan:春|mùa xuân
+jikan:夏|mùa hè
+jikan:秋|mùa thu
+jikan:冬|mùa đông
+jikan:暦|lịch (cách tính)
+jikan:瞬間|khoảnh khắc
+jikan:一瞬|chớp mắt
+jikan:一度|một lần
+jikan:時々|thỉnh thoảng
+jikan:突然|đột nhiên
+jikan:永遠|vĩnh viễn, mãi mãi
+jikan:頻繁|thường xuyên (dày đặc)
+jikan:正確|chính xác
+jikan:暇|rảnh rỗi
+jikan:急速|nhanh chóng (sự biến đổi)
+jikan:早い|sớm
+jikan:遅い|muộn; chậm
+jikan:長い|dài
+jikan:短い|ngắn
+jikan:久しい|đã lâu
+jikan:過ぎる|trôi qua, quá
+jikan:過ごす|trải qua (thời gian)
+jikan:始まる|bắt đầu
+jikan:終わる|kết thúc
+jikan:続く|kéo dài, tiếp tục
+jikan:続ける|làm tiếp, duy trì
+jikan:間に合う|kịp giờ
+jikan:経つ|trôi qua (thời gian)
+jikan:延びる|bị kéo dài, bị hoãn
+jikan:延ばす|gia hạn, lùi lại
+jikan:待つ|chờ, đợi
+jikan:明ける|hết đêm, sang (năm mới)
+jikan:暮れる|tối dần, tàn (ngày, năm)
+jikan:数える|đếm
+jikan:迎える|đón, chào đón
+jikan:繰り返す|lặp lại
+jikan:カレンダー|quyển lịch, tờ lịch
+jikan:クリスマス|Giáng sinh
+jikan:ゴールデンウィーク|Tuần lễ Vàng (đầu tháng Năm)
+jikan:いつも|luôn luôn
+jikan:たまに|lâu lâu
+jikan:もうすぐ|sắp
+jikan:さっき|lúc nãy
+jikan:ずっと|suốt
+jikan:やっと|cuối cùng cũng
+jikan:懐かしい|gợi nhớ, thân thương
+jikan:慌ただしい|tất bật
+jikan:シーズン|mùa (của thứ gì)
+jikan:タイミング|thời điểm thích hợp
+kaimono:買い物|mua sắm
+kaimono:お金|tiền
+kaimono:値段|giá
+kaimono:価格|giá cả (thương mại)
+kaimono:定価|giá niêm yết
+kaimono:割引|giảm giá
+kaimono:半額|nửa giá
+kaimono:税込|đã gồm thuế
+kaimono:税抜|chưa gồm thuế
+kaimono:消費税|thuế tiêu dùng
+kaimono:税金|thuế
+kaimono:現金|tiền mặt
+kaimono:領収書|biên lai
+kaimono:返品|trả lại hàng
+kaimono:返金|hoàn tiền
+kaimono:交換|đổi hàng
+kaimono:送料|phí gửi hàng
+kaimono:手数料|phí dịch vụ
+kaimono:財布|ví tiền
+kaimono:小銭|tiền lẻ
+kaimono:お札|tiền giấy
+kaimono:硬貨|tiền xu
+kaimono:お釣り|tiền thừa, tiền thối
+kaimono:口座|tài khoản ngân hàng
+kaimono:通帳|sổ ngân hàng
+kaimono:暗証番号|mã số bí mật, mã PIN
+kaimono:残高|số dư
+kaimono:振込|chuyển khoản
+kaimono:貯金|tiền để dành
+kaimono:預金|tiền gửi ngân hàng
+kaimono:両替|đổi tiền
+kaimono:借金|khoản nợ
+kaimono:利子|tiền lãi
+kaimono:返済|trả nợ
+kaimono:支払い|sự thanh toán
+kaimono:前払い|trả trước
+kaimono:後払い|trả sau
+kaimono:分割払い|trả góp
+kaimono:小遣い|tiền tiêu vặt
+kaimono:収入|thu nhập
+kaimono:支出|chi tiêu
+kaimono:物価|vật giá
+kaimono:値上げ|tăng giá
+kaimono:値下げ|hạ giá
+kaimono:無料|miễn phí
+kaimono:有料|mất phí
+kaimono:店|cửa hàng
+kaimono:本屋|hiệu sách
+kaimono:花屋|cửa hàng hoa
+kaimono:八百屋|cửa hàng rau quả
+kaimono:売り場|quầy hàng, khu bán
+kaimono:売店|quầy nhỏ (ga, trường)
+kaimono:百貨店|trung tâm bách hóa
+kaimono:市場|chợ
+kaimono:自動販売機|máy bán hàng tự động
+kaimono:行列|hàng người dài
+kaimono:開店|mở cửa hàng
+kaimono:閉店|đóng cửa hàng
+kaimono:品切れ|hết hàng
+kaimono:特売|bán giá đặc biệt
+kaimono:中古|đồ cũ
+kaimono:新品|hàng mới tinh
+kaimono:本物|hàng thật
+kaimono:偽物|hàng giả
+kaimono:品質|chất lượng
+kaimono:種類|loại
+kaimono:保証書|phiếu bảo hành
+kaimono:通販|mua hàng qua mạng
+kaimono:配達|giao hàng, phát
+kaimono:宅配便|dịch vụ chuyển phát
+kaimono:荷物|hành lý
+kaimono:包装|gói hàng, bao bì
+kaimono:節約|tiết kiệm
+kaimono:無駄遣い|tiêu hoang
+kaimono:試着|mặc thử
+kaimono:服|quần áo
+kaimono:洋服|âu phục
+kaimono:着物|kimono
+kaimono:上着|áo khoác ngoài
+kaimono:下着|đồ lót
+kaimono:靴|giày
+kaimono:靴下|tất, vớ
+kaimono:帽子|mũ, nón
+kaimono:手袋|găng tay
+kaimono:傘|cái ô, dù
+kaimono:指輪|nhẫn
+kaimono:袋|túi, bao
+kaimono:箱|cái hộp, thùng
+kaimono:贅沢|xa xỉ
+kaimono:貧乏|nghèo
+kaimono:高価|đắt giá
+kaimono:安価|giá rẻ
+kaimono:派手|lòe loẹt
+kaimono:地味|giản dị, chìm
+kaimono:高い|đắt; cao
+kaimono:安い|rẻ
+kaimono:欲しい|muốn có
+kaimono:大きい|to, lớn
+kaimono:小さい|nhỏ
+kaimono:可愛い|dễ thương
+kaimono:買う|mua
+kaimono:売る|bán
+kaimono:払う|trả tiền
+kaimono:貯める|để dành, tích góp
+kaimono:返す|trả lại
+kaimono:選ぶ|chọn
+kaimono:比べる|so sánh
+kaimono:着る|mặc
+kaimono:脱ぐ|cởi
+kaimono:履く|đi, mang (giày, quần)
+kaimono:被る|đội (mũ)
+kaimono:届く|được giao đến
+kaimono:届ける|đem đến, giao
+kaimono:送る|gửi
+kaimono:包む|gói, bọc
+kaimono:並ぶ|xếp hàng
+kaimono:売り切れる|bán hết sạch
+kaimono:足りる|đủ
+kaimono:余る|thừa ra
+kaimono:値切る|mặc cả
+kaimono:預ける|gửi giữ, gửi vào
+kaimono:試す|thử
+kaimono:似合う|hợp với (người mặc)
+kaimono:レジ|quầy thu ngân
+kaimono:レシート|hóa đơn tính tiền
+kaimono:クレジットカード|thẻ tín dụng
+kaimono:ポイント|điểm tích lũy
+kaimono:セール|đợt giảm giá
+kaimono:サイズ|cỡ
+kaimono:スーパー|siêu thị
+kaimono:シャツ|áo sơ mi
+kaimono:ズボン|quần dài
+kaimono:スカート|chân váy
+kaimono:セーター|áo len
+kaimono:クーポン|phiếu giảm giá
+kaimono:ブランド|thương hiệu
+kaimono:キャンセル|hủy (đặt chỗ)
+tenki:天気|thời tiết
+tenki:天気予報|dự báo thời tiết
+tenki:天候|điều kiện thời tiết
+tenki:気候|khí hậu
+tenki:気温|nhiệt độ không khí
+tenki:湿度|độ ẩm
+tenki:気圧|khí áp
+tenki:高気圧|vùng áp cao
+tenki:低気圧|vùng áp thấp
+tenki:前線|front thời tiết
+tenki:降水確率|khả năng mưa
+tenki:最高気温|nhiệt độ cao nhất
+tenki:最低気温|nhiệt độ thấp nhất
+tenki:空|bầu trời
+tenki:青空|trời xanh
+tenki:雲|mây
+tenki:太陽|mặt trời
+tenki:晴れ|trời nắng
+tenki:快晴|trời quang không mây
+tenki:曇り|trời nhiều mây
+tenki:雨|mưa
+tenki:大雨|mưa to
+tenki:小雨|mưa nhỏ
+tenki:豪雨|mưa như trút
+tenki:夕立|mưa rào chiều hè
+tenki:梅雨|mùa mưa
+tenki:台風|bão
+tenki:風|gió
+tenki:強風|gió mạnh
+tenki:雪|tuyết
+tenki:大雪|tuyết lớn
+tenki:初雪|tuyết đầu mùa
+tenki:吹雪|bão tuyết
+tenki:雪だるま|người tuyết
+tenki:雷|sấm sét
+tenki:霧|sương mù
+tenki:虹|cầu vồng
+tenki:氷|đá, băng
+tenki:霜|sương giá
+tenki:露|hạt sương
+tenki:波|sóng
+tenki:日差し|ánh nắng
+tenki:日陰|bóng râm
+tenki:日焼け|cháy nắng
+tenki:日の出|bình minh
+tenki:日の入り|lúc mặt trời lặn
+tenki:夕日|mặt trời chiều
+tenki:夕焼け|ráng chiều
+tenki:気象|khí tượng
+tenki:異常気象|thời tiết bất thường
+tenki:温暖化|sự nóng lên (toàn cầu)
+tenki:真夏|giữa hè
+tenki:真冬|giữa đông
+tenki:猛暑|nóng gay gắt
+tenki:残暑|nóng cuối hè
+tenki:熱帯夜|đêm nóng (trên hai lăm độ)
+tenki:熱中症|say nắng, sốc nhiệt
+tenki:寒波|đợt rét
+tenki:乾燥|sự khô hanh
+tenki:桜|hoa anh đào
+tenki:花見|ngắm hoa anh đào
+tenki:満開|nở rộ
+tenki:紅葉|lá đỏ mùa thu
+tenki:落ち葉|lá rụng
+tenki:花火|pháo hoa
+tenki:海水浴|tắm biển
+tenki:衣替え|đổi quần áo theo mùa
+tenki:雨宿り|trú mưa
+tenki:雨具|đồ đi mưa
+tenki:長靴|ủng đi mưa
+tenki:雪かき|xúc tuyết
+tenki:降る|rơi (mưa, tuyết)
+tenki:晴れる|tạnh ráo, hửng nắng
+tenki:曇る|trở nên nhiều mây
+tenki:吹く|thổi
+tenki:止む|tạnh, ngớt
+tenki:積もる|đọng lại, chất dày
+tenki:凍る|đóng băng
+tenki:溶ける|tan ra
+tenki:光る|tỏa sáng, lóe
+tenki:鳴る|kêu, vang (sấm)
+tenki:咲く|nở
+tenki:散る|rụng, rơi lả tả
+tenki:枯れる|héo
+tenki:濡れる|bị ướt
+tenki:乾く|khô
+tenki:冷える|trở lạnh
+tenki:照る|chiếu sáng (mặt trời)
+tenki:荒れる|dữ dội, động (biển)
+tenki:昇る|mọc (mặt trời)
+tenki:沈む|lặn, chìm
+tenki:暑い|nóng (thời tiết)
+tenki:寒い|lạnh, rét (thời tiết)
+tenki:涼しい|mát mẻ
+tenki:蒸し暑い|oi bức
+tenki:肌寒い|se lạnh
+tenki:激しい|dữ dội
+tenki:眩しい|chói
+tenki:穏やか|êm đềm
+tenki:爽やか|trong lành, sảng khoái
+tenki:不安定|thất thường, không ổn định
+tenki:温暖|ôn hòa, ấm
+tenki:急激|đột ngột, mạnh
+tenki:異常|bất thường
+tenki:みぞれ|mưa tuyết
+tenki:つらら|nhũ băng
+tenki:コート|áo khoác dài
+tenki:マフラー|khăn quàng cổ
+tenki:レインコート|áo mưa
+tenki:ストーブ|lò sưởi
+tenki:サングラス|kính râm
+tenki:プール|bể bơi
+tenki:スキー|trượt tuyết
+tenki:キャンプ|cắm trại
+shizen:自然|thiên nhiên
+shizen:山|ngọn núi
+shizen:川|con sông
+shizen:海|biển
+shizen:森|khu rừng
+shizen:林|rừng thưa, lùm cây
+shizen:島|hòn đảo
+shizen:湖|hồ lớn
+shizen:池|ao
+shizen:谷|thung lũng
+shizen:滝|thác nước
+shizen:丘|ngọn đồi
+shizen:崖|vách đá
+shizen:岩|tảng đá
+shizen:石|hòn đá
+shizen:砂|cát
+shizen:土|đất
+shizen:泥|bùn
+shizen:砂漠|sa mạc
+shizen:砂浜|bãi cát
+shizen:海岸|bờ biển
+shizen:岸|bờ (sông, biển)
+shizen:半島|bán đảo
+shizen:大陸|lục địa
+shizen:平野|đồng bằng
+shizen:盆地|lòng chảo, bồn địa
+shizen:山脈|dãy núi
+shizen:山頂|đỉnh núi
+shizen:火山|núi lửa
+shizen:噴火|sự phun trào
+shizen:温泉|suối nước nóng
+shizen:氷河|sông băng
+shizen:洞窟|hang động
+shizen:草原|thảo nguyên, đồng cỏ
+shizen:田んぼ|ruộng lúa nước
+shizen:畑|nương, ruộng rau màu
+shizen:地面|mặt đất
+shizen:地球|Trái Đất
+shizen:月|mặt trăng
+shizen:星|ngôi sao
+shizen:宇宙|vũ trụ
+shizen:惑星|hành tinh
+shizen:星座|chòm sao
+shizen:酸素|ô-xy
+shizen:二酸化炭素|khí CO2, các-bô-níc
+shizen:空気|không khí
+shizen:植物|thực vật
+shizen:動物|động vật
+shizen:生き物|sinh vật
+shizen:木|cái cây
+shizen:花|bông hoa
+shizen:草|cỏ
+shizen:葉|lá cây
+shizen:枝|cành cây
+shizen:幹|thân cây
+shizen:根|rễ
+shizen:種|hạt giống
+shizen:芽|mầm, chồi
+shizen:松|cây thông
+shizen:竹|cây tre
+shizen:菊|hoa cúc
+shizen:雑草|cỏ dại
+shizen:芝生|bãi cỏ
+shizen:昆虫|côn trùng
+shizen:虫|con bọ
+shizen:蝶|con bướm
+shizen:蜂|con ong
+shizen:蚊|con muỗi
+shizen:蟻|con kiến
+shizen:魚|con cá
+shizen:鳥|con chim
+shizen:犬|con chó
+shizen:猫|con mèo
+shizen:馬|con ngựa
+shizen:牛|con bò
+shizen:豚|con lợn, heo
+shizen:羊|con cừu
+shizen:猿|con khỉ
+shizen:熊|con gấu
+shizen:鹿|con hươu
+shizen:象|con voi
+shizen:虎|con hổ
+shizen:蛇|con rắn
+shizen:亀|con rùa
+shizen:鳩|chim bồ câu
+shizen:鶴|con hạc
+shizen:鯨|cá voi
+shizen:貝|sò, ốc
+shizen:恐竜|khủng long
+shizen:化石|hóa thạch
+shizen:哺乳類|động vật có vú
+shizen:渡り鳥|chim di cư
+shizen:巣|cái tổ
+shizen:羽|cánh, lông vũ
+shizen:尾|cái đuôi
+shizen:牙|răng nanh, ngà
+shizen:餌|thức ăn cho vật nuôi
+shizen:雄|con đực
+shizen:雌|con cái (động vật)
+shizen:群れ|bầy, đàn
+shizen:野生|hoang dã
+shizen:冬眠|ngủ đông
+shizen:進化|tiến hóa
+shizen:絶滅|tuyệt chủng
+shizen:絶滅危惧種|loài có nguy cơ tuyệt chủng
+shizen:生態系|hệ sinh thái
+shizen:環境|môi trường
+shizen:汚染|ô nhiễm
+shizen:森林|rừng (nói chung)
+shizen:資源|tài nguyên
+shizen:石油|dầu mỏ
+shizen:飛ぶ|bay
+shizen:泳ぐ|bơi
+shizen:鳴く|kêu, hót
+shizen:飼う|nuôi (con vật)
+shizen:植える|trồng
+shizen:生える|mọc
+shizen:登る|leo, trèo
+shizen:流れる|chảy
+shizen:実る|kết trái, chín
+shizen:掘る|đào
+shizen:捕まえる|bắt
+shizen:逃げる|chạy trốn
+shizen:守る|bảo vệ
+shizen:増える|tăng lên
+shizen:減る|giảm đi
+shizen:吠える|sủa, gầm
+shizen:美しい|đẹp
+shizen:深い|sâu
+shizen:浅い|nông, cạn
+shizen:珍しい|hiếm
+shizen:鋭い|sắc, nhọn
+shizen:青い|xanh da trời
+shizen:赤い|đỏ
+shizen:白い|trắng
+shizen:黒い|đen
+shizen:豊か|phong phú, dồi dào
+shizen:巨大|khổng lồ
+shizen:貴重|quý hiếm
+shizen:危険|nguy hiểm
+shizen:身近|gần gũi, quen thuộc
+shizen:ライオン|sư tử
+shizen:ペンギン|chim cánh cụt
+shizen:パンダ|gấu trúc
+shizen:ゴリラ|khỉ đột
+shizen:イルカ|cá heo
+shizen:バラ|hoa hồng
+shizen:チューリップ|hoa tulip
+shizen:エネルギー|năng lượng
+shizen:リサイクル|tái chế
+shizen:ダム|đập nước
+shizen:ジャングル|rừng rậm nhiệt đới
+gakkou:学校|trường học
+gakkou:大学|đại học
+gakkou:大学院|cao học
+gakkou:小学校|trường tiểu học
+gakkou:中学校|trường cấp hai
+gakkou:高校|trường cấp ba
+gakkou:幼稚園|trường mẫu giáo
+gakkou:保育園|nhà trẻ
+gakkou:専門学校|trường nghề
+gakkou:塾|lớp học thêm
+gakkou:教室|phòng học
+gakkou:体育館|nhà thể chất
+gakkou:校庭|sân trường
+gakkou:研究室|phòng nghiên cứu, phòng giáo sư
+gakkou:先生|thầy, cô
+gakkou:学生|sinh viên
+gakkou:生徒|học sinh
+gakkou:留学生|du học sinh
+gakkou:教師|giáo viên (nghề)
+gakkou:教授|giáo sư
+gakkou:校長|hiệu trưởng
+gakkou:担任|giáo viên chủ nhiệm
+gakkou:同級生|bạn cùng khóa
+gakkou:新入生|học sinh mới
+gakkou:受験生|thí sinh thi vào trường
+gakkou:博士|tiến sĩ
+gakkou:入学|nhập học
+gakkou:卒業|tốt nghiệp
+gakkou:進学|học lên cao
+gakkou:留学|du học
+gakkou:退学|bỏ học, thôi học
+gakkou:転校|chuyển trường
+gakkou:通学|đi học (hằng ngày)
+gakkou:登校|đến trường
+gakkou:下校|tan trường, về nhà
+gakkou:出席|có mặt, dự
+gakkou:欠席|vắng mặt
+gakkou:入学式|lễ nhập học
+gakkou:卒業式|lễ tốt nghiệp
+gakkou:授業|giờ học
+gakkou:講義|bài giảng
+gakkou:講座|khóa học
+gakkou:宿題|bài tập về nhà
+gakkou:課題|bài tập lớn, vấn đề
+gakkou:予習|chuẩn bị bài trước
+gakkou:復習|ôn bài
+gakkou:自習|tự học
+gakkou:勉強|sự học hành
+gakkou:教育|giáo dục
+gakkou:指導|hướng dẫn
+gakkou:練習|luyện tập
+gakkou:暗記|học thuộc
+gakkou:暗唱|đọc thuộc lòng
+gakkou:発表|bài trình bày, công bố
+gakkou:実験|thí nghiệm
+gakkou:研究|nghiên cứu
+gakkou:調査|khảo sát, điều tra
+gakkou:試験|kỳ thi
+gakkou:受験|dự thi đầu vào
+gakkou:入試|kỳ thi đầu vào
+gakkou:合格|sự thi đỗ
+gakkou:不合格|sự thi trượt
+gakkou:成績|thành tích học tập
+gakkou:点数|điểm số
+gakkou:満点|điểm tuyệt đối
+gakkou:採点|chấm bài
+gakkou:偏差値|điểm lệch chuẩn
+gakkou:正解|đáp án đúng
+gakkou:間違い|lỗi sai
+gakkou:問題|bài toán, vấn đề
+gakkou:質問|câu hỏi
+gakkou:答え|câu trả lời, đáp số
+gakkou:単位|tín chỉ; đơn vị
+gakkou:学位|học vị, bằng
+gakkou:学部|khoa (đại học)
+gakkou:専攻|chuyên ngành
+gakkou:科目|môn học
+gakkou:必修|môn bắt buộc
+gakkou:時間割|thời khóa biểu
+gakkou:学期|học kỳ
+gakkou:夏休み|nghỉ hè
+gakkou:遠足|đi dã ngoại (cùng trường)
+gakkou:修学旅行|chuyến du lịch cùng trường
+gakkou:運動会|hội thao
+gakkou:文化祭|lễ hội văn hóa trường
+gakkou:部活|hoạt động câu lạc bộ
+gakkou:給食|bữa trưa ở trường
+gakkou:学費|học phí
+gakkou:奨学金|học bổng
+gakkou:校則|nội quy trường
+gakkou:制服|đồng phục
+gakkou:教科書|sách giáo khoa
+gakkou:参考書|sách tham khảo
+gakkou:辞書|từ điển
+gakkou:黒板|bảng đen
+gakkou:鉛筆|bút chì
+gakkou:消しゴム|cục tẩy
+gakkou:定規|thước kẻ
+gakkou:筆箱|hộp bút
+gakkou:数学|toán học
+gakkou:算数|số học
+gakkou:国語|quốc ngữ (môn tiếng Nhật)
+gakkou:英語|tiếng Anh
+gakkou:歴史|lịch sử
+gakkou:地理|địa lý
+gakkou:理科|khoa học (môn học)
+gakkou:化学|hóa học
+gakkou:物理|vật lý
+gakkou:体育|thể dục (môn học)
+gakkou:音楽|âm nhạc
+gakkou:文学|văn học
+gakkou:哲学|triết học
+gakkou:心理学|tâm lý học
+gakkou:漢字|chữ Hán, kanji
+gakkou:平仮名|hiragana
+gakkou:片仮名|katakana
+gakkou:文字|chữ, ký tự
+gakkou:単語|từ vựng
+gakkou:文法|ngữ pháp
+gakkou:発音|phát âm
+gakkou:意味|nghĩa, ý nghĩa
+gakkou:例文|câu ví dụ
+gakkou:作文|bài tập làm văn
+gakkou:論文|luận văn, bài báo khoa học
+gakkou:文章|bài văn, lời văn
+gakkou:翻訳|biên dịch
+gakkou:知識|kiến thức
+gakkou:習う|học (từ ai đó)
+gakkou:教える|dạy
+gakkou:学ぶ|học tập, nghiên cứu
+gakkou:覚える|ghi nhớ
+gakkou:忘れる|quên
+gakkou:書く|viết
+gakkou:読む|đọc
+gakkou:話す|nói chuyện
+gakkou:聞く|nghe; hỏi
+gakkou:答える|trả lời
+gakkou:調べる|tra cứu, tìm hiểu
+gakkou:考える|suy nghĩ
+gakkou:解く|giải (bài)
+gakkou:受ける|dự (thi); nhận
+gakkou:受かる|thi đỗ
+gakkou:落ちる|thi trượt; rơi
+gakkou:通う|đi đều đặn
+gakkou:怠ける|lười biếng
+gakkou:難しい|khó
+gakkou:易しい|dễ
+gakkou:賢い|thông minh
+gakkou:熱心|hăng say, nhiệt tình
+gakkou:優秀|xuất sắc
+gakkou:基礎|nền tảng, cơ bản
+gakkou:複雑|phức tạp
+gakkou:単純|đơn thuần, giản đơn
+gakkou:ノート|quyển vở
+gakkou:ボールペン|bút bi
+gakkou:テスト|bài kiểm tra
+gakkou:クラス|lớp
+gakkou:クラスメート|bạn cùng lớp
+gakkou:レポート|bài báo cáo
+gakkou:サークル|câu lạc bộ, nhóm sở thích
+gakkou:ゼミ|hội thảo nhóm (seminar)
+gakkou:チャイム|chuông báo
+gakkou:アルファベット|bảng chữ cái Latinh
+kimochi:気持ち|cảm giác, tấm lòng
+kimochi:感情|cảm xúc
+kimochi:感覚|cảm giác (giác quan)
+kimochi:心|tấm lòng, trái tim
+kimochi:性格|tính cách
+kimochi:個性|cá tính
+kimochi:態度|thái độ
+kimochi:印象|ấn tượng
+kimochi:機嫌|tâm trạng
+kimochi:癖|thói quen, tật
+kimochi:長所|ưu điểm
+kimochi:短所|nhược điểm
+kimochi:欠点|khuyết điểm
+kimochi:弱点|điểm yếu
+kimochi:才能|tài năng
+kimochi:魅力|sức hút
+kimochi:本音|lòng thật
+kimochi:建前|lời xã giao
+kimochi:笑顔|nụ cười
+kimochi:夢|ước mơ
+kimochi:希望|nguyện vọng, hy vọng
+kimochi:願望|khao khát
+kimochi:期待|sự mong đợi
+kimochi:心配|lo lắng
+kimochi:安心|yên tâm
+kimochi:不安|bất an
+kimochi:感動|cảm động
+kimochi:感謝|lòng biết ơn
+kimochi:感心|thán phục
+kimochi:感激|xúc động mừng rỡ
+kimochi:興奮|phấn khích
+kimochi:緊張|hồi hộp, căng thẳng
+kimochi:後悔|hối hận
+kimochi:反省|tự kiểm điểm
+kimochi:満足|hài lòng
+kimochi:不満|bất mãn
+kimochi:我慢|chịu đựng
+kimochi:遠慮|sự giữ kẽ, khách sáo
+kimochi:同情|thương cảm
+kimochi:共感|đồng cảm
+kimochi:苦労|gian khổ
+kimochi:努力|nỗ lực
+kimochi:挑戦|thử thách
+kimochi:自信|tự tin
+kimochi:自慢|khoe khoang
+kimochi:誇り|niềm tự hào
+kimochi:勇気|lòng dũng cảm
+kimochi:覚悟|sự sẵn sàng chấp nhận
+kimochi:信念|niềm tin, tín niệm
+kimochi:喜び|niềm vui
+kimochi:悲しみ|nỗi buồn
+kimochi:怒り|cơn giận
+kimochi:楽しみ|điều mong chờ, niềm vui thích
+kimochi:憧れ|sự ngưỡng mộ, mơ ước
+kimochi:恐怖|sự kinh hoàng
+kimochi:絶望|tuyệt vọng
+kimochi:孤独|cô độc
+kimochi:退屈|buồn chán
+kimochi:憂鬱|u sầu, ủ rũ
+kimochi:劣等感|mặc cảm tự ti
+kimochi:好奇心|tính tò mò
+kimochi:責任感|tinh thần trách nhiệm
+kimochi:想像力|trí tưởng tượng
+kimochi:罪悪感|cảm giác tội lỗi
+kimochi:冷静|bình tĩnh
+kimochi:陽気|vui nhộn
+kimochi:陰気|u ám, ảm đạm
+kimochi:正直|thật thà
+kimochi:素直|ngoan, dễ bảo
+kimochi:率直|thẳng thắn
+kimochi:誠実|chân thành
+kimochi:真剣|nghiêm túc
+kimochi:慎重|thận trọng
+kimochi:頑固|bướng bỉnh
+kimochi:短気|nóng tính
+kimochi:臆病|nhút nhát, nhát gan
+kimochi:乱暴|thô bạo
+kimochi:寛大|bao dung
+kimochi:謙虚|khiêm tốn
+kimochi:傲慢|kiêu ngạo
+kimochi:冷淡|lạnh lùng, thờ ơ
+kimochi:無責任|vô trách nhiệm
+kimochi:積極的|chủ động, tích cực
+kimochi:消極的|thụ động
+kimochi:楽観的|lạc quan
+kimochi:悲観的|bi quan
+kimochi:感情的|dễ xúc động, theo cảm tính
+kimochi:社交的|hòa đồng
+kimochi:神経質|kỹ tính, hay để ý vặt
+kimochi:内気|rụt rè
+kimochi:活発|hiếu động, hoạt bát
+kimochi:夢中|say mê
+kimochi:必死|liều mạng, hết sức
+kimochi:意地悪|xấu tính, ác ý
+kimochi:嫌悪感|sự ghê tởm
+kimochi:嬉しい|vui mừng
+kimochi:楽しい|vui (thú vị)
+kimochi:悲しい|buồn
+kimochi:寂しい|cô đơn
+kimochi:悔しい|ấm ức, tiếc nuối
+kimochi:恥ずかしい|xấu hổ
+kimochi:羨ましい|ghen tị (thèm muốn)
+kimochi:怖い|đáng sợ
+kimochi:優しい|hiền, dịu dàng
+kimochi:大人しい|ngoan, trầm lặng
+kimochi:図々しい|trơ trẽn
+kimochi:勇ましい|dũng mãnh
+kimochi:頼もしい|đáng tin cậy
+kimochi:怪しい|đáng ngờ
+kimochi:鈍い|chậm chạp, cùn
+kimochi:喜ぶ|vui sướng
+kimochi:悲しむ|đau buồn
+kimochi:楽しむ|tận hưởng
+kimochi:怒る|nổi giận
+kimochi:笑う|cười
+kimochi:泣く|khóc
+kimochi:驚く|ngạc nhiên, giật mình
+kimochi:悩む|băn khoăn, khổ tâm
+kimochi:憧れる|ngưỡng mộ
+kimochi:諦める|từ bỏ
+kimochi:慌てる|cuống lên
+kimochi:慣れる|quen với
+kimochi:飽きる|chán
+kimochi:恐れる|e sợ
+kimochi:疑う|nghi ngờ
+kimochi:落ち着く|bình tâm lại
+kimochi:傷つく|bị tổn thương
+kimochi:焦る|nóng ruột, vội
+kimochi:照れる|ngượng ngùng
+kimochi:威張る|vênh váo
+kimochi:頑張る|cố gắng
+kimochi:ユーモア|óc hài hước
+kimochi:プライド|lòng tự ái, kiêu hãnh
+kimochi:ショック|cú sốc
+kimochi:センス|gu thẩm mỹ
+kimochi:びっくり|giật nảy mình
+kimochi:がっかり|thất vọng
+kimochi:わくわく|háo hức
+kimochi:いらいら|bực bội
+kimochi:のんびり|thong thả, thư thái
+kimochi:うんざり|ngán ngẩm
+kimochi:マナー|phép lịch sự
+kimochi:ライバル|đối thủ
+tetsuzuki:手続き|thủ tục
+tetsuzuki:役所|cơ quan nhà nước
+tetsuzuki:区役所|văn phòng quận
+tetsuzuki:役場|văn phòng xã, thị trấn
+tetsuzuki:窓口|quầy giao dịch
+tetsuzuki:受付|quầy lễ tân
+tetsuzuki:番号札|phiếu số thứ tự
+tetsuzuki:番号|số
+tetsuzuki:順番|lượt, thứ tự
+tetsuzuki:待合室|phòng chờ
+tetsuzuki:大使館|đại sứ quán
+tetsuzuki:領事館|lãnh sự quán
+tetsuzuki:入国管理局|cục quản lý xuất nhập cảnh
+tetsuzuki:税務署|sở thuế
+tetsuzuki:職員|nhân viên (cơ quan)
+tetsuzuki:係員|người phục vụ, trực
+tetsuzuki:担当者|người phụ trách
+tetsuzuki:市民|người dân thành phố
+tetsuzuki:国民|nhân dân, công dân
+tetsuzuki:住民|cư dân
+tetsuzuki:外国人|người nước ngoài
+tetsuzuki:本人|chính người đó
+tetsuzuki:代理人|người đại diện
+tetsuzuki:保証人|người bảo lãnh
+tetsuzuki:申請|nộp đơn xin
+tetsuzuki:申請書|đơn xin
+tetsuzuki:申込書|phiếu đăng ký
+tetsuzuki:申し込み|sự đăng ký tham gia
+tetsuzuki:申し込む|đăng ký, xin
+tetsuzuki:届け|giấy báo, đơn báo
+tetsuzuki:更新|gia hạn, cập nhật
+tetsuzuki:変更|thay đổi
+tetsuzuki:登録|đăng ký thông tin
+tetsuzuki:記入|điền vào
+tetsuzuki:記入例|mẫu điền sẵn
+tetsuzuki:提出|nộp
+tetsuzuki:発行|cấp, phát hành
+tetsuzuki:再発行|cấp lại
+tetsuzuki:許可|sự cho phép
+tetsuzuki:不許可|không cho phép
+tetsuzuki:証明|chứng minh
+tetsuzuki:証明書|giấy chứng nhận
+tetsuzuki:身分証明書|giấy tờ tùy thân
+tetsuzuki:必要|cần thiết
+tetsuzuki:必要書類|giấy tờ cần thiết
+tetsuzuki:用紙|tờ giấy, mẫu giấy
+tetsuzuki:印鑑|con dấu cá nhân
+tetsuzuki:サイン|chữ ký
+tetsuzuki:署名|ký tên (trang trọng)
+tetsuzuki:名前|tên
+tetsuzuki:氏名|họ và tên
+tetsuzuki:名字|họ
+tetsuzuki:現住所|địa chỉ hiện tại
+tetsuzuki:国籍|quốc tịch
+tetsuzuki:生年月日|ngày tháng năm sinh
+tetsuzuki:性別|giới tính
+tetsuzuki:年齢|tuổi tác
+tetsuzuki:電話番号|số điện thoại
+tetsuzuki:郵便番号|mã bưu điện
+tetsuzuki:連絡先|thông tin liên lạc
+tetsuzuki:世帯|hộ gia đình
+tetsuzuki:世帯主|chủ hộ
+tetsuzuki:住民票|giấy xác nhận cư trú
+tetsuzuki:戸籍|sổ hộ tịch
+tetsuzuki:住民税|thuế cư trú
+tetsuzuki:年金|lương hưu
+tetsuzuki:保険|bảo hiểm
+tetsuzuki:健康保険|bảo hiểm y tế
+tetsuzuki:保険料|phí bảo hiểm
+tetsuzuki:手当|trợ cấp
+tetsuzuki:納税|nộp thuế
+tetsuzuki:納める|đóng, nộp (tiền)
+tetsuzuki:免除|miễn
+tetsuzuki:控除|khấu trừ
+tetsuzuki:扶養|nuôi (gia đình)
+tetsuzuki:出生届|giấy khai sinh
+tetsuzuki:婚姻届|tờ khai kết hôn
+tetsuzuki:死亡届|giấy khai tử
+tetsuzuki:委任状|giấy ủy quyền
+tetsuzuki:同意書|giấy đồng ý
+tetsuzuki:在留カード|thẻ cư trú
+tetsuzuki:在留資格|tư cách lưu trú
+tetsuzuki:在留期間|thời hạn lưu trú
+tetsuzuki:資格|bằng cấp, chứng chỉ
+tetsuzuki:永住|vĩnh trú
+tetsuzuki:帰化|nhập quốc tịch
+tetsuzuki:入国|nhập cảnh
+tetsuzuki:出国|xuất cảnh
+tetsuzuki:帰国|về nước
+tetsuzuki:滞在|lưu lại
+tetsuzuki:転入|chuyển đến
+tetsuzuki:転出|chuyển đi
+tetsuzuki:転居|đổi chỗ ở
+tetsuzuki:パスポート|hộ chiếu
+tetsuzuki:旅券|hộ chiếu (từ hành chính)
+tetsuzuki:ビザ|thị thực, visa
+tetsuzuki:マイナンバーカード|thẻ mã số cá nhân
+tetsuzuki:運転免許証|bằng lái xe
+tetsuzuki:コピー|bản sao, phô tô
+tetsuzuki:写し|bản chụp giấy tờ
+tetsuzuki:原本|bản gốc
+tetsuzuki:写真|bức ảnh
+tetsuzuki:証明写真|ảnh thẻ
+tetsuzuki:封筒|phong bì
+tetsuzuki:切手|con tem
+tetsuzuki:郵送|gửi bưu điện
+tetsuzuki:返信|hồi âm
+tetsuzuki:通知|thông báo
+tetsuzuki:添付|đính kèm
+tetsuzuki:確認|kiểm tra, xác nhận
+tetsuzuki:審査|xét duyệt
+tetsuzuki:訂正|đính chính, sửa lỗi
+tetsuzuki:下書き|bản nháp
+tetsuzuki:空欄|ô trống
+tetsuzuki:不備|thiếu sót
+tetsuzuki:有効|có hiệu lực
+tetsuzuki:無効|vô hiệu
+tetsuzuki:有効期限|hạn sử dụng (thẻ, giấy)
+tetsuzuki:延長|kéo dài thời hạn
+tetsuzuki:紛失|làm mất
+tetsuzuki:案内|hướng dẫn, dẫn đường
+tetsuzuki:条件|điều kiện
+tetsuzuki:対象|đối tượng
+tetsuzuki:該当|thuộc trường hợp
+tetsuzuki:制度|chế độ
+tetsuzuki:オンライン|trực tuyến
+tetsuzuki:受け取る|nhận
+tetsuzuki:受け付ける|tiếp nhận (đơn)
+tetsuzuki:取り消す|hủy bỏ
+tetsuzuki:書き直す|viết lại
+tetsuzuki:呼び出す|gọi tới
+tetsuzuki:間違える|nhầm, sai
+tetsuzuki:押す|ấn, đóng dấu
+tetsuzuki:貼る|dán
+keizai:経済|kinh tế
+keizai:景気|tình hình làm ăn
+keizai:不況|suy thoái
+keizai:好況|thời kinh tế phát đạt
+keizai:円安|đồng yên yếu
+keizai:円高|đồng yên mạnh
+keizai:為替|hối đoái
+keizai:株|cổ phiếu
+keizai:株価|giá cổ phiếu
+keizai:株主|cổ đông
+keizai:投資|đầu tư
+keizai:貿易|ngoại thương
+keizai:輸出|xuất khẩu
+keizai:輸入|nhập khẩu
+keizai:関税|thuế quan
+keizai:需要|nhu cầu
+keizai:供給|nguồn cung
+keizai:消費|tiêu thụ
+keizai:消費者|người tiêu dùng
+keizai:生産者|nhà sản xuất, người trồng
+keizai:投資家|nhà đầu tư
+keizai:経営者|chủ doanh nghiệp
+keizai:労働者|người lao động
+keizai:銀行員|nhân viên ngân hàng
+keizai:産業|ngành sản xuất
+keizai:工業|công nghiệp
+keizai:農業|nông nghiệp
+keizai:漁業|ngư nghiệp
+keizai:林業|lâm nghiệp
+keizai:商業|thương nghiệp
+keizai:製造業|ngành chế tạo
+keizai:製造|sản xuất, chế tạo
+keizai:大企業|doanh nghiệp lớn
+keizai:中小企業|doanh nghiệp vừa và nhỏ
+keizai:労働|lao động
+keizai:賃金|tiền công
+keizai:雇用|tuyển dụng, thuê
+keizai:失業率|tỷ lệ thất nghiệp
+keizai:人手不足|thiếu nhân lực
+keizai:人件費|chi phí nhân công
+keizai:成長率|tốc độ tăng trưởng
+keizai:増加|sự gia tăng
+keizai:減少|sự suy giảm
+keizai:上昇|tăng lên cao
+keizai:下落|sụt giá
+keizai:低下|suy yếu, giảm sút
+keizai:拡大|mở rộng, phóng to
+keizai:縮小|thu nhỏ
+keizai:安定|ổn định
+keizai:変動|biến động
+keizai:値上がり|sự tăng giá
+keizai:値下がり|sự xuống giá
+keizai:割合|tỷ lệ
+keizai:統計|thống kê
+keizai:平均|trung bình
+keizai:予測|dự đoán
+keizai:影響|ảnh hưởng
+keizai:競争|cạnh tranh
+keizai:独占|độc quyền
+keizai:合併|sáp nhập
+keizai:買収|mua lại (công ty)
+keizai:取引|giao dịch, làm ăn
+keizai:売買|mua bán
+keizai:損失|khoản lỗ
+keizai:損害|tổn hại
+keizai:損する|bị lỗ
+keizai:得する|được lợi
+keizai:儲かる|có lãi (công việc)
+keizai:儲ける|kiếm lời
+keizai:負債|nợ phải trả
+keizai:破産|phá sản
+keizai:利息|tiền lãi gửi
+keizai:金利|lãi suất
+keizai:融資|cấp vốn vay
+keizai:ローン|khoản vay trả dần
+keizai:資金|vốn (tiền cần dùng)
+keizai:資産|tài sản
+keizai:財産|của cải
+keizai:資本|tư bản, vốn góp
+keizai:不動産|bất động sản
+keizai:地価|giá đất
+keizai:財政|tài chính công
+keizai:国債|trái phiếu chính phủ
+keizai:増税|tăng thuế
+keizai:減税|giảm thuế
+keizai:紙幣|tờ tiền
+keizai:通貨|tiền tệ
+keizai:外貨|ngoại tệ
+keizai:原料|nguyên liệu
+keizai:原油|dầu thô
+keizai:燃料|nhiên liệu
+keizai:部品|linh kiện, phụ tùng
+keizai:輸送|vận chuyển
+keizai:物流|lưu thông hàng hóa
+keizai:小売|bán lẻ
+keizai:家計|chi tiêu gia đình
+keizai:貧困|sự nghèo khó
+keizai:格差|chênh lệch, khoảng cách
+keizai:先進国|nước phát triển
+keizai:発展|phát triển
+keizai:国際|quốc tế
+keizai:国内|trong nước
+keizai:海外|hải ngoại, nước ngoài
+keizai:進出|tiến vào (thị trường)
+keizai:負担|gánh nặng
+keizai:補助|hỗ trợ tiền
+keizai:補償|bồi thường
+keizai:規模|quy mô
+keizai:効率|hiệu suất
+keizai:高齢化|già hóa dân số
+keizai:上がる|tăng (giá, mức)
+keizai:下がる|giảm, hạ
+keizai:伸びる|tăng trưởng, dài ra
+keizai:売れる|bán được
+keizai:インフレ|lạm phát
+keizai:デフレ|giảm phát
+keizai:コスト|chi phí
+keizai:グローバル|toàn cầu
+keizai:落ち込む|sa sút, chán nản
+seiji:政治|chính trị
+seiji:政治家|chính trị gia
+seiji:政府|chính phủ
+seiji:国会|quốc hội
+seiji:議会|hội đồng
+seiji:議員|nghị sĩ
+seiji:首相|thủ tướng
+seiji:総理大臣|thủ tướng (tên đầy đủ)
+seiji:大臣|bộ trưởng
+seiji:大統領|tổng thống
+seiji:内閣|nội các
+seiji:知事|tỉnh trưởng
+seiji:市長|thị trưởng
+seiji:選挙|bầu cử
+seiji:投票|bỏ phiếu
+seiji:投票率|tỷ lệ đi bầu
+seiji:候補者|ứng cử viên
+seiji:立候補|ra ứng cử
+seiji:当選|trúng cử
+seiji:落選|thất cử
+seiji:演説|diễn thuyết
+seiji:政党|chính đảng
+seiji:与党|đảng cầm quyền
+seiji:野党|đảng đối lập
+seiji:多数決|biểu quyết theo đa số
+seiji:過半数|quá bán
+seiji:賛成|tán thành
+seiji:反対|phản đối
+seiji:意見|ý kiến
+seiji:議論|thảo luận
+seiji:討論|tranh luận
+seiji:主張|khẳng định, chủ trương
+seiji:批判|phê phán
+seiji:支持|ủng hộ
+seiji:世論|dư luận
+seiji:政策|chính sách
+seiji:改革|cải cách
+seiji:憲法|hiến pháp
+seiji:法律|luật pháp
+seiji:法案|dự luật
+seiji:条例|quy định địa phương
+seiji:改正|sửa đổi (luật)
+seiji:可決|thông qua
+seiji:否決|bác bỏ (dự luật)
+seiji:成立|được hình thành, ban hành
+seiji:廃止|bãi bỏ
+seiji:規制|hạn chế, quản chế
+seiji:禁止|cấm
+seiji:強制|ép buộc
+seiji:違法|phạm pháp
+seiji:合法|hợp pháp
+seiji:外交|ngoại giao
+seiji:条約|hiệp ước
+seiji:首脳|nguyên thủ, lãnh đạo
+seiji:会談|hội đàm
+seiji:同盟|liên minh
+seiji:協力|hợp tác
+seiji:国連|Liên Hợp Quốc
+seiji:領土|lãnh thổ
+seiji:国境|biên giới
+seiji:難民|người tị nạn
+seiji:移民|người di cư
+seiji:権利|quyền lợi, quyền
+seiji:義務|nghĩa vụ
+seiji:自由|tự do
+seiji:平等|bình đẳng
+seiji:人権|nhân quyền
+seiji:民主主義|chế độ dân chủ
+seiji:主義|chủ nghĩa, nguyên tắc
+seiji:差別|phân biệt đối xử
+seiji:平和|hòa bình
+seiji:戦争|chiến tranh
+seiji:軍隊|quân đội
+seiji:兵士|người lính
+seiji:武器|vũ khí
+seiji:首都|thủ đô
+seiji:国家|quốc gia
+seiji:国旗|quốc kỳ
+seiji:王|nhà vua
+seiji:天皇|Thiên hoàng
+seiji:独立|độc lập
+seiji:植民地|thuộc địa
+seiji:革命|cách mạng
+seiji:福祉|phúc lợi xã hội
+seiji:少子化|giảm tỷ lệ sinh
+seiji:裁判|xét xử, kiện
+seiji:裁判所|tòa án
+seiji:裁判官|thẩm phán
+seiji:弁護士|luật sư
+seiji:検事|công tố viên
+seiji:被告|bị cáo
+seiji:被害者|nạn nhân
+seiji:加害者|người gây hại
+seiji:証拠|chứng cứ
+seiji:証人|nhân chứng
+seiji:証言|lời khai làm chứng
+seiji:判決|phán quyết
+seiji:有罪|có tội
+seiji:無罪|vô tội
+seiji:罰金|tiền phạt
+seiji:罰|hình phạt
+seiji:刑|án phạt
+seiji:死刑|tử hình
+seiji:刑務所|nhà tù
+seiji:警察|cảnh sát (cơ quan)
+seiji:警察官|viên cảnh sát
+seiji:犯罪|tội phạm (hành vi)
+seiji:犯人|thủ phạm
+seiji:事件|vụ việc, vụ án
+seiji:泥棒|kẻ trộm
+seiji:強盗|cướp
+seiji:殺人|giết người
+seiji:詐欺|lừa đảo
+seiji:逮捕|bắt giữ
+seiji:捜査|điều tra (hình sự)
+seiji:訴訟|kiện tụng
+seiji:罪|tội lỗi
+seiji:公平|công bằng
+seiji:不正|gian lận
+seiji:汚職|tham nhũng
+seiji:辞任|từ chức
+seiji:任期|nhiệm kỳ
+seiji:訴える|kiện, tố
+seiji:認める|thừa nhận
+seiji:争う|tranh giành
+seiji:破る|phá vỡ, thất hứa
+seiji:盗む|ăn trộm
+seiji:殺す|giết
+seiji:デモ|biểu tình
+seiji:ストライキ|đình công
+seiji:スパイ|gián điệp
+seiji:テロ|khủng bố
+saigai:災害|thiên tai
+saigai:地震|động đất
+saigai:震度|cường độ rung
+saigai:震源|tâm chấn
+saigai:余震|dư chấn
+saigai:津波|sóng thần
+saigai:洪水|lũ lụt
+saigai:土砂崩れ|sạt lở đất
+saigai:雪崩|tuyết lở
+saigai:竜巻|lốc xoáy
+saigai:暴風|gió bão
+saigai:落雷|sét đánh
+saigai:浸水|ngập nước
+saigai:水害|thiệt hại do lũ
+saigai:火事|đám cháy
+saigai:火災|hỏa hoạn
+saigai:山火事|cháy rừng
+saigai:火|lửa
+saigai:煙|khói
+saigai:炎|ngọn lửa
+saigai:放火|cố ý phóng hỏa
+saigai:爆発|nổ
+saigai:避難|sơ tán
+saigai:避難所|nơi sơ tán
+saigai:避難経路|lối sơ tán
+saigai:訓練|diễn tập
+saigai:警報|báo động
+saigai:注意報|cảnh báo mức nhẹ
+saigai:速報|tin nhanh
+saigai:緊急|khẩn cấp
+saigai:非常|sự cố bất thường
+saigai:非常口|cửa thoát hiểm
+saigai:非常食|đồ ăn dự trữ khẩn cấp
+saigai:消火器|bình chữa cháy
+saigai:消火|dập lửa
+saigai:消防署|trạm cứu hỏa
+saigai:消防車|xe cứu hỏa
+saigai:消防士|lính cứu hỏa
+saigai:救助|cứu hộ
+saigai:救急箱|hộp sơ cứu
+saigai:応急手当|sơ cứu
+saigai:懐中電灯|đèn pin
+saigai:飲料水|nước uống
+saigai:断水|cắt nước
+saigai:被害|thiệt hại
+saigai:被災者|người gặp nạn
+saigai:被災地|vùng bị thiên tai
+saigai:復旧|khôi phục hoạt động
+saigai:復興|tái thiết
+saigai:支援|hỗ trợ
+saigai:募金|quyên tiền
+saigai:寄付|quyên tặng
+saigai:ボランティア|tình nguyện
+saigai:安全|an toàn
+saigai:無事|bình an vô sự
+saigai:安否|tin còn sống hay không
+saigai:防災|phòng chống thiên tai
+saigai:防犯|chống tội phạm
+saigai:備える|phòng bị cho
+saigai:備え|sự chuẩn bị sẵn
+saigai:注意|chú ý
+saigai:警告|lời cảnh cáo
+saigai:警戒|cảnh giác
+saigai:用心|đề phòng
+saigai:油断|chủ quan, lơ là
+saigai:点検|kiểm tra (máy móc)
+saigai:停止|sự dừng lại
+saigai:立入禁止|cấm vào
+saigai:警備|canh gác, bảo vệ
+saigai:警備員|nhân viên bảo vệ
+saigai:通報|trình báo
+saigai:伝言|lời nhắn
+saigai:行方不明|mất tích
+saigai:死者|người chết
+saigai:負傷者|người bị thương
+saigai:犠牲者|nạn nhân thiệt mạng
+saigai:生存者|người sống sót
+saigai:重傷|trọng thương
+saigai:軽傷|thương nhẹ
+saigai:衝突|va chạm
+saigai:墜落|rơi (máy bay)
+saigai:転落|ngã xuống từ trên cao
+saigai:転倒|té ngã
+saigai:感電|bị điện giật
+saigai:堤防|con đê
+saigai:耐震|chống động đất
+saigai:頑丈|chắc chắn, bền
+saigai:恐ろしい|khủng khiếp
+saigai:揺れる|rung, lắc
+saigai:崩れる|sụp đổ
+saigai:倒す|làm đổ
+saigai:燃える|cháy
+saigai:燃やす|đốt
+saigai:焼ける|bị cháy; chín
+saigai:溺れる|chết đuối, đuối nước
+saigai:埋まる|bị vùi lấp
+saigai:漏れる|rò rỉ
+saigai:助かる|được cứu, thoát nạn
+saigai:救う|cứu
+saigai:隠れる|trốn, nấp
+saigai:叫ぶ|kêu to, la
+saigai:襲う|tấn công
+saigai:サイレン|còi hụ
+saigai:ヘルメット|mũ bảo hiểm
+saigai:ロープ|dây thừng
+saigai:パニック|hoảng loạn
+saigai:ラジオ|đài, radio
+ryokou:旅行|chuyến du lịch
+ryokou:旅|cuộc hành trình
+ryokou:旅行者|người đi du lịch
+ryokou:旅行会社|công ty du lịch
+ryokou:旅費|chi phí đi lại, du lịch
+ryokou:費用|chi phí
+ryokou:旅館|quán trọ kiểu Nhật
+ryokou:民宿|nhà trọ gia đình
+ryokou:宿|chỗ trọ
+ryokou:宿泊|lưu trú qua đêm
+ryokou:ホテル|khách sạn
+ryokou:泊まる|ở lại qua đêm
+ryokou:泊める|cho ngủ lại
+ryokou:一泊|một đêm
+ryokou:日帰り|đi về trong ngày
+ryokou:満室|hết phòng
+ryokou:空室|phòng trống
+ryokou:空席|ghế trống
+ryokou:客室|phòng khách ở
+ryokou:露天風呂|bồn tắm ngoài trời
+ryokou:浴衣|yukata, kimono mùa hè
+ryokou:朝食|bữa sáng
+ryokou:夕食|bữa tối
+ryokou:郷土料理|món ăn địa phương
+ryokou:観光|tham quan
+ryokou:観光地|điểm du lịch
+ryokou:観光客|khách du lịch
+ryokou:名所|danh thắng
+ryokou:名物|đặc sản
+ryokou:見所|điểm đáng xem
+ryokou:景色|phong cảnh
+ryokou:風景|cảnh vật
+ryokou:眺め|tầm nhìn
+ryokou:夜景|cảnh đêm
+ryokou:世界遺産|di sản thế giới
+ryokou:遺跡|di tích
+ryokou:城|lâu đài
+ryokou:水族館|thủy cung
+ryokou:遊園地|công viên giải trí
+ryokou:展望台|đài quan sát
+ryokou:見学|tham quan học tập
+ryokou:見物|đi xem
+ryokou:出かける|đi ra ngoài
+ryokou:巡る|đi một vòng các nơi
+ryokou:訪れる|đến thăm
+ryokou:回る|quay quanh, đi vòng
+ryokou:航空券|vé máy bay
+ryokou:航空会社|hãng hàng không
+ryokou:空港|sân bay
+ryokou:国際線|chuyến bay quốc tế
+ryokou:国内線|chuyến bay nội địa
+ryokou:便|chuyến (bay, xe)
+ryokou:直行便|chuyến bay thẳng
+ryokou:搭乗|lên máy bay
+ryokou:搭乗口|cửa lên máy bay
+ryokou:搭乗券|thẻ lên máy bay
+ryokou:離陸|cất cánh
+ryokou:着陸|hạ cánh
+ryokou:欠航|hủy chuyến
+ryokou:時差|chênh lệch giờ
+ryokou:税関|hải quan
+ryokou:免税店|cửa hàng miễn thuế
+ryokou:往復|khứ hồi
+ryokou:片道|một chiều
+ryokou:行き先|nơi đến
+ryokou:船旅|đi tàu thủy
+ryokou:夜行バス|xe buýt đêm
+ryokou:団体|đoàn, nhóm
+ryokou:新婚旅行|tuần trăng mật
+ryokou:海外旅行|du lịch nước ngoài
+ryokou:一人旅|du lịch một mình
+ryokou:集合|tập trung
+ryokou:解散|giải tán
+ryokou:添乗員|trưởng đoàn du lịch
+ryokou:記念|kỷ niệm
+ryokou:撮影|quay phim, chụp ảnh
+ryokou:お土産|quà lưu niệm
+ryokou:葉書|bưu thiếp
+ryokou:絵葉書|bưu ảnh
+ryokou:荷造り|xếp hành lý
+ryokou:手荷物|hành lý xách tay
+ryokou:貴重品|đồ quý giá
+ryokou:忘れ物|đồ bỏ quên
+ryokou:預かる|giữ hộ
+ryokou:現地|tại chỗ, nơi đó
+ryokou:見送り|tiễn (danh từ)
+ryokou:見送る|tiễn đưa
+ryokou:迎え|sự đón
+ryokou:出迎える|ra đón
+ryokou:入場|vào cửa
+ryokou:入場料|phí vào cửa
+ryokou:開館|mở cửa (bảo tàng, thư viện)
+ryokou:休館日|ngày đóng cửa
+ryokou:混雑|đông đúc
+ryokou:有名|nổi tiếng
+ryokou:素晴らしい|tuyệt vời
+ryokou:チケット|vé
+ryokou:ツアー|tour trọn gói
+ryokou:ガイド|hướng dẫn viên
+ryokou:パンフレット|tờ giới thiệu
+ryokou:チェックイン|nhận phòng
+ryokou:チェックアウト|trả phòng
+ryokou:フロント|quầy lễ tân khách sạn
+ryokou:ロビー|sảnh
+ryokou:スーツケース|va-li
+ryokou:カメラ|máy ảnh
+bunka:文化|văn hóa
+bunka:行事|sự kiện
+bunka:年中行事|sự kiện thường niên
+bunka:祭り|lễ hội
+bunka:花火大会|hội pháo hoa
+bunka:神社|đền Thần đạo
+bunka:寺|chùa
+bunka:教会|nhà thờ
+bunka:神|thần
+bunka:神様|thần linh (kính trọng)
+bunka:仏|đức Phật
+bunka:仏像|tượng Phật
+bunka:大仏|tượng Phật khổng lồ
+bunka:仏教|Phật giáo
+bunka:神道|Thần đạo
+bunka:宗教|tôn giáo
+bunka:信仰|đức tin
+bunka:鳥居|cổng đền
+bunka:お守り|bùa may mắn
+bunka:お参り|đi lễ
+bunka:参拝|viếng đền chùa
+bunka:祈る|cầu nguyện
+bunka:祈り|lời cầu nguyện
+bunka:拝む|vái lạy
+bunka:願い事|điều ước
+bunka:新年|năm mới
+bunka:初詣|đi lễ đầu năm
+bunka:初日の出|bình minh đầu năm
+bunka:年賀状|thiệp chúc Tết
+bunka:お年玉|tiền lì xì
+bunka:餅|bánh dày mochi
+bunka:節分|Setsubun, ngày trước xuân
+bunka:豆まき|ném đậu đuổi quỷ
+bunka:鬼|con quỷ
+bunka:福|phúc
+bunka:ひな祭り|lễ búp bê cho bé gái
+bunka:人形|búp bê
+bunka:鯉のぼり|cờ cá chép
+bunka:七夕|lễ Thất tịch
+bunka:短冊|dải giấy ghi điều ước
+bunka:お盆|lễ Obon
+bunka:盆踊り|múa Bon
+bunka:墓参り|đi thăm mộ
+bunka:月見|ngắm trăng
+bunka:七五三|lễ mừng trẻ 3, 5, 7 tuổi
+bunka:成人式|lễ thành nhân
+bunka:お歳暮|quà cuối năm
+bunka:お中元|quà giữa năm
+bunka:太鼓|cái trống
+bunka:笛|cái sáo, còi
+bunka:琴|đàn koto
+bunka:三味線|đàn ba dây shamisen
+bunka:和服|trang phục Nhật
+bunka:帯|đai lưng kimono
+bunka:袴|quần hakama
+bunka:下駄|guốc gỗ
+bunka:草履|dép zori kiểu Nhật
+bunka:扇子|quạt xếp
+bunka:茶道|trà đạo
+bunka:茶室|phòng trà
+bunka:書道|thư pháp
+bunka:華道|hoa đạo
+bunka:生け花|bình hoa cắm nghệ thuật
+bunka:筆|bút lông
+bunka:墨|mực tàu
+bunka:掛け軸|tranh cuộn treo tường
+bunka:屏風|bình phong
+bunka:浮世絵|tranh khắc gỗ ukiyo-e
+bunka:折り紙|gấp giấy
+bunka:焼き物|đồ gốm
+bunka:陶器|đồ sành
+bunka:漆器|đồ sơn mài
+bunka:工芸品|đồ thủ công mỹ nghệ
+bunka:職人|thợ thủ công
+bunka:芸術|nghệ thuật
+bunka:芸術家|nghệ sĩ
+bunka:芸能|giới giải trí
+bunka:舞台|sân khấu
+bunka:俳優|diễn viên
+bunka:役者|diễn viên sân khấu
+bunka:観客|khán giả
+bunka:歌舞伎|kịch kabuki
+bunka:能|kịch Noh
+bunka:狂言|hài kịch kyogen
+bunka:落語|kể chuyện hài rakugo
+bunka:漫才|tấu hài đôi
+bunka:相撲|vật sumo
+bunka:俳句|thơ haiku
+bunka:短歌|thơ tanka
+bunka:和歌|thơ waka cổ
+bunka:詩|bài thơ
+bunka:詩人|nhà thơ
+bunka:物語|câu chuyện
+bunka:昔話|truyện cổ tích
+bunka:神話|thần thoại
+bunka:伝説|truyền thuyết
+bunka:古典|văn học cổ điển
+bunka:ことわざ|tục ngữ
+bunka:民謡|dân ca
+bunka:伝統|truyền thống
+bunka:伝統的|mang tính truyền thống
+bunka:習慣|thói quen, tập quán
+bunka:風習|phong tục địa phương
+bunka:作法|phép tắc
+bunka:礼儀|lễ phép
+bunka:儀式|nghi lễ
+bunka:縁起|điềm
+bunka:迷信|mê tín
+bunka:占い|bói toán
+bunka:国宝|quốc bảo
+bunka:文化財|tài sản văn hóa
+bunka:武士|võ sĩ
+bunka:侍|samurai
+bunka:刀|thanh kiếm
+bunka:将軍|tướng quân (shogun)
+bunka:忍者|ninja
+bunka:貴族|quý tộc
+bunka:江戸時代|thời Edo
+bunka:飾り|đồ trang trí
+bunka:招き猫|mèo thần tài
+bunka:庭園|khu vườn cảnh
+bunka:塔|ngọn tháp
+bunka:民族|dân tộc
+bunka:交流|giao lưu
+bunka:異文化|văn hóa khác biệt
+bunka:踊り|điệu múa
+bunka:踊る|nhảy múa
+bunka:伝わる|được truyền lại
+bunka:伝える|truyền đạt, nói
+bunka:受け継ぐ|kế thừa
+bunka:盛ん|thịnh hành, sôi nổi
+bunka:盛大|long trọng
+bunka:華やか|lộng lẫy
+bunka:神聖|thiêng liêng
+bunka:独特|độc đáo
+bunka:ハロウィン|Halloween
+bunka:バレンタインデー|ngày Valentine
+bunka:クリスマスツリー|cây thông Noel
+shumi:趣味|sở thích
+shumi:読書|việc đọc sách
+shumi:小説|tiểu thuyết
+shumi:小説家|tiểu thuyết gia
+shumi:作家|nhà văn
+shumi:漫画|truyện tranh
+shumi:雑誌|tạp chí
+shumi:歌|bài hát
+shumi:歌う|hát
+shumi:歌手|ca sĩ
+shumi:曲|bản nhạc
+shumi:作曲|sáng tác nhạc
+shumi:作詞|viết lời bài hát
+shumi:演奏|biểu diễn nhạc cụ
+shumi:演奏会|buổi hòa nhạc (nhạc cụ)
+shumi:楽器|nhạc cụ
+shumi:楽譜|bản ký âm
+shumi:合唱|hợp xướng
+shumi:指揮者|nhạc trưởng
+shumi:弾く|chơi (đàn)
+shumi:映画|phim điện ảnh
+shumi:監督|đạo diễn; huấn luyện viên
+shumi:主役|vai chính
+shumi:演劇|kịch nghệ
+shumi:演技|diễn xuất
+shumi:演じる|đóng vai
+shumi:劇場|nhà hát
+shumi:撮る|chụp, quay
+shumi:絵|bức tranh
+shumi:絵画|hội họa
+shumi:画家|họa sĩ
+shumi:描く|vẽ
+shumi:油絵|tranh sơn dầu
+shumi:水彩画|tranh màu nước
+shumi:彫刻|điêu khắc
+shumi:展覧会|triển lãm
+shumi:作品|tác phẩm
+shumi:鑑賞|thưởng thức (nghệ thuật)
+shumi:手芸|đồ thủ công kim chỉ
+shumi:編み物|đan len
+shumi:編む|đan, tết
+shumi:園芸|làm vườn
+shumi:陶芸|làm gốm
+shumi:釣り|câu cá (danh từ)
+shumi:釣る|câu (cá)
+shumi:散歩|đi dạo
+shumi:体操|tập thể dục nhịp điệu
+shumi:野球|bóng chày
+shumi:水泳|bơi lội
+shumi:卓球|bóng bàn
+shumi:柔道|judo
+shumi:剣道|kiếm đạo
+shumi:空手|karate
+shumi:弓道|bắn cung Nhật
+shumi:陸上|điền kinh; đất liền
+shumi:競技|môn thi đấu
+shumi:競技場|sân vận động
+shumi:球場|sân bóng chày
+shumi:球|quả bóng (ném, đánh)
+shumi:試合|trận đấu
+shumi:大会|giải đấu lớn
+shumi:選手|vận động viên
+shumi:選手権|giải vô địch
+shumi:審判|trọng tài
+shumi:応援|cổ vũ
+shumi:観戦|xem thi đấu
+shumi:勝つ|thắng
+shumi:負ける|thua
+shumi:勝ち|phần thắng
+shumi:負け|phần thua
+shumi:勝利|chiến thắng
+shumi:敗北|thất bại
+shumi:勝負|phân thắng thua
+shumi:引き分け|hòa
+shumi:逆転|lội ngược dòng
+shumi:優勝|vô địch
+shumi:決勝|chung kết
+shumi:得点|điểm ghi được
+shumi:新記録|kỷ lục mới
+shumi:賞|giải thưởng
+shumi:賞品|phần thưởng (hiện vật)
+shumi:金メダル|huy chương vàng
+shumi:拍手|vỗ tay
+shumi:参加|tham gia
+shumi:出場|ra thi đấu
+shumi:引退|giải nghệ
+shumi:活躍|thi đấu xuất sắc
+shumi:実力|thực lực
+shumi:初心者|người mới học
+shumi:上達|tiến bộ
+shumi:上手|giỏi
+shumi:下手|kém, vụng
+shumi:囲碁|cờ vây
+shumi:碁|cờ vây (gọi tắt)
+shumi:将棋|cờ tướng Nhật, shogi
+shumi:手品|ảo thuật
+shumi:遊び|trò chơi
+shumi:遊ぶ|chơi đùa
+shumi:収集|sưu tầm
+shumi:集める|gom, tập hợp
+shumi:投げる|ném
+shumi:打つ|đánh
+shumi:蹴る|đá
+shumi:滑る|trượt
+shumi:跳ぶ|nhảy
+shumi:潜る|lặn
+shumi:競う|thi đua
+shumi:会員|hội viên
+shumi:入会|vào hội
+shumi:娯楽|giải trí
+shumi:余暇|thời gian rảnh
+shumi:コンサート|buổi ca nhạc
+shumi:ピアノ|đàn piano
+shumi:ギター|đàn ghi-ta
+shumi:ダンス|khiêu vũ, nhảy
+shumi:スポーツ|thể thao
+shumi:サッカー|bóng đá
+shumi:テニス|quần vợt
+shumi:ジョギング|chạy bộ
+shumi:カラオケ|karaoke
+shumi:アニメ|phim hoạt hình
+shumi:ゲーム|trò chơi điện tử
+shumi:トランプ|bài tây
+shumi:パズル|trò ghép hình
+shumi:チーム|đội
+shumi:ルール|luật chơi
+shumi:ボール|trái bóng tròn
+shumi:ファン|người hâm mộ
+shumi:マラソン|chạy marathon
+shumi:登山|leo núi
+jouhou:情報|thông tin
+jouhou:新聞|báo giấy
+jouhou:新聞社|tòa soạn báo
+jouhou:朝刊|báo buổi sáng
+jouhou:夕刊|báo buổi chiều
+jouhou:記事|bài báo
+jouhou:記者|phóng viên
+jouhou:見出し|tiêu đề báo
+jouhou:編集|biên tập, dựng
+jouhou:編集者|biên tập viên
+jouhou:報道|đưa tin
+jouhou:取材|lấy tin, phỏng vấn
+jouhou:記者会見|họp báo
+jouhou:放送|phát sóng
+jouhou:放送局|đài phát thanh truyền hình
+jouhou:生放送|phát trực tiếp
+jouhou:再放送|phát lại
+jouhou:番組|chương trình (tivi)
+jouhou:司会者|người dẫn chương trình
+jouhou:視聴者|người xem tivi
+jouhou:視聴率|tỷ lệ người xem
+jouhou:録音|ghi âm
+jouhou:録画|ghi hình
+jouhou:画面|màn hình
+jouhou:映像|hình ảnh (phim)
+jouhou:動画|đoạn video
+jouhou:音声|âm thanh
+jouhou:字幕|phụ đề
+jouhou:広告|quảng cáo
+jouhou:宣伝|tuyên truyền, quảng bá
+jouhou:出版社|nhà xuất bản
+jouhou:出版|xuất bản
+jouhou:印刷|in ấn
+jouhou:週刊誌|tuần báo, tạp chí tuần
+jouhou:著者|tác giả sách
+jouhou:作者|người sáng tác
+jouhou:読者|độc giả
+jouhou:著作権|bản quyền
+jouhou:電子書籍|sách điện tử
+jouhou:電子|điện tử
+jouhou:携帯電話|điện thoại di động
+jouhou:携帯|mang theo; di động
+jouhou:電話|điện thoại, cuộc gọi
+jouhou:着信|cuộc gọi đến
+jouhou:留守番電話|hộp thư thoại
+jouhou:充電|sạc pin
+jouhou:充電器|cục sạc
+jouhou:圏外|ngoài vùng phủ sóng
+jouhou:通話|nói chuyện điện thoại
+jouhou:通信|liên lạc viễn thông
+jouhou:電波|sóng điện thoại
+jouhou:無線|không dây
+jouhou:検索|tìm kiếm
+jouhou:迷惑|sự làm phiền
+jouhou:迷惑メール|thư rác
+jouhou:個人情報|thông tin cá nhân
+jouhou:人工知能|trí tuệ nhân tạo
+jouhou:人工|nhân tạo
+jouhou:投稿|đăng bài
+jouhou:共有|dùng chung, chia sẻ
+jouhou:公開|công khai
+jouhou:入力|nhập (dữ liệu)
+jouhou:出力|xuất ra
+jouhou:変換|chuyển đổi
+jouhou:文字化け|lỗi phông chữ
+jouhou:削除|xóa
+jouhou:設定|cài đặt, đặt
+jouhou:接続|kết nối
+jouhou:電源|nguồn điện
+jouhou:起動|khởi động
+jouhou:再起動|khởi động lại
+jouhou:機能|chức năng
+jouhou:性能|tính năng, hiệu năng
+jouhou:機械|máy móc
+jouhou:機器|thiết bị
+jouhou:装置|bộ máy, cơ cấu
+jouhou:技術|kỹ thuật, công nghệ
+jouhou:故障|hỏng hóc
+jouhou:操作|thao tác
+jouhou:使用|sử dụng
+jouhou:利用|tận dụng, dùng
+jouhou:利用者|người sử dụng
+jouhou:発明|phát minh
+jouhou:最新|mới nhất
+jouhou:新製品|sản phẩm mới
+jouhou:流行|xu hướng, mốt
+jouhou:話題|chủ đề bàn tán
+jouhou:注目|sự quan tâm chú ý
+jouhou:掲載|đăng tải
+jouhou:掲示板|bảng thông báo
+jouhou:知らせ|tin báo
+jouhou:知らせる|báo cho biết
+jouhou:匿名|ẩn danh
+jouhou:本名|tên thật
+jouhou:真実|sự thật (chân tướng)
+jouhou:事実|sự việc có thật
+jouhou:嘘|lời nói dối
+jouhou:信用|tin cậy
+jouhou:引用|trích dẫn
+jouhou:複製|bản sao phục chế
+jouhou:侵入|đột nhập
+jouhou:防止|phòng tránh
+jouhou:監視|giám sát
+jouhou:送信|gửi đi (tin nhắn)
+jouhou:受信|nhận (tin, sóng)
+jouhou:転送|chuyển tiếp
+jouhou:返事|câu trả lời, hồi đáp
+jouhou:暗号|mật mã
+jouhou:手軽|tiện, dễ làm
+jouhou:流す|mở (nhạc), cho chảy
+jouhou:映る|hiện hình, phản chiếu
+jouhou:写す|chép lại
+jouhou:切れる|bị ngắt, đứt
+jouhou:消える|tắt, biến mất
+jouhou:ニュース|tin tức
+jouhou:マスコミ|giới truyền thông
+jouhou:アナウンサー|phát thanh viên
+jouhou:ドラマ|phim truyền hình
+jouhou:コマーシャル|quảng cáo truyền hình
+jouhou:チャンネル|kênh (tivi)
+jouhou:アンテナ|ăng-ten
+jouhou:インターネット|mạng internet
+jouhou:パソコン|máy tính cá nhân
+jouhou:スマートフォン|điện thoại thông minh
+jouhou:ソフト|phần mềm
+jouhou:アプリ|ứng dụng
+jouhou:パスワード|mật khẩu
+jouhou:メール|thư điện tử
+jouhou:サイト|trang web
+jouhou:ブログ|blog, nhật ký mạng
+jouhou:アドレス|địa chỉ (thư điện tử)
+jouhou:プリンター|máy in
+jouhou:キーボード|bàn phím
+jouhou:クリック|nhấp chuột
+jouhou:ダウンロード|tải xuống
+jouhou:ログイン|đăng nhập
+jouhou:データ|dữ liệu
+jouhou:ファイル|tệp tin
+fukushi:とても|rất
+fukushi:もっと|hơn nữa
+fukushi:もう|đã, rồi
+fukushi:まだ|vẫn còn, vẫn chưa
+fukushi:あまり|không… lắm
+fukushi:たくさん|nhiều
+fukushi:少し|một chút
+fukushi:多分|có lẽ
+fukushi:全部|tất cả
+fukushi:初めて|lần đầu tiên
+fukushi:また|lại
+fukushi:すぐに|ngay lập tức
+fukushi:だんだん|dần dần
+fukushi:必ず|nhất định, không quên
+fukushi:きっと|chắc chắn
+fukushi:特に|đặc biệt
+fukushi:とうとう|cuối cùng cũng
+fukushi:全然|hoàn toàn (không)
+fukushi:決して|tuyệt đối không
+fukushi:なるべく|càng… càng tốt
+fukushi:例えば|ví dụ
+fukushi:もし|nếu
+fukushi:大体|đại khái
+fukushi:ずいぶん|nhiều lắm, ra trò
+fukushi:ほとんど|hầu hết, gần như
+fukushi:ぜひ|rất mong, nhất định nên
+fukushi:しばらく|một lúc
+fukushi:非常に|vô cùng
+fukushi:まず|trước hết
+fukushi:やはり|quả nhiên
+fukushi:ちょうど|đúng, vừa đúng
+fukushi:なかなか|mãi (mà không)
+fukushi:急に|đột ngột
+fukushi:別に|không có gì đặc biệt
+fukushi:実は|thật ra
+fukushi:結局|rốt cuộc
+fukushi:いつか|một ngày nào đó
+fukushi:相変わらず|vẫn như mọi khi
+fukushi:徐々に|từ từ, từng bước
+fukushi:次第に|dần, mỗi lúc một
+fukushi:ふと|chợt
+fukushi:思わず|bất giác
+fukushi:つい|lỡ, không kìm được
+fukushi:わざと|cố ý
+fukushi:わざわざ|cất công
+fukushi:せっかく|đã mất công
+fukushi:一斉に|đồng loạt
+fukushi:一気に|một hơi
+fukushi:たちまち|chẳng mấy chốc
+fukushi:さっそく|liền, ngay (làm thử)
+fukushi:至急|khẩn cấp
+fukushi:直ちに|tức khắc
+fukushi:既に|đã (trang trọng)
+fukushi:かつて|đã từng, xưa kia
+fukushi:以前|trước đây
+fukushi:当分|tạm thời một thời gian
+fukushi:いずれ|sớm muộn gì
+fukushi:常に|luôn luôn
+fukushi:絶えず|không ngừng
+fukushi:しょっちゅう|suốt, hay
+fukushi:めったに|hiếm khi
+fukushi:少しも|chẳng… chút nào
+fukushi:まったく|hoàn toàn, thật sự
+fukushi:必ずしも|không hẳn
+fukushi:一切|tuyệt nhiên không
+fukushi:まさか|không ngờ, lẽ nào
+fukushi:おそらく|rất có thể
+fukushi:どうせ|đằng nào cũng
+fukushi:どうやら|có vẻ như
+fukushi:いわば|có thể nói là
+fukushi:いわゆる|cái gọi là
+fukushi:要するに|tóm lại
+fukushi:つまり|tức là
+fukushi:たとえ|dù cho
+fukushi:仮に|giả sử
+fukushi:まるで|cứ như là
+fukushi:せめて|ít nhất (mong muốn)
+fukushi:少なくとも|tối thiểu
+fukushi:多少|ít nhiều
+fukushi:わずか|chỉ vỏn vẹn
+fukushi:かなり|khá là
+fukushi:割と|cũng khá
+fukushi:比較的|tương đối
+fukushi:案外|không ngờ lại (khác dự đoán)
+fukushi:最も|nhất
+fukushi:極めて|cực kỳ
+fukushi:はるかに|hơn hẳn
+fukushi:ますます|càng ngày càng
+fukushi:一層|càng… hơn nữa
+fukushi:さらに|thêm nữa
+fukushi:ほぼ|gần (xong), hầu như
+fukushi:およそ|khoảng
+fukushi:せいぜい|nhiều nhất là
+fukushi:たった|chỉ có
+fukushi:主に|chủ yếu
+fukushi:単に|chỉ đơn giản là
+fukushi:偶然|tình cờ
+fukushi:たまたま|ngẫu nhiên đúng lúc
+fukushi:あいにく|thật không may
+fukushi:幸い|may mắn thay
+fukushi:どうしても|bằng mọi giá
+fukushi:何とか|bằng cách nào đó
+fukushi:なんとなく|không hiểu sao cứ thấy
+fukushi:なぜか|chẳng biết vì sao
+fukushi:いくら|dù… bao nhiêu
+fukushi:さすが|đúng là (xứng danh)
+fukushi:むしろ|đúng hơn là
+fukushi:かえって|ngược lại còn
+fukushi:逆に|theo chiều ngược lại
+fukushi:改めて|vào dịp khác
+fukushi:再び|một lần nữa
+fukushi:同時に|cùng lúc
+fukushi:互いに|lẫn nhau
+fukushi:それぞれ|mỗi người, từng cái
+fukushi:一人で|một mình
+fukushi:自ら|đích thân
+fukushi:直接|trực tiếp
+fukushi:勝手に|tự tiện
+fukushi:無理に|gượng ép
+fukushi:いちいち|từng tí một
+fukushi:ざっと|xem qua, lướt qua
+fukushi:とにかく|dù sao đi nữa
+fukushi:一旦|tạm (một lần)
+fukushi:とりあえず|trước mắt cứ
+fukushi:あらかじめ|từ trước
+fukushi:前もって|báo trước, sớm trước
+fukushi:事前に|trước khi việc diễn ra
+fukushi:今にも|sắp sửa… đến nơi
+fukushi:やがて|rồi sẽ
+fukushi:まもなく|sắp
+fukushi:ついに|rốt cục đã (có kết quả)
+fukushi:いよいよ|đã đến lúc
+fukushi:ようやく|mãi mới
+fukushi:いまだに|cho đến tận bây giờ
+fukushi:今さら|đến giờ này mới (muộn rồi)
+fukushi:そのうち|hôm nào đó
+fukushi:まさに|chính là
+fukushi:確かに|quả đúng là
+fukushi:当然|đương nhiên
+fukushi:もちろん|tất nhiên
+fukushi:本当に|thật lòng, thực sự
+fukushi:実際|trên thực tế
+fukushi:案の定|đúng như đã lo
+fukushi:果たして|liệu có thật
+fukushi:ひたすら|chỉ một mực
+fukushi:あえて|dám, chủ ý
+fukushi:大いに|hết mình, thật nhiều
+fukushi:大幅に|đáng kể, mạnh
+fukushi:若干|hơi, chút ít
+fukushi:しばしば|thường xuyên (trang trọng)
+fukushi:たびたび|nhiều lần
+fukushi:とりわけ|nhất là, hơn cả
+fukushi:次々と|lần lượt, liên tiếp
+fukushi:着々と|vững chắc từng bước
+fukushi:黙々と|lặng lẽ, cặm cụi
+fukushi:堂々と|đường hoàng, tự tin
+fukushi:一概に|(không thể) nói chung chung
+fukushi:一向に|mãi chẳng (thay đổi)
+fukushi:到底|không tài nào
+fukushi:さほど|không đến mức
+fukushi:ろくに|chẳng… cho tử tế
+fukushi:どうか|xin hãy (khẩn khoản)
+fukushi:よほど|hẳn là rất
+fukushi:いっそ|thà… cho xong
+fukushi:万一|lỡ chẳng may
+fukushi:もともと|vốn dĩ
+fukushi:そもそも|ngay từ đầu
+fukushi:とっさに|theo phản xạ
+fukushi:自然に|tự nhiên
+fukushi:こっそり|lén lút
+yoji:一石二鳥|một công đôi việc
+yoji:一挙両得|được cả đôi đường
+yoji:自業自得|tự làm tự chịu
+yoji:十人十色|mỗi người một ý
+yoji:一生懸命|hết sức mình
+yoji:四季折々|mùa nào cảnh nấy
+yoji:春夏秋冬|xuân hạ thu đông
+yoji:東西南北|đông tây nam bắc
+yoji:老若男女|già trẻ gái trai
+yoji:喜怒哀楽|hỉ nộ ái ố
+yoji:一期一会|cuộc gặp chỉ có một lần
+yoji:半信半疑|nửa tin nửa ngờ
+yoji:優柔不断|thiếu quyết đoán
+yoji:弱肉強食|cá lớn nuốt cá bé
+yoji:絶体絶命|đường cùng
+yoji:四苦八苦|khổ sở vật lộn
+yoji:七転八起|ngã bảy lần đứng dậy tám lần
+yoji:異口同音|mọi người như một
+yoji:以心伝心|hiểu nhau không cần lời
+yoji:意気投合|tâm đầu ý hợp
+yoji:意気消沈|ủ rũ, xuống tinh thần
+yoji:一致団結|đoàn kết một lòng
+yoji:一心不乱|chăm chú hết mức
+yoji:一部始終|toàn bộ đầu đuôi
+yoji:一喜一憂|lúc mừng lúc lo
+yoji:一進一退|lúc tiến lúc lùi
+yoji:一目瞭然|nhìn là thấy ngay
+yoji:一長一短|có cái hay cái dở
+yoji:一刻千金|mỗi khắc đáng ngàn vàng
+yoji:一朝一夕|một sớm một chiều
+yoji:千差万別|muôn hình muôn vẻ
+yoji:千載一遇|cơ hội ngàn năm có một
+yoji:前代未聞|chưa từng nghe thấy
+yoji:空前絶後|có một không hai
+yoji:前途多難|con đường phía trước đầy khó khăn
+yoji:大器晩成|tài năng nở muộn
+yoji:起死回生|cứu vãn từ cõi chết
+yoji:起承転結|mở, thừa, chuyển, kết
+yoji:公明正大|công bằng minh bạch
+yoji:臨機応変|tùy cơ ứng biến
+yoji:試行錯誤|thử rồi sai, sai rồi thử
+yoji:悪戦苦闘|chật vật chiến đấu
+yoji:支離滅裂|lộn xộn chẳng ra đâu vào đâu
+yoji:言語道断|không thể chấp nhận được
+yoji:無我夢中|quên hết mọi thứ
+yoji:用意周到|chuẩn bị chu đáo
+yoji:針小棒大|chuyện bé xé ra to
+yoji:単刀直入|đi thẳng vào vấn đề
+yoji:日進月歩|tiến bộ từng ngày
+yoji:温故知新|ôn cũ biết mới
+yoji:花鳥風月|phong hoa tuyết nguyệt
+yoji:完全無欠|hoàn hảo không tì vết
+yoji:危機一髪|trong gang tấc
+yoji:疑心暗鬼|đa nghi sinh sợ hãi
+yoji:因果応報|gieo nhân nào gặt quả nấy
+yoji:晴耕雨読|nắng cày mưa đọc sách
+yoji:山紫水明|non xanh nước biếc
+yoji:自給自足|tự cung tự cấp
+yoji:自画自賛|tự khen mình
+yoji:自暴自棄|buông xuôi bản thân
+yoji:質疑応答|phần hỏi đáp
+yoji:取捨選択|chọn lọc
+yoji:心機一転|làm lại từ đầu với tinh thần mới
+yoji:正々堂々|đàng hoàng quang minh
+yoji:誠心誠意|thành tâm thành ý
+yoji:適材適所|đúng người đúng việc
+yoji:徹頭徹尾|từ đầu đến cuối, triệt để
+yoji:電光石火|nhanh như chớp
+yoji:天真爛漫|hồn nhiên trong sáng
+yoji:波乱万丈|ba chìm bảy nổi
+yoji:八方美人|người muốn lấy lòng tất cả
+yoji:美辞麗句|lời hoa mỹ
+yoji:不眠不休|không ngủ không nghỉ
+yoji:付和雷同|a dua theo người khác
+yoji:暴飲暴食|ăn uống quá độ
+yoji:有名無実|hữu danh vô thực
+yoji:油断大敵|chủ quan là kẻ thù lớn
+yoji:理路整然|mạch lạc, logic
+yoji:我田引水|chỉ nghĩ lợi cho mình
+yoji:馬耳東風|nước đổ đầu vịt
+yoji:責任転嫁|đổ trách nhiệm cho người khác
+kanyouku:顔が広い|quen biết rộng
+kanyouku:口が軽い|không giữ được miệng
+kanyouku:口が堅い|kín miệng
+kanyouku:口が滑る|lỡ miệng
+kanyouku:口に合う|hợp khẩu vị
+kanyouku:口を出す|xen vào
+kanyouku:口を割る|khai ra
+kanyouku:開いた口が塞がらない|há hốc mồm
+kanyouku:耳が痛い|chột dạ vì bị nói trúng
+kanyouku:耳が遠い|nặng tai
+kanyouku:耳に入る|đến tai
+kanyouku:耳にたこができる|nghe đến phát chán
+kanyouku:耳を疑う|không tin vào tai mình
+kanyouku:耳を傾ける|lắng tai nghe
+kanyouku:目が高い|có mắt nhìn
+kanyouku:目がない|mê tít
+kanyouku:目が回る|hoa mắt chóng mặt
+kanyouku:目が覚める|tỉnh giấc
+kanyouku:目を通す|xem qua
+kanyouku:目を盗む|làm sau lưng ai
+kanyouku:目を引く|bắt mắt
+kanyouku:目と鼻の先|ngay sát bên
+kanyouku:目に入れても痛くない|cưng như trứng
+kanyouku:目の敵にする|coi như kẻ thù
+kanyouku:鼻が高い|nở mày nở mặt
+kanyouku:鼻にかける|vênh váo khoe khoang
+kanyouku:顔から火が出る|xấu hổ đỏ mặt tía tai
+kanyouku:顔を出す|ghé qua một chút
+kanyouku:顔に泥を塗る|bôi tro trát trấu vào mặt
+kanyouku:頭に来る|phát cáu
+kanyouku:頭が上がらない|không ngẩng đầu lên được (vì mang ơn)
+kanyouku:頭を下げる|cúi đầu xin lỗi
+kanyouku:頭を冷やす|bình tĩnh lại
+kanyouku:首を長くする|ngóng chờ
+kanyouku:首になる|bị đuổi việc
+kanyouku:首を突っ込む|chõ mũi vào
+kanyouku:首をかしげる|nghiêng đầu thắc mắc
+kanyouku:肩を持つ|bênh
+kanyouku:肩を落とす|rũ vai thất vọng
+kanyouku:肩の荷が下りる|trút được gánh nặng
+kanyouku:腕が上がる|tay nghề lên
+kanyouku:腕を磨く|rèn tay nghề
+kanyouku:手を貸す|giúp một tay
+kanyouku:手を借りる|nhờ giúp đỡ
+kanyouku:手を抜く|làm qua loa
+kanyouku:手に入れる|có được, giành được
+kanyouku:手が離せない|đang dở tay
+kanyouku:手が足りない|thiếu người
+kanyouku:手がかかる|tốn công chăm sóc
+kanyouku:手も足も出ない|bó tay
+kanyouku:喉から手が出る|thèm muốn cháy bỏng
+kanyouku:足が出る|vượt ngân sách
+kanyouku:足が棒になる|chân cứng đờ vì đi nhiều
+kanyouku:足を引っ張る|kéo chân người khác
+kanyouku:足を運ぶ|tự mình tìm đến
+kanyouku:足を洗う|rửa tay gác kiếm
+kanyouku:揚げ足を取る|bắt bẻ câu chữ
+kanyouku:腹が立つ|tức giận
+kanyouku:腹が減る|đói bụng
+kanyouku:腹を立てる|nổi nóng
+kanyouku:腹を割る|nói chuyện thật lòng
+kanyouku:胸を張る|ngẩng cao đầu
+kanyouku:胸がいっぱいになる|nghẹn ngào xúc động
+kanyouku:骨が折れる|tốn công sức
+kanyouku:気が合う|hợp tính
+kanyouku:気が短い|nóng tính
+kanyouku:気が長い|kiên nhẫn
+kanyouku:気が強い|cứng cỏi
+kanyouku:気が弱い|nhút nhát
+kanyouku:気がつく|nhận ra, để ý thấy
+kanyouku:気に入る|ưng ý
+kanyouku:気にする|bận tâm
+kanyouku:気になる|canh cánh trong lòng
+kanyouku:気が置けない|thân thiết, không cần giữ ý
+kanyouku:気が遠くなる|choáng váng muốn xỉu
+kanyouku:手に負えない|không trị nổi
+kanyouku:猫の手も借りたい|bận tối mắt, ai giúp cũng được
+kanyouku:猫の額|mảnh đất bé tí
+kanyouku:猫をかぶる|giả vờ hiền lành
+kanyouku:馬が合う|hợp cạ
+kanyouku:虫がいい|đòi hỏi quá đáng
+kanyouku:虫の知らせ|linh cảm
+kanyouku:水に流す|cho qua chuyện cũ
+kanyouku:水の泡|công cốc
+kanyouku:雲の上の人|người ở tầm quá cao
+kanyouku:氷山の一角|phần nổi của tảng băng
+kanyouku:火に油を注ぐ|đổ thêm dầu vào lửa
+kanyouku:棚に上げる|lờ đi lỗi của mình
+kanyouku:さじを投げる|bó tay chịu thua
+kanyouku:油を売る|la cà
+kanyouku:ごまをする|nịnh nọt
+kanyouku:白い目で見る|nhìn lạnh lùng, khinh miệt
+kanyouku:赤の他人|người hoàn toàn xa lạ
+kanyouku:一から十まで|từ A đến Z, từ đầu đến cuối
+kanyouku:二の足を踏む|chần chừ
+hantai:大きい|to, lớn
+hantai:小さい|nhỏ, bé
+hantai:高い|cao; đắt
+hantai:低い|thấp
+hantai:長い|dài
+hantai:短い|ngắn
+hantai:新しい|mới
+hantai:古い|cũ
+hantai:重い|nặng
+hantai:軽い|nhẹ
+hantai:広い|rộng
+hantai:狭い|hẹp, chật
+hantai:明るい|sáng; vui tươi
+hantai:暗い|tối
+hantai:暑い|nóng (thời tiết)
+hantai:寒い|lạnh (thời tiết)
+hantai:多い|nhiều
+hantai:少ない|ít
+hantai:強い|mạnh, khỏe
+hantai:弱い|yếu
+hantai:遠い|xa
+hantai:近い|gần
+hantai:厚い|dày
+hantai:薄い|mỏng; nhạt
+hantai:深い|sâu
+hantai:浅い|nông, cạn
+hantai:太い|to, đậm
+hantai:細い|mảnh, thon
+hantai:早い|sớm
+hantai:遅い|muộn; chậm
+hantai:硬い|cứng
+hantai:柔らかい|mềm
+hantai:易しい|dễ
+hantai:難しい|khó
+hantai:増える|tăng
+hantai:減る|giảm
+hantai:開ける|mở
+hantai:閉める|đóng
+hantai:始まる|bắt đầu
+hantai:終わる|kết thúc
+hantai:入る|đi vào
+hantai:出る|đi ra
+hantai:乗る|lên (xe)
+hantai:降りる|xuống (xe)
+hantai:起きる|dậy
+hantai:寝る|đi ngủ
+hantai:勝つ|thắng
+hantai:負ける|thua
+hantai:貸す|cho mượn
+hantai:借りる|mượn
+hantai:売る|bán
+hantai:買う|mua
+hantai:押す|đẩy
+hantai:引く|kéo
+hantai:笑う|cười
+hantai:泣く|khóc
+hantai:生まれる|được sinh ra
+hantai:死ぬ|chết
+hantai:覚える|ghi nhớ
+hantai:忘れる|quên
+hantai:拾う|nhặt
+hantai:捨てる|vứt
+hantai:太る|béo lên
+hantai:痩せる|gầy đi
+hantai:濡れる|bị ướt
+hantai:乾く|khô
+hantai:教える|dạy
+hantai:習う|học (từ thầy)
+hantai:集まる|tụ tập lại
+hantai:散る|tản ra
+hantai:治る|khỏi bệnh
+hantai:悪化する|trở nặng
+hantai:賛成|tán thành
+hantai:反対|phản đối
+hantai:安全|an toàn
+hantai:危険|nguy hiểm
+hantai:便利|tiện lợi
+hantai:不便|bất tiện
+hantai:原因|nguyên nhân
+hantai:結果|kết quả
+hantai:入学|nhập học
+hantai:卒業|tốt nghiệp
+hantai:出発|xuất phát
+hantai:到着|đến nơi
+hantai:結婚|kết hôn
+hantai:離婚|ly hôn
+hantai:成功|thành công
+hantai:失敗|thất bại
+hantai:輸出|xuất khẩu
+hantai:輸入|nhập khẩu
+hantai:増加|sự gia tăng
+hantai:減少|sự giảm sút
+hantai:開始|khai mạc, bắt đầu
+hantai:終了|bế mạc, kết thúc
+hantai:入院|nhập viện
+hantai:退院|xuất viện
+hantai:収入|thu nhập
+hantai:支出|chi tiêu
+hantai:需要|nhu cầu
+hantai:供給|nguồn cung
+hantai:生産|sản xuất
+hantai:消費|tiêu thụ
+hantai:出席|có mặt, tham dự
+hantai:欠席|vắng mặt
+hantai:許可|cho phép
+hantai:禁止|cấm
+hantai:権利|quyền
+hantai:義務|nghĩa vụ
+hantai:理想|lý tưởng
+hantai:現実|thực tế
+hantai:全体|toàn thể
+hantai:部分|phần
+hantai:多数|đa số
+hantai:少数|thiểu số
+hantai:自然|tự nhiên
+hantai:人工|nhân tạo
+hantai:平等|bình đẳng
+hantai:差別|phân biệt đối xử
+hantai:平和|hòa bình
+hantai:戦争|chiến tranh
+hantai:正常|bình thường
+hantai:異常|bất thường
+hantai:得意|có sở trường
+hantai:苦手|không giỏi, ngại
+hantai:上手|giỏi, khéo
+hantai:下手|kém, vụng
+hantai:建設|xây dựng
+hantai:破壊|phá hủy
+hantai:延長|kéo dài
+hantai:短縮|rút ngắn
+hantai:拡大|phóng to
+hantai:縮小|thu nhỏ
+hantai:上昇|bay lên, tăng lên
+hantai:下降|hạ xuống
+hantai:積極的|chủ động, tích cực
+hantai:消極的|thụ động
+hantai:具体的|cụ thể
+hantai:抽象的|trừu tượng
+hantai:主観的|chủ quan
+hantai:客観的|khách quan
+hantai:絶対的|tuyệt đối
+hantai:相対的|tương đối
+hantai:楽観的|lạc quan
+hantai:悲観的|bi quan
+hantai:単純|đơn giản
+hantai:複雑|phức tạp
+hantai:過去|quá khứ
+hantai:未来|tương lai
+hantai:都会|thành phố lớn
+hantai:田舎|nông thôn
+hantai:貯金|tiền tiết kiệm
+hantai:借金|nợ
+hantai:長所|điểm mạnh
+hantai:短所|điểm yếu
+hantai:味方|phe ta, đồng minh
+hantai:敵|kẻ địch
+hantai:黒字|có lãi, thặng dư
+hantai:赤字|lỗ, thâm hụt
+hantai:先輩|đàn anh, đàn chị
+hantai:後輩|đàn em
+hantai:上司|cấp trên
+hantai:部下|cấp dưới
+hantai:父親|cha, bố
+hantai:母親|mẹ
+hantai:夫|chồng
+hantai:妻|vợ
+hantai:加害者|người gây hại
+hantai:被害者|nạn nhân
+hantai:生産者|người sản xuất
+hantai:消費者|người tiêu dùng
+hantai:前半|nửa đầu
+hantai:後半|nửa sau
+hantai:最高|cao nhất; tuyệt nhất
+hantai:最低|thấp nhất; tệ nhất
+hantai:内側|phía trong
+hantai:外側|phía ngoài
+hantai:以上|trở lên
+hantai:以下|trở xuống
+hantai:有料|mất phí
+hantai:無料|miễn phí
+hantai:合格|đỗ
+hantai:不合格|trượt
+hantai:満足|hài lòng
+hantai:不満|bất mãn
+hantai:有利|có lợi
+hantai:不利|bất lợi
+hantai:有罪|có tội
+hantai:無罪|vô tội
+douon:機会|cơ hội
+douon:機械|máy móc
+douon:奇怪|kỳ quái
+douon:意外|bất ngờ
+douon:以外|ngoài, trừ
+douon:対象|đối tượng
+douon:対照|sự tương phản
+douon:対称|đối xứng
+douon:大賞|giải thưởng lớn nhất
+douon:関心|sự quan tâm
+douon:感心|khâm phục
+douon:歓心|lòng ưu ái
+douon:期間|thời gian (kéo dài)
+douon:機関|cơ quan; phương tiện
+douon:器官|cơ quan (cơ thể)
+douon:帰還|trở về (từ nhiệm vụ)
+douon:保証|bảo hành, bảo đảm
+douon:保障|bảo đảm an ninh
+douon:補償|bồi thường
+douon:追求|theo đuổi
+douon:追及|truy cứu
+douon:追究|nghiên cứu tìm hiểu
+douon:解放|giải phóng, thả ra
+douon:開放|mở cửa cho mọi người
+douon:快方|đỡ bệnh
+douon:介抱|chăm sóc (người ốm)
+douon:感情|cảm xúc
+douon:勘定|tính tiền
+douon:環状|hình vòng tròn
+douon:習慣|thói quen
+douon:週間|tuần
+douon:週刊|(báo) ra hằng tuần
+douon:自信|sự tự tin
+douon:自身|bản thân
+douon:地震|động đất
+douon:時期|thời kỳ, mùa
+douon:時機|thời điểm thích hợp
+douon:次期|nhiệm kỳ tới
+douon:磁気|từ tính
+douon:支持|ủng hộ
+douon:指示|chỉ dẫn
+douon:私事|chuyện riêng
+douon:事態|tình hình, sự thể
+douon:辞退|từ chối, rút lui
+douon:字体|kiểu chữ
+douon:制作|sáng tác, làm (tác phẩm)
+douon:政策|chính sách
+douon:製作|chế tạo
+douon:以前|trước đây
+douon:依然|vẫn như cũ
+douon:異常|bất thường
+douon:以上|trở lên
+douon:委譲|chuyển giao quyền
+douon:過程|quá trình
+douon:家庭|gia đình
+douon:仮定|giả định
+douon:課程|khóa học
+douon:公園|công viên
+douon:講演|bài nói chuyện
+douon:公演|buổi biểu diễn
+douon:後援|bảo trợ
+douon:行動|hành động
+douon:講堂|hội trường
+douon:公道|đường công cộng
+douon:高度|độ cao; trình độ cao
+douon:硬度|độ cứng
+douon:最後|cuối cùng
+douon:最期|phút lâm chung
+douon:自動|tự động
+douon:児童|trẻ em, học sinh nhỏ
+douon:人工|nhân tạo
+douon:人口|dân số
+douon:成長|sự trưởng thành
+douon:清聴|sự lắng nghe của quý vị
+douon:正確|chính xác
+douon:性格|tính cách
+douon:移動|di chuyển
+douon:異動|chuyển công tác
+douon:異同|điểm khác nhau
+douon:回答|trả lời (khảo sát)
+douon:解答|lời giải
+douon:解凍|rã đông
+douon:怪盗|siêu trộm bí ẩn
+douon:競争|cạnh tranh
+douon:競走|chạy đua
+douon:公正|công bằng
+douon:構成|cấu trúc
+douon:後世|đời sau
+douon:更生|cải tạo, làm lại cuộc đời
+douon:想像|tưởng tượng
+douon:創造|sáng tạo ra
+douon:特長|ưu điểm nổi bật
+douon:特徴|đặc điểm
+douon:非常|khẩn cấp
+douon:非情|vô tình, tàn nhẫn
+douon:不信|mất lòng tin
+douon:不審|đáng ngờ
+douon:不振|đình trệ, ế ẩm
+douon:腐心|dốc hết tâm sức
+douon:用意|chuẩn bị
+douon:容易|dễ dàng
+douon:予知|dự đoán trước
+douon:余地|chỗ (để nghi ngờ…)
+douon:独創|độc đáo
+douon:独走|dẫn đầu cách biệt
+douon:独奏|độc tấu
+douon:適性|năng khiếu phù hợp
+douon:適正|hợp lý, đúng mức
+douon:確信|tin chắc
+douon:核心|cốt lõi
+douon:革新|đổi mới
+douon:司会|người dẫn chương trình
+douon:視界|tầm nhìn
+douon:歯科医|nha sĩ
+douon:支店|chi nhánh
+douon:視点|góc nhìn
+douon:受賞|đoạt giải
+douon:受章|nhận huân chương
+doukun:暑い|nóng (thời tiết)
+doukun:熱い|nóng (chạm vào)
+doukun:厚い|dày
+doukun:早い|sớm
+doukun:速い|nhanh
+doukun:計る|đo (thời gian)
+doukun:測る|đo (độ dài, độ sâu)
+doukun:量る|cân
+doukun:図る|tìm cách, phấn đấu
+doukun:直す|sửa
+doukun:治す|chữa bệnh
+doukun:取る|lấy
+doukun:撮る|chụp (ảnh)
+doukun:採る|hái; tuyển (người)
+doukun:捕る|bắt
+doukun:初め|đầu (thời kỳ)
+doukun:始め|sự bắt đầu
+doukun:泣く|khóc
+doukun:鳴く|kêu, hót
+doukun:帰る|về nhà
+doukun:返る|được trả lại
+doukun:変える|thay đổi
+doukun:代える|thay thế, dùng thay
+doukun:会う|gặp
+doukun:合う|vừa, hợp
+doukun:遭う|gặp phải (điều xấu)
+doukun:暖かい|ấm áp (thời tiết)
+doukun:温かい|ấm nóng; nhân hậu
+doukun:開ける|mở
+doukun:空ける|nhường, để trống
+doukun:明ける|(trời) sáng; sang (năm mới)
+doukun:上がる|tăng lên
+doukun:揚がる|chín (trong dầu)
+doukun:着る|mặc
+doukun:切る|cắt
+doukun:聞く|nghe; hỏi
+doukun:聴く|lắng nghe
+doukun:効く|có tác dụng
+doukun:利く|nhạy, hoạt động tốt
+doukun:立つ|đứng dậy
+doukun:建つ|được xây
+doukun:断つ|cắt đứt; từ bỏ
+doukun:経つ|trôi qua (thời gian)
+doukun:着く|đến nơi
+doukun:付く|dính, bám vào
+doukun:就く|nhận (chức)
+doukun:突く|đâm, chọc
+doukun:昇る|mọc (mặt trời)
+doukun:登る|leo (núi)
+doukun:上る|lên tới (con số)
+doukun:住む|sống (ở đâu)
+doukun:済む|xong
+doukun:澄む|trong lại, trong trẻo
+doukun:写す|chép lại
+doukun:移す|dời chỗ
+doukun:映す|soi, phản chiếu; chiếu
+doukun:送る|gửi
+doukun:贈る|tặng
+doukun:起こす|đánh thức
+doukun:興す|gây dựng (sự nghiệp)
+doukun:押す|nhấn, đẩy
+doukun:推す|đề cử
+doukun:降りる|xuống (xe)
+doukun:下りる|hạ xuống
+doukun:折る|gấp; bẻ gãy
+doukun:織る|dệt
+doukun:飼う|nuôi (thú)
+doukun:買う|mua
+doukun:掛ける|treo; đeo (kính)
+doukun:欠ける|bị mẻ; thiếu
+doukun:駆ける|phi, chạy nhanh
+doukun:賭ける|đặt cược
+doukun:努める|cố gắng
+doukun:勤める|làm việc cho
+doukun:務める|đảm nhận (vai trò)
+doukun:伸びる|cao lên, dài ra
+doukun:延びる|bị hoãn; kéo dài
+doukun:離れる|rời xa
+doukun:放れる|tuột ra, thoát ra
+doukun:破れる|bị rách
+doukun:敗れる|bị đánh bại
+doukun:分かれる|chia nhánh, tách ra
+doukun:別れる|chia tay
+doukun:供える|cúng, dâng
+doukun:備える|phòng bị
+doukun:訪ねる|đến thăm
+doukun:尋ねる|hỏi thăm
+doukun:超える|vượt quá (số lượng)
+doukun:越える|băng qua, vượt qua
+doukun:肥える|béo tốt; màu mỡ
+doukun:覚める|tỉnh giấc
+doukun:冷める|nguội đi
+doukun:痛む|đau
+doukun:傷む|hỏng, ôi
+doukun:悼む|thương tiếc
+doukun:現れる|hiện ra
+doukun:表れる|lộ ra, biểu lộ
+doukun:皮|vỏ, da
+doukun:革|da thuộc
+doukun:川|sông
+doukun:橋|cầu
+doukun:箸|đũa
+doukun:端|mép, rìa
+doukun:花|hoa
+doukun:鼻|mũi, vòi
+doukun:葉|lá
+doukun:歯|răng
+doukun:刃|lưỡi dao
+doukun:日|ngày; mặt trời
+doukun:火|lửa
+doukun:灯|ánh đèn
+doukun:紙|giấy
+doukun:髪|tóc
+doukun:神|thần
+doukun:雨|mưa
+doukun:飴|kẹo cứng
+doukun:柔らかい|mềm mại
+doukun:軟らかい|nhão, mềm (đất, cơm)
+doukun:固い|vững chắc
+doukun:硬い|cứng (như đá)
+doukun:堅い|kín đáo, đáng tin; chặt
+doukun:収める|cất vào; đạt được
+doukun:納める|nộp (thuế)
+doukun:治める|cai trị
+doukun:修める|học thành thạo
+doukun:指す|chỉ (vào)
+doukun:刺す|đốt; đâm
+doukun:差す|giương (ô)
+doukun:挿す|cắm vào
+doukun:引く|kéo
+doukun:弾く|chơi (đàn)
+doukun:吹く|thổi
+doukun:拭く|lau
+doukun:噴く|phun
+p:銀|bạc
+p:行|đi; tiến hành
+p:郵便|bưu chính
+p:局|cục, sở
+p:図|hình vẽ, sơ đồ
+p:館|nhà lớn, quán
+p:園|vườn
+p:映画|phim ảnh
+p:美術|mỹ thuật
+p:動物|động vật
+p:喫茶|uống trà
+p:市|thành phố
+p:役所|cơ quan nhà nước
+p:番|lượt; số
+p:警察|cảnh sát
+p:署|sở, đồn
+p:博|uyên bác
+p:物|đồ vật
+p:建|xây
+p:街|phố
+p:住宅|nhà ở
+p:繁華|sầm uất
+p:駅|nhà ga
+p:前|trước
+p:住|cư trú
+p:都|kinh đô
+p:田|ruộng lúa
+p:舎|nhà trọ, tòa nhà
+p:郊|ngoại ô
+p:外|bên ngoài
+p:屋|nhà; cửa hàng
+p:地|đất
+p:口|miệng, cửa
+p:差|chênh lệch
+p:点|điểm
+p:信|tin; tín hiệu
+p:号|số hiệu
+p:横|bề ngang
+p:断|cắt đứt
+p:歩|đi bộ
+p:道|đường
+p:車|xe, bánh xe
+p:橋|cầu
+p:路|lộ, tuyến đường
+p:大|to
+p:踏|giẫm
+p:広|rộng
+p:噴|phun
+p:水|nước
+p:看|nhìn, trông
+p:板|tấm ván, bảng
+p:標|mốc, dấu
+p:識|nhận biết
+p:灯|đèn
+p:近|gần
+p:遠|xa
+p:回|quay
+p:突|đâm
+p:止|dừng
+p:方|phương hướng
+p:向|hướng về
+p:右|bên phải
+p:折|gập, rẽ
+p:左|bên trái
+p:直|thẳng
+p:目的|mục đích
+p:者|người
+p:一方|một phía
+p:徐|từ từ
+p:迂|vòng vèo
+p:電|điện
+p:自|tự mình
+p:動|chuyển động
+p:飛|bay
+p:機|máy
+p:鉄|sắt
+p:幹|thân, chính
+p:線|đường kẻ, tuyến
+p:特|đặc biệt
+p:急|gấp, nhanh
+p:各|mỗi
+p:停|đình, ngừng
+p:符|thẻ, ký hiệu
+p:券|vé
+p:改|xem xét; sửa đổi
+p:札|thẻ, tấm vé
+p:乗|lên xe, cưỡi
+p:換|đổi
+p:終|kết thúc
+p:始|bắt đầu
+p:表|bảng biểu
+p:運|vận chuyển
+p:賃|tiền phí, tiền công
+p:金|tiền, vàng
+p:満|đầy
+p:内|bên trong
+p:両|cả hai; (đếm toa tàu)
+p:優先|ưu tiên
+p:席|chỗ ngồi
+p:指定|chỉ định
+p:自由|tự do
+p:留|lưu lại
+p:精|tinh, kỹ
+p:到|tới
+p:着|đến nơi
+p:延|kéo dài, hoãn
+p:免|miễn, cho phép
+p:許|cho phép
+p:渋|chậm trễ; chát
+p:滞|ứ đọng
+p:駐|đóng tại, đỗ
+p:輪|bánh xe, vòng
+p:高|cao
+p:速|nhanh
+p:故|sự cố; lý do
+p:違|khác, vi phạm
+p:反|chống lại
+p:度|mức độ
+p:過|vượt qua
+p:機関|cơ quan, hệ thống
+p:便|thuận tiện
+p:不|không
+p:食|ăn, thức ăn
+p:飲|uống
+p:理|lý, sắp đặt
+p:野|cánh đồng
+p:菜|rau
+p:果|quả, kết quả
+p:牛|bò
+p:肉|thịt
+p:豚|lợn
+p:鶏|gà
+p:飯|cơm
+p:豆|đậu
+p:小麦|lúa mì
+p:粉|bột
+p:調|điều chỉnh
+p:味|vị
+p:砂|cát
+p:糖|đường (ngọt)
+p:醤|nước tương, đồ lên men
+p:油|dầu
+p:噌|(chỉ dùng trong từ miso)
+p:乳|sữa
+p:紅|đỏ thẫm
+p:茶|trà
+p:緑|xanh lá
+p:酒|rượu
+p:菓子|bánh kẹo
+p:和|thuộc Nhật; hòa hợp
+p:腐|thối, lên men
+p:漬|ngâm, muối
+p:身|thân thể
+p:根|rễ
+p:冷|lạnh
+p:凍|đông cứng
+p:材|vật liệu
+p:栄|thịnh vượng
+p:養|nuôi dưỡng
+p:昼|buổi trưa, ban ngày
+p:晩|buổi tối
+p:堂|sảnh, hội trường
+p:弁|phân biệt
+p:洋|phương Tây; đại dương
+p:献|dâng
+p:立|đứng, dựng
+p:見|thấy
+p:一|một
+p:盛|đơm đầy
+p:放題|thoải mái không hạn chế
+p:割|chia
+p:勘|xem xét
+p:腹|bụng
+p:空|trống rỗng; bầu trời
+p:欲|ham muốn
+p:乾|khô, cạn
+p:杯|chén, ly
+p:居|ở, có mặt
+p:炊|nấu (cơm)
+p:持|cầm, có
+p:帰|trở về
+p:試|thử
+p:好|thích
+p:嫌|ghét
+p:中|ở giữa, trong
+p:毒|chất độc
+p:賞|khen thưởng
+p:限|giới hạn
+p:保|giữ gìn
+p:存|tồn tại
+p:甘|ngọt
+p:辛|cay
+p:湯|nước nóng
+p:台|bệ, giá đỡ
+p:皿|cái đĩa
+p:碗|cái bát
+p:箸|đũa
+p:包|bọc; bếp
+p:丁|thợ
+p:器|đồ đựng, dụng cụ
+p:蔵|cất giữ
+p:電子|điện tử
+p:筒|ống
+p:缶|lon, hộp thiếc
+p:詰|nhồi, đóng
+p:鮮|tươi
+p:苦|đắng, khổ
+p:得|được, có lợi
+p:意|ý
+p:簡|ngắn gọn
+p:単|đơn
+p:玄|thâm sâu, đen
+p:関|cửa ải
+p:間|khoảng giữa, gian
+p:寝|ngủ
+p:室|phòng
+p:浴|tắm
+p:洗|rửa
+p:斎|phòng học
+p:廊|hành lang
+p:階|tầng
+p:段|bậc
+p:天|trời, trần
+p:井|cái giếng
+p:押|đẩy
+p:障|cản trở
+p:子|con; (hậu tố danh từ)
+p:置|đặt
+p:戸|cửa; (đếm nhà)
+p:団|đoàn, nhóm
+p:取|lấy
+p:家|nhà, gia đình
+p:具|dụng cụ
+p:棚|kệ
+p:布|vải
+p:毛|lông, tóc
+p:座|ngồi
+p:気|khí, tinh thần
+p:球|quả bóng
+p:池|cái ao
+p:照|chiếu sáng
+p:明|sáng
+p:暖|ấm
+p:房|buồng
+p:扇|cái quạt
+p:風|gió
+p:濯|giặt giũ
+p:掃|quét
+p:除|loại bỏ
+p:花|hoa
+p:瓶|chai, lọ
+p:雑|lẫn lộn, linh tinh
+p:巾|khăn
+p:剤|thuốc, chất
+p:蛇|rắn
+p:整|sắp xếp
+p:裁|cắt (vải)
+p:縫|may
+p:守|canh giữ
+p:模様|hoa văn, dáng vẻ
+p:替|thay
+p:節|tiết chế
+p:粗|thô
+p:分|phân chia
+p:別|tách riêng
+p:収|thu vào
+p:敷|trải
+p:光|ánh sáng
+p:熱|sức nóng
+p:管|quản lý; ống
+p:越|vượt
+p:騒|ồn ào
+p:音|âm thanh
+p:日|mặt trời, ngày
+p:清|trong sạch
+p:潔|sạch
+p:快|dễ chịu
+p:適|thích hợp
+p:丈|chiều cao; chắc
+p:夫|chồng, đàn ông
+p:邪|gian tà
+p:魔|ma quỷ
+p:族|họ, bộ tộc
+p:親|cha mẹ; thân
+p:父|cha
+p:母|mẹ
+p:供|đi theo; (trong từ kodomo)
+p:息|hơi thở; con
+p:兄|anh trai
+p:弟|em trai
+p:姉|chị gái
+p:妹|em gái
+p:婦|phụ nữ, vợ
+p:主|chủ, chính
+p:奥|bên trong sâu
+p:祖|tổ tiên
+p:戚|họ hàng
+p:男|đàn ông, nam
+p:女|phụ nữ, nữ
+p:次|tiếp theo
+p:末|cuối
+p:双|đôi
+p:坊|cậu bé; sư
+p:孫|cháu
+p:義|chính nghĩa, bổn phận
+p:実|thật; quả
+p:郷|quê hương
+p:庭|sân vườn
+p:核|hạt nhân, lõi
+p:世|đời, thế gian
+p:代|thời đại
+p:友|bạn
+p:達|(số nhiều); đạt tới
+p:恋|tình yêu
+p:知|biết
+p:他|khác
+p:仲|quan hệ
+p:彼|anh ấy
+p:関係|liên quan
+p:付|gắn vào
+p:初|đầu tiên
+p:対|đối diện
+p:情|tình cảm
+p:愛|yêu thương
+p:頼|nhờ cậy
+p:尊|tôn trọng, quý
+p:敬|kính
+p:喧|ầm ĩ
+p:嘩|huyên náo
+p:束|bó
+p:紹|giới thiệu, nối
+p:介|làm trung gian
+p:挨|chen sát
+p:拶|ép sát
+p:握|nắm
+p:話|nói chuyện, truyện
+p:冗|thừa
+p:悪|xấu
+p:秘|ẩn giấu
+p:密|bí mật, dày đặc
+p:誤|nhầm
+p:嫉|đố kỵ
+p:妬|ghen
+p:恩|ơn
+p:片|một bên
+p:思|nghĩ, cảm thấy
+p:結|buộc
+p:婚|hôn nhân
+p:式|nghi lễ
+p:離|xa rời
+p:再|lại
+p:妊|có thai
+p:娠|thai nghén
+p:誕|sinh ra
+p:育|nuôi lớn
+p:児|trẻ nhỏ
+p:成|trở thành
+p:老|già
+p:青|xanh; trẻ
+p:若|trẻ
+p:少|ít
+p:独|một mình
+p:護|bảo vệ
+p:葬|chôn cất
+p:遺|để lại
+p:贈|tặng
+p:祝|chúc mừng
+p:背|lưng
+p:筋|gân, cơ
+p:皮|da, vỏ
+p:膚|làn da
+p:血|máu
+p:液|chất lỏng
+p:心|trái tim, tâm
+p:臓|nội tạng
+p:肝|gan
+p:神|thần
+p:体|cơ thể
+p:重|nặng
+p:温|ôn, ấm
+p:力|sức lực
+p:質|chất
+p:視|nhìn vào
+p:圧|áp lực
+p:呼|gọi; thở ra
+p:吸|hít vào
+p:寿|sống lâu
+p:命|sinh mệnh
+p:病|bệnh
+p:鼻|mũi
+p:頭|đầu
+p:痛|đau
+p:吐|nôn, nhổ
+p:痢|kiết lỵ, tiêu chảy
+p:怪|kỳ quái, đáng ngờ
+p:我|tôi, bản ngã
+p:傷|vết thương
+p:骨|xương
+p:捻|xoắn
+p:挫|gãy, bong gân
+p:虫|côn trùng
+p:歯|răng
+p:症|triệu chứng
+p:肺|phổi
+p:炎|ngọn lửa; viêm
+p:尿|nước tiểu
+p:認|nhận ra, công nhận
+p:脳|não
+p:卒|đột ngột; xong
+p:状|tình trạng
+p:感|cảm nhận
+p:染|nhuộm, lây
+p:院|viện
+p:医|y học
+p:師|thầy, chuyên gia
+p:患|mắc bệnh
+p:科|khoa
+p:眼|mắt, nhãn
+p:小|nhỏ
+p:救|cứu
+p:薬|thuốc
+p:錠|viên thuốc; ổ khóa
+p:副|phó, phụ
+p:処|nơi; xử lý
+p:箋|mảnh giấy
+p:射|bắn, tiêm
+p:滴|giọt
+p:術|kỹ thuật, nghệ thuật
+p:麻|cây gai; tê
+p:酔|say
+p:診|khám
+p:察|quan sát, đoán
+p:検|kiểm tra
+p:査|điều tra
+p:健康|sức khỏe
+p:治|chữa khỏi
+p:療|điều trị
+p:舞|múa
+p:帯|dây lưng, dải
+p:鏡|gương
+p:睡|giấc ngủ
+p:眠|ngủ, buồn ngủ
+p:防|phòng ngừa
+p:復|trở lại
+p:労|lao động
+p:禁|cấm
+p:煙|khói
+p:元|nguồn gốc
+p:健|khỏe mạnh
+p:康|yên ổn, khỏe
+p:敏|nhanh nhạy
+p:平|bằng phẳng, yên bình
+p:無|không có
+p:今|bây giờ
+p:昨|trước, hôm qua
+p:夕|chiều tối
+p:午|chính ngọ
+p:正|đúng
+p:深|sâu
+p:四|bốn
+p:七|bảy
+p:九|chín
+p:二|hai
+p:三|ba
+p:五|năm (số)
+p:六|sáu
+p:八|tám
+p:十|mười
+p:歳|tuổi
+p:曜|thứ (trong tuần)
+p:土|đất
+p:週|tuần
+p:晦|ngày cuối tháng
+p:旬|mười ngày
+p:来|đến
+p:去|rời đi
+p:毎|mỗi, hằng
+p:程|mức độ, lịch trình
+p:了|hoàn thành
+p:現|hiện ra, hiện tại
+p:未|chưa
+p:将|sắp; tướng
+p:最|nhất
+p:翌|kế tiếp (ngày, năm)
+p:紀|kỷ, thời đại
+p:半|một nửa
+p:季|mùa
+p:瞬|chớp mắt
+p:々|dấu lặp chữ
+p:然|như vậy
+p:永|vĩnh viễn
+p:頻|thường xuyên
+p:繁|dày đặc, phồn vinh
+p:確|chắc chắn
+p:買|mua
+p:値|giá trị
+p:価|giá cả
+p:格|tư cách, tiêu chuẩn
+p:額|số tiền; trán
+p:税|thuế
+p:込|bao gồm, đi vào
+p:抜|rút ra, bỏ
+p:消|tắt, biến mất
+p:領|nhận; lãnh thổ
+p:返|trả lại
+p:送|gửi
+p:数|con số
+p:財|tài sản
+p:銭|đồng tiền
+p:硬|cứng
+p:貨|tiền tệ; hàng hóa
+p:釣|câu cá; tiền thối
+p:帳|sổ
+p:暗|tối, ngầm
+p:証|bằng chứng
+p:振|vung, chuyển
+p:貯|để dành
+p:預|gửi giữ
+p:借|vay, mượn
+p:済|xong, thanh toán
+p:払|trả tiền
+p:遣|chi, dùng
+p:有|có
+p:百|trăm
+p:販|buôn bán
+p:列|hàng, dãy
+p:閉|đóng
+p:古|cũ
+p:偽|giả
+p:種|loại; hạt giống
+p:配|phân phát
+p:宅|tư gia
+p:荷|hành lý, hàng
+p:装|trang phục, trang bị
+p:駄|vô ích; chở
+p:服|quần áo
+p:靴|giày
+p:帽|mũ
+p:袋|túi
+p:指|ngón tay
+p:贅|thừa thãi
+p:沢|dồi dào; đầm lầy
+p:貧|nghèo
+p:乏|thiếu thốn
+p:安|rẻ; yên ổn
+p:派|phe, nhánh
+p:候|thời tiết; dấu hiệu
+p:湿|ẩm
+p:低|thấp
+p:降|rơi, xuống
+p:率|tỷ lệ
+p:太|to, béo
+p:陽|thái dương, nắng
+p:晴|trời quang
+p:曇|trời mây
+p:雨|mưa
+p:豪|hào hùng, lớn
+p:梅|cây mơ
+p:強|mạnh
+p:雪|tuyết
+p:吹|thổi
+p:陰|bóng râm
+p:焼|nướng, đốt
+p:象|hiện tượng; con voi
+p:異|khác thường
+p:常|bình thường, luôn
+p:化|biến hóa
+p:真|thật
+p:夏|mùa hè
+p:冬|mùa đông
+p:猛|dữ dội, hung dữ
+p:暑|nóng
+p:寒|rét
+p:波|sóng
+p:燥|khô ráo
+p:葉|lá
+p:落|rơi
+p:火|lửa
+p:海|biển
+p:衣|y phục
+p:宿|chỗ trọ
+p:激|mãnh liệt
+p:漠|sa mạc, mênh mông
+p:浜|bãi biển
+p:岸|bờ
+p:島|đảo
+p:陸|đất liền
+p:盆|khay, chậu
+p:山|núi
+p:脈|mạch, dãy
+p:頂|đỉnh núi
+p:泉|suối nguồn
+p:氷|băng
+p:河|sông lớn
+p:洞|hang
+p:窟|hang ổ
+p:草|cỏ
+p:原|đồng bằng; gốc
+p:宇|vũ trụ, bầu trời
+p:宙|không trung
+p:惑|mê hoặc, lạc lối
+p:星|ngôi sao
+p:酸|chua, axit
+p:素|yếu tố, nền
+p:炭|than
+p:植|trồng
+p:芝|cỏ sân
+p:昆|vô số (côn trùng)
+p:恐|sợ, khủng khiếp
+p:竜|rồng
+p:石|đá
+p:哺|cho bú
+p:渡|băng qua
+p:鳥|chim
+p:群|bầy, đàn
+p:絶|đứt, tuyệt
+p:滅|diệt vong
+p:危|nguy hiểm
+p:惧|lo sợ
+p:態|trạng thái
+p:系|hệ
+p:環|vòng, chu trình
+p:境|ranh giới, cảnh
+p:汚|bẩn
+p:森|rừng rậm
+p:林|rừng cây
+p:源|nguồn
+p:巨|khổng lồ
+p:貴|quý giá, cao quý
+p:険|hiểm trở
+p:学|học
+p:校|trường
+p:幼|thơ ấu
+p:稚|non nớt
+p:専|chuyên
+p:門|cổng; lĩnh vực
+p:教|dạy
+p:究|tìm hiểu tận cùng
+p:徒|học trò, tín đồ
+p:授|trao cho
+p:級|cấp, lớp
+p:験|kiểm nghiệm
+p:士|người có trình độ
+p:登|leo lên
+p:講|giảng
+p:題|đề tài, câu hỏi
+p:習|học, luyện
+p:勉|gắng sức
+p:導|dẫn dắt
+p:練|luyện tập
+p:記|ghi chép
+p:唱|đọc to, xướng
+p:績|thành tích
+p:偏|lệch
+p:問|hỏi
+p:答|trả lời
+p:位|vị trí, hạng
+p:攻|tấn công; chuyên tâm
+p:目|mắt; mục
+p:必|nhất định
+p:足|chân
+p:旅|chuyến đi
+p:祭|lễ hội
+p:活|sống động
+p:奨|khuyến khích
+p:則|quy tắc
+p:制|chế độ
+p:参|tham gia; tham khảo
+p:考|suy nghĩ
+p:辞|từ ngữ
+p:鉛|chì
+p:筆|bút lông
+p:規|quy chuẩn
+p:箱|hộp
+p:国|đất nước
+p:語|ngôn ngữ
+p:英|Anh; ưu tú
+p:歴|sự trải qua
+p:史|lịch sử
+p:楽|âm nhạc; niềm vui
+p:哲|triết, trí tuệ
+p:漢|Hán
+p:仮|tạm thời, giả định
+p:法|luật, phương pháp
+p:例|ví dụ
+p:論|bàn luận
+p:章|chương, đoạn văn
+p:翻|lật
+p:訳|bản dịch, nghĩa
+p:優|vượt trội
+p:秀|xuất sắc
+p:基|nền tảng
+p:礎|đá móng
+p:複|kép, phức
+p:純|thuần khiết
+p:覚|cảm giác; ghi nhớ
+p:性|tính, giới tính
+p:個|cá thể
+p:印|con dấu, dấu
+p:短|ngắn
+p:弱|yếu
+p:才|tài năng
+p:能|năng lực
+p:魅|quyến rũ
+p:笑|cười
+p:顔|khuôn mặt
+p:希|hy vọng; hiếm
+p:望|mong muốn
+p:願|ước nguyện
+p:待|chờ
+p:謝|cảm ơn; xin lỗi
+p:興|hứng thú, dấy lên
+p:奮|phấn chấn
+p:緊|căng
+p:悔|hối tiếc
+p:省|xem lại mình; lược bỏ
+p:慢|lười; kiêu
+p:慮|cân nhắc
+p:共|cùng nhau
+p:努|nỗ lực
+p:挑|thách thức
+p:戦|chiến đấu
+p:誇|tự hào
+p:勇|dũng cảm
+p:悟|giác ngộ, hiểu ra
+p:念|ý niệm
+p:喜|vui mừng
+p:悲|buồn
+p:怒|giận
+p:憧|khao khát, ngưỡng mộ
+p:怖|đáng sợ
+p:孤|cô độc, mồ côi
+p:屈|cong, khuất phục
+p:憂|âu lo
+p:鬱|u uất
+p:劣|kém hơn
+p:等|bằng nhau; hạng
+p:奇|kỳ lạ
+p:想|ý nghĩ
+p:像|hình ảnh, tượng
+p:罪|tội
+p:静|yên tĩnh
+p:誠|thành thật
+p:剣|kiếm
+p:慎|thận trọng
+p:頑|bướng bỉnh
+p:固|cứng, chắc
+p:臆|rụt rè
+p:乱|rối loạn
+p:暴|bạo lực
+p:寛|khoan dung
+p:謙|khiêm tốn
+p:虚|trống không, hư
+p:傲|ngạo mạn
+p:淡|nhạt
+p:積|chất đống
+p:極|cực
+p:的|có tính chất…
+p:観|quan điểm
+p:夢|giấc mơ
+p:死|chết
+p:威|uy quyền
+p:続|tiếp tục
+p:役|chức, vai trò
+p:区|quận, khu
+p:窓|cửa sổ
+p:順|thứ tự
+p:使|sứ giả; sử dụng
+p:民|dân
+p:申|trình bày, xin
+p:請|thỉnh cầu
+p:届|đưa đến, trình báo
+p:更|đổi mới; thêm nữa
+p:変|biến đổi
+p:録|ghi lại
+p:可|có thể, được phép
+p:要|cần, chính yếu
+p:紙|giấy
+p:鑑|gương mẫu; dấu
+p:氏|họ (tên)
+p:籍|hộ tịch, tư cách thành viên
+p:齢|độ tuổi
+p:郵|thư tín
+p:票|phiếu
+p:控|kìm lại, khấu trừ
+p:扶|nâng đỡ
+p:姻|hôn phối
+p:亡|mất, chết
+p:委|ủy thác
+p:写|sao chép, chụp ảnh
+p:封|niêm phong
+p:添|đính kèm
+p:審|thẩm tra
+p:訂|đính chính
+p:欄|cột, mục
+p:備|chuẩn bị sẵn
+p:効|hiệu quả
+p:紛|lẫn lộn
+p:条|điều khoản
+p:件|vụ việc
+p:該|nói trên, thích đáng
+p:景|cảnh
+p:況|tình hình
+p:円|yên; hình tròn
+p:株|cổ phiếu; gốc cây
+p:投|ném
+p:貿|buôn bán, mậu dịch
+p:易|trao đổi; dễ
+p:輸|vận tải
+p:需|nhu cầu
+p:働|làm việc
+p:農|nông nghiệp
+p:漁|đánh cá
+p:造|làm, tạo
+p:増|tăng
+p:加|thêm vào
+p:減|giảm
+p:拡|mở rộng
+p:縮|co lại
+p:統|thống nhất
+p:均|đều nhau
+p:測|đo
+p:影|cái bóng
+p:響|vang vọng
+p:競|thi đua
+p:争|tranh giành
+p:占|chiếm; bói
+p:併|hợp nhất
+p:損|tổn thất
+p:害|tai hại
+p:儲|kiếm lời
+p:負|thua; gánh
+p:債|nợ
+p:破|rách, phá
+p:融|tan chảy; tài chính
+p:政|chính trị
+p:幣|tiền
+p:燃|cháy
+p:流|chảy
+p:困|khó khăn, khốn đốn
+p:展|bày ra, mở ra
+p:際|ranh, giữa
+p:補|bổ sung
+p:助|giúp
+p:償|bồi thường
+p:模|mẫu, khuôn
+p:府|chính phủ; phủ
+p:首|cổ, đầu
+p:総|toàn bộ, tổng
+p:臣|bề tôi, bộ trưởng
+p:閣|lầu các; nội các
+p:選|chọn
+p:挙|giơ lên, tiến cử
+p:演|trình diễn
+p:説|giải thích
+p:党|đảng
+p:与|cho; tham dự
+p:多|nhiều
+p:決|quyết định
+p:賛|tán thành
+p:討|bàn bạc; đánh dẹp
+p:批|phê bình
+p:判|phán xét; con dấu
+p:策|kế sách
+p:革|cải cách; da thuộc
+p:憲|hiến pháp
+p:律|luật lệ
+p:否|phủ định
+p:廃|bãi bỏ
+p:盟|liên minh, thề
+p:協|hợp tác
+p:難|khó
+p:移|di chuyển
+p:権|quyền
+p:由|lý do
+p:軍|quân đội
+p:隊|đội
+p:兵|người lính
+p:武|võ, quân sự
+p:旗|lá cờ
+p:皇|hoàng đế
+p:福|phúc
+p:祉|phúc lợi
+p:官|quan chức
+p:被|chịu, bị
+p:拠|căn cứ
+p:言|nói, lời
+p:罰|trừng phạt
+p:刑|hình phạt
+p:警|cảnh báo, canh phòng
+p:犯|phạm tội
+p:泥|bùn
+p:棒|gậy
+p:盗|trộm
+p:殺|giết
+p:詐|gian trá, lừa
+p:欺|lừa dối
+p:逮|đuổi kịp
+p:捕|bắt giữ
+p:捜|lục tìm
+p:訴|kiện, kêu gọi
+p:訟|vụ kiện
+p:災|thiên tai
+p:震|rung chuyển
+p:余|dư, còn lại
+p:津|bến cảng
+p:洪|lũ lụt
+p:崩|sụp đổ
+p:巻|cuộn
+p:雷|sấm
+p:浸|ngấm, ngâm
+p:放|thả ra
+p:爆|nổ
+p:避|tránh
+p:訓|dạy bảo
+p:非|phi, không phải
+p:懐|trong ngực áo, lòng
+p:旧|xưa, cũ
+p:援|viện trợ
+p:寄|lại gần; đóng góp
+p:全|toàn, tất cả
+p:戒|cảnh giác
+p:犠|hy sinh
+p:牲|vật hiến tế
+p:軽|nhẹ
+p:衝|va chạm
+p:墜|rơi (máy bay)
+p:堤|đê
+p:耐|chịu đựng
+p:揺|lắc
+p:溺|chết đuối
+p:埋|chôn
+p:漏|rò rỉ
+p:隠|giấu
+p:叫|hét
+p:襲|tập kích
+p:泊|trọ lại qua đêm
+p:露|sương; lộ ra
+p:風呂|bồn tắm
+p:眺|ngắm
+p:界|giới, thế giới
+p:跡|dấu vết
+p:遊|chơi
+p:巡|đi vòng quanh
+p:訪|thăm
+p:航|hàng hải, hàng không
+p:港|cảng
+p:搭|lên (tàu, máy bay)
+p:往|đi (chiều đi)
+p:船|tàu thuyền
+p:散|rải rác, tan
+p:撮|chụp (ảnh)
+p:絵|tranh
+p:忘|quên
+p:迎|đón
+p:混|trộn
+p:様|ngài; dáng
+p:仏|Phật
+p:宗|tôn giáo, tông phái
+p:仰|ngước nhìn, tôn kính
+p:拝|lạy
+p:祈|cầu nguyện
+p:詣|đi lễ đền
+p:賀|mừng
+p:玉|ngọc, viên
+p:形|hình dạng
+p:鯉|cá chép
+p:踊|nhảy múa
+p:墓|mộ
+p:暮|cuối (ngày, năm); sinh sống
+p:鼓|cái trống
+p:華|hoa lệ
+p:掛|treo
+p:軸|trục
+p:浮|nổi
+p:陶|đồ gốm
+p:漆|sơn mài
+p:芸|nghệ thuật, tài nghệ
+p:俳|diễn viên; haiku
+p:歌|bài hát
+p:伎|kỹ nghệ biểu diễn
+p:狂|điên
+p:漫|hài hước, tản mạn
+p:句|câu, cụm từ
+p:詩|bài thơ
+p:昔|ngày xưa
+p:典|kinh điển
+p:謡|ca dao, hát
+p:慣|quen
+p:儀|nghi thức
+p:縁|duyên; mép
+p:起|dậy, xảy ra
+p:迷|lạc, phân vân
+p:宝|kho báu
+p:忍|ẩn mình; nhẫn nhịn
+p:江|vịnh, sông lớn
+p:飾|trang trí
+p:招|mời
+p:猫|con mèo
+p:継|kế thừa
+p:聖|thánh
+p:趣|thú vui, ý vị
+p:読|đọc
+p:誌|tạp chí, ghi chép
+p:曲|khúc nhạc; cong
+p:詞|lời (bài hát)
+p:奏|tấu nhạc
+p:譜|bản nhạc
+p:揮|vung, chỉ huy
+p:弾|gảy đàn; viên đạn
+p:映|phản chiếu, chiếu
+p:監|giám sát
+p:督|đốc thúc
+p:劇|kịch
+p:技|kỹ năng
+p:描|vẽ, miêu tả
+p:彩|màu sắc
+p:彫|chạm khắc
+p:覧|xem
+p:編|đan; biên soạn
+p:操|thao tác
+p:泳|bơi
+p:卓|cái bàn
+p:柔|mềm dẻo
+p:弓|cây cung
+p:勝|thắng
+p:敗|thất bại
+p:北|phía bắc; chạy trốn
+p:逆|ngược
+p:拍|vỗ tay; nhịp
+p:躍|nhảy vọt
+p:囲|bao quanh
+p:碁|cờ vây
+p:棋|cờ
+p:蹴|đá (chân)
+p:滑|trượt
+p:跳|nhảy
+p:潜|lặn, ẩn
+p:娯|giải trí
+p:聞|nghe
+p:刊|xuất bản
+p:組|nhóm, lắp ráp
+p:聴|lắng nghe
+p:声|giọng, tiếng
+p:幕|tấm màn
+p:宣|tuyên bố
+p:版|ấn bản, bản in
+p:刷|in ấn
+p:著|viết sách; nổi bật
+p:携|mang theo
+p:充|làm đầy
+p:圏|vùng, khu vực
+p:索|tìm kiếm
+p:稿|bản thảo
+p:削|gọt, cắt bớt
+p:設|thiết lập
+p:械|máy móc
+p:掲|đăng, treo lên
+p:載|chở; đăng báo
+p:示|chỉ ra
+p:匿|che giấu
+p:侵|xâm phạm
+p:第|thứ (số thứ tự)
+p:斉|đồng đều
+p:至|đến tận
+p:既|đã
+p:以|từ, bằng
+p:比|so sánh
+p:較|đối chiếu
+p:層|lớp, tầng lớp
+p:偶|ngẫu nhiên; số chẵn
+p:幸|hạnh phúc
+p:何|cái gì
+p:互|lẫn nhau
+p:旦|bình minh
+p:幅|bề rộng
+p:干|khô; đôi chút
+p:黙|im lặng
+p:概|đại khái
+p:底|đáy
+p:万|vạn, mười nghìn
+p:色|màu
+p:懸|treo lơ lửng; đặt cược
+p:春|mùa xuân
+p:秋|mùa thu
+p:東|phía đông
+p:西|phía tây
+p:南|phía nam
+p:哀|bi ai
+p:疑|nghi ngờ
+p:沈|chìm
+p:致|đưa đến, khớp
+p:瞭|sáng tỏ
+p:千|nghìn
+p:遇|gặp gỡ
+p:途|lối, dọc đường
+p:承|tiếp nhận
+p:臨|đối mặt, đến dự
+p:錯|rối, nhầm lẫn
+p:闘|đấu tranh
+p:裂|nứt, xé
+p:周|chu vi, xung quanh
+p:針|cây kim
+p:刀|đao, lưỡi dao
+p:完|hoàn toàn, xong
+p:髪|tóc
+p:鬼|quỷ
+p:因|nguyên nhân
+p:耕|cày
+p:紫|màu tím
+p:棄|từ bỏ
+p:捨|vứt
+p:択|lựa chọn
+p:徹|xuyên suốt
+p:尾|cái đuôi
+p:爛|rực rỡ
+p:美|đẹp
+p:麗|mỹ lệ
+p:敵|kẻ địch
+p:馬|con ngựa
+p:耳|tai
+p:嫁|cô dâu; đổ (lỗi)
+p:堅|kiên cố
+p:塞|bịt kín
+p:傾|nghiêng
+p:塗|sơn, bôi
+p:肩|vai
+p:腕|cánh tay, tay nghề
+p:磨|mài, đánh bóng
+p:貸|cho mượn
+p:喉|cổ họng
+p:揚|giơ lên; chiên ngập dầu
+p:胸|ngực
+p:泡|bọt
+p:雲|mây
+p:角|góc, sừng
+p:白|trắng
+p:狭|hẹp
+p:厚|dày
+p:薄|mỏng
+p:浅|nông
+p:細|thon, mảnh
+p:泣|khóc
+p:拾|nhặt
+p:痩|gầy đi
+p:濡|ướt
+p:功|công lao
+p:壊|làm hỏng
+p:抽|rút ra, trích
+p:側|bên cạnh, phía
+p:称|cân bằng; gọi là
+p:歓|hoan hỉ
+p:還|hoàn trả, trở về
+p:追|đuổi theo
+p:求|tìm cầu
+p:及|lan tới, đạt tới
+p:抱|ôm
+p:磁|nam châm
+p:私|tôi; riêng tư
+p:依|dựa vào; như cũ
+p:譲|nhường
+p:童|nhi đồng
+p:走|chạy
+p:構|cấu trúc, dựng
+p:創|sáng tạo
+p:徴|dấu hiệu
+p:容|hình dáng; chứa
+p:量|lượng; cân đo
+p:鳴|kêu, reo
+p:遭|gặp phải
+p:澄|trong veo
+p:推|đẩy; đề cử
+p:織|dệt
+p:飼|nuôi (thú)
+p:駆|phi nước đại
+p:賭|đánh bạc, cược
+p:伸|duỗi ra
+p:尋|hỏi, dò
+p:超|vượt quá
+p:肥|béo, màu mỡ
+p:悼|thương tiếc
+p:軟|mềm
+p:挿|cắm vào
+p:拭|lau
