@@ -767,3 +767,4612 @@ p:引|tirar
 p:受|recibir
 p:朝|mañana
 p:礼|saludo, ceremonia
+machi:町|pueblo, ciudad
+machi:駅|estación de tren
+machi:銀行|banco
+machi:郵便局|oficina de correos
+machi:図書館|biblioteca
+machi:公園|parque
+machi:映画館|cine (sala)
+machi:美術館|museo de arte
+machi:動物園|zoológico
+machi:喫茶店|cafetería
+machi:市役所|ayuntamiento
+machi:交番|puesto de policía
+machi:警察署|comisaría
+machi:博物館|museo (historia, ciencia)
+machi:建物|edificio, construcción
+machi:商店街|calle comercial
+machi:住宅街|barrio residencial
+machi:繁華街|zona de ocio y comercio
+machi:駅前|zona frente a la estación
+machi:場所|lugar
+machi:住所|dirección (domicilio)
+machi:都会|la gran ciudad
+machi:田舎|campo, zona rural
+machi:都市|ciudad, núcleo urbano
+machi:郊外|afueras
+machi:屋上|azotea
+machi:地下|subterráneo, sótano
+machi:入口|entrada
+machi:出口|salida
+machi:交差点|cruce
+machi:信号|semáforo
+machi:横断歩道|paso de peatones
+machi:歩道|acera
+machi:車道|calzada
+machi:歩道橋|puente peatonal
+machi:道|camino
+machi:道路|carretera, vía
+machi:通り|calle
+machi:大通り|avenida
+machi:路地|callejón
+machi:橋|puente
+machi:角|esquina
+machi:坂|cuesta
+machi:踏切|paso a nivel
+machi:広場|plaza
+machi:噴水|fuente (de agua)
+machi:看板|letrero
+machi:地図|mapa
+machi:標識|señal de tráfico
+machi:街灯|farola
+machi:近道|atajo
+machi:遠回り|rodeo, camino más largo
+machi:突き当たり|final de la calle o pasillo
+machi:行き止まり|callejón sin salida
+machi:方向|dirección, sentido
+machi:右折|giro a la derecha
+machi:左折|giro a la izquierda
+machi:直進|seguir recto
+machi:目的地|destino
+machi:工事|obras
+machi:歩行者|peatón
+machi:通行|paso, circulación
+machi:通行止め|vía cortada
+machi:一方通行|sentido único
+machi:徐行|circular despacio
+machi:迂回|desvío
+machi:電車|tren (eléctrico)
+machi:車|coche
+machi:自動車|automóvil
+machi:自転車|bicicleta
+machi:飛行機|avión
+machi:船|barco
+machi:港|puerto
+machi:地下鉄|metro
+machi:新幹線|Shinkansen, tren bala
+machi:特急|expreso limitado
+machi:各駅停車|tren que para en todas las estaciones
+machi:切符|billete (de tren)
+machi:定期券|abono de transporte
+machi:改札|torniquetes, control de billetes
+machi:乗り換え|transbordo
+machi:終電|último tren
+machi:始発|primer tren
+machi:終点|última parada, terminal
+machi:路線|línea, ruta
+machi:時刻表|horario (de trenes)
+machi:運賃|precio del viaje
+machi:料金|tarifa
+machi:満員|lleno (de gente)
+machi:乗客|pasajero
+machi:車内|interior del tren o coche
+machi:車両|vagón
+machi:線路|vía férrea
+machi:優先席|asiento prioritario
+machi:指定席|asiento reservado
+machi:自由席|asiento no reservado
+machi:乗り場|zona de embarque, parada de taxis
+machi:停留所|parada (de autobús, tranvía)
+machi:券売機|máquina expendedora de billetes
+machi:精算|ajuste de tarifa
+machi:乗車|subir (a un tren o coche)
+machi:下車|bajada (de un tren o autobús)
+machi:発車|salida (de tren o autobús)
+machi:出発|partida, salida de viaje
+machi:到着|llegada
+machi:遅延|retraso (de trenes, etc.)
+machi:運休|suspensión del servicio
+machi:運行|servicio (de trenes, autobuses)
+machi:運転|conducción
+machi:運転手|conductor
+machi:免許|carné, licencia
+machi:渋滞|atasco
+machi:駐車場|aparcamiento (lugar)
+machi:駐車|aparcar (acción)
+machi:停車|parada breve (de tren o coche)
+machi:駐輪場|aparcamiento de bicicletas
+machi:高速道路|autopista
+machi:交通|tráfico, transporte
+machi:事故|accidente
+machi:違反|infracción
+machi:速度|velocidad
+machi:通過|pasar sin detenerse
+machi:交通機関|medio de transporte
+machi:乗る|subir, montar
+machi:降りる|bajar
+machi:乗り換える|hacer transbordo, cambiar
+machi:曲がる|girar
+machi:渡る|cruzar
+machi:歩く|caminar
+machi:走る|correr
+machi:止まる|detenerse
+machi:通る|pasar por
+machi:急ぐ|darse prisa
+machi:遅れる|llegar tarde
+machi:迷う|perderse; dudar
+machi:混む|estar abarrotado
+machi:運ぶ|transportar, llevar
+machi:追い越す|adelantar
+machi:近い|cercano
+machi:遠い|lejano
+machi:広い|ancho, amplio
+machi:狭い|estrecho
+machi:速い|rápido
+machi:危ない|peligroso
+machi:便利|cómodo, práctico
+machi:不便|incómodo, poco práctico
+machi:賑やか|animado, bullicioso
+machi:静か|silencioso, tranquilo
+machi:バス|autobús
+machi:タクシー|taxi
+machi:ビル|edificio de varias plantas
+machi:デパート|grandes almacenes
+machi:コンビニ|tienda de conveniencia (24 horas)
+machi:エスカレーター|escalera mecánica
+machi:ホーム|andén
+machi:トンネル|túnel
+machi:ガソリンスタンド|gasolinera
+machi:ラッシュアワー|hora punta
+machi:トラック|camión
+machi:パトカー|coche patrulla
+ryouri:食べ物|comida, alimento
+ryouri:飲み物|bebida
+ryouri:料理|cocina, plato
+ryouri:食事|comida (del día)
+ryouri:野菜|verduras
+ryouri:果物|fruta
+ryouri:肉|carne
+ryouri:牛肉|carne de vaca
+ryouri:豚肉|carne de cerdo
+ryouri:鶏肉|carne de pollo
+ryouri:卵|huevo
+ryouri:米|arroz (crudo)
+ryouri:ご飯|arroz cocido; comida
+ryouri:豆|legumbres, judías
+ryouri:大豆|soja
+ryouri:小麦粉|harina de trigo
+ryouri:調味料|condimento
+ryouri:砂糖|azúcar
+ryouri:塩|sal
+ryouri:醤油|salsa de soja
+ryouri:酢|vinagre
+ryouri:油|aceite
+ryouri:味噌|miso
+ryouri:牛乳|leche
+ryouri:紅茶|té negro
+ryouri:緑茶|té verde
+ryouri:お酒|alcohol, sake
+ryouri:お菓子|dulces, golosinas
+ryouri:和菓子|dulces tradicionales japoneses
+ryouri:豆腐|tofu
+ryouri:納豆|natto, soja fermentada
+ryouri:漬物|encurtidos
+ryouri:刺身|sashimi, pescado crudo en lonchas
+ryouri:大根|daikon, nabo japonés
+ryouri:冷凍食品|alimentos congelados
+ryouri:食材|ingredientes (comestibles)
+ryouri:材料|materiales, ingredientes
+ryouri:栄養|nutrientes, nutrición
+ryouri:朝ご飯|desayuno
+ryouri:昼ご飯|almuerzo
+ryouri:晩ご飯|cena
+ryouri:食堂|comedor, cantina
+ryouri:定食|menú fijo
+ryouri:お弁当|comida en caja (bento)
+ryouri:和食|comida japonesa
+ryouri:洋食|comida occidental
+ryouri:献立|menú planificado
+ryouri:味|sabor
+ryouri:味見|probar (al cocinar)
+ryouri:匂い|olor
+ryouri:一口|un bocado
+ryouri:大盛り|ración grande
+ryouri:食べ放題|bufé libre
+ryouri:会計|cuenta, pago
+ryouri:割り勘|pagar a escote
+ryouri:満腹|estar lleno (tras comer)
+ryouri:空腹|hambre, estómago vacío
+ryouri:食欲|apetito
+ryouri:乾杯|brindis, ¡salud!
+ryouri:居酒屋|izakaya, taberna japonesa
+ryouri:外食|comer fuera
+ryouri:自炊|cocinar uno mismo
+ryouri:出前|comida a domicilio
+ryouri:持ち帰り|para llevar
+ryouri:満席|sin asientos libres
+ryouri:試食|degustación (muestra)
+ryouri:好物|comida favorita
+ryouri:好き嫌い|manías con la comida
+ryouri:食中毒|intoxicación alimentaria
+ryouri:賞味期限|fecha de consumo preferente
+ryouri:保存|conservación
+ryouri:甘口|suave (no picante)
+ryouri:辛口|picante (curry); seco (sake)
+ryouri:お湯|agua caliente
+ryouri:屋台|puesto de comida callejera
+ryouri:食券|vale de comida
+ryouri:お皿|plato (vajilla)
+ryouri:茶碗|cuenco de arroz o té
+ryouri:箸|palillos
+ryouri:割り箸|palillos desechables
+ryouri:鍋|olla
+ryouri:包丁|cuchillo de cocina
+ryouri:まな板|tabla de cortar
+ryouri:食器|vajilla
+ryouri:湯飲み|taza japonesa sin asa
+ryouri:急須|tetera japonesa
+ryouri:冷蔵庫|nevera
+ryouri:冷凍庫|congelador
+ryouri:炊飯器|arrocera
+ryouri:電子レンジ|microondas
+ryouri:水筒|cantimplora, termo
+ryouri:缶詰|conservas en lata
+ryouri:瓶|botella (de vidrio)
+ryouri:食べる|comer
+ryouri:飲む|beber
+ryouri:焼く|asar, hornear
+ryouri:煮る|cocer a fuego lento (en caldo)
+ryouri:炒める|saltear
+ryouri:揚げる|freír en abundante aceite
+ryouri:蒸す|cocer al vapor
+ryouri:茹でる|hervir (en agua)
+ryouri:沸かす|llevar a ebullición
+ryouri:炊く|cocer (arroz)
+ryouri:刻む|picar fino
+ryouri:混ぜる|mezclar
+ryouri:加える|añadir
+ryouri:温める|calentar
+ryouri:冷やす|enfriar
+ryouri:剥く|pelar
+ryouri:盛る|servir en un plato
+ryouri:注ぐ|verter
+ryouri:味わう|saborear
+ryouri:噛む|masticar, morder
+ryouri:腐る|estropearse, pudrirse
+ryouri:焦げる|quemarse (comida)
+ryouri:残す|dejar (sin comer)
+ryouri:溶かす|derretir, disolver
+ryouri:漬ける|encurtir, marinar
+ryouri:甘い|dulce
+ryouri:辛い|picante
+ryouri:苦い|amargo
+ryouri:酸っぱい|ácido, agrio
+ryouri:塩辛い|salado
+ryouri:薄い|flojo (sabor); fino
+ryouri:濃い|fuerte, intenso; espeso
+ryouri:硬い|duro
+ryouri:柔らかい|blando, tierno
+ryouri:熱い|caliente (al tacto)
+ryouri:冷たい|frío (al tacto)
+ryouri:美味しい|delicioso, rico
+ryouri:新鮮|fresco
+ryouri:苦手|que no gusta o no se da bien
+ryouri:得意|que se da bien, fuerte (de uno)
+ryouri:簡単|fácil, sencillo
+ryouri:パン|pan
+ryouri:カレー|curry
+ryouri:サラダ|ensalada
+ryouri:スープ|sopa
+ryouri:ケーキ|tarta, pastel
+ryouri:バター|mantequilla
+ryouri:スプーン|cuchara
+ryouri:フォーク|tenedor
+ryouri:フライパン|sartén
+ryouri:やかん|hervidor, tetera de fuego
+ryouri:メニュー|carta (de restaurante)
+ryouri:レシピ|receta
+ryouri:デザート|postre
+ryouri:おかず|plato que acompaña al arroz
+ryouri:おやつ|merienda
+ryouri:アレルギー|alergia
+ie:部屋|habitación
+ie:玄関|recibidor
+ie:台所|cocina
+ie:居間|sala de estar
+ie:寝室|dormitorio
+ie:浴室|cuarto de baño (con bañera)
+ie:洗面所|aseo con lavabo
+ie:和室|habitación japonesa
+ie:洋室|habitación occidental
+ie:書斎|despacho, estudio
+ie:廊下|pasillo
+ie:階段|escaleras
+ie:屋根|tejado
+ie:窓|ventana
+ie:壁|pared
+ie:床|suelo
+ie:天井|techo
+ie:柱|pilar, columna
+ie:庭|jardín, patio
+ie:門|portón, puerta exterior
+ie:塀|tapia, muro exterior
+ie:押し入れ|armario empotrado para el futón
+ie:畳|tatami
+ie:障子|puerta corredera de papel
+ie:物置|trastero, cobertizo
+ie:車庫|garaje
+ie:一戸建て|casa independiente
+ie:団地|complejo de viviendas
+ie:寮|residencia (de estudiantes)
+ie:間取り|distribución de la vivienda
+ie:家具|muebles
+ie:本棚|estantería
+ie:机|escritorio
+ie:椅子|silla
+ie:布団|futón, ropa de cama
+ie:毛布|manta
+ie:枕|almohada
+ie:座布団|cojín para sentarse en el suelo
+ie:電気|electricidad; luz
+ie:電球|bombilla
+ie:電池|pila
+ie:照明|iluminación
+ie:暖房|calefacción
+ie:冷房|refrigeración
+ie:扇風機|ventilador
+ie:換気扇|extractor de aire
+ie:洗濯機|lavadora
+ie:掃除機|aspiradora
+ie:時計|reloj
+ie:鏡|espejo
+ie:花瓶|jarrón
+ie:鍵|llave; cerradura
+ie:引き出し|cajón
+ie:雑巾|trapo de limpiar
+ie:洗剤|detergente
+ie:蛇口|grifo
+ie:洗濯物|ropa lavada o por lavar
+ie:家事|tareas domésticas
+ie:掃除|limpieza
+ie:洗濯|lavado de ropa
+ie:修理|reparación
+ie:整理|ordenar, organizar
+ie:手入れ|cuidado, mantenimiento
+ie:裁縫|costura
+ie:留守|ausencia de casa
+ie:戸締まり|cierre de puertas y ventanas
+ie:模様替え|cambiar la disposición del cuarto
+ie:節電|ahorro de electricidad
+ie:停電|apagón
+ie:生ごみ|basura orgánica
+ie:粗大ごみ|basura voluminosa
+ie:空き缶|lata vacía
+ie:分別|separación (de basura)
+ie:回収|recogida
+ie:家賃|alquiler (pago)
+ie:敷金|fianza (del alquiler)
+ie:礼金|pago de agradecimiento al casero
+ie:光熱費|gastos de luz y gas
+ie:水道|agua corriente
+ie:大家|casero
+ie:管理人|conserje
+ie:不動産屋|agencia inmobiliaria
+ie:引っ越し|mudanza
+ie:同居|convivencia bajo el mismo techo
+ie:騒音|ruido molesto
+ie:隣|al lado, vecino
+ie:日当たり|luz solar (de una vivienda)
+ie:片付ける|recoger, guardar
+ie:干す|tender al aire
+ie:畳む|doblar (ropa)
+ie:磨く|pulir, cepillar
+ie:掃く|barrer
+ie:拭く|pasar un paño, secar
+ie:洗う|lavar
+ie:乾かす|secar (con calor o aire)
+ie:捨てる|tirar, desechar
+ie:開ける|abrir
+ie:閉める|cerrar
+ie:消す|apagar; borrar
+ie:飾る|decorar, adornar
+ie:敷く|extender en el suelo
+ie:借りる|tomar prestado, alquilar (como inquilino)
+ie:貸す|prestar, dar en alquiler
+ie:引っ越す|mudarse
+ie:住む|vivir, residir
+ie:寝る|dormir, acostarse
+ie:起きる|levantarse, despertarse
+ie:浴びる|darse (una ducha)
+ie:縫う|coser
+ie:汚れる|ensuciarse
+ie:壊れる|romperse, estropearse
+ie:散らかる|estar desordenado
+ie:明るい|luminoso, claro
+ie:暗い|oscuro
+ie:新しい|nuevo
+ie:古い|viejo, antiguo
+ie:汚い|sucio
+ie:暖かい|cálido
+ie:重い|pesado
+ie:軽い|ligero
+ie:臭い|maloliente
+ie:清潔|limpio, higiénico
+ie:快適|confortable
+ie:丈夫|resistente
+ie:邪魔|que estorba
+ie:アパート|edificio pequeño de pisos
+ie:マンション|bloque de pisos (moderno)
+ie:ドア|puerta
+ie:カーテン|cortina
+ie:ベッド|cama
+ie:テーブル|mesa
+ie:トイレ|servicio, váter
+ie:シャワー|ducha
+ie:テレビ|televisión
+ie:エアコン|aire acondicionado (aparato)
+ie:リモコン|mando a distancia
+ie:ベランダ|balcón
+ie:スリッパ|zapatillas de casa
+ie:タオル|toalla
+ie:アイロン|plancha
+ie:コンセント|enchufe (de pared)
+kazoku:家族|familia
+kazoku:両親|los dos padres
+kazoku:父|(mi) padre
+kazoku:母|(mi) madre
+kazoku:お父さん|papá; padre (de otro)
+kazoku:お母さん|mamá; madre (de otro)
+kazoku:親|padre o madre, progenitor
+kazoku:子供|niño, hijo
+kazoku:息子|hijo (varón)
+kazoku:娘|hija
+kazoku:兄|(mi) hermano mayor
+kazoku:姉|(mi) hermana mayor
+kazoku:弟|hermano menor
+kazoku:妹|hermana menor
+kazoku:兄弟|hermanos
+kazoku:姉妹|hermanas
+kazoku:夫|marido
+kazoku:妻|(mi) esposa
+kazoku:夫婦|matrimonio, pareja casada
+kazoku:ご主人|marido (de otra persona)
+kazoku:奥さん|esposa (de otra persona)
+kazoku:祖父|(mi) abuelo
+kazoku:祖母|(mi) abuela
+kazoku:孫|nieto
+kazoku:親戚|parientes
+kazoku:甥|sobrino
+kazoku:姪|sobrina
+kazoku:長男|hijo primogénito
+kazoku:長女|hija primogénita
+kazoku:次男|segundo hijo varón
+kazoku:末っ子|benjamín, hijo menor
+kazoku:一人っ子|hijo único
+kazoku:双子|gemelos
+kazoku:赤ん坊|bebé
+kazoku:先祖|antepasados
+kazoku:子孫|descendientes
+kazoku:義理|político (parentesco); deber moral
+kazoku:実家|casa de los padres
+kazoku:故郷|tierra natal
+kazoku:家庭|hogar
+kazoku:核家族|familia nuclear
+kazoku:世代|generación
+kazoku:友達|amigo
+kazoku:親友|mejor amigo
+kazoku:恋人|novio, novia, pareja
+kazoku:知り合い|conocido
+kazoku:他人|extraño, persona ajena
+kazoku:仲間|compañero (de grupo)
+kazoku:相手|interlocutor, pareja; rival
+kazoku:味方|aliado, quien está de tu parte
+kazoku:敵|enemigo
+kazoku:彼|él; novio
+kazoku:彼女|ella; novia
+kazoku:仲|relación (entre personas)
+kazoku:人間関係|relaciones humanas
+kazoku:付き合い|trato, amistad continuada
+kazoku:初対面|primer encuentro
+kazoku:友情|amistad (sentimiento)
+kazoku:愛情|cariño
+kazoku:信頼|confianza
+kazoku:尊敬|respeto, admiración
+kazoku:喧嘩|pelea, riña
+kazoku:仲直り|reconciliación
+kazoku:約束|promesa, cita acordada
+kazoku:紹介|presentación
+kazoku:挨拶|saludo
+kazoku:握手|apretón de manos
+kazoku:会話|conversación
+kazoku:冗談|broma
+kazoku:悪口|hablar mal de alguien
+kazoku:噂|rumor
+kazoku:秘密|secreto
+kazoku:誤解|malentendido
+kazoku:嫉妬|celos
+kazoku:恩人|persona a quien se debe un favor
+kazoku:恋愛|amor, romance
+kazoku:片思い|amor no correspondido
+kazoku:失恋|desengaño amoroso
+kazoku:結婚|matrimonio (casarse)
+kazoku:結婚式|boda
+kazoku:離婚|divorcio
+kazoku:再婚|segundas nupcias
+kazoku:婚約|compromiso matrimonial
+kazoku:お見合い|cita formal para casarse
+kazoku:妊娠|embarazo
+kazoku:出産|parto
+kazoku:誕生日|cumpleaños
+kazoku:育児|crianza
+kazoku:成長|crecimiento
+kazoku:成人|mayor de edad
+kazoku:大人|adulto
+kazoku:老人|anciano
+kazoku:青年|joven (hombre)
+kazoku:若者|la gente joven
+kazoku:少年|chico, muchacho
+kazoku:少女|chica, muchacha
+kazoku:独身|soltero
+kazoku:介護|cuidado de dependientes
+kazoku:葬式|funeral
+kazoku:墓|tumba
+kazoku:人生|la vida (trayectoria)
+kazoku:老後|la vejez
+kazoku:遺産|herencia
+kazoku:近所|vecindario
+kazoku:贈り物|obsequio
+kazoku:お祝い|celebración, felicitación
+kazoku:会う|encontrarse con
+kazoku:別れる|separarse, romper
+kazoku:付き合う|salir con alguien; acompañar
+kazoku:育てる|criar
+kazoku:育つ|crecer, criarse
+kazoku:生まれる|nacer
+kazoku:亡くなる|fallecer
+kazoku:似る|parecerse a
+kazoku:褒める|elogiar
+kazoku:叱る|regañar
+kazoku:助ける|ayudar, rescatar
+kazoku:誘う|proponer (ir juntos)
+kazoku:招く|invitar (como huésped)
+kazoku:訪ねる|visitar (a alguien)
+kazoku:慰める|consolar
+kazoku:励ます|animar, dar ánimos
+kazoku:裏切る|traicionar
+kazoku:祝う|celebrar, felicitar
+kazoku:謝る|pedir perdón
+kazoku:許す|perdonar; permitir
+kazoku:贈る|regalar
+kazoku:信じる|creer, confiar
+kazoku:支える|sostener, apoyar
+kazoku:甘える|hacerse el mimoso, depender
+kazoku:親しい|cercano, íntimo
+kazoku:若い|joven
+kazoku:幼い|muy pequeño, infantil
+kazoku:恋しい|añorado
+kazoku:憎い|odioso
+kazoku:大切|importante, valioso
+kazoku:幸せ|feliz
+kazoku:親切|amable
+kazoku:失礼|descortés
+kazoku:いとこ|primo
+kazoku:おじさん|tío
+kazoku:おばさん|tía
+kazoku:プレゼント|regalo
+kazoku:デート|cita romántica
+kazoku:プロポーズ|proposición de matrimonio
+kazoku:カップル|pareja de novios
+kazoku:ペット|mascota
+byouin:体|cuerpo
+byouin:頭|cabeza
+byouin:顔|cara
+byouin:目|ojo
+byouin:耳|oreja, oído
+byouin:鼻|nariz
+byouin:口|boca
+byouin:歯|diente
+byouin:舌|lengua
+byouin:唇|labios
+byouin:頬|mejilla
+byouin:額|frente
+byouin:髪|pelo, cabello
+byouin:首|cuello
+byouin:喉|garganta
+byouin:肩|hombro
+byouin:腕|brazo
+byouin:肘|codo
+byouin:手|mano
+byouin:指|dedo
+byouin:爪|uña
+byouin:胸|pecho
+byouin:お腹|barriga
+byouin:背中|espalda
+byouin:腰|zona lumbar, cintura
+byouin:足|pierna, pie
+byouin:膝|rodilla
+byouin:骨|hueso
+byouin:筋肉|músculo
+byouin:皮膚|piel
+byouin:血|sangre
+byouin:血液|sangre (término médico)
+byouin:汗|sudor
+byouin:涙|lágrima
+byouin:息|aliento
+byouin:脳|cerebro
+byouin:心臓|corazón
+byouin:胃|estómago
+byouin:肺|pulmón
+byouin:腸|intestino
+byouin:肝臓|hígado
+byouin:神経|nervio
+byouin:身長|estatura
+byouin:体重|peso corporal
+byouin:体温|temperatura corporal
+byouin:体力|resistencia, fuerza física
+byouin:体質|constitución física
+byouin:視力|vista
+byouin:血圧|tensión arterial
+byouin:呼吸|respiración
+byouin:寿命|duración de la vida
+byouin:命|vida
+byouin:病気|enfermedad
+byouin:風邪|resfriado
+byouin:熱|fiebre
+byouin:咳|tos
+byouin:鼻水|mocos
+byouin:頭痛|dolor de cabeza
+byouin:腹痛|dolor de barriga
+byouin:高熱|fiebre alta
+byouin:吐き気|náuseas
+byouin:下痢|diarrea
+byouin:怪我|herida, lesión
+byouin:傷|corte, rasguño
+byouin:傷口|herida abierta
+byouin:出血|hemorragia
+byouin:骨折|fractura
+byouin:捻挫|esguince
+byouin:虫歯|caries
+byouin:花粉症|alergia al polen
+byouin:花粉|polen
+byouin:肺炎|neumonía
+byouin:近視|miopía
+byouin:糖尿病|diabetes
+byouin:認知症|demencia
+byouin:脳卒中|derrame cerebral
+byouin:症状|síntoma
+byouin:感染|infección, contagio
+byouin:病院|hospital
+byouin:医者|médico
+byouin:歯医者|dentista
+byouin:看護師|enfermero, enfermera
+byouin:患者|paciente
+byouin:内科|medicina interna
+byouin:外科|cirugía (departamento)
+byouin:眼科|oftalmología
+byouin:歯科|clínica dental
+byouin:小児科|pediatría
+byouin:病室|habitación de hospital
+byouin:救急車|ambulancia
+byouin:薬|medicina, medicamento
+byouin:薬局|farmacia
+byouin:錠剤|pastilla, comprimido
+byouin:副作用|efecto secundario
+byouin:処方箋|receta médica
+byouin:注射|inyección
+byouin:点滴|suero, gotero
+byouin:手術|operación quirúrgica
+byouin:麻酔|anestesia
+byouin:診察|consulta médica, reconocimiento
+byouin:診断|diagnóstico
+byouin:検査|prueba, análisis
+byouin:健康診断|chequeo médico
+byouin:治療|tratamiento
+byouin:入院|ingreso hospitalario
+byouin:退院|alta hospitalaria
+byouin:看病|cuidado de un enfermo
+byouin:お見舞い|visita a un enfermo
+byouin:体温計|termómetro
+byouin:包帯|venda
+byouin:眼鏡|gafas
+byouin:睡眠|sueño (dormir)
+byouin:運動|ejercicio físico
+byouin:予防|prevención
+byouin:回復|recuperación
+byouin:過労|exceso de trabajo
+byouin:禁煙|dejar de fumar; prohibido fumar
+byouin:具合|estado (de salud)
+byouin:治る|curarse
+byouin:治す|curar
+byouin:診る|examinar (a un paciente)
+byouin:倒れる|caerse, desplomarse
+byouin:吐く|vomitar; exhalar
+byouin:休む|descansar; faltar
+byouin:疲れる|cansarse
+byouin:痩せる|adelgazar
+byouin:太る|engordar
+byouin:塗る|aplicar, untar
+byouin:測る|medir
+byouin:折れる|romperse (un hueso, una rama)
+byouin:腫れる|hincharse
+byouin:震える|temblar
+byouin:転ぶ|caerse, tropezar
+byouin:眠る|dormir
+byouin:効く|hacer efecto
+byouin:防ぐ|prevenir, evitar
+byouin:鍛える|entrenar, fortalecer
+byouin:巻く|enrollar, vendar
+byouin:吸う|inspirar; fumar
+byouin:死ぬ|morir
+byouin:生きる|vivir, estar vivo
+byouin:痛い|que duele, doloroso
+byouin:苦しい|penoso, que cuesta (respirar)
+byouin:眠い|somnoliento, con sueño
+byouin:強い|fuerte
+byouin:弱い|débil
+byouin:太い|grueso
+byouin:細い|fino, delgado
+byouin:元気|con energía, en forma
+byouin:健康|sano; salud
+byouin:敏感|sensible
+byouin:平気|tranquilo, como si nada
+byouin:無理|esfuerzo excesivo, imposible
+byouin:重症|gravemente enfermo
+byouin:ウイルス|virus
+byouin:マスク|mascarilla
+byouin:レントゲン|radiografía
+byouin:ワクチン|vacuna
+byouin:インフルエンザ|gripe
+byouin:ストレス|estrés
+byouin:カルテ|historia clínica
+byouin:リハビリ|rehabilitación
+byouin:くしゃみ|estornudo
+byouin:めまい|mareo, vértigo
+byouin:やけど|quemadura
+jikan:今日|hoy
+jikan:昨日|ayer
+jikan:明日|mañana (el día siguiente)
+jikan:一昨日|anteayer
+jikan:明後日|pasado mañana
+jikan:今朝|esta mañana
+jikan:今夜|esta noche
+jikan:昨夜|anoche
+jikan:朝|mañana (parte del día)
+jikan:昼|mediodía, día
+jikan:夜|noche
+jikan:夕方|atardecer
+jikan:午前|por la mañana, a. m.
+jikan:午後|tarde, p. m.
+jikan:正午|las doce en punto del mediodía
+jikan:早朝|primera hora de la mañana
+jikan:深夜|altas horas de la noche
+jikan:夜中|en plena noche
+jikan:昼間|horas del día (de día)
+jikan:明け方|alba, amanecer
+jikan:時間|tiempo; hora (duración)
+jikan:時刻|hora (exacta)
+jikan:時|cuando, época
+jikan:四時|las cuatro
+jikan:七時|las siete
+jikan:九時|las nueve
+jikan:半|y media
+jikan:秒|segundo (tiempo)
+jikan:一日|día uno del mes
+jikan:二日|día dos; dos días
+jikan:三日|día tres; tres días
+jikan:四日|día cuatro; cuatro días
+jikan:五日|día cinco; cinco días
+jikan:六日|día seis; seis días
+jikan:七日|día siete; siete días
+jikan:八日|día ocho; ocho días
+jikan:九日|día nueve; nueve días
+jikan:十日|día diez; diez días
+jikan:二十日|día veinte; veinte días
+jikan:二十歳|veinte años (de edad)
+jikan:四月|abril
+jikan:七月|julio
+jikan:九月|septiembre
+jikan:月曜日|lunes
+jikan:水曜日|miércoles
+jikan:金曜日|viernes
+jikan:土曜日|sábado
+jikan:日曜日|domingo
+jikan:曜日|día de la semana
+jikan:平日|día laborable
+jikan:休日|día libre
+jikan:祝日|festivo nacional
+jikan:週末|fin de semana
+jikan:元日|primer día del año
+jikan:大晦日|último día del año, Nochevieja
+jikan:正月|Año Nuevo
+jikan:年末|fin de año
+jikan:年始|comienzos de año
+jikan:月末|fin de mes
+jikan:上旬|primeros diez días del mes
+jikan:中旬|mediados de mes
+jikan:下旬|últimos diez días del mes
+jikan:先週|la semana pasada
+jikan:今週|esta semana
+jikan:来週|la semana que viene
+jikan:再来週|dentro de dos semanas
+jikan:先月|el mes pasado
+jikan:今月|este mes
+jikan:来月|el mes que viene
+jikan:去年|el año pasado
+jikan:今年|este año
+jikan:来年|el año que viene
+jikan:再来年|dentro de dos años
+jikan:一昨年|hace dos años
+jikan:毎日|todos los días
+jikan:毎週|todas las semanas
+jikan:毎年|todos los años
+jikan:日付|fecha
+jikan:日程|programa, itinerario
+jikan:期日|fecha fijada
+jikan:期限|plazo límite
+jikan:期間|período
+jikan:延期|aplazamiento
+jikan:予約|reserva
+jikan:開始|inicio
+jikan:終了|finalización, término
+jikan:今|ahora
+jikan:昔|antiguamente
+jikan:過去|pasado
+jikan:現在|presente, en la actualidad
+jikan:未来|futuro (en general)
+jikan:将来|futuro (de una persona)
+jikan:最近|últimamente
+jikan:最初|al principio, lo primero
+jikan:最後|al final, lo último
+jikan:当日|el mismo día
+jikan:前日|el día anterior, la víspera
+jikan:翌日|al día siguiente
+jikan:直前|justo antes
+jikan:直後|justo después
+jikan:事前|de antemano, previo
+jikan:同時|simultáneo, al mismo tiempo
+jikan:当時|en aquel entonces
+jikan:時代|era, época
+jikan:世紀|siglo
+jikan:年代|década, los años...
+jikan:年度|año fiscal o escolar
+jikan:年月|años, largo tiempo
+jikan:週間|semanas (duración)
+jikan:週|semana
+jikan:晩|noche, velada
+jikan:半年|medio año
+jikan:半日|medio día (media jornada)
+jikan:季節|estación del año
+jikan:春|primavera
+jikan:夏|verano
+jikan:秋|otoño
+jikan:冬|invierno
+jikan:暦|calendario (cómputo del tiempo)
+jikan:瞬間|momento, instante
+jikan:一瞬|un instante fugaz
+jikan:一度|una vez
+jikan:時々|a veces
+jikan:突然|de repente
+jikan:永遠|eterno; eternidad
+jikan:頻繁|frecuente
+jikan:正確|exacto, preciso
+jikan:暇|libre, sin nada que hacer
+jikan:急速|rápido, vertiginoso
+jikan:早い|temprano
+jikan:遅い|tarde; lento
+jikan:長い|largo
+jikan:短い|corto
+jikan:久しい|que hace mucho tiempo
+jikan:過ぎる|pasar, sobrepasar (la hora)
+jikan:過ごす|pasar (tiempo en un sitio)
+jikan:始まる|empezar
+jikan:終わる|terminar
+jikan:続く|continuar, durar
+jikan:続ける|seguir (haciendo algo)
+jikan:間に合う|llegar a tiempo
+jikan:経つ|transcurrir
+jikan:延びる|alargarse, retrasarse
+jikan:延ばす|prorrogar, aplazar
+jikan:待つ|esperar
+jikan:明ける|amanecer; empezar (el año)
+jikan:暮れる|anochecer, acabar
+jikan:数える|contar
+jikan:迎える|recibir, dar la bienvenida
+jikan:繰り返す|repetir
+jikan:カレンダー|calendario (de pared)
+jikan:クリスマス|Navidad
+jikan:ゴールデンウィーク|Golden Week (puente de mayo)
+jikan:いつも|siempre
+jikan:たまに|de vez en cuando
+jikan:もうすぐ|pronto, dentro de poco
+jikan:さっき|hace un rato
+jikan:ずっと|todo el rato, sin parar
+jikan:やっと|por fin
+jikan:懐かしい|que despierta nostalgia
+jikan:慌ただしい|ajetreado, apresurado
+jikan:シーズン|temporada
+jikan:タイミング|momento oportuno
+kaimono:買い物|compras
+kaimono:お金|dinero
+kaimono:値段|precio
+kaimono:価格|precio (comercial)
+kaimono:定価|precio de catálogo
+kaimono:割引|descuento
+kaimono:半額|mitad de precio
+kaimono:税込|impuestos incluidos
+kaimono:税抜|impuestos no incluidos
+kaimono:消費税|impuesto sobre el consumo
+kaimono:税金|impuesto
+kaimono:現金|dinero en efectivo
+kaimono:領収書|recibo oficial
+kaimono:返品|devolución de un producto
+kaimono:返金|reembolso
+kaimono:交換|cambio (canje)
+kaimono:送料|gastos de envío
+kaimono:手数料|comisión
+kaimono:財布|cartera
+kaimono:小銭|suelto, calderilla
+kaimono:お札|billete (de banco)
+kaimono:硬貨|moneda (pieza)
+kaimono:お釣り|vuelta, cambio
+kaimono:口座|cuenta bancaria
+kaimono:通帳|libreta de ahorros
+kaimono:暗証番号|número PIN
+kaimono:残高|saldo
+kaimono:振込|transferencia bancaria
+kaimono:貯金|ahorros
+kaimono:預金|depósito bancario
+kaimono:両替|cambio de divisas
+kaimono:借金|deuda
+kaimono:利子|interés (del dinero)
+kaimono:返済|devolución de un préstamo
+kaimono:支払い|pago
+kaimono:前払い|pago por adelantado
+kaimono:後払い|pago posterior
+kaimono:分割払い|pago a plazos
+kaimono:小遣い|paga (dinero de bolsillo)
+kaimono:収入|ingresos
+kaimono:支出|gastos
+kaimono:物価|coste de la vida
+kaimono:値上げ|subida de precio
+kaimono:値下げ|bajada de precio
+kaimono:無料|gratis
+kaimono:有料|de pago
+kaimono:店|tienda
+kaimono:本屋|librería
+kaimono:花屋|floristería
+kaimono:八百屋|verdulería
+kaimono:売り場|sección (de una tienda)
+kaimono:売店|quiosco
+kaimono:百貨店|grandes almacenes
+kaimono:市場|mercado
+kaimono:自動販売機|máquina expendedora
+kaimono:行列|cola, fila
+kaimono:開店|apertura (de una tienda)
+kaimono:閉店|cierre (de una tienda)
+kaimono:品切れ|agotado, sin existencias
+kaimono:特売|oferta especial
+kaimono:中古|de segunda mano
+kaimono:新品|artículo a estrenar
+kaimono:本物|auténtico
+kaimono:偽物|falsificación
+kaimono:品質|calidad
+kaimono:種類|tipo, variedad
+kaimono:保証書|certificado de garantía
+kaimono:通販|compra a distancia, en línea
+kaimono:配達|reparto
+kaimono:宅配便|servicio de paquetería
+kaimono:荷物|equipaje, bulto
+kaimono:包装|envoltorio
+kaimono:節約|ahorro (gastar menos)
+kaimono:無駄遣い|despilfarro
+kaimono:試着|probarse (ropa)
+kaimono:服|ropa
+kaimono:洋服|ropa occidental
+kaimono:着物|kimono
+kaimono:上着|chaqueta, abrigo
+kaimono:下着|ropa interior
+kaimono:靴|zapatos
+kaimono:靴下|calcetines
+kaimono:帽子|sombrero, gorra
+kaimono:手袋|guantes
+kaimono:傘|paraguas
+kaimono:指輪|anillo
+kaimono:袋|bolsa
+kaimono:箱|caja
+kaimono:贅沢|lujoso
+kaimono:貧乏|pobre
+kaimono:高価|costoso, valioso
+kaimono:安価|económico, de bajo coste
+kaimono:派手|llamativo
+kaimono:地味|discreto, sobrio
+kaimono:高い|caro; alto
+kaimono:安い|barato
+kaimono:欲しい|deseado, que se quiere
+kaimono:大きい|grande
+kaimono:小さい|pequeño
+kaimono:可愛い|mono, adorable
+kaimono:買う|comprar
+kaimono:売る|vender
+kaimono:払う|pagar
+kaimono:貯める|ahorrar, juntar
+kaimono:返す|devolver
+kaimono:選ぶ|elegir
+kaimono:比べる|comparar
+kaimono:着る|ponerse (ropa)
+kaimono:脱ぐ|quitarse (ropa, zapatos)
+kaimono:履く|ponerse (calzado, pantalón)
+kaimono:被る|ponerse (en la cabeza)
+kaimono:届く|llegar (un envío)
+kaimono:届ける|llevar, entregar
+kaimono:送る|enviar
+kaimono:包む|envolver
+kaimono:並ぶ|hacer cola
+kaimono:売り切れる|venderse todo, agotarse
+kaimono:足りる|bastar, alcanzar
+kaimono:余る|sobrar
+kaimono:値切る|regatear
+kaimono:預ける|dejar en depósito, confiar
+kaimono:試す|probar, ensayar
+kaimono:似合う|sentar bien, favorecer
+kaimono:レジ|caja (para pagar)
+kaimono:レシート|tique de compra
+kaimono:クレジットカード|tarjeta de crédito
+kaimono:ポイント|puntos (de fidelidad)
+kaimono:セール|rebajas
+kaimono:サイズ|talla
+kaimono:スーパー|supermercado
+kaimono:シャツ|camisa
+kaimono:ズボン|pantalón
+kaimono:スカート|falda
+kaimono:セーター|jersey
+kaimono:クーポン|cupón
+kaimono:ブランド|marca
+kaimono:キャンセル|cancelación
+tenki:天気|tiempo (atmosférico)
+tenki:天気予報|pronóstico del tiempo
+tenki:天候|condiciones meteorológicas
+tenki:気候|clima
+tenki:気温|temperatura (del aire)
+tenki:湿度|humedad
+tenki:気圧|presión atmosférica
+tenki:高気圧|anticiclón
+tenki:低気圧|borrasca
+tenki:前線|frente (meteorológico)
+tenki:降水確率|probabilidad de lluvia
+tenki:最高気温|temperatura máxima
+tenki:最低気温|temperatura mínima
+tenki:空|cielo
+tenki:青空|cielo azul
+tenki:雲|nube
+tenki:太陽|sol
+tenki:晴れ|tiempo despejado
+tenki:快晴|cielo totalmente despejado
+tenki:曇り|tiempo nublado
+tenki:雨|lluvia
+tenki:大雨|lluvia fuerte
+tenki:小雨|llovizna
+tenki:豪雨|lluvia torrencial
+tenki:夕立|chaparrón de tarde de verano
+tenki:梅雨|estación de lluvias
+tenki:台風|tifón
+tenki:風|viento
+tenki:強風|viento fuerte
+tenki:雪|nieve
+tenki:大雪|gran nevada
+tenki:初雪|primera nevada del año
+tenki:吹雪|ventisca
+tenki:雪だるま|muñeco de nieve
+tenki:雷|trueno, rayo
+tenki:霧|niebla
+tenki:虹|arcoíris
+tenki:氷|hielo
+tenki:霜|escarcha
+tenki:露|rocío
+tenki:波|ola
+tenki:日差し|luz del sol
+tenki:日陰|sombra
+tenki:日焼け|bronceado, quemadura solar
+tenki:日の出|salida del sol
+tenki:日の入り|puesta de sol (hora)
+tenki:夕日|sol poniente
+tenki:夕焼け|arrebol del atardecer
+tenki:気象|fenómenos meteorológicos
+tenki:異常気象|fenómeno climático anómalo
+tenki:温暖化|calentamiento global
+tenki:真夏|pleno verano
+tenki:真冬|pleno invierno
+tenki:猛暑|calor extremo
+tenki:残暑|calor de finales de verano
+tenki:熱帯夜|noche tropical
+tenki:熱中症|golpe de calor
+tenki:寒波|ola de frío
+tenki:乾燥|sequedad
+tenki:桜|cerezo, flor de cerezo
+tenki:花見|contemplación de los cerezos
+tenki:満開|plena floración
+tenki:紅葉|hojas rojas de otoño
+tenki:落ち葉|hojas caídas
+tenki:花火|fuegos artificiales
+tenki:海水浴|baño en el mar
+tenki:衣替え|cambio de ropa de temporada
+tenki:雨宿り|refugiarse de la lluvia
+tenki:雨具|equipo para la lluvia
+tenki:長靴|botas de agua
+tenki:雪かき|quitar la nieve con pala
+tenki:降る|caer (lluvia, nieve)
+tenki:晴れる|despejarse
+tenki:曇る|nublarse
+tenki:吹く|soplar
+tenki:止む|parar (lluvia, nieve)
+tenki:積もる|acumularse (nieve)
+tenki:凍る|helarse, congelarse
+tenki:溶ける|derretirse
+tenki:光る|brillar
+tenki:鳴る|sonar, retumbar
+tenki:咲く|florecer
+tenki:散る|caer, esparcirse (pétalos)
+tenki:枯れる|marchitarse
+tenki:濡れる|mojarse
+tenki:乾く|secarse
+tenki:冷える|enfriarse
+tenki:照る|dar (el sol), alumbrar
+tenki:荒れる|embravecerse, estar tormentoso
+tenki:昇る|salir (el sol)
+tenki:沈む|ponerse (el sol), hundirse
+tenki:暑い|caluroso
+tenki:寒い|frío (tiempo)
+tenki:涼しい|fresco (agradable)
+tenki:蒸し暑い|bochornoso
+tenki:肌寒い|algo frío, destemplado
+tenki:激しい|violento, intenso
+tenki:眩しい|deslumbrante
+tenki:穏やか|tranquilo, apacible
+tenki:爽やか|fresco y vivificante
+tenki:不安定|inestable
+tenki:温暖|templado (clima)
+tenki:急激|brusco, repentino
+tenki:異常|anormal
+tenki:みぞれ|aguanieve
+tenki:つらら|carámbano
+tenki:コート|abrigo
+tenki:マフラー|bufanda
+tenki:レインコート|impermeable
+tenki:ストーブ|estufa
+tenki:サングラス|gafas de sol
+tenki:プール|piscina
+tenki:スキー|esquí
+tenki:キャンプ|acampada
+shizen:自然|naturaleza
+shizen:山|montaña
+shizen:川|río
+shizen:海|mar
+shizen:森|bosque
+shizen:林|arboleda
+shizen:島|isla
+shizen:湖|lago
+shizen:池|estanque
+shizen:谷|valle
+shizen:滝|cascada
+shizen:丘|colina
+shizen:崖|acantilado
+shizen:岩|roca
+shizen:石|piedra
+shizen:砂|arena
+shizen:土|tierra (suelo)
+shizen:泥|barro
+shizen:砂漠|desierto
+shizen:砂浜|playa de arena
+shizen:海岸|costa
+shizen:岸|orilla
+shizen:半島|península
+shizen:大陸|continente
+shizen:平野|llanura
+shizen:盆地|cuenca entre montañas
+shizen:山脈|cordillera
+shizen:山頂|cima de la montaña
+shizen:火山|volcán
+shizen:噴火|erupción
+shizen:温泉|aguas termales
+shizen:氷河|glaciar
+shizen:洞窟|cueva
+shizen:草原|pradera
+shizen:田んぼ|arrozal
+shizen:畑|campo de cultivo, huerta
+shizen:地面|el suelo (superficie)
+shizen:地球|la Tierra
+shizen:月|luna
+shizen:星|estrella
+shizen:宇宙|espacio, universo
+shizen:惑星|planeta
+shizen:星座|constelación
+shizen:酸素|oxígeno
+shizen:二酸化炭素|dióxido de carbono
+shizen:空気|aire
+shizen:植物|planta (vegetal)
+shizen:動物|animal
+shizen:生き物|ser vivo
+shizen:木|árbol
+shizen:花|flor
+shizen:草|hierba
+shizen:葉|hoja
+shizen:枝|rama
+shizen:幹|tronco
+shizen:根|raíz
+shizen:種|semilla
+shizen:芽|brote
+shizen:松|pino
+shizen:竹|bambú
+shizen:菊|crisantemo
+shizen:雑草|mala hierba
+shizen:芝生|césped
+shizen:昆虫|insecto (de seis patas)
+shizen:虫|bicho
+shizen:蝶|mariposa
+shizen:蜂|abeja, avispa
+shizen:蚊|mosquito
+shizen:蟻|hormiga
+shizen:魚|pez, pescado
+shizen:鳥|pájaro, ave
+shizen:犬|perro
+shizen:猫|gato
+shizen:馬|caballo
+shizen:牛|vaca
+shizen:豚|cerdo
+shizen:羊|oveja
+shizen:猿|mono
+shizen:熊|oso
+shizen:鹿|ciervo
+shizen:象|elefante
+shizen:虎|tigre
+shizen:蛇|serpiente
+shizen:亀|tortuga
+shizen:鳩|paloma
+shizen:鶴|grulla
+shizen:鯨|ballena
+shizen:貝|concha, marisco
+shizen:恐竜|dinosaurio
+shizen:化石|fósil
+shizen:哺乳類|mamíferos
+shizen:渡り鳥|ave migratoria
+shizen:巣|nido
+shizen:羽|ala, pluma
+shizen:尾|cola (de animal)
+shizen:牙|colmillo
+shizen:餌|comida para animales, cebo
+shizen:雄|macho
+shizen:雌|hembra
+shizen:群れ|manada, rebaño, bandada
+shizen:野生|salvaje
+shizen:冬眠|hibernación
+shizen:進化|evolución
+shizen:絶滅|extinción
+shizen:絶滅危惧種|especie en peligro de extinción
+shizen:生態系|ecosistema
+shizen:環境|medio ambiente
+shizen:汚染|contaminación
+shizen:森林|masa forestal
+shizen:資源|recursos naturales
+shizen:石油|petróleo
+shizen:飛ぶ|volar
+shizen:泳ぐ|nadar
+shizen:鳴く|cantar, hacer ruido (animales)
+shizen:飼う|tener (un animal)
+shizen:植える|plantar
+shizen:生える|crecer, brotar
+shizen:登る|escalar, subir a
+shizen:流れる|fluir, correr (agua)
+shizen:実る|dar fruto, madurar
+shizen:掘る|cavar
+shizen:捕まえる|atrapar
+shizen:逃げる|huir, escapar
+shizen:守る|proteger
+shizen:増える|aumentar
+shizen:減る|disminuir
+shizen:吠える|ladrar, aullar
+shizen:美しい|bello
+shizen:深い|profundo
+shizen:浅い|poco profundo
+shizen:珍しい|raro, poco común
+shizen:鋭い|afilado
+shizen:青い|azul
+shizen:赤い|rojo
+shizen:白い|blanco
+shizen:黒い|negro
+shizen:豊か|rico, abundante
+shizen:巨大|gigantesco
+shizen:貴重|valioso, preciado
+shizen:危険|peligroso
+shizen:身近|cercano, familiar
+shizen:ライオン|león
+shizen:ペンギン|pingüino
+shizen:パンダ|panda
+shizen:ゴリラ|gorila
+shizen:イルカ|delfín
+shizen:バラ|rosa (flor)
+shizen:チューリップ|tulipán
+shizen:エネルギー|energía
+shizen:リサイクル|reciclaje
+shizen:ダム|presa (embalse)
+shizen:ジャングル|selva
+gakkou:学校|escuela, colegio
+gakkou:大学|universidad
+gakkou:大学院|escuela de posgrado
+gakkou:小学校|escuela primaria
+gakkou:中学校|escuela secundaria (12-15 años)
+gakkou:高校|instituto, bachillerato
+gakkou:幼稚園|jardín de infancia
+gakkou:保育園|guardería
+gakkou:専門学校|escuela de formación profesional
+gakkou:塾|academia de refuerzo
+gakkou:教室|aula
+gakkou:体育館|gimnasio (de la escuela)
+gakkou:校庭|patio de la escuela
+gakkou:研究室|laboratorio, despacho del profesor
+gakkou:先生|profesor (tratamiento)
+gakkou:学生|estudiante
+gakkou:生徒|alumno (de secundaria)
+gakkou:留学生|estudiante extranjero
+gakkou:教師|docente (profesión)
+gakkou:教授|catedrático
+gakkou:校長|director de la escuela
+gakkou:担任|tutor de la clase
+gakkou:同級生|compañero de promoción
+gakkou:新入生|alumno nuevo
+gakkou:受験生|aspirante al examen de acceso
+gakkou:博士|doctor (título), experto
+gakkou:入学|ingreso en un centro de estudios
+gakkou:卒業|graduación
+gakkou:進学|seguir estudios superiores
+gakkou:留学|estudios en el extranjero
+gakkou:退学|abandono de los estudios
+gakkou:転校|cambio de escuela
+gakkou:通学|trayecto diario a la escuela
+gakkou:登校|ir a la escuela (por la mañana)
+gakkou:下校|salida de la escuela
+gakkou:出席|asistencia
+gakkou:欠席|falta de asistencia
+gakkou:入学式|ceremonia de ingreso
+gakkou:卒業式|ceremonia de graduación
+gakkou:授業|clase, lección
+gakkou:講義|clase magistral
+gakkou:講座|curso (cursillo)
+gakkou:宿題|deberes
+gakkou:課題|trabajo asignado, tarea
+gakkou:予習|preparación previa de la lección
+gakkou:復習|repaso
+gakkou:自習|estudio por cuenta propia
+gakkou:勉強|estudio
+gakkou:教育|educación
+gakkou:指導|orientación, supervisión
+gakkou:練習|práctica, ensayo
+gakkou:暗記|memorización
+gakkou:暗唱|recitación de memoria
+gakkou:発表|exposición, presentación
+gakkou:実験|experimento
+gakkou:研究|investigación (científica)
+gakkou:調査|encuesta, estudio
+gakkou:試験|examen
+gakkou:受験|presentarse a un examen de acceso
+gakkou:入試|examen de acceso
+gakkou:合格|aprobado (de un examen)
+gakkou:不合格|suspenso
+gakkou:成績|calificaciones
+gakkou:点数|puntuación, nota
+gakkou:満点|puntuación máxima
+gakkou:採点|corrección con nota
+gakkou:偏差値|puntuación estándar (media 50)
+gakkou:正解|respuesta correcta
+gakkou:間違い|error
+gakkou:問題|problema, ejercicio
+gakkou:質問|pregunta
+gakkou:答え|respuesta
+gakkou:単位|crédito académico; unidad
+gakkou:学位|título académico
+gakkou:学部|facultad
+gakkou:専攻|especialidad universitaria
+gakkou:科目|asignatura
+gakkou:必修|obligatorio (asignatura)
+gakkou:時間割|horario de clases
+gakkou:学期|trimestre, semestre
+gakkou:夏休み|vacaciones de verano
+gakkou:遠足|excursión escolar
+gakkou:修学旅行|viaje de fin de estudios
+gakkou:運動会|fiesta deportiva
+gakkou:文化祭|festival cultural escolar
+gakkou:部活|actividades de club escolar
+gakkou:給食|almuerzo escolar
+gakkou:学費|gastos de estudios
+gakkou:奨学金|beca, préstamo de estudios
+gakkou:校則|reglas de la escuela
+gakkou:制服|uniforme
+gakkou:教科書|libro de texto
+gakkou:参考書|libro de consulta
+gakkou:辞書|diccionario
+gakkou:黒板|pizarra
+gakkou:鉛筆|lápiz
+gakkou:消しゴム|goma de borrar
+gakkou:定規|regla (para medir)
+gakkou:筆箱|estuche
+gakkou:数学|matemáticas
+gakkou:算数|aritmética
+gakkou:国語|lengua japonesa (asignatura)
+gakkou:英語|inglés
+gakkou:歴史|historia
+gakkou:地理|geografía
+gakkou:理科|ciencias (asignatura)
+gakkou:化学|química
+gakkou:物理|física
+gakkou:体育|educación física
+gakkou:音楽|música
+gakkou:文学|literatura
+gakkou:哲学|filosofía
+gakkou:心理学|psicología
+gakkou:漢字|kanji
+gakkou:平仮名|hiragana
+gakkou:片仮名|katakana
+gakkou:文字|letra, carácter
+gakkou:単語|palabra, vocablo
+gakkou:文法|gramática
+gakkou:発音|pronunciación
+gakkou:意味|significado
+gakkou:例文|frase de ejemplo
+gakkou:作文|redacción (escolar)
+gakkou:論文|tesis, artículo académico
+gakkou:文章|texto
+gakkou:翻訳|traducción
+gakkou:知識|conocimientos
+gakkou:習う|aprender (con un profesor)
+gakkou:教える|enseñar
+gakkou:学ぶ|estudiar, instruirse
+gakkou:覚える|memorizar, recordar
+gakkou:忘れる|olvidar
+gakkou:書く|escribir
+gakkou:読む|leer
+gakkou:話す|hablar
+gakkou:聞く|escuchar; preguntar
+gakkou:答える|responder
+gakkou:調べる|buscar (información), investigar
+gakkou:考える|pensar
+gakkou:解く|resolver
+gakkou:受ける|hacer (un examen); recibir
+gakkou:受かる|aprobar (un examen)
+gakkou:落ちる|suspender (un examen); caer
+gakkou:通う|ir con regularidad
+gakkou:怠ける|holgazanear, descuidar
+gakkou:難しい|difícil
+gakkou:易しい|fácil
+gakkou:賢い|listo, inteligente
+gakkou:熱心|entusiasta, aplicado
+gakkou:優秀|sobresaliente, excelente
+gakkou:基礎|base, fundamentos
+gakkou:複雑|complicado
+gakkou:単純|simple
+gakkou:ノート|cuaderno
+gakkou:ボールペン|bolígrafo
+gakkou:テスト|control, prueba
+gakkou:クラス|clase (grupo)
+gakkou:クラスメート|compañero de clase
+gakkou:レポート|informe, trabajo escrito
+gakkou:サークル|club de aficionados (universitario)
+gakkou:ゼミ|seminario (de universidad)
+gakkou:チャイム|timbre (de clase)
+gakkou:アルファベット|alfabeto
+kimochi:気持ち|sentimiento, lo que se siente
+kimochi:感情|emoción
+kimochi:感覚|sensación, sensibilidad
+kimochi:心|corazón, alma
+kimochi:性格|carácter, personalidad
+kimochi:個性|individualidad
+kimochi:態度|actitud
+kimochi:印象|impresión
+kimochi:機嫌|humor, estado de ánimo
+kimochi:癖|manía, hábito
+kimochi:長所|punto fuerte, virtud
+kimochi:短所|punto débil, aspecto negativo
+kimochi:欠点|defecto
+kimochi:弱点|flaqueza, punto vulnerable
+kimochi:才能|talento
+kimochi:魅力|encanto, atractivo
+kimochi:本音|lo que uno piensa de verdad
+kimochi:建前|fachada, lo que se dice por cortesía
+kimochi:笑顔|cara sonriente, sonrisa
+kimochi:夢|sueño (aspiración)
+kimochi:希望|esperanza, deseo
+kimochi:願望|ansia, anhelo intenso
+kimochi:期待|expectativa
+kimochi:心配|preocupación
+kimochi:安心|tranquilidad, alivio
+kimochi:不安|inquietud
+kimochi:感動|emoción profunda, conmoverse
+kimochi:感謝|gratitud
+kimochi:感心|admiración (por algo bien hecho)
+kimochi:感激|entusiasmo emocionado
+kimochi:興奮|excitación
+kimochi:緊張|nerviosismo, tensión
+kimochi:後悔|arrepentimiento
+kimochi:反省|reflexión sobre los propios errores
+kimochi:満足|satisfacción
+kimochi:不満|descontento
+kimochi:我慢|aguante
+kimochi:遠慮|reparo, cohibirse
+kimochi:同情|compasión
+kimochi:共感|identificarse, empatía
+kimochi:苦労|penalidades
+kimochi:努力|esfuerzo
+kimochi:挑戦|desafío, reto
+kimochi:自信|confianza en uno mismo
+kimochi:自慢|presumir
+kimochi:誇り|orgullo (sentirse orgulloso)
+kimochi:勇気|valentía, valor
+kimochi:覚悟|determinación, estar mentalizado
+kimochi:信念|convicción
+kimochi:喜び|alegría
+kimochi:悲しみ|tristeza
+kimochi:怒り|ira
+kimochi:楽しみ|ilusión, algo que se espera con ganas
+kimochi:憧れ|admiración, sueño inalcanzable
+kimochi:恐怖|terror
+kimochi:絶望|desesperación
+kimochi:孤独|soledad
+kimochi:退屈|aburrimiento
+kimochi:憂鬱|melancólico, decaído
+kimochi:劣等感|complejo de inferioridad
+kimochi:好奇心|curiosidad
+kimochi:責任感|sentido de la responsabilidad
+kimochi:想像力|imaginación
+kimochi:罪悪感|sentimiento de culpa
+kimochi:冷静|sereno, con la cabeza fría
+kimochi:陽気|jovial
+kimochi:陰気|sombrío, tétrico
+kimochi:正直|honrado, honesto
+kimochi:素直|dócil, sin malicia
+kimochi:率直|franco, directo
+kimochi:誠実|sincero, leal
+kimochi:真剣|serio (con empeño)
+kimochi:慎重|cuidadoso, prudente
+kimochi:頑固|terco
+kimochi:短気|irascible, de mecha corta
+kimochi:臆病|miedoso, cobarde
+kimochi:乱暴|violento, brusco
+kimochi:寛大|indulgente, magnánimo
+kimochi:謙虚|humilde
+kimochi:傲慢|arrogante
+kimochi:冷淡|frío, indiferente
+kimochi:無責任|irresponsable
+kimochi:積極的|activo, con iniciativa
+kimochi:消極的|pasivo
+kimochi:楽観的|optimista
+kimochi:悲観的|pesimista
+kimochi:感情的|emotivo, llevado por las emociones
+kimochi:社交的|sociable
+kimochi:神経質|quisquilloso, nervioso
+kimochi:内気|tímido, introvertido
+kimochi:活発|vivaracho, enérgico
+kimochi:夢中|absorto, enfrascado
+kimochi:必死|desesperado, con todas las fuerzas
+kimochi:意地悪|malvado, con mala idea
+kimochi:嫌悪感|aversión, repugnancia
+kimochi:嬉しい|contento, alegre (por algo)
+kimochi:楽しい|divertido
+kimochi:悲しい|triste
+kimochi:寂しい|que se siente solo
+kimochi:悔しい|que da rabia, frustrado
+kimochi:恥ずかしい|que da vergüenza
+kimochi:羨ましい|envidioso (sin malicia)
+kimochi:怖い|que da miedo
+kimochi:優しい|bondadoso, dulce
+kimochi:大人しい|tranquilo, formal
+kimochi:図々しい|caradura
+kimochi:勇ましい|valiente
+kimochi:頼もしい|en quien se puede confiar
+kimochi:怪しい|sospechoso
+kimochi:鈍い|lento, torpe (de reflejos)
+kimochi:喜ぶ|alegrarse
+kimochi:悲しむ|entristecerse
+kimochi:楽しむ|disfrutar
+kimochi:怒る|enfadarse
+kimochi:笑う|reír, sonreír
+kimochi:泣く|llorar
+kimochi:驚く|sorprenderse
+kimochi:悩む|darle vueltas a algo, atormentarse
+kimochi:憧れる|admirar, soñar con ser
+kimochi:諦める|renunciar, darse por vencido
+kimochi:慌てる|aturullarse, perder la calma
+kimochi:慣れる|acostumbrarse
+kimochi:飽きる|cansarse de, hartarse
+kimochi:恐れる|temer
+kimochi:疑う|dudar, sospechar
+kimochi:落ち着く|calmarse
+kimochi:傷つく|sentirse herido
+kimochi:焦る|ponerse nervioso por la prisa
+kimochi:照れる|ruborizarse, sentir pudor
+kimochi:威張る|darse importancia
+kimochi:頑張る|esforzarse, dar lo mejor
+kimochi:ユーモア|humor, gracia
+kimochi:プライド|amor propio
+kimochi:ショック|conmoción, golpe
+kimochi:センス|buen gusto
+kimochi:びっくり|sobresalto
+kimochi:がっかり|decepción
+kimochi:わくわく|con el corazón saltando de ilusión
+kimochi:いらいら|irritado
+kimochi:のんびり|relajadamente, sin prisas
+kimochi:うんざり|estar harto
+kimochi:マナー|modales
+kimochi:ライバル|rival
+tetsuzuki:手続き|trámite
+tetsuzuki:役所|oficina pública
+tetsuzuki:区役所|oficina del distrito
+tetsuzuki:役場|ayuntamiento de pueblo
+tetsuzuki:窓口|ventanilla
+tetsuzuki:受付|recepción
+tetsuzuki:番号札|tique con número de turno
+tetsuzuki:番号|número
+tetsuzuki:順番|turno, orden
+tetsuzuki:待合室|sala de espera
+tetsuzuki:大使館|embajada
+tetsuzuki:領事館|consulado
+tetsuzuki:入国管理局|oficina de inmigración
+tetsuzuki:税務署|oficina de impuestos
+tetsuzuki:職員|empleado, personal
+tetsuzuki:係員|encargado (de atender)
+tetsuzuki:担当者|responsable (de un asunto)
+tetsuzuki:市民|vecino de la ciudad, ciudadano
+tetsuzuki:国民|el pueblo, los nacionales
+tetsuzuki:住民|residentes
+tetsuzuki:外国人|extranjero
+tetsuzuki:本人|el propio interesado
+tetsuzuki:代理人|representante, apoderado
+tetsuzuki:保証人|avalista
+tetsuzuki:申請|solicitud (a una autoridad)
+tetsuzuki:申請書|impreso de solicitud (de permiso)
+tetsuzuki:申込書|hoja de inscripción
+tetsuzuki:申し込み|inscripción
+tetsuzuki:申し込む|inscribirse, solicitar
+tetsuzuki:届け|aviso escrito, notificación
+tetsuzuki:更新|renovación
+tetsuzuki:変更|cambio, modificación
+tetsuzuki:登録|registro
+tetsuzuki:記入|rellenar (un impreso)
+tetsuzuki:記入例|modelo ya rellenado
+tetsuzuki:提出|entrega (de un documento)
+tetsuzuki:発行|expedición, emisión
+tetsuzuki:再発行|nueva expedición, duplicado
+tetsuzuki:許可|permiso
+tetsuzuki:不許可|denegación
+tetsuzuki:証明|prueba, acreditación
+tetsuzuki:証明書|certificado
+tetsuzuki:身分証明書|documento de identidad
+tetsuzuki:必要|necesario
+tetsuzuki:必要書類|documentos necesarios
+tetsuzuki:用紙|hoja, impreso
+tetsuzuki:印鑑|sello personal
+tetsuzuki:サイン|firma (corriente)
+tetsuzuki:署名|firma (en un documento)
+tetsuzuki:名前|nombre
+tetsuzuki:氏名|nombre y apellidos
+tetsuzuki:名字|apellido
+tetsuzuki:現住所|dirección actual
+tetsuzuki:国籍|nacionalidad
+tetsuzuki:生年月日|fecha de nacimiento
+tetsuzuki:性別|sexo
+tetsuzuki:年齢|edad
+tetsuzuki:電話番号|número de teléfono
+tetsuzuki:郵便番号|código postal
+tetsuzuki:連絡先|datos de contacto
+tetsuzuki:世帯|unidad familiar
+tetsuzuki:世帯主|cabeza de familia
+tetsuzuki:住民票|certificado de empadronamiento
+tetsuzuki:戸籍|registro familiar
+tetsuzuki:住民税|impuesto municipal de residencia
+tetsuzuki:年金|pensión
+tetsuzuki:保険|seguro
+tetsuzuki:健康保険|seguro médico
+tetsuzuki:保険料|cuota del seguro
+tetsuzuki:手当|subsidio, ayuda
+tetsuzuki:納税|pago de impuestos
+tetsuzuki:納める|abonar (impuestos, cuotas)
+tetsuzuki:免除|exención
+tetsuzuki:控除|deducción
+tetsuzuki:扶養|manutención de la familia
+tetsuzuki:出生届|inscripción de nacimiento
+tetsuzuki:婚姻届|inscripción de matrimonio
+tetsuzuki:死亡届|declaración de defunción
+tetsuzuki:委任状|poder, autorización escrita
+tetsuzuki:同意書|hoja de consentimiento
+tetsuzuki:在留カード|tarjeta de residencia
+tetsuzuki:在留資格|categoría de residencia
+tetsuzuki:在留期間|período de residencia autorizado
+tetsuzuki:資格|título, cualificación
+tetsuzuki:永住|residencia permanente
+tetsuzuki:帰化|naturalización
+tetsuzuki:入国|entrada en un país
+tetsuzuki:出国|salida de un país
+tetsuzuki:帰国|regreso al propio país
+tetsuzuki:滞在|estancia
+tetsuzuki:転入|alta por llegada a un municipio
+tetsuzuki:転出|baja por salida de un municipio
+tetsuzuki:転居|cambio de domicilio
+tetsuzuki:パスポート|pasaporte
+tetsuzuki:旅券|pasaporte (término oficial)
+tetsuzuki:ビザ|visado
+tetsuzuki:マイナンバーカード|tarjeta My Number
+tetsuzuki:運転免許証|carné de conducir
+tetsuzuki:コピー|fotocopia
+tetsuzuki:写し|copia de un documento
+tetsuzuki:原本|documento original
+tetsuzuki:写真|fotografía
+tetsuzuki:証明写真|foto de carné
+tetsuzuki:封筒|sobre (de carta)
+tetsuzuki:切手|sello (de correos)
+tetsuzuki:郵送|envío por correo
+tetsuzuki:返信|respuesta (a un mensaje)
+tetsuzuki:通知|notificación
+tetsuzuki:添付|adjunto
+tetsuzuki:確認|comprobación
+tetsuzuki:審査|evaluación, examen (de una solicitud)
+tetsuzuki:訂正|corrección
+tetsuzuki:下書き|borrador
+tetsuzuki:空欄|casilla en blanco
+tetsuzuki:不備|defecto de forma, datos incompletos
+tetsuzuki:有効|válido
+tetsuzuki:無効|no válido
+tetsuzuki:有効期限|fecha de caducidad (documento)
+tetsuzuki:延長|prórroga
+tetsuzuki:紛失|pérdida (de un objeto)
+tetsuzuki:案内|guiar, acompañar
+tetsuzuki:条件|condición
+tetsuzuki:対象|destinatarios, público objetivo
+tetsuzuki:該当|corresponder, ser aplicable
+tetsuzuki:制度|sistema, régimen
+tetsuzuki:オンライン|en línea
+tetsuzuki:受け取る|recibir
+tetsuzuki:受け付ける|admitir (solicitudes)
+tetsuzuki:取り消す|anular
+tetsuzuki:書き直す|reescribir
+tetsuzuki:呼び出す|llamar, convocar
+tetsuzuki:間違える|equivocarse
+tetsuzuki:押す|pulsar, estampar
+tetsuzuki:貼る|pegar
+keizai:経済|economía
+keizai:景気|coyuntura económica
+keizai:不況|recesión
+keizai:好況|auge económico
+keizai:円安|yen débil
+keizai:円高|yen fuerte
+keizai:為替|tipo de cambio
+keizai:株|acciones
+keizai:株価|precio de las acciones
+keizai:株主|accionista
+keizai:投資|inversión
+keizai:貿易|comercio exterior
+keizai:輸出|exportación
+keizai:輸入|importación
+keizai:関税|arancel
+keizai:需要|demanda
+keizai:供給|oferta, suministro
+keizai:消費|consumo
+keizai:消費者|consumidor
+keizai:生産者|productor
+keizai:投資家|inversor
+keizai:経営者|empresario, gerente
+keizai:労働者|trabajador
+keizai:銀行員|empleado de banca
+keizai:産業|industria (sector económico)
+keizai:工業|industria fabril
+keizai:農業|agricultura
+keizai:漁業|pesca (sector)
+keizai:林業|silvicultura
+keizai:商業|comercio
+keizai:製造業|industria manufacturera
+keizai:製造|fabricación
+keizai:大企業|gran empresa
+keizai:中小企業|pymes
+keizai:労働|trabajo (laboral)
+keizai:賃金|salario, jornal
+keizai:雇用|empleo, contratación
+keizai:失業率|tasa de desempleo
+keizai:人手不足|falta de personal
+keizai:人件費|costes de personal
+keizai:成長率|tasa de crecimiento
+keizai:増加|aumento
+keizai:減少|disminución
+keizai:上昇|subida, ascenso
+keizai:下落|caída (de precio)
+keizai:低下|merma, descenso
+keizai:拡大|ampliación
+keizai:縮小|reducción (de tamaño)
+keizai:安定|estabilidad
+keizai:変動|fluctuación
+keizai:値上がり|encarecimiento
+keizai:値下がり|abaratamiento
+keizai:割合|proporción
+keizai:統計|estadística
+keizai:平均|promedio
+keizai:予測|previsión
+keizai:影響|influencia, efecto
+keizai:競争|competencia
+keizai:独占|monopolio
+keizai:合併|fusión (de empresas)
+keizai:買収|adquisición de una empresa
+keizai:取引|relación comercial, transacción
+keizai:売買|compraventa
+keizai:損失|pérdida (económica)
+keizai:損害|daño, perjuicio
+keizai:損する|perder dinero
+keizai:得する|salir ganando
+keizai:儲かる|dar beneficios, ser rentable
+keizai:儲ける|ganar dinero, lucrarse
+keizai:負債|deudas, pasivo
+keizai:破産|bancarrota
+keizai:利息|intereses (bancarios)
+keizai:金利|tipo de interés
+keizai:融資|financiación, crédito
+keizai:ローン|préstamo (hipotecario, etc.)
+keizai:資金|fondos
+keizai:資産|activos, patrimonio
+keizai:財産|bienes, fortuna
+keizai:資本|capital
+keizai:不動産|bienes inmuebles
+keizai:地価|precio del suelo
+keizai:財政|finanzas públicas
+keizai:国債|bonos del Estado
+keizai:増税|subida de impuestos
+keizai:減税|bajada de impuestos
+keizai:紙幣|papel moneda
+keizai:通貨|moneda (de un país)
+keizai:外貨|divisas
+keizai:原料|materia prima
+keizai:原油|petróleo crudo
+keizai:燃料|combustible
+keizai:部品|pieza, componente
+keizai:輸送|transporte de mercancías
+keizai:物流|logística
+keizai:小売|venta al por menor
+keizai:家計|economía doméstica
+keizai:貧困|pobreza
+keizai:格差|brecha, disparidad
+keizai:先進国|país desarrollado
+keizai:発展|desarrollo
+keizai:国際|internacional
+keizai:国内|nacional, interior del país
+keizai:海外|el extranjero, ultramar
+keizai:進出|entrada en un mercado
+keizai:負担|carga
+keizai:補助|subvención, ayuda
+keizai:補償|indemnización
+keizai:規模|escala, tamaño
+keizai:効率|eficiencia
+keizai:高齢化|envejecimiento de la población
+keizai:上がる|subir (precio)
+keizai:下がる|bajar (precio)
+keizai:伸びる|crecer, aumentar (ventas)
+keizai:売れる|venderse (bien)
+keizai:インフレ|inflación
+keizai:デフレ|deflación
+keizai:コスト|coste
+keizai:グローバル|global
+keizai:落ち込む|hundirse (ventas); desanimarse
+seiji:政治|política
+seiji:政治家|político (persona)
+seiji:政府|gobierno
+seiji:国会|parlamento (nacional)
+seiji:議会|asamblea, pleno
+seiji:議員|diputado, miembro de una asamblea
+seiji:首相|primer ministro
+seiji:総理大臣|primer ministro (título completo)
+seiji:大臣|ministro
+seiji:大統領|presidente (de un país)
+seiji:内閣|gabinete, consejo de ministros
+seiji:知事|gobernador
+seiji:市長|alcalde
+seiji:選挙|elecciones
+seiji:投票|votación
+seiji:投票率|participación electoral
+seiji:候補者|candidato
+seiji:立候補|presentarse a unas elecciones
+seiji:当選|victoria electoral
+seiji:落選|derrota electoral
+seiji:演説|discurso
+seiji:政党|partido político
+seiji:与党|partido en el poder
+seiji:野党|partido de la oposición
+seiji:多数決|decisión por mayoría
+seiji:過半数|más de la mitad, mayoría
+seiji:賛成|estar a favor
+seiji:反対|estar en contra
+seiji:意見|opinión
+seiji:議論|discusión (para decidir)
+seiji:討論|debate
+seiji:主張|alegación, lo que uno sostiene
+seiji:批判|crítica
+seiji:支持|apoyo (político)
+seiji:世論|opinión pública
+seiji:政策|medidas políticas
+seiji:改革|reforma
+seiji:憲法|constitución
+seiji:法律|ley
+seiji:法案|proyecto de ley
+seiji:条例|ordenanza municipal
+seiji:改正|enmienda, revisión
+seiji:可決|aprobación (de una ley)
+seiji:否決|rechazo (de una propuesta)
+seiji:成立|entrada en vigor, constitución
+seiji:廃止|abolición
+seiji:規制|restricción, regulación
+seiji:禁止|prohibición
+seiji:強制|coacción, imposición
+seiji:違法|ilegal
+seiji:合法|legal
+seiji:外交|diplomacia
+seiji:条約|tratado
+seiji:首脳|líder de un país
+seiji:会談|conversaciones (oficiales)
+seiji:同盟|alianza
+seiji:協力|cooperación
+seiji:国連|Naciones Unidas
+seiji:領土|territorio (nacional)
+seiji:国境|frontera
+seiji:難民|refugiado
+seiji:移民|inmigrante, emigrante
+seiji:権利|derecho (a algo)
+seiji:義務|obligación
+seiji:自由|libertad
+seiji:平等|igualdad
+seiji:人権|derechos humanos
+seiji:民主主義|democracia
+seiji:主義|principio, doctrina
+seiji:差別|discriminación
+seiji:平和|paz
+seiji:戦争|guerra
+seiji:軍隊|ejército
+seiji:兵士|soldado
+seiji:武器|arma
+seiji:首都|capital (ciudad)
+seiji:国家|Estado, nación
+seiji:国旗|bandera nacional
+seiji:王|rey
+seiji:天皇|emperador de Japón
+seiji:独立|independencia
+seiji:植民地|colonia (territorio)
+seiji:革命|revolución
+seiji:福祉|bienestar social
+seiji:少子化|descenso de la natalidad
+seiji:裁判|juicio
+seiji:裁判所|juzgado, tribunal
+seiji:裁判官|juez
+seiji:弁護士|abogado
+seiji:検事|fiscal
+seiji:被告|acusado
+seiji:被害者|víctima
+seiji:加害者|causante, agresor
+seiji:証拠|prueba (de un delito)
+seiji:証人|testigo
+seiji:証言|testimonio
+seiji:判決|sentencia, fallo
+seiji:有罪|culpable (en juicio)
+seiji:無罪|inocente (en juicio)
+seiji:罰金|multa
+seiji:罰|castigo
+seiji:刑|pena, condena
+seiji:死刑|pena de muerte
+seiji:刑務所|cárcel
+seiji:警察|policía (institución)
+seiji:警察官|agente de policía
+seiji:犯罪|delincuencia, delito
+seiji:犯人|autor del delito, culpable
+seiji:事件|caso, suceso (criminal)
+seiji:泥棒|ladrón
+seiji:強盗|atraco, atracador
+seiji:殺人|asesinato
+seiji:詐欺|estafa
+seiji:逮捕|detención, arresto
+seiji:捜査|investigación policial
+seiji:訴訟|demanda judicial, pleito
+seiji:罪|culpa, crimen (moral o legal)
+seiji:公平|justo, imparcial
+seiji:不正|trampa, irregularidad
+seiji:汚職|corrupción
+seiji:辞任|dimisión
+seiji:任期|mandato (período)
+seiji:訴える|demandar; quejarse
+seiji:認める|reconocer, admitir
+seiji:争う|disputar, competir
+seiji:破る|incumplir (una norma); rasgar
+seiji:盗む|robar
+seiji:殺す|matar
+seiji:デモ|manifestación, protesta
+seiji:ストライキ|huelga
+seiji:スパイ|espía
+seiji:テロ|terrorismo
+saigai:災害|catástrofe, desastre
+saigai:地震|terremoto
+saigai:震度|intensidad sísmica
+saigai:震源|foco sísmico
+saigai:余震|réplica
+saigai:津波|tsunami
+saigai:洪水|inundación
+saigai:土砂崩れ|corrimiento de tierra
+saigai:雪崩|avalancha de nieve
+saigai:竜巻|tornado
+saigai:暴風|vendaval
+saigai:落雷|caída de un rayo
+saigai:浸水|anegamiento (de un edificio)
+saigai:水害|daños por agua
+saigai:火事|incendio
+saigai:火災|incendio (término formal)
+saigai:山火事|incendio forestal
+saigai:火|fuego
+saigai:煙|humo
+saigai:炎|llama
+saigai:放火|incendio provocado
+saigai:爆発|explosión
+saigai:避難|evacuación
+saigai:避難所|refugio de evacuación
+saigai:避難経路|ruta de evacuación
+saigai:訓練|simulacro, entrenamiento
+saigai:警報|alerta
+saigai:注意報|aviso de precaución
+saigai:速報|noticia de última hora
+saigai:緊急|urgencia
+saigai:非常|emergencia, caso extremo
+saigai:非常口|salida de emergencia
+saigai:非常食|comida de emergencia
+saigai:消火器|extintor
+saigai:消火|extinción de un fuego
+saigai:消防署|parque de bomberos
+saigai:消防車|camión de bomberos
+saigai:消防士|bombero
+saigai:救助|rescate
+saigai:救急箱|botiquín
+saigai:応急手当|primeros auxilios
+saigai:懐中電灯|linterna
+saigai:飲料水|agua potable
+saigai:断水|corte de agua
+saigai:被害|daños (sufridos)
+saigai:被災者|damnificado
+saigai:被災地|zona afectada
+saigai:復旧|restablecimiento (de un servicio)
+saigai:復興|reconstrucción
+saigai:支援|ayuda, apoyo
+saigai:募金|colecta
+saigai:寄付|donación
+saigai:ボランティア|voluntario, voluntariado
+saigai:安全|seguridad
+saigai:無事|sano y salvo
+saigai:安否|si alguien está a salvo
+saigai:防災|prevención de desastres
+saigai:防犯|prevención de delitos
+saigai:備える|prepararse para
+saigai:備え|preparativos, previsión
+saigai:注意|cuidado, atención
+saigai:警告|advertencia
+saigai:警戒|vigilancia, estar en guardia
+saigai:用心|precaución, cautela
+saigai:油断|descuido, bajar la guardia
+saigai:点検|revisión técnica
+saigai:停止|parada, suspensión
+saigai:立入禁止|prohibido el paso
+saigai:警備|custodia, protección
+saigai:警備員|guardia de seguridad
+saigai:通報|aviso (a la policía, etc.)
+saigai:伝言|recado
+saigai:行方不明|desaparecido
+saigai:死者|muertos, fallecidos
+saigai:負傷者|herido (persona)
+saigai:犠牲者|víctima mortal
+saigai:生存者|superviviente
+saigai:重傷|herida grave
+saigai:軽傷|herida leve
+saigai:衝突|colisión
+saigai:墜落|caída de un avión
+saigai:転落|caída desde lo alto
+saigai:転倒|caída al resbalar
+saigai:感電|descarga eléctrica
+saigai:堤防|dique
+saigai:耐震|antisísmico
+saigai:頑丈|sólido, robusto
+saigai:恐ろしい|espantoso, terrible
+saigai:揺れる|temblar, balancearse
+saigai:崩れる|derrumbarse
+saigai:倒す|derribar
+saigai:燃える|arder
+saigai:燃やす|quemar
+saigai:焼ける|quemarse; asarse
+saigai:溺れる|ahogarse
+saigai:埋まる|quedar enterrado
+saigai:漏れる|escaparse (gas, agua)
+saigai:助かる|salvarse
+saigai:救う|salvar
+saigai:隠れる|esconderse
+saigai:叫ぶ|gritar
+saigai:襲う|atacar
+saigai:サイレン|sirena
+saigai:ヘルメット|casco
+saigai:ロープ|cuerda
+saigai:パニック|pánico
+saigai:ラジオ|radio
+ryokou:旅行|viaje
+ryokou:旅|andanza, viaje a la aventura
+ryokou:旅行者|viajero
+ryokou:旅行会社|agencia de viajes
+ryokou:旅費|gastos de viaje
+ryokou:費用|coste, gastos
+ryokou:旅館|ryokan, posada tradicional
+ryokou:民宿|casa de huéspedes familiar
+ryokou:宿|alojamiento
+ryokou:宿泊|pernoctación
+ryokou:ホテル|hotel
+ryokou:泊まる|alojarse, pasar la noche
+ryokou:泊める|dar alojamiento
+ryokou:一泊|una noche (de estancia)
+ryokou:日帰り|ida y vuelta en el día
+ryokou:満室|completo, sin habitaciones
+ryokou:空室|habitación libre
+ryokou:空席|asiento libre
+ryokou:客室|habitación de huéspedes
+ryokou:露天風呂|baño termal al aire libre
+ryokou:浴衣|yukata, kimono ligero
+ryokou:朝食|desayuno
+ryokou:夕食|cena
+ryokou:郷土料理|cocina regional
+ryokou:観光|turismo
+ryokou:観光地|lugar turístico
+ryokou:観光客|turista
+ryokou:名所|lugar célebre
+ryokou:名物|especialidad local
+ryokou:見所|lo más destacado, lo que hay que ver
+ryokou:景色|paisaje, vista
+ryokou:風景|paisaje (escena)
+ryokou:眺め|vistas
+ryokou:夜景|vista nocturna
+ryokou:世界遺産|Patrimonio de la Humanidad
+ryokou:遺跡|ruinas, yacimiento
+ryokou:城|castillo
+ryokou:水族館|acuario
+ryokou:遊園地|parque de atracciones
+ryokou:展望台|mirador
+ryokou:見学|visita (de aprendizaje)
+ryokou:見物|ir a ver, mirar
+ryokou:出かける|salir (de casa)
+ryokou:巡る|recorrer
+ryokou:訪れる|visitar (un lugar)
+ryokou:回る|girar, dar vueltas
+ryokou:航空券|billete de avión
+ryokou:航空会社|aerolínea
+ryokou:空港|aeropuerto
+ryokou:国際線|vuelo internacional
+ryokou:国内線|vuelo nacional
+ryokou:便|vuelo, servicio
+ryokou:直行便|vuelo directo
+ryokou:搭乗|embarque
+ryokou:搭乗口|puerta de embarque
+ryokou:搭乗券|tarjeta de embarque
+ryokou:離陸|despegue
+ryokou:着陸|aterrizaje
+ryokou:欠航|vuelo o barco cancelado
+ryokou:時差|diferencia horaria
+ryokou:税関|aduana
+ryokou:免税店|tienda libre de impuestos
+ryokou:往復|ida y vuelta
+ryokou:片道|solo ida
+ryokou:行き先|destino
+ryokou:船旅|viaje en barco
+ryokou:夜行バス|autobús nocturno
+ryokou:団体|grupo
+ryokou:新婚旅行|luna de miel
+ryokou:海外旅行|viaje al extranjero
+ryokou:一人旅|viaje en solitario
+ryokou:集合|reunirse, concentración
+ryokou:解散|disolución del grupo, despedida
+ryokou:添乗員|acompañante de la agencia
+ryokou:記念|recuerdo, conmemoración
+ryokou:撮影|rodaje, sesión de fotos
+ryokou:お土産|recuerdo, regalo de viaje
+ryokou:葉書|tarjeta postal
+ryokou:絵葉書|postal ilustrada
+ryokou:荷造り|hacer la maleta
+ryokou:手荷物|equipaje de mano
+ryokou:貴重品|objetos de valor
+ryokou:忘れ物|objeto olvidado
+ryokou:預かる|guardar (para alguien)
+ryokou:現地|el lugar mismo, sobre el terreno
+ryokou:見送り|despedida (en la partida)
+ryokou:見送る|despedir (a alguien)
+ryokou:迎え|ir a recoger a alguien
+ryokou:出迎える|ir a recibir
+ryokou:入場|entrada, acceso (a un recinto)
+ryokou:入場料|precio de la entrada
+ryokou:開館|apertura (de museo o biblioteca)
+ryokou:休館日|día de cierre (museo)
+ryokou:混雑|aglomeración
+ryokou:有名|famoso
+ryokou:素晴らしい|maravilloso
+ryokou:チケット|entrada, billete
+ryokou:ツアー|viaje organizado
+ryokou:ガイド|guía
+ryokou:パンフレット|folleto
+ryokou:チェックイン|registro de entrada (check-in)
+ryokou:チェックアウト|salida del hotel (check-out)
+ryokou:フロント|recepción del hotel
+ryokou:ロビー|vestíbulo
+ryokou:スーツケース|maleta
+ryokou:カメラ|cámara de fotos
+bunka:文化|cultura
+bunka:行事|acto, evento
+bunka:年中行事|celebraciones anuales
+bunka:祭り|fiesta popular, festival
+bunka:花火大会|festival de fuegos artificiales
+bunka:神社|santuario sintoísta
+bunka:寺|templo budista
+bunka:教会|iglesia
+bunka:神|dios
+bunka:神様|Dios (con respeto)
+bunka:仏|Buda
+bunka:仏像|estatua budista
+bunka:大仏|gran buda (estatua)
+bunka:仏教|budismo
+bunka:神道|sintoísmo
+bunka:宗教|religión
+bunka:信仰|fe
+bunka:鳥居|torii, puerta de santuario
+bunka:お守り|amuleto
+bunka:お参り|visita a un templo o santuario
+bunka:参拝|visita de culto, peregrinación
+bunka:祈る|rezar
+bunka:祈り|oración, plegaria
+bunka:拝む|adorar con las manos juntas
+bunka:願い事|deseo (que se pide)
+bunka:新年|año nuevo (el que empieza)
+bunka:初詣|primera visita del año al santuario
+bunka:初日の出|primer amanecer del año
+bunka:年賀状|tarjeta de Año Nuevo
+bunka:お年玉|dinero de Año Nuevo para niños
+bunka:餅|mochi, pastel de arroz
+bunka:節分|Setsubun, víspera de la primavera
+bunka:豆まき|lanzamiento de soja
+bunka:鬼|ogro, demonio
+bunka:福|buena fortuna
+bunka:ひな祭り|fiesta de las niñas (3 de marzo)
+bunka:人形|muñeca
+bunka:鯉のぼり|carpa de tela al viento
+bunka:七夕|Tanabata, fiesta de las estrellas
+bunka:短冊|tira de papel para deseos
+bunka:お盆|Obon, fiesta de los difuntos
+bunka:盆踊り|baile del Obon
+bunka:墓参り|visita a la tumba
+bunka:月見|contemplación de la luna
+bunka:七五三|fiesta de los 3, 5 y 7 años
+bunka:成人式|ceremonia de mayoría de edad
+bunka:お歳暮|regalo de fin de año
+bunka:お中元|regalo de mitad de año
+bunka:太鼓|tambor
+bunka:笛|flauta, silbato
+bunka:琴|koto (arpa japonesa)
+bunka:三味線|shamisen (laúd de tres cuerdas)
+bunka:和服|ropa japonesa tradicional
+bunka:帯|obi, faja del kimono
+bunka:袴|hakama, falda pantalón
+bunka:下駄|geta, sandalias de madera
+bunka:草履|zori, sandalias japonesas
+bunka:扇子|abanico plegable
+bunka:茶道|ceremonia del té
+bunka:茶室|sala de té
+bunka:書道|caligrafía
+bunka:華道|arte floral japonés (kado)
+bunka:生け花|ikebana, arreglo floral
+bunka:筆|pincel de escritura
+bunka:墨|tinta china
+bunka:掛け軸|rollo colgante
+bunka:屏風|biombo
+bunka:浮世絵|ukiyo-e, estampa japonesa
+bunka:折り紙|origami
+bunka:焼き物|cerámica (piezas de barro)
+bunka:陶器|loza
+bunka:漆器|objetos lacados
+bunka:工芸品|artesanía (objeto)
+bunka:職人|artesano
+bunka:芸術|arte
+bunka:芸術家|artista
+bunka:芸能|mundo del espectáculo
+bunka:舞台|escenario
+bunka:俳優|actor
+bunka:役者|actor de teatro
+bunka:観客|público, espectadores
+bunka:歌舞伎|kabuki
+bunka:能|teatro no
+bunka:狂言|kyogen, teatro cómico
+bunka:落語|rakugo, monólogo cómico
+bunka:漫才|manzai, dúo cómico
+bunka:相撲|sumo
+bunka:俳句|haiku
+bunka:短歌|tanka (poema de 31 sílabas)
+bunka:和歌|waka, poesía clásica japonesa
+bunka:詩|poema
+bunka:詩人|poeta
+bunka:物語|relato, historia
+bunka:昔話|cuento antiguo
+bunka:神話|mito
+bunka:伝説|leyenda
+bunka:古典|los clásicos (literatura)
+bunka:ことわざ|refrán
+bunka:民謡|canción popular
+bunka:伝統|tradición
+bunka:伝統的|tradicional
+bunka:習慣|costumbre
+bunka:風習|usanza local
+bunka:作法|etiqueta, formas correctas
+bunka:礼儀|cortesía, buena educación
+bunka:儀式|ritual, ceremonia
+bunka:縁起|augurio
+bunka:迷信|superstición
+bunka:占い|adivinación
+bunka:国宝|tesoro nacional
+bunka:文化財|bien cultural
+bunka:武士|guerrero (bushi)
+bunka:侍|samurái
+bunka:刀|espada japonesa
+bunka:将軍|sogún; general
+bunka:忍者|ninja
+bunka:貴族|noble, aristócrata
+bunka:江戸時代|época Edo (1603-1868)
+bunka:飾り|adorno
+bunka:招き猫|gato de la suerte
+bunka:庭園|jardín paisajístico
+bunka:塔|torre, pagoda
+bunka:民族|etnia, pueblo
+bunka:交流|intercambio
+bunka:異文化|cultura diferente
+bunka:踊り|baile, danza
+bunka:踊る|bailar
+bunka:伝わる|transmitirse
+bunka:伝える|comunicar, transmitir
+bunka:受け継ぐ|heredar, continuar
+bunka:盛ん|pujante, muy practicado
+bunka:盛大|grandioso, por todo lo alto
+bunka:華やか|vistoso, espléndido
+bunka:神聖|sagrado
+bunka:独特|peculiar, único
+bunka:ハロウィン|Halloween
+bunka:バレンタインデー|San Valentín
+bunka:クリスマスツリー|árbol de Navidad
+shumi:趣味|afición, hobby
+shumi:読書|lectura
+shumi:小説|novela
+shumi:小説家|novelista
+shumi:作家|escritor
+shumi:漫画|manga, cómic
+shumi:雑誌|revista
+shumi:歌|canción
+shumi:歌う|cantar
+shumi:歌手|cantante
+shumi:曲|pieza musical
+shumi:作曲|composición musical
+shumi:作詞|escribir la letra (de una canción)
+shumi:演奏|interpretación (musical)
+shumi:演奏会|recital
+shumi:楽器|instrumento musical
+shumi:楽譜|partitura
+shumi:合唱|canto coral
+shumi:指揮者|director de orquesta
+shumi:弾く|tocar (piano, guitarra)
+shumi:映画|película
+shumi:監督|director; entrenador
+shumi:主役|papel protagonista
+shumi:演劇|arte dramático
+shumi:演技|actuación
+shumi:演じる|interpretar (un papel)
+shumi:劇場|teatro (edificio)
+shumi:撮る|hacer (fotos), filmar
+shumi:絵|dibujo, imagen
+shumi:絵画|pintura (cuadro)
+shumi:画家|pintor
+shumi:描く|dibujar, pintar
+shumi:油絵|pintura al óleo
+shumi:水彩画|acuarela
+shumi:彫刻|escultura
+shumi:展覧会|exposición (de arte)
+shumi:作品|obra (de arte)
+shumi:鑑賞|disfrutar del arte
+shumi:手芸|labores manuales
+shumi:編み物|labor de punto
+shumi:編む|tejer, trenzar
+shumi:園芸|jardinería
+shumi:陶芸|alfarería (como arte)
+shumi:釣り|pesca
+shumi:釣る|pescar
+shumi:散歩|paseo
+shumi:体操|gimnasia, ejercicios
+shumi:野球|béisbol
+shumi:水泳|natación
+shumi:卓球|tenis de mesa
+shumi:柔道|judo
+shumi:剣道|kendo
+shumi:空手|karate
+shumi:弓道|tiro con arco japonés
+shumi:陸上|atletismo; tierra firme
+shumi:競技|prueba deportiva
+shumi:競技場|estadio
+shumi:球場|campo de béisbol
+shumi:球|pelota (lanzamiento)
+shumi:試合|partido, combate
+shumi:大会|torneo
+shumi:選手|jugador, deportista
+shumi:選手権|campeonato
+shumi:審判|árbitro
+shumi:応援|ánimo, apoyo (a un equipo)
+shumi:観戦|ver un partido en directo
+shumi:勝つ|ganar
+shumi:負ける|perder
+shumi:勝ち|victoria, triunfo (de uno)
+shumi:負け|derrota (de uno)
+shumi:勝利|victoria (formal)
+shumi:敗北|derrota (formal)
+shumi:勝負|duelo, competición
+shumi:引き分け|empate
+shumi:逆転|remontada
+shumi:優勝|ganar el campeonato
+shumi:決勝|final (partido)
+shumi:得点|puntos, tanteo
+shumi:新記録|nuevo récord
+shumi:賞|premio, galardón
+shumi:賞品|premio (objeto)
+shumi:金メダル|medalla de oro
+shumi:拍手|aplauso
+shumi:参加|participación
+shumi:出場|participación en una competición
+shumi:引退|retirada (de la vida activa)
+shumi:活躍|actuación destacada
+shumi:実力|capacidad real
+shumi:初心者|principiante
+shumi:上達|progreso
+shumi:上手|que lo hace bien, hábil
+shumi:下手|que lo hace mal, torpe
+shumi:囲碁|go (juego de tablero)
+shumi:碁|go (forma corta)
+shumi:将棋|shogi, ajedrez japonés
+shumi:手品|juegos de manos, magia
+shumi:遊び|juego
+shumi:遊ぶ|jugar, divertirse
+shumi:収集|coleccionismo
+shumi:集める|reunir, coleccionar
+shumi:投げる|lanzar
+shumi:打つ|golpear
+shumi:蹴る|dar una patada, chutar
+shumi:滑る|deslizarse, esquiar, patinar
+shumi:跳ぶ|saltar
+shumi:潜る|bucear
+shumi:競う|competir
+shumi:会員|socio, miembro
+shumi:入会|hacerse socio (de un club)
+shumi:娯楽|entretenimiento
+shumi:余暇|tiempo libre, ocio
+shumi:コンサート|concierto
+shumi:ピアノ|piano
+shumi:ギター|guitarra
+shumi:ダンス|baile moderno
+shumi:スポーツ|deporte
+shumi:サッカー|fútbol
+shumi:テニス|tenis
+shumi:ジョギング|footing
+shumi:カラオケ|karaoke
+shumi:アニメ|anime, dibujos animados
+shumi:ゲーム|videojuego
+shumi:トランプ|cartas, naipes
+shumi:パズル|puzle
+shumi:チーム|equipo
+shumi:ルール|regla, norma
+shumi:ボール|balón
+shumi:ファン|fan
+shumi:マラソン|maratón
+shumi:登山|montañismo
+jouhou:情報|información
+jouhou:新聞|periódico
+jouhou:新聞社|empresa periodística
+jouhou:朝刊|edición matutina
+jouhou:夕刊|edición vespertina
+jouhou:記事|artículo (de prensa)
+jouhou:記者|periodista
+jouhou:見出し|titular
+jouhou:編集|edición, montaje
+jouhou:編集者|editor
+jouhou:報道|cobertura informativa
+jouhou:取材|reportaje, recogida de información
+jouhou:記者会見|rueda de prensa
+jouhou:放送|emisión
+jouhou:放送局|cadena (de radio o televisión)
+jouhou:生放送|emisión en directo
+jouhou:再放送|reposición
+jouhou:番組|programa (de tele o radio)
+jouhou:司会者|presentador
+jouhou:視聴者|telespectador
+jouhou:視聴率|índice de audiencia
+jouhou:録音|grabación de sonido
+jouhou:録画|grabación de vídeo
+jouhou:画面|pantalla
+jouhou:映像|imágenes grabadas
+jouhou:動画|vídeo
+jouhou:音声|audio, sonido
+jouhou:字幕|subtítulos
+jouhou:広告|anuncio, publicidad
+jouhou:宣伝|promoción, propaganda
+jouhou:出版社|editorial
+jouhou:出版|publicación (de libros)
+jouhou:印刷|impresión (en papel)
+jouhou:週刊誌|revista semanal
+jouhou:著者|autor (de un libro)
+jouhou:作者|creador (de una obra)
+jouhou:読者|lector
+jouhou:著作権|derechos de autor
+jouhou:電子書籍|libro electrónico
+jouhou:電子|electrónico; electrón
+jouhou:携帯電話|teléfono móvil
+jouhou:携帯|llevar encima; móvil
+jouhou:電話|teléfono, llamada
+jouhou:着信|llamada entrante
+jouhou:留守番電話|contestador, buzón de voz
+jouhou:充電|carga (de batería)
+jouhou:充電器|cargador
+jouhou:圏外|sin cobertura
+jouhou:通話|conversación telefónica
+jouhou:通信|comunicación, comunicaciones
+jouhou:電波|señal, ondas de radio
+jouhou:無線|inalámbrico
+jouhou:検索|búsqueda (en internet)
+jouhou:迷惑|molestia
+jouhou:迷惑メール|correo basura
+jouhou:個人情報|datos personales
+jouhou:人工知能|inteligencia artificial
+jouhou:人工|artificial, hecho por el hombre
+jouhou:投稿|publicación en un sitio, aportación
+jouhou:共有|uso compartido
+jouhou:公開|hacer público, apertura al público
+jouhou:入力|introducción de datos
+jouhou:出力|salida (de datos)
+jouhou:変換|conversión
+jouhou:文字化け|texto ilegible por error
+jouhou:削除|eliminación, borrado
+jouhou:設定|ajuste, configuración
+jouhou:接続|conexión
+jouhou:電源|encendido, alimentación eléctrica
+jouhou:起動|arranque (de un aparato)
+jouhou:再起動|reinicio
+jouhou:機能|función
+jouhou:性能|prestaciones, rendimiento
+jouhou:機械|máquina
+jouhou:機器|aparato, equipo
+jouhou:装置|dispositivo
+jouhou:技術|tecnología, técnica
+jouhou:故障|avería
+jouhou:操作|manejo
+jouhou:使用|uso
+jouhou:利用|utilización (de un servicio)
+jouhou:利用者|usuario
+jouhou:発明|invento
+jouhou:最新|último, más reciente
+jouhou:新製品|nuevo producto
+jouhou:流行|moda, tendencia
+jouhou:話題|tema de conversación
+jouhou:注目|atención, interés
+jouhou:掲載|aparición en prensa
+jouhou:掲示板|tablón de anuncios
+jouhou:知らせ|aviso, noticia recibida
+jouhou:知らせる|avisar
+jouhou:匿名|anónimo
+jouhou:本名|nombre real
+jouhou:真実|verdad
+jouhou:事実|hecho
+jouhou:嘘|mentira
+jouhou:信用|crédito, fiabilidad
+jouhou:引用|cita (de un texto)
+jouhou:複製|reproducción, copia
+jouhou:侵入|intrusión
+jouhou:防止|prevención, evitar
+jouhou:監視|vigilancia
+jouhou:送信|envío (de un mensaje)
+jouhou:受信|recepción (de un mensaje)
+jouhou:転送|reenvío
+jouhou:返事|contestación
+jouhou:暗号|código secreto, cifrado
+jouhou:手軽|fácil y práctico
+jouhou:流す|dejar correr; poner (música)
+jouhou:映る|reflejarse, salir en pantalla
+jouhou:写す|copiar (escribiendo)
+jouhou:切れる|cortarse, agotarse
+jouhou:消える|apagarse, desaparecer
+jouhou:ニュース|noticias
+jouhou:マスコミ|medios de comunicación
+jouhou:アナウンサー|locutor
+jouhou:ドラマ|serie dramática
+jouhou:コマーシャル|anuncio de televisión
+jouhou:チャンネル|canal (de televisión)
+jouhou:アンテナ|antena
+jouhou:インターネット|internet
+jouhou:パソコン|ordenador
+jouhou:スマートフォン|móvil inteligente
+jouhou:ソフト|programa informático
+jouhou:アプリ|aplicación
+jouhou:パスワード|contraseña
+jouhou:メール|correo electrónico
+jouhou:サイト|sitio web
+jouhou:ブログ|blog
+jouhou:アドレス|dirección (de correo)
+jouhou:プリンター|impresora
+jouhou:キーボード|teclado
+jouhou:クリック|clic
+jouhou:ダウンロード|descarga
+jouhou:ログイン|inicio de sesión
+jouhou:データ|datos
+jouhou:ファイル|archivo
+fukushi:とても|muy
+fukushi:もっと|más
+fukushi:もう|ya
+fukushi:まだ|todavía, aún
+fukushi:あまり|no mucho, no muy
+fukushi:たくさん|muchos, en cantidad
+fukushi:少し|un poco
+fukushi:多分|quizás, probablemente
+fukushi:全部|todo, entero
+fukushi:初めて|por primera vez
+fukushi:また|otra vez
+fukushi:すぐに|enseguida
+fukushi:だんだん|poco a poco
+fukushi:必ず|sin falta
+fukushi:きっと|seguro que
+fukushi:特に|sobre todo, en especial
+fukushi:とうとう|al final (tras mucho tiempo)
+fukushi:全然|(no) en absoluto
+fukushi:決して|nunca, bajo ningún concepto
+fukushi:なるべく|a ser posible, lo más posible
+fukushi:例えば|por ejemplo
+fukushi:もし|si (condición)
+fukushi:大体|más o menos, en general
+fukushi:ずいぶん|bastante, un montón
+fukushi:ほとんど|casi todo
+fukushi:ぜひ|sin dudarlo, de verdad (hágalo)
+fukushi:しばらく|un rato
+fukushi:非常に|sumamente
+fukushi:まず|primero, ante todo
+fukushi:やはり|como era de esperar, tal como pensaba
+fukushi:ちょうど|justo, exactamente
+fukushi:なかなか|no acaba de; bastante
+fukushi:急に|de repente
+fukushi:別に|(nada) en especial
+fukushi:実は|la verdad es que
+fukushi:結局|al final, total
+fukushi:いつか|algún día
+fukushi:相変わらず|como siempre
+fukushi:徐々に|gradualmente (formal)
+fukushi:次第に|progresivamente
+fukushi:ふと|sin más (recordar, fijarse)
+fukushi:思わず|sin querer (por impulso)
+fukushi:つい|sin poder evitarlo
+fukushi:わざと|a propósito, adrede
+fukushi:わざわざ|tomarse la molestia de
+fukushi:せっかく|con lo que costó, ya que
+fukushi:一斉に|todos a la vez
+fukushi:一気に|de un tirón
+fukushi:たちまち|en un santiamén
+fukushi:さっそく|sin perder tiempo
+fukushi:至急|con urgencia
+fukushi:直ちに|de inmediato (formal)
+fukushi:既に|ya (formal)
+fukushi:かつて|antaño
+fukushi:以前|antes, anteriormente
+fukushi:当分|de momento, por una temporada
+fukushi:いずれ|tarde o temprano
+fukushi:常に|siempre, constantemente
+fukushi:絶えず|sin cesar
+fukushi:しょっちゅう|cada dos por tres
+fukushi:めったに|rara vez
+fukushi:少しも|ni pizca
+fukushi:まったく|completamente, para nada
+fukushi:必ずしも|no necesariamente
+fukushi:一切|en lo más mínimo, nada de
+fukushi:まさか|quién iba a pensar que
+fukushi:おそらく|con toda probabilidad
+fukushi:どうせ|de todos modos (resignado)
+fukushi:どうやら|por lo visto
+fukushi:いわば|por así decirlo
+fukushi:いわゆる|lo que se dice, el llamado
+fukushi:要するに|en resumen
+fukushi:つまり|es decir, o sea
+fukushi:たとえ|aunque, incluso si
+fukushi:仮に|suponiendo que
+fukushi:まるで|como si, igualito que
+fukushi:せめて|al menos (deseo)
+fukushi:少なくとも|como mínimo
+fukushi:多少|algo, en cierta medida
+fukushi:わずか|apenas, escasos
+fukushi:かなり|bastante, considerablemente
+fukushi:割と|dentro de lo que cabe
+fukushi:比較的|relativamente
+fukushi:案外|contra lo esperado
+fukushi:最も|el más
+fukushi:極めて|en grado sumo
+fukushi:はるかに|con mucho, muchísimo más
+fukushi:ますます|cada vez más
+fukushi:一層|todavía más, con más ganas
+fukushi:さらに|además, otro tanto más
+fukushi:ほぼ|casi, prácticamente
+fukushi:およそ|aproximadamente
+fukushi:せいぜい|como mucho
+fukushi:たった|solo, nada más que
+fukushi:主に|principalmente
+fukushi:単に|simplemente
+fukushi:偶然|por casualidad
+fukushi:たまたま|dio la casualidad de que
+fukushi:あいにく|lamentablemente
+fukushi:幸い|por suerte
+fukushi:どうしても|a toda costa
+fukushi:何とか|de algún modo (lograrlo)
+fukushi:なんとなく|no sé por qué, vagamente
+fukushi:なぜか|por alguna razón
+fukushi:いくら|por más que
+fukushi:さすが|se nota que, cómo no
+fukushi:むしろ|más bien
+fukushi:かえって|al revés de lo previsto, encima
+fukushi:逆に|al contrario, en sentido opuesto
+fukushi:改めて|en otra ocasión
+fukushi:再び|de nuevo (formal)
+fukushi:同時に|al mismo tiempo
+fukushi:互いに|mutuamente
+fukushi:それぞれ|cada uno
+fukushi:一人で|solo, sin ayuda
+fukushi:自ら|en persona, él mismo
+fukushi:直接|directamente
+fukushi:勝手に|sin permiso
+fukushi:無理に|a la fuerza
+fukushi:いちいち|a cada cosa, una por una
+fukushi:ざっと|por encima, a grandes rasgos
+fukushi:とにかく|en cualquier caso
+fukushi:一旦|por un momento (y luego seguir)
+fukushi:とりあえず|por ahora
+fukushi:あらかじめ|de antemano
+fukushi:前もって|con antelación
+fukushi:事前に|previamente (formal)
+fukushi:今にも|de un momento a otro
+fukushi:やがて|con el tiempo, luego
+fukushi:まもなく|en breve
+fukushi:ついに|por fin (logro)
+fukushi:いよいよ|llegó el momento
+fukushi:ようやく|al fin, con esfuerzo
+fukushi:いまだに|aún hoy
+fukushi:今さら|a estas alturas
+fukushi:そのうち|un día de estos
+fukushi:まさに|precisamente
+fukushi:確かに|es cierto que
+fukushi:当然|naturalmente, como es lógico
+fukushi:もちろん|por supuesto
+fukushi:本当に|de verdad, realmente
+fukushi:実際|en la realidad
+fukushi:案の定|como me temía
+fukushi:果たして|¿de veras? (me pregunto)
+fukushi:ひたすら|sin hacer otra cosa
+fukushi:あえて|atreverse a, deliberadamente
+fukushi:大いに|a lo grande
+fukushi:大幅に|drásticamente
+fukushi:若干|ligeramente
+fukushi:しばしば|a menudo (formal)
+fukushi:たびたび|repetidas veces
+fukushi:とりわけ|particularmente
+fukushi:次々と|uno tras otro
+fukushi:着々と|a buen ritmo
+fukushi:黙々と|en silencio, sin decir palabra
+fukushi:堂々と|con aplomo
+fukushi:一概に|(no) de forma tajante
+fukushi:一向に|(no cambia) lo más mínimo
+fukushi:到底|de ninguna manera (es posible)
+fukushi:さほど|no tan, no tanto
+fukushi:ろくに|(no) como es debido
+fukushi:どうか|se lo ruego
+fukushi:よほど|de lo lindo, mucho
+fukushi:いっそ|ya puestos, mejor
+fukushi:万一|por si acaso ocurriera lo peor
+fukushi:もともと|originalmente
+fukushi:そもそも|para empezar
+fukushi:とっさに|instintivamente
+fukushi:自然に|por sí solo
+fukushi:こっそり|a escondidas
+yoji:一石二鳥|matar dos pájaros de un tiro
+yoji:一挙両得|doble ventaja de una vez
+yoji:自業自得|recoger lo que se siembra
+yoji:十人十色|cada uno con sus gustos
+yoji:一生懸命|con todas las fuerzas
+yoji:四季折々|propio de cada estación
+yoji:春夏秋冬|las cuatro estaciones
+yoji:東西南北|los puntos cardinales
+yoji:老若男女|gente de toda edad y sexo
+yoji:喜怒哀楽|toda la gama de emociones
+yoji:一期一会|encuentro único en la vida
+yoji:半信半疑|medio incrédulo
+yoji:優柔不断|indeciso
+yoji:弱肉強食|la ley del más fuerte
+yoji:絶体絶命|situación desesperada
+yoji:四苦八苦|pasarlas moradas
+yoji:七転八起|levantarse tras cada caída
+yoji:異口同音|al unísono
+yoji:以心伝心|entenderse sin palabras
+yoji:意気投合|congeniar enseguida
+yoji:意気消沈|estar abatido
+yoji:一致団結|unirse como uno solo
+yoji:一心不乱|con total concentración
+yoji:一部始終|todo de principio a fin
+yoji:一喜一憂|pasar de la alegría a la angustia
+yoji:一進一退|avances y retrocesos
+yoji:一目瞭然|claro a simple vista
+yoji:一長一短|con sus pros y sus contras
+yoji:一刻千金|cada instante vale oro
+yoji:一朝一夕|de la noche a la mañana
+yoji:千差万別|de infinita variedad
+yoji:千載一遇|oportunidad entre mil
+yoji:前代未聞|inaudito
+yoji:空前絶後|sin precedentes ni repetición posible
+yoji:前途多難|con un futuro lleno de dificultades
+yoji:大器晩成|talento de madurez tardía
+yoji:起死回生|resurgir del borde del abismo
+yoji:起承転結|estructura del relato (cuatro partes)
+yoji:公明正大|justo y transparente
+yoji:臨機応変|adaptándose a las circunstancias
+yoji:試行錯誤|prueba y error
+yoji:悪戦苦闘|lucha encarnizada
+yoji:支離滅裂|incoherente, sin pies ni cabeza
+yoji:言語道断|intolerable
+yoji:無我夢中|fuera de sí, frenéticamente
+yoji:用意周到|previsor hasta el detalle
+yoji:針小棒大|hacer una montaña de un grano de arena
+yoji:単刀直入|sin rodeos
+yoji:日進月歩|avance día a día
+yoji:温故知新|aprender del pasado
+yoji:花鳥風月|las bellezas de la naturaleza
+yoji:完全無欠|perfecto, sin defecto alguno
+yoji:危機一髪|por los pelos
+yoji:疑心暗鬼|ver fantasmas por desconfianza
+yoji:因果応報|quien la hace la paga
+yoji:晴耕雨読|vida retirada de campo y lectura
+yoji:山紫水明|paraje de montes y aguas cristalinas
+yoji:自給自足|autosuficiencia
+yoji:自画自賛|autobombo
+yoji:自暴自棄|abandonarse a la desesperación
+yoji:質疑応答|turno de preguntas
+yoji:取捨選択|seleccionar y descartar
+yoji:心機一転|empezar de cero con otro ánimo
+yoji:正々堂々|con juego limpio
+yoji:誠心誠意|con toda sinceridad
+yoji:適材適所|la persona adecuada en su puesto
+yoji:徹頭徹尾|de cabo a rabo
+yoji:電光石火|como un rayo
+yoji:天真爛漫|cándido y alegre
+yoji:波乱万丈|lleno de altibajos
+yoji:八方美人|quedabién con todos
+yoji:美辞麗句|palabras floridas
+yoji:不眠不休|sin dormir ni descansar
+yoji:付和雷同|seguir a los demás sin criterio
+yoji:暴飲暴食|excesos de comida y bebida
+yoji:有名無実|solo de nombre
+yoji:油断大敵|no hay que confiarse
+yoji:理路整然|lógico y bien ordenado
+yoji:我田引水|barrer para casa
+yoji:馬耳東風|entrar por un oído y salir por el otro
+yoji:責任転嫁|echar la culpa a otro
+kanyouku:顔が広い|conocer a mucha gente
+kanyouku:口が軽い|ser un bocazas
+kanyouku:口が堅い|saber guardar un secreto
+kanyouku:口が滑る|irse de la lengua
+kanyouku:口に合う|ser del gusto de alguien (comida)
+kanyouku:口を出す|meterse (en una conversación)
+kanyouku:口を割る|confesar, cantar
+kanyouku:開いた口が塞がらない|quedarse boquiabierto
+kanyouku:耳が痛い|escocer (una verdad)
+kanyouku:耳が遠い|ser duro de oído
+kanyouku:耳に入る|llegar a oídos de
+kanyouku:耳にたこができる|estar harto de oír
+kanyouku:耳を疑う|no dar crédito a sus oídos
+kanyouku:耳を傾ける|escuchar con atención
+kanyouku:目が高い|tener buen ojo
+kanyouku:目がない|tener debilidad por
+kanyouku:目が回る|marearse; no dar abasto
+kanyouku:目が覚める|despertarse
+kanyouku:目を通す|echar un vistazo
+kanyouku:目を盗む|a espaldas de alguien
+kanyouku:目を引く|llamar la atención
+kanyouku:目と鼻の先|a un tiro de piedra
+kanyouku:目に入れても痛くない|ser la niña de sus ojos
+kanyouku:目の敵にする|tomarla con alguien
+kanyouku:鼻が高い|estar orgulloso
+kanyouku:鼻にかける|presumir de
+kanyouku:顔から火が出る|morirse de vergüenza
+kanyouku:顔を出す|dejarse ver, pasarse por
+kanyouku:顔に泥を塗る|deshonrar a alguien
+kanyouku:頭に来る|sacar de quicio
+kanyouku:頭が上がらない|estar en deuda, no poder replicar
+kanyouku:頭を下げる|inclinar la cabeza; pedir perdón
+kanyouku:頭を冷やす|calmarse, enfriar los ánimos
+kanyouku:首を長くする|esperar con impaciencia
+kanyouku:首になる|ser despedido
+kanyouku:首を突っ込む|meter las narices
+kanyouku:首をかしげる|extrañarse
+kanyouku:肩を持つ|ponerse de parte de
+kanyouku:肩を落とす|quedarse alicaído
+kanyouku:肩の荷が下りる|quitarse un peso de encima
+kanyouku:腕が上がる|mejorar en una habilidad
+kanyouku:腕を磨く|perfeccionar su técnica
+kanyouku:手を貸す|echar una mano
+kanyouku:手を借りる|recibir ayuda de alguien
+kanyouku:手を抜く|hacer las cosas a medias
+kanyouku:手に入れる|conseguir
+kanyouku:手が離せない|estar muy liado
+kanyouku:手が足りない|faltar manos
+kanyouku:手がかかる|dar mucho trabajo
+kanyouku:手も足も出ない|no poder hacer nada
+kanyouku:喉から手が出る|desear con toda el alma
+kanyouku:足が出る|pasarse del presupuesto
+kanyouku:足が棒になる|tener las piernas molidas
+kanyouku:足を引っ張る|ser un lastre para los demás
+kanyouku:足を運ぶ|ir en persona
+kanyouku:足を洗う|dejar la mala vida
+kanyouku:揚げ足を取る|sacar punta a lo que dice otro
+kanyouku:腹が立つ|enfadarse, dar rabia
+kanyouku:腹が減る|tener hambre
+kanyouku:腹を立てる|perder los estribos
+kanyouku:腹を割る|hablar a corazón abierto
+kanyouku:胸を張る|ir con la cabeza alta
+kanyouku:胸がいっぱいになる|embargarse de emoción
+kanyouku:骨が折れる|costar mucho esfuerzo
+kanyouku:気が合う|llevarse bien
+kanyouku:気が短い|tener poca paciencia
+kanyouku:気が長い|tener mucha paciencia
+kanyouku:気が強い|tener carácter fuerte
+kanyouku:気が弱い|ser apocado
+kanyouku:気がつく|darse cuenta; volver en sí
+kanyouku:気に入る|gustar, ser del agrado
+kanyouku:気にする|preocuparse por
+kanyouku:気になる|tener en ascuas
+kanyouku:気が置けない|de total confianza (amigo)
+kanyouku:気が遠くなる|dar vértigo; desmayarse
+kanyouku:手に負えない|ser incontrolable
+kanyouku:猫の手も借りたい|no dar abasto, faltar manos por todas partes
+kanyouku:猫の額|un trocito de terreno
+kanyouku:猫をかぶる|hacerse la mosquita muerta
+kanyouku:馬が合う|hacer buenas migas
+kanyouku:虫がいい|tener mucha cara
+kanyouku:虫の知らせ|corazonada
+kanyouku:水に流す|hacer borrón y cuenta nueva
+kanyouku:水の泡|quedar en nada
+kanyouku:雲の上の人|persona inalcanzable
+kanyouku:氷山の一角|la punta del iceberg
+kanyouku:火に油を注ぐ|echar leña al fuego
+kanyouku:棚に上げる|no ver los propios defectos
+kanyouku:さじを投げる|darlo por imposible
+kanyouku:油を売る|perder el tiempo charlando
+kanyouku:ごまをする|hacer la pelota
+kanyouku:白い目で見る|mirar mal
+kanyouku:赤の他人|un completo desconocido
+kanyouku:一から十まで|de la A a la Z
+kanyouku:二の足を踏む|pensárselo dos veces
+hantai:大きい|grande
+hantai:小さい|pequeño
+hantai:高い|alto; caro
+hantai:低い|bajo
+hantai:長い|largo
+hantai:短い|corto
+hantai:新しい|nuevo
+hantai:古い|viejo, antiguo
+hantai:重い|pesado
+hantai:軽い|ligero
+hantai:広い|amplio
+hantai:狭い|estrecho, pequeño (espacio)
+hantai:明るい|claro, luminoso; alegre
+hantai:暗い|oscuro
+hantai:暑い|caluroso (tiempo)
+hantai:寒い|frío (tiempo)
+hantai:多い|numeroso, mucho
+hantai:少ない|poco, escaso
+hantai:強い|fuerte
+hantai:弱い|débil
+hantai:遠い|lejano
+hantai:近い|cercano
+hantai:厚い|grueso
+hantai:薄い|fino; pálido
+hantai:深い|profundo
+hantai:浅い|poco profundo
+hantai:太い|gordo, ancho
+hantai:細い|delgado (línea, objeto)
+hantai:早い|temprano
+hantai:遅い|tarde; lento
+hantai:硬い|duro
+hantai:柔らかい|blando, tierno
+hantai:易しい|fácil
+hantai:難しい|difícil
+hantai:増える|aumentar
+hantai:減る|disminuir
+hantai:開ける|abrir
+hantai:閉める|cerrar
+hantai:始まる|empezar
+hantai:終わる|terminar
+hantai:入る|entrar
+hantai:出る|salir
+hantai:乗る|subir (a un vehículo)
+hantai:降りる|bajar (de un vehículo)
+hantai:起きる|levantarse
+hantai:寝る|acostarse, dormir
+hantai:勝つ|ganar
+hantai:負ける|perder
+hantai:貸す|prestar
+hantai:借りる|tomar prestado
+hantai:売る|vender
+hantai:買う|comprar
+hantai:押す|empujar
+hantai:引く|tirar de
+hantai:笑う|reír
+hantai:泣く|llorar
+hantai:生まれる|nacer
+hantai:死ぬ|morir
+hantai:覚える|aprender de memoria
+hantai:忘れる|olvidar
+hantai:拾う|recoger
+hantai:捨てる|tirar (a la basura)
+hantai:太る|engordar
+hantai:痩せる|adelgazar
+hantai:濡れる|mojarse
+hantai:乾く|secarse
+hantai:教える|enseñar
+hantai:習う|aprender (con un profesor)
+hantai:集まる|reunirse
+hantai:散る|dispersarse
+hantai:治る|curarse
+hantai:悪化する|empeorar
+hantai:賛成|estar a favor
+hantai:反対|estar en contra
+hantai:安全|seguridad
+hantai:危険|peligroso
+hantai:便利|práctico, bien situado
+hantai:不便|incómodo, mal situado
+hantai:原因|causa
+hantai:結果|resultado
+hantai:入学|ingreso en una escuela
+hantai:卒業|graduación
+hantai:出発|salida, partida
+hantai:到着|llegada
+hantai:結婚|matrimonio, boda
+hantai:離婚|divorcio
+hantai:成功|éxito
+hantai:失敗|fracaso
+hantai:輸出|exportación
+hantai:輸入|importación
+hantai:増加|aumento, incremento
+hantai:減少|disminución, descenso
+hantai:開始|comienzo
+hantai:終了|finalización
+hantai:入院|hospitalización
+hantai:退院|alta (del hospital)
+hantai:収入|ingresos
+hantai:支出|gastos
+hantai:需要|demanda
+hantai:供給|oferta
+hantai:生産|producción
+hantai:消費|consumo
+hantai:出席|asistencia
+hantai:欠席|ausencia
+hantai:許可|permiso
+hantai:禁止|prohibición
+hantai:権利|derecho (a algo)
+hantai:義務|deber, obligación
+hantai:理想|ideal
+hantai:現実|realidad
+hantai:全体|el conjunto, el todo
+hantai:部分|parte
+hantai:多数|mayoría
+hantai:少数|minoría
+hantai:自然|naturaleza
+hantai:人工|artificial
+hantai:平等|igualdad
+hantai:差別|discriminación
+hantai:平和|paz
+hantai:戦争|guerra
+hantai:正常|normal
+hantai:異常|anormal
+hantai:得意|punto fuerte (materia)
+hantai:苦手|que se da mal
+hantai:上手|hábil, que lo hace bien
+hantai:下手|torpe, que lo hace mal
+hantai:建設|construcción
+hantai:破壊|destrucción
+hantai:延長|prolongación
+hantai:短縮|acortamiento
+hantai:拡大|ampliación
+hantai:縮小|reducción de tamaño
+hantai:上昇|ascenso
+hantai:下降|descenso (de altura)
+hantai:積極的|activo, con iniciativa
+hantai:消極的|pasivo
+hantai:具体的|concreto
+hantai:抽象的|abstracto
+hantai:主観的|subjetivo
+hantai:客観的|objetivo (imparcial)
+hantai:絶対的|absoluto
+hantai:相対的|relativo
+hantai:楽観的|optimista
+hantai:悲観的|pesimista
+hantai:単純|sencillo
+hantai:複雑|complicado
+hantai:過去|pasado
+hantai:未来|futuro
+hantai:都会|la gran ciudad
+hantai:田舎|el campo
+hantai:貯金|ahorros
+hantai:借金|deuda
+hantai:長所|virtud, lado bueno
+hantai:短所|defecto, lado malo
+hantai:味方|aliado
+hantai:敵|enemigo
+hantai:黒字|superávit
+hantai:赤字|déficit, números rojos
+hantai:先輩|compañero veterano
+hantai:後輩|compañero más nuevo
+hantai:上司|jefe, superior
+hantai:部下|subordinado
+hantai:父親|padre
+hantai:母親|madre
+hantai:夫|marido
+hantai:妻|esposa
+hantai:加害者|causante del daño
+hantai:被害者|víctima
+hantai:生産者|productor
+hantai:消費者|consumidor
+hantai:前半|primera mitad
+hantai:後半|segunda mitad
+hantai:最高|máximo; lo mejor
+hantai:最低|mínimo; lo peor
+hantai:内側|el interior
+hantai:外側|el exterior
+hantai:以上|o más
+hantai:以下|o menos
+hantai:有料|de pago
+hantai:無料|gratis
+hantai:合格|aprobado
+hantai:不合格|suspenso
+hantai:満足|satisfacción
+hantai:不満|descontento
+hantai:有利|ventajoso
+hantai:不利|desventajoso
+hantai:有罪|culpable
+hantai:無罪|inocente
+douon:機会|oportunidad
+douon:機械|máquina
+douon:奇怪|extraño, misterioso
+douon:意外|inesperado
+douon:以外|excepto
+douon:対象|objeto, destinatario
+douon:対照|contraste
+douon:対称|simetría
+douon:大賞|gran premio
+douon:関心|interés (por algo)
+douon:感心|admiración
+douon:歓心|favor, simpatía de alguien
+douon:期間|período
+douon:機関|institución; medio (de transporte)
+douon:器官|órgano (del cuerpo)
+douon:帰還|regreso (de una misión)
+douon:保証|garantía
+douon:保障|seguridad, protección
+douon:補償|compensación (económica)
+douon:追求|búsqueda (de un fin)
+douon:追及|exigir responsabilidades
+douon:追究|investigación (de la verdad)
+douon:解放|liberación
+douon:開放|apertura al público
+douon:快方|mejoría
+douon:介抱|asistencia a un enfermo
+douon:感情|sentimientos
+douon:勘定|cuenta (a pagar)
+douon:環状|circular, en anillo
+douon:習慣|costumbre
+douon:週間|semana (duración)
+douon:週刊|semanal (publicación)
+douon:自信|confianza en uno mismo
+douon:自身|uno mismo
+douon:地震|terremoto
+douon:時期|época, momento del año
+douon:時機|momento oportuno
+douon:次期|próximo período, próximo (cargo)
+douon:磁気|magnetismo
+douon:支持|apoyo
+douon:指示|instrucciones
+douon:私事|asuntos personales
+douon:事態|situación
+douon:辞退|renuncia, declinar
+douon:字体|tipo de letra
+douon:制作|creación (de una obra)
+douon:政策|política (medidas)
+douon:製作|fabricación
+douon:以前|antes, anteriormente
+douon:依然|aún, igual que antes
+douon:異常|anormal
+douon:以上|o más
+douon:委譲|traspaso (de poderes)
+douon:過程|proceso
+douon:家庭|hogar
+douon:仮定|suposición
+douon:課程|programa de estudios
+douon:公園|parque
+douon:講演|conferencia
+douon:公演|función (teatral)
+douon:後援|patrocinio
+douon:行動|acción
+douon:講堂|salón de actos
+douon:公道|vía pública
+douon:高度|altitud; avanzado
+douon:硬度|dureza
+douon:最後|final
+douon:最期|últimos momentos de vida
+douon:自動|automático
+douon:児童|niño, escolar
+douon:人工|artificial
+douon:人口|población
+douon:成長|crecimiento
+douon:清聴|su amable atención (del público)
+douon:正確|exacto
+douon:性格|carácter
+douon:移動|desplazamiento, traslado
+douon:異動|cambio de puesto
+douon:異同|diferencias y semejanzas
+douon:回答|respuesta (a una consulta)
+douon:解答|solución (de un ejercicio)
+douon:解凍|descongelación
+douon:怪盗|ladrón misterioso
+douon:競争|competencia
+douon:競走|carrera (deportiva)
+douon:公正|justo, imparcial
+douon:構成|composición, estructura
+douon:後世|posteridad
+douon:更生|rehabilitación (de un delincuente)
+douon:想像|imaginación
+douon:創造|creación
+douon:特長|punto fuerte, ventaja
+douon:特徴|rasgo característico
+douon:非常|emergencia
+douon:非情|despiadado
+douon:不信|desconfianza
+douon:不審|sospechoso
+douon:不振|mal momento, flojedad (de ventas)
+douon:腐心|desvelo, gran empeño
+douon:用意|preparación
+douon:容易|fácil
+douon:予知|predicción
+douon:余地|margen, cabida
+douon:独創|originalidad
+douon:独走|ir en cabeza con ventaja
+douon:独奏|solo (musical)
+douon:適性|aptitud
+douon:適正|adecuado, razonable
+douon:確信|convicción
+douon:核心|núcleo, meollo
+douon:革新|innovación
+douon:司会|presentación (de un acto)
+douon:視界|visibilidad
+douon:歯科医|dentista
+douon:支店|sucursal
+douon:視点|punto de vista
+douon:受賞|recibir un premio
+douon:受章|recibir una condecoración
+doukun:暑い|caluroso (tiempo)
+doukun:熱い|caliente (al tacto)
+doukun:厚い|grueso
+doukun:早い|temprano
+doukun:速い|rápido
+doukun:計る|cronometrar
+doukun:測る|medir (longitud)
+doukun:量る|pesar
+doukun:図る|procurar, intentar lograr
+doukun:直す|arreglar, corregir
+doukun:治す|curar
+doukun:取る|coger, tomar
+doukun:撮る|hacer (fotos)
+doukun:採る|recolectar; contratar
+doukun:捕る|atrapar, cazar
+doukun:初め|principio (de un período)
+doukun:始め|inicio (de una acción)
+doukun:泣く|llorar
+doukun:鳴く|cantar, maullar (animales)
+doukun:帰る|volver a casa
+doukun:返る|ser devuelto
+doukun:変える|cambiar
+doukun:代える|sustituir
+doukun:会う|encontrarse con
+doukun:合う|encajar, ajustarse
+doukun:遭う|sufrir (una desgracia)
+doukun:暖かい|templado (tiempo)
+doukun:温かい|caliente, tibio; cálido (corazón)
+doukun:開ける|abrir
+doukun:空ける|dejar libre
+doukun:明ける|amanecer; empezar (el año)
+doukun:上がる|subir (precio, nivel)
+doukun:揚がる|freírse
+doukun:着る|ponerse (ropa)
+doukun:切る|cortar
+doukun:聞く|oír; preguntar
+doukun:聴く|escuchar con atención
+doukun:効く|hacer efecto
+doukun:利く|funcionar bien (sentido)
+doukun:立つ|ponerse de pie
+doukun:建つ|construirse
+doukun:断つ|dejar (un hábito), cortar con
+doukun:経つ|pasar (el tiempo)
+doukun:着く|llegar
+doukun:付く|pegarse, adherirse
+doukun:就く|ocupar (un puesto)
+doukun:突く|pinchar, golpear con la punta
+doukun:昇る|salir (el sol)
+doukun:登る|escalar
+doukun:上る|ascender a (una cifra)
+doukun:住む|vivir (en un lugar)
+doukun:済む|terminarse, quedar resuelto
+doukun:澄む|volverse límpido
+doukun:写す|copiar
+doukun:移す|trasladar, mover
+doukun:映す|reflejar, proyectar
+doukun:送る|enviar
+doukun:贈る|regalar
+doukun:起こす|despertar (a alguien)
+doukun:興す|fundar (un negocio)
+doukun:押す|pulsar, empujar
+doukun:推す|recomendar, proponer
+doukun:降りる|bajarse (de un vehículo)
+doukun:下りる|caer, bajar (el telón)
+doukun:折る|doblar; romper
+doukun:織る|tejer (telas)
+doukun:飼う|tener (una mascota)
+doukun:買う|comprar
+doukun:掛ける|colgar; ponerse (gafas)
+doukun:欠ける|mellarse; faltar
+doukun:駆ける|galopar, correr
+doukun:賭ける|apostar
+doukun:努める|esforzarse
+doukun:勤める|trabajar en (una empresa)
+doukun:務める|ejercer de
+doukun:伸びる|crecer, estirarse
+doukun:延びる|aplazarse, prolongarse
+doukun:離れる|alejarse, separarse
+doukun:放れる|soltarse
+doukun:破れる|rasgarse
+doukun:敗れる|ser derrotado
+doukun:分かれる|dividirse, bifurcarse
+doukun:別れる|despedirse; romper (pareja)
+doukun:供える|ofrendar
+doukun:備える|prepararse para
+doukun:訪ねる|visitar
+doukun:尋ねる|preguntar (formal)
+doukun:超える|superar (una cifra)
+doukun:越える|cruzar (una montaña)
+doukun:肥える|engordar; ser fértil
+doukun:覚める|despertarse
+doukun:冷める|enfriarse
+doukun:痛む|doler
+doukun:傷む|estropearse (alimentos)
+doukun:悼む|llorar la muerte de
+doukun:現れる|aparecer
+doukun:表れる|notarse (un sentimiento)
+doukun:皮|piel, cáscara
+doukun:革|cuero
+doukun:川|río
+doukun:橋|puente
+doukun:箸|palillos
+doukun:端|borde, orilla
+doukun:花|flor
+doukun:鼻|nariz
+doukun:葉|hoja (de planta)
+doukun:歯|diente
+doukun:刃|filo
+doukun:日|día; sol
+doukun:火|fuego
+doukun:灯|luz (de una lámpara)
+doukun:紙|papel
+doukun:髪|pelo
+doukun:神|dios
+doukun:雨|lluvia
+doukun:飴|caramelo
+doukun:柔らかい|suave (manta, pelo)
+doukun:軟らかい|blando (suelo, arroz)
+doukun:固い|firme
+doukun:硬い|duro (piedra)
+doukun:堅い|fiable, seguro; discreto
+doukun:収める|guardar; lograr
+doukun:納める|pagar (impuestos)
+doukun:治める|gobernar
+doukun:修める|dominar (un estudio)
+doukun:指す|señalar
+doukun:刺す|picar; clavar
+doukun:差す|abrir (un paraguas)
+doukun:挿す|poner dentro, insertar
+doukun:引く|tirar de
+doukun:弾く|tocar (piano, guitarra)
+doukun:吹く|soplar
+doukun:拭く|limpiar (con un paño)
+doukun:噴く|echar, expulsar (fuego, agua)
+p:銀|plata
+p:行|ir; conducta
+p:郵便|correo
+p:局|oficina, departamento
+p:図|dibujo, esquema
+p:館|edificio grande, sala
+p:園|jardín, parque
+p:映画|película, cine
+p:美術|bellas artes
+p:動物|animal
+p:喫茶|tomar té
+p:市|ciudad
+p:役所|oficina pública
+p:番|guardia, turno; número
+p:警察|policía
+p:署|comisaría, oficina
+p:博|amplio, erudito
+p:物|cosa
+p:建|construir
+p:街|calle, barrio
+p:住宅|vivienda
+p:繁華|animado, próspero
+p:駅|estación
+p:前|delante, antes
+p:住|vivir, residir
+p:都|capital, metrópoli
+p:田|arrozal
+p:舎|edificio, alojamiento
+p:郊|afueras
+p:外|fuera
+p:屋|casa, tejado; tienda
+p:地|suelo, lugar
+p:口|boca, abertura
+p:差|cruzar, diferir
+p:点|punto
+p:信|confianza; señal
+p:号|señal, número
+p:横|lado, de través
+p:断|cortar, interrumpir
+p:歩|andar
+p:道|camino
+p:車|vehículo, rueda
+p:橋|puente
+p:路|ruta, vía
+p:大|grande
+p:踏|pisar
+p:広|amplio
+p:噴|brotar, echar a chorro
+p:水|agua
+p:看|mirar, vigilar
+p:板|tabla
+p:標|marca, señal
+p:識|conocer, discernir
+p:灯|lámpara, luz
+p:近|cerca
+p:遠|lejos
+p:回|vuelta, girar
+p:突|empujar, golpear de punta
+p:止|parar
+p:方|dirección, lado
+p:向|mirar hacia
+p:右|derecha
+p:折|doblar, girar
+p:左|izquierda
+p:直|recto
+p:目的|objetivo
+p:者|persona
+p:一方|un lado, un sentido
+p:徐|despacio
+p:迂|con rodeo
+p:電|electricidad
+p:自|uno mismo
+p:動|mover
+p:飛|volar
+p:機|máquina
+p:鉄|hierro
+p:幹|tronco, principal
+p:線|línea
+p:特|especial
+p:急|urgente, rápido
+p:各|cada
+p:停|detenerse
+p:符|ficha, etiqueta
+p:券|billete, vale
+p:改|revisar; reformar
+p:札|etiqueta, billete
+p:乗|subir (a un vehículo)
+p:換|intercambiar
+p:終|fin
+p:始|comenzar
+p:表|tabla, cuadro
+p:運|transportar
+p:賃|tarifa, salario
+p:金|dinero, oro
+p:満|lleno
+p:内|dentro
+p:両|ambos; (cuenta vagones)
+p:優先|prioridad
+p:席|asiento
+p:指定|designar
+p:自由|libertad
+p:留|quedarse, retener
+p:精|preciso, refinado
+p:到|alcanzar
+p:着|llegar
+p:延|prolongar, aplazar
+p:免|eximir, permitir
+p:許|permitir
+p:渋|ir lento, resistirse; áspero
+p:滞|estancarse
+p:駐|estacionar, permanecer
+p:輪|rueda, anillo
+p:高|alto
+p:速|rápido
+p:故|incidente; razón
+p:違|diferir, infringir
+p:反|contra
+p:度|grado, medida
+p:過|pasar, exceder
+p:機関|institución, sistema
+p:便|comodidad
+p:不|no, in-
+p:食|comer, comida
+p:飲|beber
+p:理|orden, disponer
+p:野|campo
+p:菜|verdura
+p:果|fruta, resultado
+p:牛|vaca, buey
+p:肉|carne
+p:豚|cerdo
+p:鶏|pollo, gallina
+p:飯|arroz cocido, comida
+p:豆|legumbre, soja
+p:小麦|trigo
+p:粉|polvo, harina
+p:調|ajustar, afinar
+p:味|sabor
+p:砂|arena
+p:糖|azúcar
+p:醤|salsa, pasta fermentada
+p:油|aceite
+p:噌|(solo en la palabra miso)
+p:乳|leche
+p:紅|carmesí
+p:茶|té
+p:緑|verde
+p:酒|alcohol, sake
+p:菓子|dulces
+p:和|japonés; armonía
+p:腐|pudrirse, fermentar
+p:漬|remojar, encurtir
+p:身|cuerpo, carne
+p:根|raíz
+p:冷|frío, enfriar
+p:凍|congelar
+p:材|material
+p:栄|florecer, prosperar
+p:養|nutrir, criar
+p:昼|mediodía, día
+p:晩|noche (temprana)
+p:堂|sala, salón
+p:弁|discernir, ocuparse
+p:洋|occidental; océano
+p:献|ofrecer
+p:立|estar de pie, erigir
+p:見|ver, mirar
+p:一|uno
+p:盛|amontonar, servir
+p:放題|a discreción
+p:割|dividir, partir
+p:勘|considerar, calcular
+p:腹|vientre
+p:空|vacío; cielo
+p:欲|deseo
+p:乾|secar, vaciar
+p:杯|copa, vaso
+p:居|estar, residir
+p:炊|cocer (arroz)
+p:持|sostener, tener
+p:帰|volver a casa
+p:試|probar
+p:好|gustar
+p:嫌|detestar
+p:中|dentro, medio
+p:毒|veneno
+p:賞|premio, apreciar
+p:限|límite
+p:保|conservar, mantener
+p:存|existir, guardar
+p:甘|dulce
+p:辛|picante
+p:湯|agua caliente
+p:台|soporte, plataforma
+p:皿|plato
+p:碗|cuenco
+p:箸|palillos
+p:包|envolver; cocina
+p:丁|obrero, artesano
+p:器|recipiente, utensilio
+p:蔵|almacén, guardar
+p:電子|electrónico
+p:筒|tubo, cilindro
+p:缶|lata
+p:詰|llenar, apretar
+p:鮮|fresco, vivo
+p:苦|amargo, penoso
+p:得|obtener, ganancia
+p:意|mente, intención
+p:簡|breve, sencillo
+p:単|único, simple
+p:玄|oscuro, profundo
+p:関|barrera, paso
+p:間|espacio entre, habitación
+p:寝|dormir
+p:室|habitación
+p:浴|bañarse
+p:洗|lavar
+p:斎|cuarto de estudio
+p:廊|pasillo
+p:階|piso, planta
+p:段|escalón
+p:天|cielo, parte alta
+p:井|pozo
+p:押|empujar
+p:障|obstáculo
+p:子|niño; (sufijo de nombres)
+p:置|poner, colocar
+p:戸|puerta; (cuenta casas)
+p:団|grupo, redondo
+p:取|tomar
+p:家|casa, familia
+p:具|herramienta, utensilio
+p:棚|estante
+p:布|tela
+p:毛|pelo, lana
+p:座|sentarse
+p:気|espíritu, aire
+p:球|bola, esfera
+p:池|estanque, depósito
+p:照|iluminar
+p:明|luz, claro
+p:暖|cálido
+p:房|cámara, habitación
+p:扇|abanico
+p:風|viento
+p:濯|enjuagar
+p:掃|barrer
+p:除|quitar
+p:花|flor
+p:瓶|botella, frasco
+p:雑|variado, mezclado
+p:巾|paño
+p:剤|agente, preparado
+p:蛇|serpiente
+p:整|ordenar
+p:裁|cortar (tela)
+p:縫|coser
+p:守|proteger, guardar
+p:模様|dibujo, aspecto
+p:替|reemplazar
+p:節|moderar, ahorrar
+p:粗|basto, tosco
+p:分|dividir
+p:別|separar, distinto
+p:収|recoger, cobrar
+p:敷|extender, tender
+p:光|luz
+p:熱|calor
+p:管|administrar; tubo
+p:越|pasar por encima
+p:騒|hacer ruido
+p:音|sonido
+p:日|sol, día
+p:清|claro, puro
+p:潔|limpio, puro
+p:快|agradable
+p:適|adecuado
+p:丈|estatura; robustez
+p:夫|hombre, marido
+p:邪|maligno
+p:魔|demonio
+p:族|clan, tribu
+p:親|padres; íntimo
+p:父|padre
+p:母|madre
+p:供|acompañar; (en la palabra «niño»)
+p:息|respiración; hijo
+p:兄|hermano mayor
+p:弟|hermano menor
+p:姉|hermana mayor
+p:妹|hermana menor
+p:婦|mujer, esposa
+p:主|dueño, principal
+p:奥|fondo, interior
+p:祖|antepasado
+p:戚|pariente
+p:男|hombre
+p:女|mujer
+p:次|siguiente
+p:末|final
+p:双|par
+p:坊|niño; monje
+p:孫|nieto
+p:義|deber, justicia
+p:実|real; fruto
+p:郷|tierra natal
+p:庭|jardín
+p:核|núcleo
+p:世|generación, mundo
+p:代|era, generación
+p:友|amigo
+p:達|(plural); alcanzar
+p:恋|amor romántico
+p:知|saber
+p:他|otro
+p:仲|relación (entre personas)
+p:彼|él, aquel
+p:関係|relación
+p:付|pegar, unir
+p:初|primero, comienzo
+p:対|opuesto, frente a
+p:情|sentimiento
+p:愛|amor
+p:頼|confiar en, pedir
+p:尊|respetar, valioso
+p:敬|respeto
+p:喧|ruidoso
+p:嘩|ruidoso, alborotado
+p:束|atar, manojo
+p:紹|poner en contacto
+p:介|mediar
+p:挨|acercarse empujando
+p:拶|acercarse apretando
+p:握|agarrar
+p:話|hablar, historia
+p:冗|superfluo
+p:悪|malo
+p:秘|oculto
+p:密|secreto, denso
+p:誤|error
+p:嫉|envidia
+p:妬|sentir celos
+p:恩|favor, bondad
+p:片|un lado
+p:思|pensar, sentir
+p:結|atar, unir
+p:婚|matrimonio
+p:式|ceremonia
+p:離|separarse
+p:再|de nuevo
+p:妊|quedar embarazada
+p:娠|embarazo
+p:誕|nacimiento
+p:育|criar
+p:児|niño pequeño
+p:成|llegar a ser
+p:老|anciano, viejo
+p:青|azul, verde; joven
+p:若|joven
+p:少|poco
+p:独|solo
+p:護|proteger
+p:葬|enterrar (a un muerto)
+p:遺|dejar tras de sí
+p:贈|regalar
+p:祝|celebrar
+p:背|espalda
+p:筋|músculo, fibra
+p:皮|piel, cáscara
+p:膚|piel
+p:血|sangre
+p:液|líquido
+p:心|corazón, mente
+p:臓|órgano interno
+p:肝|hígado
+p:神|dios, espíritu
+p:体|cuerpo
+p:重|pesado
+p:温|templado
+p:力|fuerza
+p:質|calidad, naturaleza
+p:視|mirar
+p:圧|presión
+p:呼|llamar; espirar
+p:吸|inspirar, aspirar
+p:寿|larga vida
+p:命|vida
+p:病|enfermedad
+p:鼻|nariz
+p:頭|cabeza
+p:痛|dolor
+p:吐|vomitar, escupir
+p:痢|diarrea
+p:怪|extraño, sospechoso
+p:我|yo, uno mismo
+p:傷|herida
+p:骨|hueso
+p:捻|torcer
+p:挫|torcerse, quebrar
+p:虫|insecto
+p:歯|diente
+p:症|síntoma, enfermedad
+p:肺|pulmón
+p:炎|llama; inflamación
+p:尿|orina
+p:認|reconocer
+p:脳|cerebro
+p:卒|de repente; terminar
+p:状|estado, situación
+p:感|sentir
+p:染|teñir, contagiar
+p:院|institución
+p:医|medicina (ciencia)
+p:師|maestro, experto
+p:患|padecer
+p:科|departamento, especialidad
+p:眼|ojo
+p:小|pequeño
+p:救|rescatar
+p:薬|medicamento
+p:錠|pastilla; cerradura
+p:副|secundario
+p:処|lugar; tratar
+p:箋|hoja de papel, nota
+p:射|disparar, inyectar
+p:滴|gota
+p:術|técnica, arte
+p:麻|cáñamo; entumecido
+p:酔|emborracharse
+p:診|examinar (a un enfermo)
+p:察|observar, suponer
+p:検|inspeccionar
+p:査|investigar
+p:健康|salud
+p:治|curar
+p:療|tratar (una enfermedad)
+p:舞|bailar
+p:帯|faja, banda
+p:鏡|espejo
+p:睡|sueño, dormir
+p:眠|dormir, tener sueño
+p:防|prevenir
+p:復|otra vez, volver
+p:労|labor, esfuerzo
+p:禁|prohibir
+p:煙|humo
+p:元|origen
+p:健|sano
+p:康|sosegado, sano
+p:敏|ágil, despierto
+p:平|llano, tranquilo
+p:無|no, sin
+p:今|ahora, este
+p:昨|anterior, ayer
+p:夕|atardecer
+p:午|mediodía (doce)
+p:正|correcto, exacto
+p:深|profundo
+p:四|cuatro
+p:七|siete
+p:九|nueve
+p:二|dos
+p:三|tres
+p:五|cinco
+p:六|seis
+p:八|ocho
+p:十|diez
+p:歳|años de edad
+p:曜|día de la semana
+p:土|tierra
+p:週|semana
+p:晦|último día del mes
+p:旬|período de diez días
+p:来|venir
+p:去|irse
+p:毎|cada, todos los
+p:程|grado, programa
+p:了|completar
+p:現|aparecer, presente
+p:未|aún no
+p:将|a punto de; general
+p:最|el más
+p:翌|el siguiente (día, año)
+p:紀|crónica, era
+p:半|mitad
+p:季|estación del año
+p:瞬|parpadeo, instante
+p:々|signo de repetición
+p:然|así, en tal estado
+p:永|eterno, largo
+p:頻|frecuente
+p:繁|frecuente, floreciente
+p:確|cierto, seguro
+p:買|comprar
+p:値|precio, valor
+p:価|valor, precio
+p:格|rango, norma
+p:額|importe; frente
+p:税|impuesto
+p:込|incluir, meterse
+p:抜|sacar, omitir
+p:消|apagar, desaparecer
+p:領|recibir; territorio
+p:返|devolver
+p:送|enviar
+p:数|número
+p:財|riqueza, bienes
+p:銭|dinero, moneda
+p:硬|duro
+p:貨|moneda; mercancía
+p:釣|pescar; cambio
+p:帳|cuaderno, registro
+p:暗|oscuro, oculto
+p:証|prueba
+p:振|agitar, transferir
+p:貯|ahorrar
+p:預|depositar
+p:借|tomar prestado
+p:済|acabar, saldar
+p:払|pagar
+p:遣|gastar, usar
+p:有|tener, existir
+p:百|cien
+p:販|vender
+p:列|fila
+p:閉|cerrar
+p:古|viejo, antiguo
+p:偽|falso
+p:種|tipo; semilla
+p:配|repartir
+p:宅|hogar, casa
+p:荷|carga
+p:装|vestir, equipar
+p:駄|inútil; carga
+p:服|ropa
+p:靴|zapatos
+p:帽|gorro, sombrero
+p:袋|bolsa
+p:指|dedo
+p:贅|exceso
+p:沢|abundancia; pantano
+p:貧|pobre
+p:乏|escaso
+p:安|barato; tranquilo
+p:派|facción, rama
+p:候|época, clima; indicio
+p:湿|humedad
+p:低|bajo
+p:降|bajar, caer
+p:率|tasa, proporción
+p:太|grueso; grandioso
+p:陽|sol, lado soleado
+p:晴|despejado
+p:曇|nublado
+p:雨|lluvia
+p:豪|poderoso, magnífico
+p:梅|ciruelo
+p:強|fuerte
+p:雪|nieve
+p:吹|soplar
+p:陰|sombra
+p:焼|asar, quemar
+p:象|forma, fenómeno; elefante
+p:異|diferente, raro
+p:常|habitual, constante
+p:化|transformarse
+p:真|verdadero
+p:夏|verano
+p:冬|invierno
+p:猛|feroz
+p:暑|caluroso
+p:寒|frío (tiempo)
+p:波|ola
+p:燥|seco
+p:葉|hoja
+p:落|caer
+p:火|fuego
+p:海|mar
+p:衣|ropa, prenda
+p:宿|alojamiento
+p:激|intenso
+p:漠|desierto, vasto
+p:浜|playa
+p:岸|orilla
+p:島|isla
+p:陸|tierra firme
+p:盆|bandeja, cuenca
+p:山|montaña
+p:脈|vena, cordillera
+p:頂|cima
+p:泉|manantial
+p:氷|hielo
+p:河|río
+p:洞|cueva, hueco
+p:窟|caverna, guarida
+p:草|hierba
+p:原|llanura; origen
+p:宇|cielo, espacio
+p:宙|aire, espacio
+p:惑|extraviarse, dudar
+p:星|estrella
+p:酸|agrio, ácido
+p:素|elemento, base
+p:炭|carbón
+p:植|plantar, planta
+p:芝|césped
+p:昆|multitud (de insectos)
+p:恐|temer, terrible
+p:竜|dragón
+p:石|piedra
+p:哺|amamantar
+p:渡|cruzar
+p:鳥|pájaro
+p:群|bandada, grupo
+p:絶|cortarse, extinguirse
+p:滅|perecer
+p:危|peligroso
+p:惧|miedo
+p:態|estado, actitud
+p:系|sistema, linaje
+p:環|anillo, círculo
+p:境|límite, lugar
+p:汚|sucio
+p:森|bosque
+p:林|arboleda
+p:源|fuente, origen
+p:巨|gigantesco
+p:貴|valioso, noble
+p:険|escarpado, peligroso
+p:学|aprender, estudio
+p:校|escuela
+p:幼|muy pequeño (de edad)
+p:稚|infantil, inmaduro
+p:専|exclusivo, especial
+p:門|puerta; especialidad
+p:教|enseñar
+p:究|llegar al fondo
+p:徒|alumno, seguidor
+p:授|conceder, impartir
+p:級|nivel, clase
+p:験|prueba, comprobación
+p:士|persona cualificada
+p:登|escalar
+p:講|conferencia, lección
+p:題|tema, pregunta
+p:習|aprender, practicar
+p:勉|esforzarse
+p:導|guiar
+p:練|entrenar, pulir
+p:記|anotar
+p:唱|recitar
+p:績|logros
+p:偏|inclinarse, parcial
+p:問|preguntar
+p:答|respuesta
+p:位|rango, posición
+p:攻|atacar, estudiar a fondo
+p:目|ojo; apartado
+p:必|sin falta
+p:足|pie, pierna
+p:旅|viaje
+p:祭|fiesta
+p:活|activo, vivo
+p:奨|fomentar
+p:則|regla
+p:制|sistema, regular
+p:参|participar; consultar
+p:考|pensar
+p:辞|palabra; renunciar
+p:鉛|plomo
+p:筆|pincel
+p:規|norma
+p:箱|caja
+p:国|país
+p:語|idioma, palabra
+p:英|Inglaterra; excelente
+p:歴|paso del tiempo
+p:史|crónica, historia
+p:楽|música; placer
+p:哲|sabiduría
+p:漢|la antigua China
+p:仮|provisional
+p:法|ley, método
+p:例|ejemplo
+p:論|argumentar, debatir
+p:章|capítulo, pasaje
+p:翻|dar la vuelta
+p:訳|traducción, sentido
+p:優|superar, excelente
+p:秀|sobresalir
+p:基|cimiento, base
+p:礎|piedra de cimiento
+p:複|doble, múltiple
+p:純|puro
+p:覚|sensación; memorizar
+p:性|naturaleza, sexo
+p:個|individuo
+p:印|sello, marca
+p:短|corto
+p:弱|débil
+p:才|talento
+p:能|capacidad
+p:魅|encanto, hechizar
+p:笑|reír, sonreír
+p:顔|cara
+p:希|esperanza; raro
+p:望|esperanza, deseo
+p:願|deseo, petición
+p:待|esperar
+p:謝|agradecer; disculparse
+p:興|despertar, interés
+p:奮|animarse
+p:緊|tenso, apretado
+p:悔|arrepentirse
+p:省|reflexionar; omitir
+p:慢|perezoso; altivo
+p:慮|considerar, tener en cuenta
+p:共|juntos
+p:努|afanarse
+p:挑|desafiar
+p:戦|luchar
+p:誇|estar orgulloso
+p:勇|valentía
+p:悟|comprender, percatarse
+p:念|idea, sentimiento
+p:喜|alegrarse
+p:悲|triste
+p:怒|ira
+p:憧|anhelar, admirar
+p:怖|que da miedo
+p:孤|solo, huérfano
+p:屈|doblegarse
+p:憂|pena, preocupación
+p:鬱|melancolía, depresión
+p:劣|ser inferior
+p:等|igual; grado
+p:奇|extraño, curioso
+p:想|idea, pensamiento
+p:像|imagen, estatua
+p:罪|culpa, delito
+p:静|silencioso, quieto
+p:誠|sinceridad
+p:剣|espada
+p:慎|ser prudente
+p:頑|terco
+p:固|firme, sólido
+p:臆|acobardarse
+p:乱|desorden
+p:暴|violencia
+p:寛|indulgente, amplio
+p:謙|humilde
+p:虚|vacío
+p:傲|arrogante
+p:淡|tenue, pálido
+p:積|acumular
+p:極|extremo, polo
+p:的|-ico, propio de
+p:観|visión, perspectiva
+p:夢|sueño
+p:死|muerte
+p:威|poder, dignidad
+p:続|continuar
+p:役|cargo, papel
+p:区|distrito
+p:窓|ventana
+p:順|orden, turno
+p:使|enviado; usar
+p:民|pueblo, gente
+p:申|declarar, solicitar
+p:請|pedir, solicitar
+p:届|entregar, notificar
+p:更|renovar; de nuevo
+p:変|cambiar
+p:録|registro, grabar
+p:可|posible, permitir
+p:要|necesario, esencial
+p:紙|papel
+p:鑑|modelo; sello
+p:氏|apellido
+p:籍|registro, afiliación
+p:齢|edad
+p:郵|correo postal
+p:票|papeleta, vale
+p:控|contenerse, descontar
+p:扶|sostener, apoyar
+p:姻|enlace matrimonial
+p:亡|morir, perecer
+p:委|encomendar
+p:写|copiar, foto
+p:封|sellar, cerrar
+p:添|adjuntar, añadir
+p:審|examinar
+p:訂|corregir
+p:欄|columna, casilla
+p:備|preparar, dotar
+p:効|efecto
+p:紛|confundirse, perderse
+p:条|artículo, cláusula
+p:件|asunto, caso
+p:該|dicho, correspondiente
+p:景|paisaje, vista
+p:況|circunstancias
+p:円|yen; círculo
+p:株|acción; tocón
+p:投|lanzar
+p:貿|comercio, trueque
+p:易|cambio; fácil
+p:輸|transporte
+p:需|demanda, necesidad
+p:働|trabajar
+p:農|agricultura
+p:漁|pesca
+p:造|hacer, construir
+p:増|aumentar
+p:加|añadir
+p:減|disminuir
+p:拡|ampliar
+p:縮|encoger
+p:統|unificar
+p:均|uniforme, igual
+p:測|medir
+p:影|sombra, silueta
+p:響|resonar
+p:競|competir
+p:争|disputar
+p:占|ocupar; adivinar la suerte
+p:併|combinar, juntar
+p:損|pérdida, daño
+p:害|daño, perjuicio
+p:儲|ganar dinero
+p:負|perder; cargar con
+p:債|deuda
+p:破|romper, rasgar
+p:融|fundir; financiar
+p:政|gobierno
+p:幣|dinero (billetes)
+p:燃|arder
+p:流|fluir
+p:困|estar en apuros
+p:展|desplegar, exponer
+p:際|borde, ocasión
+p:補|suplir, completar
+p:助|ayudar
+p:償|compensar
+p:模|modelo, imitar
+p:府|sede de gobierno; prefectura
+p:首|cuello, cabeza
+p:総|total, general
+p:臣|vasallo, ministro
+p:閣|palacio; gabinete
+p:選|elegir
+p:挙|levantar, proponer
+p:演|actuar, interpretar
+p:説|explicar, teoría
+p:党|partido político
+p:与|dar; tomar parte
+p:多|mucho
+p:決|decidir
+p:賛|aprobar, elogiar
+p:討|debatir; atacar
+p:批|criticar
+p:判|juzgar; sello
+p:策|plan, medida
+p:革|reformar; cuero
+p:憲|constitución
+p:律|ley, norma
+p:否|no, negar
+p:廃|abolir
+p:盟|juramento, alianza
+p:協|cooperar
+p:難|difícil
+p:移|trasladar
+p:権|derecho, poder
+p:由|razón, motivo
+p:軍|ejército
+p:隊|escuadrón
+p:兵|soldado
+p:武|militar
+p:旗|bandera
+p:皇|emperador
+p:福|buena fortuna
+p:祉|bienestar
+p:官|funcionario
+p:被|sufrir, recibir
+p:拠|fundamento, base
+p:言|decir, palabra
+p:罰|castigo
+p:刑|pena, condena
+p:警|advertir, vigilar
+p:犯|cometer un delito
+p:泥|barro
+p:棒|palo
+p:盗|robar
+p:殺|matar
+p:詐|engañar
+p:欺|embaucar
+p:逮|dar alcance
+p:捕|atrapar
+p:捜|buscar
+p:訴|demandar, apelar
+p:訟|pleito
+p:災|desastre
+p:震|temblar, sacudida
+p:余|sobrante, restante
+p:津|puerto, ensenada
+p:洪|gran crecida
+p:崩|derrumbarse
+p:巻|enrollar; rollo
+p:雷|trueno
+p:浸|empapar, inundar
+p:放|soltar
+p:爆|explotar
+p:避|evitar
+p:訓|instruir
+p:非|no, falto de
+p:懐|pecho, bolsillo interior
+p:旧|antiguo, anterior
+p:援|ayuda
+p:寄|acercarse; aportar
+p:全|entero, todo
+p:戒|estar en guardia
+p:犠|sacrificio
+p:牲|víctima ofrecida
+p:軽|ligero
+p:衝|chocar
+p:墜|precipitarse, caer
+p:堤|dique
+p:耐|resistir, aguantar
+p:揺|temblar, mecerse
+p:溺|ahogarse
+p:埋|enterrar, cubrir
+p:漏|escaparse, filtrarse
+p:隠|esconder
+p:叫|gritar
+p:襲|atacar, asaltar
+p:泊|pasar la noche
+p:露|rocío; expuesto
+p:風呂|baño
+p:眺|contemplar, vista
+p:界|límite, mundo
+p:跡|huella, restos
+p:遊|jugar
+p:巡|recorrer
+p:訪|visitar
+p:航|navegar
+p:港|puerto
+p:搭|subir a bordo
+p:往|ir, ida
+p:船|barco
+p:散|dispersar
+p:撮|hacer (una foto)
+p:絵|dibujo, cuadro
+p:忘|olvidar
+p:迎|recibir, acoger
+p:混|mezclar
+p:様|señor (trato); manera
+p:仏|Buda
+p:宗|escuela religiosa
+p:仰|alzar la vista, venerar
+p:拝|adorar
+p:祈|rezar
+p:詣|visitar un santuario
+p:賀|felicitar
+p:玉|joya, bola
+p:形|forma
+p:鯉|carpa
+p:踊|bailar, danza
+p:墓|tumba
+p:暮|fin (del día, año); vivir
+p:鼓|tambor
+p:華|flor, esplendor
+p:掛|colgar
+p:軸|eje, varilla
+p:浮|flotar
+p:陶|cerámica
+p:漆|laca
+p:芸|arte, destreza
+p:俳|actor; haiku
+p:歌|canción
+p:伎|arte escénico
+p:狂|enloquecer
+p:漫|divertido, sin rumbo
+p:句|frase, verso
+p:詩|poema
+p:昔|hace mucho tiempo
+p:典|texto clásico
+p:謡|canto, cantar
+p:慣|acostumbrarse
+p:儀|ceremonia, modales
+p:縁|vínculo, destino; borde
+p:起|levantarse, empezar
+p:迷|perderse, dudar
+p:宝|tesoro
+p:忍|ocultarse; soportar
+p:江|ensenada, gran río
+p:飾|decorar
+p:招|invitar, llamar con la mano
+p:猫|gato
+p:継|heredar, suceder
+p:聖|santo
+p:趣|interés, gusto
+p:読|leer
+p:誌|registro, revista
+p:曲|melodía; curvar
+p:詞|palabras, letra
+p:奏|tocar (música)
+p:譜|notación musical
+p:揮|blandir, agitar
+p:弾|tocar (cuerdas); bala
+p:映|reflejar, proyectar
+p:監|supervisar
+p:督|dirigir, vigilar
+p:劇|teatro, drama
+p:技|habilidad, técnica
+p:描|dibujar
+p:彩|color, colorear
+p:彫|tallar
+p:覧|ver, contemplar
+p:編|tejer; recopilar
+p:操|manejar
+p:泳|nadar
+p:卓|mesa
+p:柔|suave, flexible
+p:弓|arco
+p:勝|ganar
+p:敗|ser derrotado
+p:北|norte; huir
+p:逆|inverso
+p:拍|palmada; compás
+p:躍|dar un salto
+p:囲|rodear
+p:碁|go (juego)
+p:棋|juego de tablero
+p:蹴|dar una patada
+p:滑|deslizarse
+p:跳|saltar
+p:潜|bucear, ocultarse
+p:娯|divertir
+p:聞|oír
+p:刊|publicar
+p:組|grupo, montar
+p:聴|escuchar
+p:声|voz
+p:幕|telón
+p:宣|proclamar
+p:版|edición, plancha
+p:刷|imprimir
+p:著|autor; notable
+p:携|llevar consigo
+p:充|llenar, colmar
+p:圏|esfera, zona
+p:索|buscar, cuerda
+p:稿|manuscrito
+p:削|recortar, raspar
+p:設|instalar, establecer
+p:械|aparato, máquina
+p:掲|exhibir, publicar
+p:載|cargar; publicar
+p:示|mostrar
+p:匿|encubrir
+p:侵|invadir
+p:第|número de orden, grado
+p:斉|a la vez, parejo
+p:至|llegar a
+p:既|ya
+p:以|desde, por medio de
+p:比|comparar
+p:較|contrastar
+p:層|capa, estrato
+p:偶|azar; número par
+p:幸|felicidad
+p:何|qué
+p:互|mutuo
+p:旦|alba
+p:幅|anchura
+p:干|secar; unos cuantos
+p:黙|callar
+p:概|en general
+p:底|fondo
+p:万|diez mil
+p:色|color
+p:懸|pender; poner en juego
+p:春|primavera
+p:秋|otoño
+p:東|este
+p:西|oeste
+p:南|sur
+p:哀|pena, tristeza
+p:疑|dudar
+p:沈|hundirse
+p:致|causar, coincidir
+p:瞭|claro, evidente
+p:千|mil
+p:遇|encontrarse con
+p:途|camino, trayecto
+p:承|recibir, aceptar
+p:臨|afrontar, estar ante
+p:錯|confundirse, mezclarse
+p:闘|combatir
+p:裂|rajar, partir
+p:周|contorno, alrededor
+p:針|aguja
+p:刀|espada, cuchilla
+p:完|completo
+p:髪|cabello
+p:鬼|ogro, demonio
+p:因|causa
+p:耕|arar
+p:紫|morado
+p:棄|abandonar
+p:捨|tirar, desechar
+p:択|seleccionar
+p:徹|atravesar, llegar al final
+p:尾|cola
+p:爛|brillante
+p:美|bello
+p:麗|hermoso
+p:敵|enemigo
+p:馬|caballo
+p:耳|oreja, oído
+p:嫁|novia; achacar a
+p:堅|sólido, resistente
+p:塞|taponar
+p:傾|inclinar
+p:塗|pintar, untar
+p:肩|hombro
+p:腕|brazo, maña
+p:磨|pulir
+p:貸|prestar
+p:喉|garganta
+p:揚|alzar; freír
+p:胸|pecho
+p:泡|burbuja, espuma
+p:雲|nube
+p:角|esquina, cuerno
+p:白|blanco
+p:狭|estrecho
+p:厚|grueso (de espesor)
+p:薄|fino
+p:浅|poco profundo
+p:細|delgado
+p:泣|llorar
+p:拾|recoger (del suelo)
+p:痩|adelgazar
+p:濡|mojarse
+p:功|mérito, logro
+p:壊|destruir
+p:抽|extraer
+p:側|lado
+p:称|equilibrio; llamar
+p:歓|júbilo
+p:還|regresar
+p:追|perseguir
+p:求|buscar, pedir
+p:及|alcanzar, extenderse
+p:抱|abrazar
+p:磁|imán
+p:私|yo; privado
+p:依|depender de; como antes
+p:譲|ceder
+p:童|niño, infantil
+p:走|correr
+p:構|estructura, armar
+p:創|crear
+p:徴|señal, indicio
+p:容|forma; contener
+p:量|cantidad; pesar
+p:鳴|sonar, canto (de animal)
+p:遭|sufrir, toparse con
+p:澄|volverse límpido
+p:推|empujar; recomendar
+p:織|tejer (tela)
+p:飼|criar animales
+p:駆|galopar
+p:賭|apostar
+p:伸|estirar
+p:尋|indagar
+p:超|exceder
+p:肥|gordo, fértil
+p:悼|llorar una muerte
+p:軟|blando
+p:挿|insertar
+p:拭|limpiar con paño
