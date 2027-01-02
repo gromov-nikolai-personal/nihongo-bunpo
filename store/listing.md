@@ -15,6 +15,8 @@
 
 Приложение помогает потренироваться и закрепить темы, которые вы уже проходили на занятиях или по учебнику. Это не курс с нуля: уроков по порядку здесь нет, зато есть много практики и короткое объяснение после каждого ответа.
 
+Создано студентом японского языка: темы выбраны по собственному опыту, в первую очередь те, что труднее всего даются при изучении.
+
 ГРАММАТИКА: 8 тем, более 2200 предложений
 • частицы で・に・を・へ・と
 • と・ば・たら・なら
@@ -56,6 +58,8 @@ Choose the option that fits the sentence, then see why it is right and why the o
 
 The app is for practicing and reinforcing topics you have already studied in class or with a textbook. It is not a course for complete beginners: there are no step-by-step lessons, just plenty of practice with a short explanation after every answer.
 
+Created by a student of Japanese: the topics come from personal experience, starting with the ones that are hardest to master.
+
 GRAMMAR: 8 topics, over 2,200 sentences
 • particles で・に・を・へ・と
 • と・ば・たら・なら
@@ -96,6 +100,8 @@ Sentences and explanations were prepared with the help of AI and may contain mis
 文に合う答えを四つの中から選ぶと、正解の理由と、ほかの答えが合わない理由がすぐに表示されます。
 
 授業や教科書で一度学んだ内容を練習し、定着させるためのアプリです。初めから順番に学ぶ講座ではありませんが、たくさんの問題を解きながら、答えるたびに短い説明で確認できます。
+
+日本語を学ぶ学生が作ったアプリです。自分の経験をもとに、特に身につけにくいと感じたテーマを中心に選びました。
 
 【文法】8テーマ、2200文以上
 ・で・に・を・へ・と
