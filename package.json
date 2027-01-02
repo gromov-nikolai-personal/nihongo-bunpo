@@ -2,6 +2,19 @@
   "name": "nihongo-bunpo",
   "private": true,
   "description": "Тренажёр японской грамматики: 受身形・使役形・使役受身形, 敬語, と・ば・たら・なら, 自動詞・他動詞, あげる・くれる・もらう, そう・よう・らしい・みたい, わけ・はず・べき・もの・こと, で・に・を・へ・と",
-  "scripts": { "build": "node tools/build.js" },
-  "devDependencies": { "kuromoji": "0.1.2" }
+  "scripts": {
+    "build": "node tools/build.js", "app": "node tools/app.js && cap sync android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "kuromoji": "0.1.2"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.1",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3"
+  }
 }

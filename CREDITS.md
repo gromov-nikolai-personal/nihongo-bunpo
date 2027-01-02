@@ -29,6 +29,9 @@
 - Использование голоса регулируют условия его поставщика. Например, лицензия macOS 27 разрешает системные голоса при работе с системой и для личных некоммерческих проектов, но не разрешает записывать, публиковать и публично воспроизводить их, даже без прибыли. Поэтому не записывайте озвучку для роликов и других публикаций, не проверив условия.
 - Озвучку можно выключить в настройках приложения, а весь модуль строкой `ENABLED=false` в `docs/voice.js`.
 
+### Приложение для Android
+Оболочка [Capacitor](https://capacitorjs.com) с плагинами App, Filesystem и Share ([MIT](licenses/capacitor-MIT.txt)) и плагин [Text to Speech](https://github.com/capacitor-community/text-to-speech) ([MIT](licenses/capacitor-text-to-speech-MIT.txt)). На сайте они не используются.
+
 ### Шрифты и размещение
 Используются шрифты устройства, в проекте файлов шрифтов нет. Сайт размещён на GitHub Pages.
 
@@ -59,6 +62,9 @@ Readings are generated at build time by [kuromoji.js](https://github.com/takuyaa
 - Use of a voice is governed by its provider's terms. For example, the macOS 27 license allows system voices while running the system and for personal, non-commercial projects, but does not allow recording, publishing or publicly performing them, even without profit. Do not record the speech for videos or other publications without checking the terms.
 - Reading aloud can be turned off in the app settings, and the whole module with `ENABLED=false` in `docs/voice.js`.
 
+### Android app
+The shell is [Capacitor](https://capacitorjs.com) with the App, Filesystem and Share plugins ([MIT](licenses/capacitor-MIT.txt)) plus [Text to Speech](https://github.com/capacitor-community/text-to-speech) ([MIT](licenses/capacitor-text-to-speech-MIT.txt)). The website does not use them.
+
 ### Fonts and hosting
 The app uses the device's fonts, and the project contains no font files. The site is hosted on GitHub Pages.
 
@@ -74,4 +80,5 @@ The app uses the device's fonts, and the project contains no font files. The sit
 - **JLPTのレベル**：言葉のレベルは [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks)（[MIT](licenses/open-anki-jlpt-decks-MIT.txt)、© 2020 Jamie Sinclair。もとは tanos.co.uk の一覧）と照らし合わせています。JLPTの公式の単語一覧はないため、目安です。一覧にない言葉などは独自の判断で決めました。一覧の写しは `data/jlpt.txt` にあり、アプリには含まれていません。
 - **ふりがな**：ビルド時に [kuromoji.js](https://github.com/takuyaa/kuromoji.js) 0.1.2（Apache 2.0）と mecab-ipadic 2.7.0-20070801（© 奈良先端科学技術大学院大学）で作り、一部を手作業で直しています。どちらもアプリには含まれていません。
 - **読み上げ**：端末やブラウザにある合成音声を、ブラウザの標準機能（Web Speech API）で使います。人の声の録音ではありません。音声の権利は Apple・Google・Microsoft などの提供元にあります。音声や録音はこのプロジェクトに含まれず、アプリがダウンロードや録音をすることもありません。インターネットを使う音声では、文が提供元に送られます。音声を録音して公開する場合は、先に提供元の条件を確認してください。
+- **Androidアプリ**：[Capacitor](https://capacitorjs.com)（[MIT](licenses/capacitor-MIT.txt)）と [Text to Speech](https://github.com/capacitor-community/text-to-speech)（[MIT](licenses/capacitor-text-to-speech-MIT.txt)）を使っています。サイトでは使っていません。
 - **フォント**：端末のフォントを使っています。

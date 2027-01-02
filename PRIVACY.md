@@ -6,7 +6,7 @@
 
 **1. Общие положения**
 
-1.1. Эта политика описывает, какие данные собирает приложение **練習問題** (далее «Приложение»), как они используются и кому передаются. Она действует для сайта Приложения и для версии, добавленной на главный экран устройства.
+1.1. Эта политика описывает, какие данные собирает приложение **練習問題** (далее «Приложение»), как они используются и кому передаются. Она действует для сайта Приложения, для версии, добавленной на главный экран устройства, и для приложения из Google Play.
 
 1.2. За обработку данных отвечает разработчик Приложения: Громов Николай, частное лицо, Япония (далее «Разработчик»). Почта: bunporenshu@proton.me.
 
@@ -25,7 +25,7 @@
 
 Номер создаётся только после согласия. Он не говорит, кто вы, но показывает, что записи пришли с одного устройства. Имя, почта и местоположение в статистику не входят. IP-адрес технически виден при соединении, но в статистике не сохраняется.
 
-2.3. *Данные, которые остаются на вашем устройстве.* Настройки, прогресс и ваш ответ о статистике хранятся в памяти браузера. Файл из «Сохранить прогресс» храните вы сами. Разработчик их не получает, кроме сведений из пункта 2.2. Файлы cookie Приложение не использует.
+2.3. *Данные, которые остаются на вашем устройстве.* Настройки, прогресс и ваш ответ о статистике хранятся в памяти браузера, а в приложении из Google Play в памяти самого приложения. Если на Android включено резервное копирование, система может сохранить их копию в вашем аккаунте Google. Файл из «Сохранить прогресс» храните вы сами. Разработчик их не получает, кроме сведений из пункта 2.2. Файлы cookie Приложение не использует.
 
 **3. Как мы используем данные**
 
@@ -105,7 +105,7 @@
 
 **1. 総則**
 
-1.1. 本ポリシーは、アプリ **練習問題**（以下「本アプリ」）が収集する情報、その利用方法、提供先について説明するものです。本アプリのウェブサイトと、端末のホーム画面に追加したものに適用されます。
+1.1. 本ポリシーは、アプリ **練習問題**（以下「本アプリ」）が収集する情報、その利用方法、提供先について説明するものです。本アプリのウェブサイト、端末のホーム画面に追加したもの、Google Playで配布するアプリに適用されます。
 
 1.2. 情報の取り扱いについては、本アプリの開発者であるグロモフ・ニコライ（個人、所在国：日本。以下「開発者」）が責任を負います。メールアドレス：bunporenshu@proton.me
 
@@ -124,7 +124,7 @@
 
 番号は同意したあとに作られます。番号だけで利用者が誰かは分かりませんが、同じ端末からの記録であることは分かります。氏名、メールアドレス、位置情報は利用統計に含まれません。通信の仕組み上、IPアドレスは送信先に伝わりますが、利用統計には保存されません。
 
-2.3. *お使いの端末に残る情報*　設定、学習記録、利用統計についての選択は、ブラウザーに保存されます。「記録を保存する」で作るファイルは、利用者ご自身が管理します。第2.2項の情報を除き、開発者には送信されません。本アプリはCookieを使用しません。
+2.3. *お使いの端末に残る情報*　設定、学習記録、利用統計についての選択は、ブラウザーに保存されます。Google Playのアプリでは、アプリ内に保存されます。Androidのバックアップが有効な場合、その写しがお使いのGoogleアカウントに保存されることがあります。「記録を保存する」で作るファイルは、利用者ご自身が管理します。第2.2項の情報を除き、開発者には送信されません。本アプリはCookieを使用しません。
 
 **3. 情報の利用**
 
@@ -204,7 +204,7 @@ Last updated: December 29, 2026
 
 **1. General provisions**
 
-1.1. This policy describes what data the **練習問題** app (the "App") collects, how it is used and who receives it. It applies to the App's website and to the version added to a device's home screen.
+1.1. This policy describes what data the **練習問題** app (the "App") collects, how it is used and who receives it. It applies to the App's website, to the version added to a device's home screen and to the app from Google Play.
 
 1.2. The App's developer is responsible for the data: Gromov Nikolai, a private individual, Japan (the "Developer"). Email: bunporenshu@proton.me.
 
@@ -223,7 +223,7 @@ Last updated: December 29, 2026
 
 The number is created only after you agree. It does not say who you are, but it does show that records came from the same device. Statistics do not include your name, email or location. Your IP address is technically visible when your device connects, but it is not stored in the statistics.
 
-2.3. *Information that stays on your device.* Your settings, progress and choice about statistics are kept in your browser's storage. You keep the file created by "Save progress" yourself. The Developer does not receive any of this, except the information in section 2.2. The App does not use cookies.
+2.3. *Information that stays on your device.* Your settings, progress and choice about statistics are kept in your browser's storage or, in the app from Google Play, in the app's own storage. If Android backup is turned on, the system may keep a copy in your Google Account. You keep the file created by "Save progress" yourself. The Developer does not receive any of this, except the information in section 2.2. The App does not use cookies.
 
 **3. How we use information**
 

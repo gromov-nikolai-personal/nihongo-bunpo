@@ -24,5 +24,6 @@ async function speak(text,on){
   u.onerror=e=>done(/^(language|voice)-unavailable$/.test(e.error)?'noVoice':'error');
   timer=setTimeout(()=>{if(id===run){done('error');synth.cancel()}},8000); // движок молчит
   synth.speak(u)}
-self.VOICE=ENABLED&&synth&&self.SpeechSynthesisUtterance?{plain,pickVoice,speak,stop}:null;
-if(self.VOICE){synth.getVoices();addEventListener('pagehide',stop)}}
+// в приложении из магазина читает системный синтез речи (app/native.js)
+self.VOICE=ENABLED&&self.NATIVE?{plain,pickVoice,...NATIVE.voice}:ENABLED&&synth&&self.SpeechSynthesisUtterance?{plain,pickVoice,speak,stop}:null;
+if(self.VOICE&&!self.NATIVE){synth.getVoices();addEventListener('pagehide',stop)}}

@@ -35,3 +35,7 @@ Reference copies retrieved on 2026-12-27. The text at the link prevails, as term
 ## Размещение · Hosting
 
 - [github-additional-products-terms.txt](github-additional-products-terms.txt) ([web](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features)): effective 2026-08-27, раздел · section "Pages"
+
+## Приложение для Android · Android app
+
+- [Capacitor 9](capacitor-MIT.txt), [Text to Speech 9](capacitor-text-to-speech-MIT.txt): MIT

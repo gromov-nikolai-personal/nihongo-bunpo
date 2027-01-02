@@ -6,15 +6,15 @@
 const TOKEN='phc_tkNfMGAs7AK6usT2Jfav8jUWHACZLrh4crt5Wd8Ndess'; // ключ проекта, начинается с phc_. Он публичный; личный ключ phx_ сюда не вставлять
 const CONSENT=true; // true: при первом запуске спрашиваем, до согласия ничего не отправляется. false: включено сразу, выключить можно в окне «Сбор данных» по ссылке внизу главного экрана
 const URL_='https://eu.i.posthog.com/batch/',HOST='gromov-nikolai-personal.github.io',KEY='bunpo-events'; // с других адресов (копии, localhost) не отправляем
-const live=MODE==='log'||MODE==='send'&&TOKEN.startsWith('phc_')&&location.hostname===HOST;
+const live=MODE==='log'||MODE==='send'&&TOKEN.startsWith('phc_')&&(self.NATIVE||location.hostname===HOST);
 let mem={};try{mem=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}};
 const userId=()=>{if(!/^[0-9a-z]{6}$/.test(mem.id||'')){mem.id=[...crypto.getRandomValues(new Uint32Array(6))].map(n=>(n%36).toString(36)).join('');store()}return mem.id};
 // null: модуль выключен; 'ask': ещё не ответили; 'on', 'off': решение человека
 const state=()=>!live?null:mem.ok===1?'on':mem.ok===0?'off':CONSENT?'ask':'on';
 const may=()=>state()==='on';
-// iPad выдаёт себя за Mac, отличаем по сенсорному экрану. ios_app и android_app появятся вместе с приложениями из магазинов
-const platform=()=>{const u=navigator.userAgent;return/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1?'ios_web':/Android/.test(u)?'android_web':'desktop_web'};
+// iPad выдаёт себя за Mac, отличаем по сенсорному экрану. Приложение из магазина (app/native.js) само сообщает ios_app или android_app
+const platform=()=>{if(self.NATIVE)return NATIVE.platform;const u=navigator.userAgent;return/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1?'ios_web':/Android/.test(u)?'android_web':'desktop_web'};
 let queue=[],timer=0,active=false;
 function track(name,params={}){
   if(!may())return;

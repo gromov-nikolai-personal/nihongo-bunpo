@@ -85,6 +85,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`：アプリ本体
 - `data/`：例文
 - `tools/`：ビルド用スクリプト
+- `app/`、`android/`、`capacitor.config.json`：Androidアプリ。`npm run app` で `docs/` の内容を `android/` に入れます
 - `CREDITS.md`：使っているものと出どころ、`licenses/`：ライセンスの本文
 
 ---
@@ -168,6 +169,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`: само приложение
 - `data/`: предложения
 - `tools/`: сборка
+- `app/`, `android/`, `capacitor.config.json`: приложение для Android, `npm run app` переносит в него содержимое `docs/`
 - `CREDITS.md`: что и откуда взято, `licenses/`: тексты лицензий
 - `ANALYTICS.md`: словарь событий статистики (отправляется только с согласия)
 - `PRIVACY.md`: политика конфиденциальности
@@ -253,4 +255,5 @@ You need [Node.js](https://nodejs.org).
 - `docs/`: the app itself
 - `data/`: sentences
 - `tools/`: build script
+- `app/`, `android/`, `capacitor.config.json`: the Android app, `npm run app` copies `docs/` into it
 - `CREDITS.md`: sources and credits, `licenses/`: license texts
