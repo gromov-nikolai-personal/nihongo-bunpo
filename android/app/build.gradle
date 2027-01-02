@@ -22,8 +22,21 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // ключ и пароль передаёт tools/release.ps1, в репозитории их нет. Без них сборка остаётся неподписанной
+    def keyFile = System.getenv('RELEASE_KEYSTORE')
+    if (keyFile) {
+        signingConfigs {
+            release {
+                storeFile file(keyFile)
+                storePassword System.getenv('RELEASE_PASSWORD')
+                keyAlias 'upload'
+                keyPassword System.getenv('RELEASE_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         release {
+            if (keyFile) signingConfig signingConfigs.release
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

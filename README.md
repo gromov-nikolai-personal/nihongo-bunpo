@@ -85,7 +85,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`：アプリ本体
 - `data/`：例文
 - `tools/`：ビルド用スクリプト
-- `app/`、`android/`、`capacitor.config.json`：Androidアプリ。`npm run app` で `docs/` の内容を `android/` に入れます
+- `app/`、`android/`、`capacitor.config.json`：Androidアプリ。`npm run app` で `docs/` の内容を `android/` に入れます。`tools/release.ps1` で署名済みのファイルを作ります。`store/`：ストアの説明文と画像
 - `CREDITS.md`：使っているものと出どころ、`licenses/`：ライセンスの本文
 
 ---
@@ -169,7 +169,7 @@ ChromeまたはEdgeでリンクを開き、アドレスバーのインストー�
 - `docs/`: само приложение
 - `data/`: предложения
 - `tools/`: сборка
-- `app/`, `android/`, `capacitor.config.json`: приложение для Android, `npm run app` переносит в него содержимое `docs/`
+- `app/`, `android/`, `capacitor.config.json`: приложение для Android, `npm run app` переносит в него содержимое `docs/`, `tools/release.ps1` собирает подписанный файл для Google Play. `store/`: тексты и картинки для магазина
 - `CREDITS.md`: что и откуда взято, `licenses/`: тексты лицензий
 - `ANALYTICS.md`: словарь событий статистики (отправляется только с согласия)
 - `PRIVACY.md`: политика конфиденциальности
@@ -255,5 +255,5 @@ You need [Node.js](https://nodejs.org).
 - `docs/`: the app itself
 - `data/`: sentences
 - `tools/`: build script
-- `app/`, `android/`, `capacitor.config.json`: the Android app, `npm run app` copies `docs/` into it
+- `app/`, `android/`, `capacitor.config.json`: the Android app, `npm run app` copies `docs/` into it, `tools/release.ps1` builds the signed file for Google Play. `store/`: store texts and images
 - `CREDITS.md`: sources and credits, `licenses/`: license texts
